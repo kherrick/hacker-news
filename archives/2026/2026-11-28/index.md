@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
 * [2026-11-28, 17:53:02](https://news.ycombinator.com/item?id=50680168) - [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 17:49:13](https://news.ycombinator.com/item?id=50680129) - [Patrick Collison you are WRONG about street furniture!!!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
 * [2026-11-28, 17:45:23](https://news.ycombinator.com/item?id=50680085) - [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)

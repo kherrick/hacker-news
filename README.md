@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
 * [2026-11-28, 17:53:02](https://news.ycombinator.com/item?id=50680168) - [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 17:49:13](https://news.ycombinator.com/item?id=50680129) - [Patrick Collison you are WRONG about street furniture!!!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
 * [2026-11-28, 17:45:23](https://news.ycombinator.com/item?id=50680085) - [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
@@ -28,7 +29,6 @@
 * [2026-11-25, 16:39:24](https://news.ycombinator.com/item?id=50644301) - [How Old Electromechanical Pinball Machines Work](https://how-old-pinball-machines-work.mattmakai.com/)
 * [2026-11-25, 15:16:53](https://news.ycombinator.com/item?id=50643158) - [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
 * [2026-11-25, 13:56:50](https://news.ycombinator.com/item?id=50642354) - [Essential Reading in the Age of Math 2.0](https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/)
-* [2026-11-24, 19:45:06](https://news.ycombinator.com/item?id=50633501) - [Skala by Bjango](https://bjango.com/mac/skala/)
 * [2026-11-24, 18:10:45](https://news.ycombinator.com/item?id=50632052) - [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)
 
 ## [Archives](archives/index.md)
