@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-28, 17:53:02",
+      "https://news.ycombinator.com/item?id=50680168"
+    ],
+    [
+      "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "https://cs.stanford.edu/~knuth/moratorium.html"
+    ]
+  ],
+  [
+    [
       "2026-11-28, 17:12:25",
       "https://news.ycombinator.com/item?id=50679708"
     ],
@@ -11,12 +21,12 @@
   ],
   [
     [
-      "2026-11-28, 16:48:03",
-      "https://news.ycombinator.com/item?id=50679459"
+      "2026-11-28, 16:35:03",
+      "https://news.ycombinator.com/item?id=50679288"
     ],
     [
-      "10x faster than Spark on a laptop",
-      "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark"
+      "GTA 6 Graphics Rendering: What We Know So Far",
+      "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "Loom seamlessly combines weaving, knitting and braiding",
       "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding"
-    ]
-  ],
-  [
-    [
-      "2026-11-24, 14:06:58",
-      "https://news.ycombinator.com/item?id=50628391"
-    ],
-    [
-      "Swapping Jolt's sorted collections to a B+tree",
-      "https://yogthos.net/posts/2026-11-23-b+trees.html"
     ]
   ]
 ]
