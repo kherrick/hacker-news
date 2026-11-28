@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-11-28, 14:09:39",
+      "https://news.ycombinator.com/item?id=50677861"
+    ],
+    [
+      "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "https://github.com/RiccardoSottini/AffrescoUI"
+    ]
+  ],
+  [
+    [
+      "2026-11-28, 14:06:19",
+      "https://news.ycombinator.com/item?id=50677822"
+    ],
+    [
+      "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "https://koppar.ai/blog/lte-modem-bring-up/"
+    ]
+  ],
+  [
+    [
       "2026-11-28, 13:21:21",
       "https://news.ycombinator.com/item?id=50677340"
     ],
@@ -81,16 +101,6 @@
   ],
   [
     [
-      "2026-11-28, 08:37:09",
-      "https://news.ycombinator.com/item?id=50675831"
-    ],
-    [
-      "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "https://fleetlayer.ai/"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 03:49:21",
       "https://news.ycombinator.com/item?id=50674452"
     ],
@@ -127,16 +137,6 @@
     [
       "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
       "https://tabernet.es/"
-    ]
-  ],
-  [
-    [
-      "2026-11-27, 21:48:14",
-      "https://news.ycombinator.com/item?id=50672008"
-    ],
-    [
-      "9/UX: a Macintosh-inspired desktop for 9front",
-      "https://progrium.github.io/9ux/"
     ]
   ],
   [
