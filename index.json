@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-28, 17:12:25",
+      "https://news.ycombinator.com/item?id=50679708"
+    ],
+    [
+      "Computer Disease",
+      "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+    ]
+  ],
+  [
+    [
       "2026-11-28, 16:48:03",
       "https://news.ycombinator.com/item?id=50679459"
     ],
@@ -57,16 +67,6 @@
     [
       "IBM MVS 3.8j Community Edition (52-year old OS)",
       "https://github.com/MVS-sysgen/sysgen"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 13:10:35",
-      "https://news.ycombinator.com/item?id=50677252"
-    ],
-    [
-      "PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower",
-      "https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/"
     ]
   ],
   [
@@ -147,6 +147,16 @@
     [
       "Unkernel: Real Linux kernel, compiled to WebAssembly",
       "https://unkernel.dev"
+    ]
+  ],
+  [
+    [
+      "2026-11-28, 00:12:12",
+      "https://news.ycombinator.com/item?id=50672992"
+    ],
+    [
+      "Civet: TypeScript superset that favors more types and less typing",
+      "https://github.com/DanielXMoore/Civet"
     ]
   ],
   [
@@ -237,16 +247,6 @@
     [
       "The Comprehensive Guide to Encrypted Inference with Tees",
       "https://trynito.ai/blog/encrypted-inference-tees"
-    ]
-  ],
-  [
-    [
-      "2026-11-25, 16:41:41",
-      "https://news.ycombinator.com/item?id=50644341"
-    ],
-    [
-      "What Is the Metabolism-First Theory for the Origin of Life?",
-      "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/"
     ]
   ],
   [
