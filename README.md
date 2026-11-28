@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-* [2026-11-28, 14:42:41](https://news.ycombinator.com/item?id=50678186) - [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous)
+* [2026-11-28, 14:23:44](https://news.ycombinator.com/item?id=50678026) - [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)
 * [2026-11-28, 14:09:39](https://news.ycombinator.com/item?id=50677861) - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
 * [2026-11-28, 14:06:19](https://news.ycombinator.com/item?id=50677822) - [The AI-designed USB-C LTE Modem is built, and it makes calls](https://koppar.ai/blog/lte-modem-bring-up/)
 * [2026-11-28, 13:17:39](https://news.ycombinator.com/item?id=50677302) - [IBM MVS 3.8j Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)
