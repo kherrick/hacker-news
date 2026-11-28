@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 * [2026-11-28, 21:47:13](https://news.ycombinator.com/item?id=50682432) - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 * [2026-11-28, 21:07:14](https://news.ycombinator.com/item?id=50682041) - [Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/)
 * [2026-11-28, 20:47:38](https://news.ycombinator.com/item?id=50681878) - [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
@@ -24,7 +25,6 @@
 * [2026-11-28, 00:12:12](https://news.ycombinator.com/item?id=50672992) - [Civet: TypeScript superset that favors more types and less typing](https://github.com/DanielXMoore/Civet)
 * [2026-11-27, 23:06:29](https://news.ycombinator.com/item?id=50672565) - [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
 * [2026-11-26, 18:25:21](https://news.ycombinator.com/item?id=50658063) - [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
-* [2026-11-26, 17:20:27](https://news.ycombinator.com/item?id=50657346) - [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
 * [2026-11-25, 21:27:55](https://news.ycombinator.com/item?id=50647801) - [Rødhals Man: a life at the end of the Mesolithic world](https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13)
 * [2026-11-25, 16:39:24](https://news.ycombinator.com/item?id=50644301) - [How Old Electromechanical Pinball Machines Work](https://how-old-pinball-machines-work.mattmakai.com/)
 * [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
