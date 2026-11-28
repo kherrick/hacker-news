@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 21:16:20](https://news.ycombinator.com/item?id=50682114) - [U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury](https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/)
 * [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 * [2026-11-28, 20:03:12](https://news.ycombinator.com/item?id=50681474) - [Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)
