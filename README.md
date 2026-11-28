@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-11-28, 21:16:20](https://news.ycombinator.com/item?id=50682114) - [U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury](https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/)
+* [2026-11-28, 21:47:13](https://news.ycombinator.com/item?id=50682432) - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 * [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 * [2026-11-28, 20:03:12](https://news.ycombinator.com/item?id=50681474) - [Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)
@@ -8,7 +8,6 @@
 * [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
 * [2026-11-28, 17:53:02](https://news.ycombinator.com/item?id=50680168) - [Moratorium](https://cs.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 17:49:13](https://news.ycombinator.com/item?id=50680129) - [Patrick Collison you are wrong about street furniture!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
-* [2026-11-28, 17:45:23](https://news.ycombinator.com/item?id=50680085) - [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 * [2026-11-28, 17:11:34](https://news.ycombinator.com/item?id=50679698) - [1984 Hosting services are currently being brought back online](https://1984.hosting/)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
@@ -25,6 +24,7 @@
 * [2026-11-28, 00:12:12](https://news.ycombinator.com/item?id=50672992) - [Civet: TypeScript superset that favors more types and less typing](https://github.com/DanielXMoore/Civet)
 * [2026-11-27, 23:06:29](https://news.ycombinator.com/item?id=50672565) - [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
 * [2026-11-26, 18:25:21](https://news.ycombinator.com/item?id=50658063) - [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
+* [2026-11-26, 17:20:27](https://news.ycombinator.com/item?id=50657346) - [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
 * [2026-11-25, 21:27:55](https://news.ycombinator.com/item?id=50647801) - [Rødhals Man: a life at the end of the Mesolithic world](https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13)
 * [2026-11-25, 16:39:24](https://news.ycombinator.com/item?id=50644301) - [How Old Electromechanical Pinball Machines Work](https://how-old-pinball-machines-work.mattmakai.com/)
 * [2026-11-25, 13:56:50](https://news.ycombinator.com/item?id=50642354) - [Essential Reading in the Age of Math 2.0](https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/)
