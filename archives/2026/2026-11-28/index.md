@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 22:39:20](https://news.ycombinator.com/item?id=50682897) - [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+* [2026-11-28, 22:36:06](https://news.ycombinator.com/item?id=50682862) - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked)
 * [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 * [2026-11-28, 21:47:13](https://news.ycombinator.com/item?id=50682432) - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 * [2026-11-28, 21:17:51](https://news.ycombinator.com/item?id=50682132) - [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
