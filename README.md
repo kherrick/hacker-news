@@ -10,7 +10,6 @@
 * [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
 * [2026-11-28, 17:49:13](https://news.ycombinator.com/item?id=50680129) - [Patrick Collison you are wrong about street furniture!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
-* [2026-11-28, 17:11:34](https://news.ycombinator.com/item?id=50679698) - [1984 Hosting services are currently being brought back online](https://1984.hosting/)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
 * [2026-11-28, 14:09:39](https://news.ycombinator.com/item?id=50677861) - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
@@ -28,6 +27,7 @@
 * [2026-11-26, 17:20:27](https://news.ycombinator.com/item?id=50657346) - [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
 * [2026-11-25, 21:27:55](https://news.ycombinator.com/item?id=50647801) - [Rødhals Man: a life at the end of the Mesolithic world](https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13)
 * [2026-11-25, 16:39:24](https://news.ycombinator.com/item?id=50644301) - [How Old Electromechanical Pinball Machines Work](https://how-old-pinball-machines-work.mattmakai.com/)
+* [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
 * [2026-11-25, 02:06:32](https://news.ycombinator.com/item?id=50637487) - [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)
 * [2026-11-24, 18:10:45](https://news.ycombinator.com/item?id=50632052) - [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)
 
