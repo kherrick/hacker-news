@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-28, 17:53:02](https://news.ycombinator.com/item?id=50680168) - [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
-* [2026-11-28, 16:48:03](https://news.ycombinator.com/item?id=50679459) - [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)
+* [2026-11-28, 16:35:03](https://news.ycombinator.com/item?id=50679288) - [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
 * [2026-11-28, 16:20:35](https://news.ycombinator.com/item?id=50679130) - [The Last Thing They Said](https://socialhome.network/content/31594834)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
@@ -29,7 +30,6 @@
 * [2026-11-25, 13:56:50](https://news.ycombinator.com/item?id=50642354) - [Essential Reading in the Age of Math 2.0](https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/)
 * [2026-11-24, 19:45:06](https://news.ycombinator.com/item?id=50633501) - [Skala by Bjango](https://bjango.com/mac/skala/)
 * [2026-11-24, 18:10:45](https://news.ycombinator.com/item?id=50632052) - [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)
-* [2026-11-24, 14:06:58](https://news.ycombinator.com/item?id=50628391) - [Swapping Jolt's sorted collections to a B+tree](https://yogthos.net/posts/2026-11-23-b+trees.html)
 
 ## [Archives](archives/index.md)
 
