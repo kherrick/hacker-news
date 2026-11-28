@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 15:55:42](https://news.ycombinator.com/item?id=50678898) - [GTA VI writer behind female protagonist deletes X account after online hate](https://www.cbc.ca/lite/story/9.7438910)
 * [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
 * [2026-11-28, 14:42:41](https://news.ycombinator.com/item?id=50678186) - [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous)
 * [2026-11-28, 14:23:44](https://news.ycombinator.com/item?id=50678026) - [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)
