@@ -31,16 +31,6 @@
   ],
   [
     [
-      "2026-11-28, 11:05:35",
-      "https://news.ycombinator.com/item?id=50676517"
-    ],
-    [
-      "Nations Must Die",
-      "https://marvindanig.com/blog/nations-must-die/"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 10:37:40",
       "https://news.ycombinator.com/item?id=50676390"
     ],
@@ -227,6 +217,16 @@
     [
       "Signals",
       "https://www.quarter--mile.com/Signals"
+    ]
+  ],
+  [
+    [
+      "2026-11-26, 10:07:07",
+      "https://news.ycombinator.com/item?id=50653643"
+    ],
+    [
+      "jjack: A CLI and TypeScript library to help jj users manage PR stacks on GitHub",
+      "https://github.com/david-crespo/jjack"
     ]
   ],
   [
