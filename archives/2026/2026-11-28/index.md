@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
 * [2026-11-28, 17:53:02](https://news.ycombinator.com/item?id=50680168) - [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
+* [2026-11-28, 17:45:23](https://news.ycombinator.com/item?id=50680085) - [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 * [2026-11-28, 16:48:03](https://news.ycombinator.com/item?id=50679459) - [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)
 * [2026-11-28, 16:35:03](https://news.ycombinator.com/item?id=50679288) - [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
