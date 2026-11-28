@@ -10,6 +10,7 @@
 * [2026-11-25, 22:51:08](https://news.ycombinator.com/item?id=50648760) - [Coherent Energy Transformations: What elements can you make?](https://starfire.tech/shock/)
 * [2026-11-25, 22:15:34](https://news.ycombinator.com/item?id=50648365) - [Bare Metal Qwen](https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os)
 * [2026-11-25, 22:12:25](https://news.ycombinator.com/item?id=50648323) - [Deploying a payphone on a tiny Pacific Island for fun and zero profit](https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/)
+* [2026-11-25, 22:06:04](https://news.ycombinator.com/item?id=50648253) - [ML compiler eng, your job is NP-hard](https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/)
 * [2026-11-25, 21:48:10](https://news.ycombinator.com/item?id=50648050) - [Much shorter version of GRH Lean verification from Anthropic](https://github.com/lsernau/grh-lean)
 * [2026-11-25, 21:47:16](https://news.ycombinator.com/item?id=50648035) - [Defang Security Incident](https://defang.io/blog/post/security-incident-november-2026/)
 * [2026-11-25, 21:44:35](https://news.ycombinator.com/item?id=50648008) - [Prof. Sam Lawler: FUCK FUCK FUCK FUCK FUCK FUCK FUCK](https://mastodon.social/@sundogplanets/117678381079935502)
