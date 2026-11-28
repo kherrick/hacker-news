@@ -1,8 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
 * [2026-11-28, 14:09:39](https://news.ycombinator.com/item?id=50677861) - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
-* [2026-11-28, 14:06:19](https://news.ycombinator.com/item?id=50677822) - [The AI-designed USB-C LTE Modem is built, and it makes calls](https://koppar.ai/blog/lte-modem-bring-up/)
-* [2026-11-28, 13:21:21](https://news.ycombinator.com/item?id=50677340) - [FCC approves 1M SpaceX data centers in space. Astronomers are dismayed](https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/)
 * [2026-11-28, 13:17:39](https://news.ycombinator.com/item?id=50677302) - [IBM MVS 3.8j Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)
 * [2026-11-28, 12:50:15](https://news.ycombinator.com/item?id=50677091) - [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)
 * [2026-11-28, 11:57:04](https://news.ycombinator.com/item?id=50676752) - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
@@ -14,6 +13,7 @@
 * [2026-11-28, 03:19:20](https://news.ycombinator.com/item?id=50674218) - [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
 * [2026-11-27, 23:06:29](https://news.ycombinator.com/item?id=50672565) - [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
 * [2026-11-27, 23:00:30](https://news.ycombinator.com/item?id=50672521) - [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
+* [2026-11-27, 21:48:14](https://news.ycombinator.com/item?id=50672008) - [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
 * [2026-11-27, 19:31:01](https://news.ycombinator.com/item?id=50670757) - [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/)
 * [2026-11-27, 18:02:45](https://news.ycombinator.com/item?id=50669765) - [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)
 * [2026-11-27, 15:40:31](https://news.ycombinator.com/item?id=50668145) - [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
