@@ -24,7 +24,7 @@
 * [2026-11-27, 23:06:29](https://news.ycombinator.com/item?id=50672565) - [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
 * [2026-11-27, 15:40:31](https://news.ycombinator.com/item?id=50668145) - [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
 * [2026-11-26, 17:20:27](https://news.ycombinator.com/item?id=50657346) - [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
-* [2026-11-25, 22:06:04](https://news.ycombinator.com/item?id=50648253) - [ML compiler eng, your job is NP-hard](https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/)
+* [2026-11-26, 01:28:40](https://news.ycombinator.com/item?id=50650217) - [The Comprehensive Guide to Encrypted Inference with Tees](https://trynito.ai/blog/encrypted-inference-tees)
 * [2026-11-25, 16:39:24](https://news.ycombinator.com/item?id=50644301) - [How Old Electromechanical Pinball Machines Work](https://how-old-pinball-machines-work.mattmakai.com/)
 * [2026-11-25, 15:16:53](https://news.ycombinator.com/item?id=50643158) - [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
 * [2026-11-25, 13:56:50](https://news.ycombinator.com/item?id=50642354) - [Essential Reading in the Age of Math 2.0](https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/)
