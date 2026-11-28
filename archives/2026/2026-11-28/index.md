@@ -6,6 +6,7 @@
 
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 * [2026-11-28, 16:48:03](https://news.ycombinator.com/item?id=50679459) - [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)
+* [2026-11-28, 16:20:35](https://news.ycombinator.com/item?id=50679130) - [The Last Thing They Said](https://socialhome.network/content/31594834)
 * [2026-11-28, 16:09:11](https://news.ycombinator.com/item?id=50679023) - [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 15:55:42](https://news.ycombinator.com/item?id=50678898) - [GTA VI writer behind female protagonist deletes X account after online hate](https://www.cbc.ca/lite/story/9.7438910)
