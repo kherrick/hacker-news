@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-* [2026-11-28, 14:42:41](https://news.ycombinator.com/item?id=50678186) - [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous)
 * [2026-11-28, 14:09:39](https://news.ycombinator.com/item?id=50677861) - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
 * [2026-11-28, 14:06:19](https://news.ycombinator.com/item?id=50677822) - [The AI-designed USB-C LTE Modem is built, and it makes calls](https://koppar.ai/blog/lte-modem-bring-up/)
 * [2026-11-28, 13:17:39](https://news.ycombinator.com/item?id=50677302) - [IBM MVS 3.8j Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)
@@ -15,6 +14,7 @@
 * [2026-11-28, 03:19:20](https://news.ycombinator.com/item?id=50674218) - [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
 * [2026-11-27, 23:06:29](https://news.ycombinator.com/item?id=50672565) - [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
 * [2026-11-27, 23:00:30](https://news.ycombinator.com/item?id=50672521) - [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
+* [2026-11-27, 19:31:01](https://news.ycombinator.com/item?id=50670757) - [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/)
 * [2026-11-27, 18:02:45](https://news.ycombinator.com/item?id=50669765) - [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)
 * [2026-11-27, 15:40:31](https://news.ycombinator.com/item?id=50668145) - [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
 * [2026-11-27, 15:01:50](https://news.ycombinator.com/item?id=50667726) - [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/)
