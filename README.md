@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
-* [2026-11-28, 19:55:00](https://news.ycombinator.com/item?id=50681407) - [Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code](https://elliotbonneville.com/a-715-painting/)
 * [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
 * [2026-11-28, 17:53:02](https://news.ycombinator.com/item?id=50680168) - [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 17:49:13](https://news.ycombinator.com/item?id=50680129) - [Patrick Collison you are wrong about street furniture!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
