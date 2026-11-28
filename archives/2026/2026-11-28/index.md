@@ -6,6 +6,7 @@
 
 * [2026-11-28, 21:47:13](https://news.ycombinator.com/item?id=50682432) - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 * [2026-11-28, 21:16:20](https://news.ycombinator.com/item?id=50682114) - [U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury](https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/)
+* [2026-11-28, 21:07:14](https://news.ycombinator.com/item?id=50682041) - [Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/)
 * [2026-11-28, 20:47:38](https://news.ycombinator.com/item?id=50681878) - [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
 * [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
