@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
 * [2026-11-28, 13:21:21](https://news.ycombinator.com/item?id=50677340) - [FCC approves 1M SpaceX data centers in space. Astronomers are dismayed](https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/)
+* [2026-11-28, 13:17:39](https://news.ycombinator.com/item?id=50677302) - [IBM MVS 3.8 Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)
 * [2026-11-28, 12:50:15](https://news.ycombinator.com/item?id=50677091) - [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)
 * [2026-11-28, 12:36:46](https://news.ycombinator.com/item?id=50677014) - [AnthropicAI posted a fraudulent proof of RH](https://twitter.com/QualiaQuanta/status/2126158001035768256)
 * [2026-11-28, 11:57:04](https://news.ycombinator.com/item?id=50676752) - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)

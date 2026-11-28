@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-28, 13:21:21](https://news.ycombinator.com/item?id=50677340) - [FCC approves 1M SpaceX data centers in space. Astronomers are dismayed](https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/)
+* [2026-11-28, 13:17:39](https://news.ycombinator.com/item?id=50677302) - [IBM MVS 3.8 Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)
 * [2026-11-28, 12:50:15](https://news.ycombinator.com/item?id=50677091) - [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)
 * [2026-11-28, 11:57:04](https://news.ycombinator.com/item?id=50676752) - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 * [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
@@ -19,7 +20,6 @@
 * [2026-11-27, 15:01:50](https://news.ycombinator.com/item?id=50667726) - [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/)
 * [2026-11-27, 13:30:20](https://news.ycombinator.com/item?id=50666724) - [Paolo Soleri built a utopian eco-city in the Arizona desert](https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona)
 * [2026-11-27, 03:10:19](https://news.ycombinator.com/item?id=50662313) - [Citroën Hydraulic System](https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html)
-* [2026-11-26, 17:24:37](https://news.ycombinator.com/item?id=50657392) - [First images of the impact of DART asteroid deflection experiment](https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/)
 * [2026-11-26, 17:20:27](https://news.ycombinator.com/item?id=50657346) - [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
 * [2026-11-26, 14:00:05](https://news.ycombinator.com/item?id=50655389) - [Signals](https://www.quarter--mile.com/Signals)
 * [2026-11-26, 10:07:07](https://news.ycombinator.com/item?id=50653643) - [jjack: A CLI and TypeScript library to help jj users manage PR stacks on GitHub](https://github.com/david-crespo/jjack)
