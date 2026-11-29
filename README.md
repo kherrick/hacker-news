@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 03:42:13](https://news.ycombinator.com/item?id=50684792) - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 * [2026-11-29, 01:14:32](https://news.ycombinator.com/item?id=50683972) - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
 * [2026-11-29, 01:10:45](https://news.ycombinator.com/item?id=50683945) - [Cryptography Incident Review Group](https://cirg.org/)
@@ -24,7 +25,6 @@
 * [2026-11-28, 09:54:19](https://news.ycombinator.com/item?id=50676199) - [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
 * [2026-11-26, 21:08:12](https://news.ycombinator.com/item?id=50659844) - [Conductive Dyes Could Turn Hair into EEG Electrodes](https://spectrum.ieee.org/hair-dye-eeg-electroencephalography)
 * [2026-11-26, 18:25:21](https://news.ycombinator.com/item?id=50658063) - [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
-* [2026-11-26, 12:01:59](https://news.ycombinator.com/item?id=50654369) - [A World of Maps, Folded Flat](https://www.chartography.net/p/a-world-of-maps-folded-flat)
 * [2026-11-26, 04:07:44](https://news.ycombinator.com/item?id=50651289) - [Doug Lea's Malloc](https://gee.cs.oswego.edu/dl/html/malloc.html)
 * [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
