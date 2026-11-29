@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 15:23:22](https://news.ycombinator.com/item?id=50688802) - [A Clear Case of Treason](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
 * [2026-11-29, 14:14:59](https://news.ycombinator.com/item?id=50688088) - [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
 * [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
