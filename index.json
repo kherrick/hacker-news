@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 06:58:25",
+      "https://news.ycombinator.com/item?id=50685643"
+    ],
+    [
+      "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "https://arxiv.org/abs/2609.37693"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 05:43:28",
       "https://news.ycombinator.com/item?id=50685334"
     ],
@@ -97,16 +107,6 @@
     [
       "PocketBase has moved off GitHub",
       "https://github.com/pocketbase/pocketbase/issues/7872"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 21:47:13",
-      "https://news.ycombinator.com/item?id=50682432"
-    ],
-    [
-      "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "https://trost.co/venndetta/"
     ]
   ],
   [
