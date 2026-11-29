@@ -1,12 +1,62 @@
 [
   [
     [
+      "2026-11-29, 18:35:45",
+      "https://news.ycombinator.com/item?id=50690694"
+    ],
+    [
+      "A curated selection of Arc-inspired browsers",
+      "https://arclikes.com"
+    ]
+  ],
+  [
+    [
+      "2026-11-29, 18:35:17",
+      "https://news.ycombinator.com/item?id=50690687"
+    ],
+    [
+      "Show HN: Flat fee inference limited by speed, not tokens",
+      "https://wideband.dev/app?promo=HACKERNEWS"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 18:35:02",
       "https://news.ycombinator.com/item?id=50690685"
     ],
     [
       "Why I can't sell you a €1 email inbox",
       "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+    ]
+  ],
+  [
+    [
+      "2026-11-29, 18:28:11",
+      "https://news.ycombinator.com/item?id=50690625"
+    ],
+    [
+      "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "https://ailately.com/articles/chip-smuggling-route-to-china"
+    ]
+  ],
+  [
+    [
+      "2026-11-29, 18:04:50",
+      "https://news.ycombinator.com/item?id=50690417"
+    ],
+    [
+      "Have You Tried Using Your Agent?",
+      "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
+    ]
+  ],
+  [
+    [
+      "2026-11-29, 18:03:47",
+      "https://news.ycombinator.com/item?id=50690404"
+    ],
+    [
+      "Underrated reasons to be thankful VI",
+      "https://dynomight.net/thanks-6/"
     ]
   ],
   [
@@ -77,16 +127,6 @@
     [
       "A portable SCTP userland stack",
       "https://github.com/sctplab/usrsctp"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 15:38:02",
-      "https://news.ycombinator.com/item?id=50688934"
-    ],
-    [
-      "Perplexity and Cloudflare decision models carry China bias",
-      "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"
     ]
   ],
   [
@@ -181,16 +221,6 @@
   ],
   [
     [
-      "2026-11-28, 20:19:37",
-      "https://news.ycombinator.com/item?id=50681616"
-    ],
-    [
-      "Show HN: I made a tiny live replica of SFO",
-      "https://tinysfo.com/"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 18:57:47",
       "https://news.ycombinator.com/item?id=50680841"
     ],
@@ -217,16 +247,6 @@
     [
       "Disk Utility needs loving care and attention",
       "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/"
-    ]
-  ],
-  [
-    [
-      "2026-11-27, 18:17:17",
-      "https://news.ycombinator.com/item?id=50669961"
-    ],
-    [
-      "An open-source version of z-biotics",
-      "https://www.oliviali.me/freebiotics"
     ]
   ],
   [
@@ -277,26 +297,6 @@
     [
       "Study explains why radiation-triggered failures occur in electronics",
       "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/"
-    ]
-  ],
-  [
-    [
-      "2026-11-25, 13:23:58",
-      "https://news.ycombinator.com/item?id=50641990"
-    ],
-    [
-      "Optimizing Rustc's next trait solver",
-      "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
-    ]
-  ],
-  [
-    [
-      "2026-11-24, 15:43:52",
-      "https://news.ycombinator.com/item?id=50629853"
-    ],
-    [
-      "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
     ]
   ]
 ]
