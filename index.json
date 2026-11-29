@@ -171,16 +171,6 @@
   ],
   [
     [
-      "2026-11-28, 12:50:15",
-      "https://news.ycombinator.com/item?id=50677091"
-    ],
-    [
-      "Show HN: Luciole Mono – terminal font designed for legibility",
-      "https://scriptor-pro.github.io/luciole-mono/"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 11:57:04",
       "https://news.ycombinator.com/item?id=50676752"
     ],
@@ -287,6 +277,16 @@
     [
       "Tilapia are multi-jawed monsters",
       "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/"
+    ]
+  ],
+  [
+    [
+      "2026-11-25, 13:23:58",
+      "https://news.ycombinator.com/item?id=50641990"
+    ],
+    [
+      "Optimizing Rustc's next trait solver",
+      "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
     ]
   ],
   [
