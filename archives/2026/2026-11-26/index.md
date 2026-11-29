@@ -44,6 +44,7 @@
 * [2026-11-26, 15:12:27](https://news.ycombinator.com/item?id=50656145) - [Shein to pay $100M in fines to FTC for illegal practices](https://www.upi.com/Top_News/US/2026/11/25/shein-ftc-100-million/1661795636863/)
 * [2026-11-26, 15:00:06](https://news.ycombinator.com/item?id=50656036) - [Show HN: Three Linux VMs in a browser tab, each running a different browser](https://michidk.github.io/sidebyside/)
 * [2026-11-26, 14:44:22](https://news.ycombinator.com/item?id=50655868) - [Show HN: I wrote an entire Vim manual over 4 years](http://themouseless.dev/vim/)
+* [2026-11-26, 14:37:52](https://news.ycombinator.com/item?id=50655792) - [How the Graphs Get Made](https://www.graphsaboutreligion.com/p/how-the-graphs-get-made)
 * [2026-11-26, 14:26:54](https://news.ycombinator.com/item?id=50655664) - [Tell HN: Happy Thanksgiving](https://news.ycombinator.com/item?id=50655664)
 * [2026-11-26, 14:00:05](https://news.ycombinator.com/item?id=50655389) - [Signals](https://www.quarter--mile.com/Signals)
 * [2026-11-26, 13:48:11](https://news.ycombinator.com/item?id=50655278) - [45°C inlets just killed the chiller. Most people haven't noticed yet](https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831)
