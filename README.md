@@ -24,10 +24,10 @@
 * [2026-11-28, 18:57:47](https://news.ycombinator.com/item?id=50680841) - [\"This message has been on the screen for almost two hours now.\"](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 14:37:45](https://news.ycombinator.com/item?id=50678153) - [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
+* [2026-11-27, 15:10:45](https://news.ycombinator.com/item?id=50667848) - [Revisiting Importance Sampling](https://lisyarus.github.io/blog/posts/revisiting-importance-sampling.html)
 * [2026-11-27, 14:10:37](https://news.ycombinator.com/item?id=50667154) - [Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)
 * [2026-11-27, 12:18:04](https://news.ycombinator.com/item?id=50666051) - [Marmot, an Alternative Go Compiler](https://marmot.gaurav.zip/)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
-* [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
 * [2026-11-26, 05:14:09](https://news.ycombinator.com/item?id=50651729) - [Study explains why radiation-triggered failures occur in electronics](https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/)
 * [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 
