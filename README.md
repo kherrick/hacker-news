@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 17:19:13](https://news.ycombinator.com/item?id=50689977) - [Building an Unpopular World](https://www.writingruxandrabio.com/p/building-an-unpopular-world)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 16:37:15](https://news.ycombinator.com/item?id=50689523) - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
@@ -7,7 +8,7 @@
 * [2026-11-29, 16:24:27](https://news.ycombinator.com/item?id=50689389) - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 * [2026-11-29, 15:51:41](https://news.ycombinator.com/item?id=50689083) - [A portable SCTP userland stack](https://github.com/sctplab/usrsctp)
 * [2026-11-29, 15:38:02](https://news.ycombinator.com/item?id=50688934) - [Perplexity and Cloudflare decision models carry China bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
-* [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+* [2026-11-29, 13:58:22](https://news.ycombinator.com/item?id=50687944) - [Heavy-lift drones deliver 55 tonnes of solar panels to live site](https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/)
 * [2026-11-29, 13:02:00](https://news.ycombinator.com/item?id=50687538) - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 * [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 * [2026-11-29, 11:37:24](https://news.ycombinator.com/item?id=50687017) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
@@ -15,7 +16,6 @@
 * [2026-11-29, 10:27:46](https://news.ycombinator.com/item?id=50686603) - [Domes](https://www.shelterpub.com/domes)
 * [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
-* [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 * [2026-11-29, 01:14:32](https://news.ycombinator.com/item?id=50683972) - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
 * [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)

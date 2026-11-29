@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 17:19:13](https://news.ycombinator.com/item?id=50689977) - [Building an Unpopular World](https://www.writingruxandrabio.com/p/building-an-unpopular-world)
 * [2026-11-29, 17:15:51](https://news.ycombinator.com/item?id=50689943) - [GTA VI Ported to the Browser](https://grandtheftgta.com/)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [Claude can directly insert backdoors in VLMs using weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
@@ -17,6 +18,7 @@
 * [2026-11-29, 14:14:59](https://news.ycombinator.com/item?id=50688088) - [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
 * [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+* [2026-11-29, 13:58:22](https://news.ycombinator.com/item?id=50687944) - [Heavy-lift drones deliver 55 tonnes of solar panels to live site](https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/)
 * [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
 * [2026-11-29, 13:02:00](https://news.ycombinator.com/item?id=50687538) - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 * [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
