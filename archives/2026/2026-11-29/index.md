@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 19:54:02](https://news.ycombinator.com/item?id=50691466) - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
 * [2026-11-29, 18:35:45](https://news.ycombinator.com/item?id=50690694) - [A curated selection of Arc-inspired browsers](https://arclikes.com)
 * [2026-11-29, 18:35:17](https://news.ycombinator.com/item?id=50690687) - [Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
