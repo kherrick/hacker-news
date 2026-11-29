@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-11-29, 14:14:59",
-      "https://news.ycombinator.com/item?id=50688088"
-    ],
-    [
-      "Netflix viewers to pay BBC license fee even if they don't watch BBC",
-      "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 14:06:26",
       "https://news.ycombinator.com/item?id=50688015"
     ],
@@ -127,6 +117,16 @@
     [
       "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
       "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+    ]
+  ],
+  [
+    [
+      "2026-11-29, 04:52:21",
+      "https://news.ycombinator.com/item?id=50685105"
+    ],
+    [
+      "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "https://github.com/petabyt/clanker-rkqemu"
     ]
   ],
   [
