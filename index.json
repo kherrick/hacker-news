@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-11-29, 17:48:42",
-      "https://news.ycombinator.com/item?id=50690267"
-    ],
-    [
-      "Microplastics in Household Dust",
-      "https://idw-online.de/en/news881452"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 17:26:09",
       "https://news.ycombinator.com/item?id=50690043"
     ],
@@ -287,6 +277,16 @@
     [
       "Study explains why radiation-triggered failures occur in electronics",
       "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/"
+    ]
+  ],
+  [
+    [
+      "2026-11-25, 13:23:58",
+      "https://news.ycombinator.com/item?id=50641990"
+    ],
+    [
+      "Optimizing Rustc's next trait solver",
+      "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
     ]
   ],
   [
