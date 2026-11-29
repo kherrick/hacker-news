@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-11-29, 01:10:45",
+      "https://news.ycombinator.com/item?id=50683945"
+    ],
+    [
+      "Cryptography Incident Review Group",
+      "https://cirg.org/"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 00:57:07",
       "https://news.ycombinator.com/item?id=50683882"
     ],
@@ -247,16 +257,6 @@
     [
       "What Changes When You Upgrade from PostgreSQL 18 to 19",
       "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18"
-    ]
-  ],
-  [
-    [
-      "2026-11-26, 18:13:10",
-      "https://news.ycombinator.com/item?id=50657937"
-    ],
-    [
-      "Nightmare mode: simulating disk failures",
-      "https://antithesis.com/blog/2026/nightmare-mode/"
     ]
   ],
   [
