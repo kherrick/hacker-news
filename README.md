@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
+* [2026-11-29, 19:54:02](https://news.ycombinator.com/item?id=50691466) - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
 * [2026-11-29, 18:35:45](https://news.ycombinator.com/item?id=50690694) - [A curated selection of Arc-inspired browsers](https://arclikes.com)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:28:11](https://news.ycombinator.com/item?id=50690625) - [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)
@@ -25,7 +26,6 @@
 * [2026-11-28, 18:57:47](https://news.ycombinator.com/item?id=50680841) - [\"This message has been on the screen for almost two hours now.\"](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 14:37:45](https://news.ycombinator.com/item?id=50678153) - [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
-* [2026-11-27, 14:10:37](https://news.ycombinator.com/item?id=50667154) - [Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)
 * [2026-11-27, 12:18:04](https://news.ycombinator.com/item?id=50666051) - [Marmot, an Alternative Go Compiler](https://marmot.gaurav.zip/)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
