@@ -53,6 +53,7 @@
 * [2026-11-28, 09:54:19](https://news.ycombinator.com/item?id=50676199) - [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
 * [2026-11-28, 08:37:09](https://news.ycombinator.com/item?id=50675831) - [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)
 * [2026-11-28, 06:14:21](https://news.ycombinator.com/item?id=50675195) - [FastLanes: Next-gen File Format [pdf]](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
+* [2026-11-28, 04:12:02](https://news.ycombinator.com/item?id=50674598) - [The Wayback Machine has incorporated deep recursive crawls since late 2020](https://github.com/archiveteam/urls-grab)
 * [2026-11-28, 03:55:15](https://news.ycombinator.com/item?id=50674489) - [Claude silently added rules to ignore users skintone preferences in our app](https://twitter.com/jakozloski/status/2126281598517576049)
 * [2026-11-28, 03:49:21](https://news.ycombinator.com/item?id=50674452) - [Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 03:19:20](https://news.ycombinator.com/item?id=50674218) - [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
