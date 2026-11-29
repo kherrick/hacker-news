@@ -5,7 +5,7 @@
       "https://news.ycombinator.com/item?id=50689903"
     ],
     [
-      "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "https://arxiv.org/abs/2611.27425"
     ]
   ],
@@ -65,7 +65,7 @@
       "https://news.ycombinator.com/item?id=50688934"
     ],
     [
-      "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "Perplexity and Cloudflare decision models carry China bias",
       "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"
     ]
   ],
@@ -211,16 +211,6 @@
   ],
   [
     [
-      "2026-11-28, 15:55:54",
-      "https://news.ycombinator.com/item?id=50678901"
-    ],
-    [
-      "Silently degrading the model's capabilities is sabotage",
-      "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 14:49:00",
       "https://news.ycombinator.com/item?id=50678242"
     ],
@@ -237,6 +227,16 @@
     [
       "Disk Utility needs loving care and attention",
       "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/"
+    ]
+  ],
+  [
+    [
+      "2026-11-27, 18:17:17",
+      "https://news.ycombinator.com/item?id=50669961"
+    ],
+    [
+      "An open-source version of z-biotics",
+      "https://www.oliviali.me/freebiotics"
     ]
   ],
   [
