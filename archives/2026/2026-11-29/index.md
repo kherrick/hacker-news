@@ -7,6 +7,7 @@
 * [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 * [2026-11-29, 05:08:56](https://news.ycombinator.com/item?id=50685172) - [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 * [2026-11-29, 04:52:21](https://news.ycombinator.com/item?id=50685105) - [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+* [2026-11-29, 04:07:39](https://news.ycombinator.com/item?id=50684905) - [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)
 * [2026-11-29, 03:42:13](https://news.ycombinator.com/item?id=50684792) - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 * [2026-11-29, 01:14:32](https://news.ycombinator.com/item?id=50683972) - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
