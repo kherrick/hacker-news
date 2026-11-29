@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 16:37:15](https://news.ycombinator.com/item?id=50689523) - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
 * [2026-11-29, 16:32:52](https://news.ycombinator.com/item?id=50689469) - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
 * [2026-11-29, 16:13:56](https://news.ycombinator.com/item?id=50689285) - [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
 * [2026-11-29, 15:51:41](https://news.ycombinator.com/item?id=50689083) - [A portable SCTP userland stack](https://github.com/sctplab/usrsctp)
