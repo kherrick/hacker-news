@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 21:48:10](https://news.ycombinator.com/item?id=50692592) - [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)
 * [2026-11-29, 21:46:02](https://news.ycombinator.com/item?id=50692564) - [MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
-* [2026-11-29, 21:17:55](https://news.ycombinator.com/item?id=50692234) - [Software Is Dead, Dying, or on Notice](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)
 * [2026-11-29, 20:53:05](https://news.ycombinator.com/item?id=50691994) - [I Fucking Hate Snaps](https://ifuckinghatesnaps.com/)
 * [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
