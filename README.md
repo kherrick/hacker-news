@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-11-29, 14:14:59](https://news.ycombinator.com/item?id=50688088) - [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
 * [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 * [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
@@ -13,6 +12,7 @@
 * [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
 * [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+* [2026-11-29, 04:52:21](https://news.ycombinator.com/item?id=50685105) - [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
 * [2026-11-29, 03:42:13](https://news.ycombinator.com/item?id=50684792) - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 * [2026-11-29, 01:14:32](https://news.ycombinator.com/item?id=50683972) - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
