@@ -89,3 +89,4 @@
 * [2026-11-25, 00:37:07](https://news.ycombinator.com/item?id=50636931) - [Curiosity Is No Solo Act](https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/)
 * [2026-11-25, 00:36:52](https://news.ycombinator.com/item?id=50636927) - [Philip Roth and David Remnick getting personal](https://salmagundi.skidmore.edu/articles/2001-philip-roth-david-remnick)
 * [2026-11-25, 00:36:43](https://news.ycombinator.com/item?id=50636925) - [Here in the World: Letters of Albert Camus, 1944–1959](https://literaryreview.co.uk/here-in-the-world)
+* [2026-11-25, 00:17:54](https://news.ycombinator.com/item?id=50636799) - [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
