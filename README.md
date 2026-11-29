@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 * [2026-11-29, 00:57:07](https://news.ycombinator.com/item?id=50683882) - [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
 * [2026-11-29, 00:09:06](https://news.ycombinator.com/item?id=50683565) - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
 * [2026-11-28, 22:39:20](https://news.ycombinator.com/item?id=50682897) - [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
@@ -26,7 +27,6 @@
 * [2026-11-26, 18:25:21](https://news.ycombinator.com/item?id=50658063) - [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
 * [2026-11-26, 18:13:10](https://news.ycombinator.com/item?id=50657937) - [Nightmare mode: simulating disk failures](https://antithesis.com/blog/2026/nightmare-mode/)
 * [2026-11-26, 12:01:59](https://news.ycombinator.com/item?id=50654369) - [A World of Maps, Folded Flat](https://www.chartography.net/p/a-world-of-maps-folded-flat)
-* [2026-11-25, 21:27:55](https://news.ycombinator.com/item?id=50647801) - [Rødhals Man: a life at the end of the Mesolithic world](https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13)
 * [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
 * [2026-11-25, 02:06:32](https://news.ycombinator.com/item?id=50637487) - [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)

@@ -4,5 +4,6 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 * [2026-11-29, 00:57:07](https://news.ycombinator.com/item?id=50683882) - [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
 * [2026-11-29, 00:09:06](https://news.ycombinator.com/item?id=50683565) - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
