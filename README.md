@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 * [2026-11-29, 10:46:31](https://news.ycombinator.com/item?id=50686688) - [Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
 * [2026-11-29, 10:27:46](https://news.ycombinator.com/item?id=50686603) - [Domes](https://www.shelterpub.com/domes)
 * [2026-11-29, 08:41:43](https://news.ycombinator.com/item?id=50686093) - ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
@@ -18,7 +19,6 @@
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
-* [2026-11-26, 21:08:12](https://news.ycombinator.com/item?id=50659844) - [Conductive Dyes Could Turn Hair into EEG Electrodes](https://spectrum.ieee.org/hair-dye-eeg-electroencephalography)
 * [2026-11-26, 18:25:21](https://news.ycombinator.com/item?id=50658063) - [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
 * [2026-11-26, 14:37:52](https://news.ycombinator.com/item?id=50655792) - [How the Graphs Get Made](https://www.graphsaboutreligion.com/p/how-the-graphs-get-made)
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
