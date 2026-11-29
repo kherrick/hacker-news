@@ -8,6 +8,7 @@
 * [2026-11-28, 22:36:06](https://news.ycombinator.com/item?id=50682862) - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked)
 * [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 * [2026-11-28, 21:47:13](https://news.ycombinator.com/item?id=50682432) - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
+* [2026-11-28, 21:41:36](https://news.ycombinator.com/item?id=50682381) - [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 * [2026-11-28, 21:17:51](https://news.ycombinator.com/item?id=50682132) - [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
 * [2026-11-28, 21:16:20](https://news.ycombinator.com/item?id=50682114) - [U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury](https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/)
 * [2026-11-28, 21:07:14](https://news.ycombinator.com/item?id=50682041) - [Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/)
