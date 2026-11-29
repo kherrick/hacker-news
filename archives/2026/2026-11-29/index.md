@@ -6,6 +6,7 @@
 
 * [2026-11-29, 16:37:15](https://news.ycombinator.com/item?id=50689523) - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
 * [2026-11-29, 16:32:52](https://news.ycombinator.com/item?id=50689469) - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
+* [2026-11-29, 16:24:27](https://news.ycombinator.com/item?id=50689389) - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 * [2026-11-29, 16:13:56](https://news.ycombinator.com/item?id=50689285) - [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
 * [2026-11-29, 15:51:41](https://news.ycombinator.com/item?id=50689083) - [A portable SCTP userland stack](https://github.com/sctplab/usrsctp)
 * [2026-11-29, 15:38:02](https://news.ycombinator.com/item?id=50688934) - [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)

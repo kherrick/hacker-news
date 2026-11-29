@@ -2,6 +2,7 @@
 
 * [2026-11-29, 16:37:15](https://news.ycombinator.com/item?id=50689523) - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
 * [2026-11-29, 16:32:52](https://news.ycombinator.com/item?id=50689469) - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
+* [2026-11-29, 16:24:27](https://news.ycombinator.com/item?id=50689389) - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 * [2026-11-29, 15:51:41](https://news.ycombinator.com/item?id=50689083) - [A portable SCTP userland stack](https://github.com/sctplab/usrsctp)
 * [2026-11-29, 15:38:02](https://news.ycombinator.com/item?id=50688934) - [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
@@ -22,7 +23,6 @@
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 14:37:45](https://news.ycombinator.com/item?id=50678153) - [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
-* [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
 * [2026-11-27, 19:52:07](https://news.ycombinator.com/item?id=50670940) - [Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck](https://www.clawdtime.com/)
 * [2026-11-27, 14:10:37](https://news.ycombinator.com/item?id=50667154) - [Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
