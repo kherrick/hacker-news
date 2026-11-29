@@ -121,16 +121,6 @@
   ],
   [
     [
-      "2026-11-29, 00:09:06",
-      "https://news.ycombinator.com/item?id=50683565"
-    ],
-    [
-      "Lua as a Query Language",
-      "https://remy.wang/blog/lua-ql.html"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 22:12:15",
       "https://news.ycombinator.com/item?id=50682659"
     ],
@@ -217,6 +207,16 @@
     [
       "Audible removes download option for purchased audiobooks",
       "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+    ]
+  ],
+  [
+    [
+      "2026-11-27, 14:10:37",
+      "https://news.ycombinator.com/item?id=50667154"
+    ],
+    [
+      "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "https://github.com/BobClawblaw/torqwave"
     ]
   ],
   [
