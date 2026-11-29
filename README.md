@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 16:13:56](https://news.ycombinator.com/item?id=50689285) - [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
 * [2026-11-29, 15:38:02](https://news.ycombinator.com/item?id=50688934) - [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
 * [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
@@ -27,7 +28,6 @@
 * [2026-11-27, 14:10:37](https://news.ycombinator.com/item?id=50667154) - [Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
-* [2026-11-25, 20:05:04](https://news.ycombinator.com/item?id=50646798) - [Guitar Hero, but for Hand Bells](https://dingdonghero.com)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
 * [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 

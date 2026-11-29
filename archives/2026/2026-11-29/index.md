@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 16:13:56](https://news.ycombinator.com/item?id=50689285) - [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
 * [2026-11-29, 15:38:02](https://news.ycombinator.com/item?id=50688934) - [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
 * [2026-11-29, 15:23:22](https://news.ycombinator.com/item?id=50688802) - [A Clear Case of Treason](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
 * [2026-11-29, 14:14:59](https://news.ycombinator.com/item?id=50688088) - [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
