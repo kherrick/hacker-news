@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 04:52:21",
+      "https://news.ycombinator.com/item?id=50685105"
+    ],
+    [
+      "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "https://github.com/petabyt/clanker-rkqemu"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 03:42:13",
       "https://news.ycombinator.com/item?id=50684792"
     ],
@@ -131,16 +141,6 @@
   ],
   [
     [
-      "2026-11-28, 20:03:12",
-      "https://news.ycombinator.com/item?id=50681474"
-    ],
-    [
-      "Language Modeling Is Compression [pdf]",
-      "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf"
-    ]
-  ],
-  [
-    [
       "2026-11-28, 17:53:53",
       "https://news.ycombinator.com/item?id=50680175"
     ],
@@ -167,16 +167,6 @@
     [
       "Silently degrading the model's capabilities is sabotage",
       "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 14:52:45",
-      "https://news.ycombinator.com/item?id=50678273"
-    ],
-    [
-      "Physics Breakthrough Simulator",
-      "https://pages.ethanmdavidson.com/ai-physics-breakthrough"
     ]
   ],
   [
@@ -257,6 +247,16 @@
     [
       "Doug Lea's Malloc",
       "https://gee.cs.oswego.edu/dl/html/malloc.html"
+    ]
+  ],
+  [
+    [
+      "2026-11-25, 20:05:04",
+      "https://news.ycombinator.com/item?id=50646798"
+    ],
+    [
+      "Guitar Hero, but for Hand Bells",
+      "https://dingdonghero.com"
     ]
   ],
   [
