@@ -6,6 +6,7 @@
 
 * [2026-11-29, 17:15:51](https://news.ycombinator.com/item?id=50689943) - [GTA VI Ported to the Browser](https://grandtheftgta.com/)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [Claude can directly insert backdoors in VLMs using weight-space programming](https://arxiv.org/abs/2611.27425)
+* [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 16:37:15](https://news.ycombinator.com/item?id=50689523) - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
 * [2026-11-29, 16:32:52](https://news.ycombinator.com/item?id=50689469) - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
 * [2026-11-29, 16:24:27](https://news.ycombinator.com/item?id=50689389) - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
