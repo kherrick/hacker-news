@@ -2,6 +2,7 @@
 
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 * [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
+* [2026-11-29, 13:02:00](https://news.ycombinator.com/item?id=50687538) - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 * [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 * [2026-11-29, 11:37:24](https://news.ycombinator.com/item?id=50687017) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
 * [2026-11-29, 10:46:31](https://news.ycombinator.com/item?id=50686688) - [Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
@@ -26,7 +27,6 @@
 * [2026-11-26, 14:37:52](https://news.ycombinator.com/item?id=50655792) - [How the Graphs Get Made](https://www.graphsaboutreligion.com/p/how-the-graphs-get-made)
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
 * [2026-11-25, 20:05:04](https://news.ycombinator.com/item?id=50646798) - [Guitar Hero, but for Hand Bells](https://dingdonghero.com)
-* [2026-11-25, 17:20:14](https://news.ycombinator.com/item?id=50644839) - [The Engineering of Smartphone Cameras](https://www.pencilofrays.com/smartphone-lens/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
 * [2026-11-25, 00:17:54](https://news.ycombinator.com/item?id=50636799) - [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
 * [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
