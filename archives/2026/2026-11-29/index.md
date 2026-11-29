@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 23:36:54](https://news.ycombinator.com/item?id=50693623) - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
+* [2026-11-29, 23:32:07](https://news.ycombinator.com/item?id=50693574) - [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
+* [2026-11-29, 23:03:10](https://news.ycombinator.com/item?id=50693326) - [Are atmospheric CO2 levels lowering our intelligence and making us anxious?](https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious)
 * [2026-11-29, 23:02:27](https://news.ycombinator.com/item?id=50693315) - [Banned from Google?](https://bannedfromgoogle.com/)
 * [2026-11-29, 22:06:00](https://news.ycombinator.com/item?id=50692780) - [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
 * [2026-11-29, 21:48:10](https://news.ycombinator.com/item?id=50692592) - [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)
