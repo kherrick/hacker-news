@@ -13,7 +13,6 @@
 * [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 * [2026-11-28, 21:41:36](https://news.ycombinator.com/item?id=50682381) - [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 * [2026-11-28, 21:17:51](https://news.ycombinator.com/item?id=50682132) - [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
-* [2026-11-28, 20:47:38](https://news.ycombinator.com/item?id=50681878) - [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
 * [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 * [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
@@ -30,6 +29,7 @@
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
 * [2026-11-25, 02:06:32](https://news.ycombinator.com/item?id=50637487) - [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)
 * [2026-11-25, 00:17:54](https://news.ycombinator.com/item?id=50636799) - [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
+* [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 
 ## [Archives](archives/index.md)
 
