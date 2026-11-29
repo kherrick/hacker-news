@@ -251,6 +251,16 @@
   ],
   [
     [
+      "2026-11-27, 12:18:04",
+      "https://news.ycombinator.com/item?id=50666051"
+    ],
+    [
+      "Marmot, an Alternative Go Compiler",
+      "https://marmot.gaurav.zip/"
+    ]
+  ],
+  [
+    [
       "2026-11-27, 10:47:20",
       "https://news.ycombinator.com/item?id=50665337"
     ],
@@ -277,16 +287,6 @@
     [
       "Study explains why radiation-triggered failures occur in electronics",
       "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/"
-    ]
-  ],
-  [
-    [
-      "2026-11-25, 13:23:58",
-      "https://news.ycombinator.com/item?id=50641990"
-    ],
-    [
-      "Optimizing Rustc's next trait solver",
-      "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
     ]
   ],
   [
