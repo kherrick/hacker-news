@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 17:48:42](https://news.ycombinator.com/item?id=50690267) - [Microplastics in Household Dust](https://idw-online.de/en/news881452)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
-* [2026-11-29, 17:19:13](https://news.ycombinator.com/item?id=50689977) - [Building an Unpopular World](https://www.writingruxandrabio.com/p/building-an-unpopular-world)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 16:37:15](https://news.ycombinator.com/item?id=50689523) - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)

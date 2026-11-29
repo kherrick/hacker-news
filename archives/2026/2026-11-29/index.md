@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 17:48:42](https://news.ycombinator.com/item?id=50690267) - [Microplastics in Household Dust](https://idw-online.de/en/news881452)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 * [2026-11-29, 17:19:13](https://news.ycombinator.com/item?id=50689977) - [Building an Unpopular World](https://www.writingruxandrabio.com/p/building-an-unpopular-world)
