@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 05:08:56](https://news.ycombinator.com/item?id=50685172) - [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 * [2026-11-29, 04:52:21](https://news.ycombinator.com/item?id=50685105) - [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
 * [2026-11-29, 03:42:13](https://news.ycombinator.com/item?id=50684792) - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
