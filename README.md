@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-29, 08:41:43](https://news.ycombinator.com/item?id=50686093) - ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
-* [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail](http://telecom.csail.mit.edu/judy-sammel.html)
+* [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
 * [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 * [2026-11-29, 04:52:21](https://news.ycombinator.com/item?id=50685105) - [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
