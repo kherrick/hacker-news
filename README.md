@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 * [2026-11-29, 05:08:56](https://news.ycombinator.com/item?id=50685172) - [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 * [2026-11-29, 04:52:21](https://news.ycombinator.com/item?id=50685105) - [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
 * [2026-11-29, 03:42:13](https://news.ycombinator.com/item?id=50684792) - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
@@ -19,7 +20,6 @@
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 11:57:04](https://news.ycombinator.com/item?id=50676752) - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 * [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
-* [2026-11-28, 11:42:26](https://news.ycombinator.com/item?id=50676672) - [Farewell](https://github.com/p-e-w/heretic/issues/601)
 * [2026-11-28, 10:37:40](https://news.ycombinator.com/item?id=50676390) - [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 * [2026-11-28, 09:54:19](https://news.ycombinator.com/item?id=50676199) - [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
 * [2026-11-26, 21:08:12](https://news.ycombinator.com/item?id=50659844) - [Conductive Dyes Could Turn Hair into EEG Electrodes](https://spectrum.ieee.org/hair-dye-eeg-electroencephalography)
