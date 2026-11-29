@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 21:17:55](https://news.ycombinator.com/item?id=50692234) - [Software Is Dead, Dying, or on Notice](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)
 * [2026-11-29, 20:53:05](https://news.ycombinator.com/item?id=50691994) - [I Fucking Hate Snaps](https://ifuckinghatesnaps.com/)
 * [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
-* [2026-11-29, 20:11:53](https://news.ycombinator.com/item?id=50691630) - [Russia's War Transforms Ukraine into a World-Leading Military Producer](https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/)
 * [2026-11-29, 18:35:45](https://news.ycombinator.com/item?id=50690694) - [A curated selection of Arc-inspired browsers](https://arclikes.com)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:28:11](https://news.ycombinator.com/item?id=50690625) - [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 21:17:55](https://news.ycombinator.com/item?id=50692234) - [Software Is Dead, Dying, or on Notice](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)
 * [2026-11-29, 20:53:05](https://news.ycombinator.com/item?id=50691994) - [I Fucking Hate Snaps](https://ifuckinghatesnaps.com/)
 * [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
 * [2026-11-29, 20:11:53](https://news.ycombinator.com/item?id=50691630) - [Russia's War Transforms Ukraine into a World-Leading Military Producer](https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/)
