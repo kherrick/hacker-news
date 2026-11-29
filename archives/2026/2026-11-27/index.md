@@ -25,6 +25,7 @@
 * [2026-11-27, 19:06:35](https://news.ycombinator.com/item?id=50670517) - [I'm a watchmaker and I accidentally made a software factory](https://opentimegrapher.org/blog/2026-11-27-coordinators-chair-1/)
 * [2026-11-27, 18:59:55](https://news.ycombinator.com/item?id=50670443) - [Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10](https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/)
 * [2026-11-27, 18:50:26](https://news.ycombinator.com/item?id=50670340) - [Scrapheap America](https://dansinker.com/posts/2026-11-20-scrapheap/)
+* [2026-11-27, 18:36:01](https://news.ycombinator.com/item?id=50670180) - [A Completely Useless Instruction?](https://www.os2museum.com/wp/a-completely-useless-instruction/)
 * [2026-11-27, 18:28:29](https://news.ycombinator.com/item?id=50670088) - [Euclidean geometry in the asymptotic spectrum of tensors [pdf]](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
 * [2026-11-27, 18:17:20](https://news.ycombinator.com/item?id=50669963) - [The NFL Player Who Left Football for Math](https://www.nytimes.com/2026/11/26/science/john-urschel-ai-nfl-math.html)
 * [2026-11-27, 18:17:17](https://news.ycombinator.com/item?id=50669961) - [An open-source version of z-biotics](https://www.oliviali.me/freebiotics)
