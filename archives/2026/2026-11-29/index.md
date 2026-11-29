@@ -4,7 +4,12 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 18:35:45](https://news.ycombinator.com/item?id=50690694) - [A curated selection of Arc-inspired browsers](https://arclikes.com)
+* [2026-11-29, 18:35:17](https://news.ycombinator.com/item?id=50690687) - [Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+* [2026-11-29, 18:28:11](https://news.ycombinator.com/item?id=50690625) - [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)
+* [2026-11-29, 18:04:50](https://news.ycombinator.com/item?id=50690417) - [Have You Tried Using Your Agent?](https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/)
+* [2026-11-29, 18:03:47](https://news.ycombinator.com/item?id=50690404) - [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/)
 * [2026-11-29, 17:48:42](https://news.ycombinator.com/item?id=50690267) - [Microplastics in Household Dust](https://idw-online.de/en/news881452)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 * [2026-11-29, 17:19:13](https://news.ycombinator.com/item?id=50689977) - [Building an Unpopular World](https://www.writingruxandrabio.com/p/building-an-unpopular-world)
