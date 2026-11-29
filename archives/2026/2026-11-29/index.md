@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 22:06:00](https://news.ycombinator.com/item?id=50692780) - [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
 * [2026-11-29, 21:48:10](https://news.ycombinator.com/item?id=50692592) - [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)
 * [2026-11-29, 21:46:02](https://news.ycombinator.com/item?id=50692564) - [MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
 * [2026-11-29, 21:17:55](https://news.ycombinator.com/item?id=50692234) - [Software Is Dead, Dying, or on Notice](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)

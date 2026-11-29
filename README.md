@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 22:06:00](https://news.ycombinator.com/item?id=50692780) - [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
 * [2026-11-29, 21:48:10](https://news.ycombinator.com/item?id=50692592) - [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)
 * [2026-11-29, 21:46:02](https://news.ycombinator.com/item?id=50692564) - [MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
 * [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
@@ -13,7 +14,6 @@
 * [2026-11-29, 16:32:52](https://news.ycombinator.com/item?id=50689469) - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
 * [2026-11-29, 16:24:27](https://news.ycombinator.com/item?id=50689389) - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 * [2026-11-29, 15:51:41](https://news.ycombinator.com/item?id=50689083) - [A portable SCTP userland stack](https://github.com/sctplab/usrsctp)
-* [2026-11-29, 14:43:03](https://news.ycombinator.com/item?id=50688360) - [I Like Working on Hard Problems](https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems)
 * [2026-11-29, 13:02:00](https://news.ycombinator.com/item?id=50687538) - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 * [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 * [2026-11-29, 11:37:24](https://news.ycombinator.com/item?id=50687017) - [So you want to build a mainstream formally verifiable language](https://danilafe.com/blog/verifiable_language/)
