@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 10:46:31",
+      "https://news.ycombinator.com/item?id=50686688"
+    ],
+    [
+      "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 08:41:43",
       "https://news.ycombinator.com/item?id=50686093"
     ],
@@ -77,16 +87,6 @@
     [
       "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
       "https://adamgreenough.net/blog/wordpress-php-versions/"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 01:10:45",
-      "https://news.ycombinator.com/item?id=50683945"
-    ],
-    [
-      "Cryptography Incident Review Group",
-      "https://cirg.org/"
     ]
   ],
   [
