@@ -27,6 +27,7 @@
 * [2026-11-27, 18:50:26](https://news.ycombinator.com/item?id=50670340) - [Scrapheap America](https://dansinker.com/posts/2026-11-20-scrapheap/)
 * [2026-11-27, 18:28:29](https://news.ycombinator.com/item?id=50670088) - [Euclidean geometry in the asymptotic spectrum of tensors [pdf]](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
 * [2026-11-27, 18:17:20](https://news.ycombinator.com/item?id=50669963) - [The NFL Player Who Left Football for Math](https://www.nytimes.com/2026/11/26/science/john-urschel-ai-nfl-math.html)
+* [2026-11-27, 18:17:17](https://news.ycombinator.com/item?id=50669961) - [An open-source version of z-biotics](https://www.oliviali.me/freebiotics)
 * [2026-11-27, 18:02:45](https://news.ycombinator.com/item?id=50669765) - [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)
 * [2026-11-27, 17:56:28](https://news.ycombinator.com/item?id=50669673) - [Show HN: DragDropMath, Learn Math by Feel](https://dragdropmath.com/)
 * [2026-11-27, 17:45:31](https://news.ycombinator.com/item?id=50669561) - [I'm Scared of AI](https://thesoapbox.email/archive/3)
