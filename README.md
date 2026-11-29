@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-11-29, 19:54:02](https://news.ycombinator.com/item?id=50691466) - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+* [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
 * [2026-11-29, 18:35:45](https://news.ycombinator.com/item?id=50690694) - [A curated selection of Arc-inspired browsers](https://arclikes.com)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:28:11](https://news.ycombinator.com/item?id=50690625) - [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)
