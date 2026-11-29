@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
+* [2026-11-29, 11:37:24](https://news.ycombinator.com/item?id=50687017) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
 * [2026-11-29, 10:46:31](https://news.ycombinator.com/item?id=50686688) - [Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
 * [2026-11-29, 10:27:46](https://news.ycombinator.com/item?id=50686603) - [Domes](https://www.shelterpub.com/domes)
 * [2026-11-29, 08:41:43](https://news.ycombinator.com/item?id=50686093) - ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
@@ -24,10 +25,9 @@
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
 * [2026-11-26, 04:07:44](https://news.ycombinator.com/item?id=50651289) - [Doug Lea's Malloc](https://gee.cs.oswego.edu/dl/html/malloc.html)
 * [2026-11-25, 20:05:04](https://news.ycombinator.com/item?id=50646798) - [Guitar Hero, but for Hand Bells](https://dingdonghero.com)
+* [2026-11-25, 18:46:54](https://news.ycombinator.com/item?id=50645860) - [Decoding the Sound of Golf Club Tags](https://ossgolf.com/posts/osstaglab/)
 * [2026-11-25, 17:20:14](https://news.ycombinator.com/item?id=50644839) - [The Engineering of Smartphone Cameras](https://www.pencilofrays.com/smartphone-lens/)
-* [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
-* [2026-11-25, 02:06:32](https://news.ycombinator.com/item?id=50637487) - [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)
 * [2026-11-25, 00:17:54](https://news.ycombinator.com/item?id=50636799) - [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
 * [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 
