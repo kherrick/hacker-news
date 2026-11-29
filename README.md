@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 00:57:07](https://news.ycombinator.com/item?id=50683882) - [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
 * [2026-11-29, 00:09:06](https://news.ycombinator.com/item?id=50683565) - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
 * [2026-11-28, 22:39:20](https://news.ycombinator.com/item?id=50682897) - [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
-* [2026-11-28, 22:36:06](https://news.ycombinator.com/item?id=50682862) - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked)
 * [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 * [2026-11-28, 21:47:13](https://news.ycombinator.com/item?id=50682432) - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 * [2026-11-28, 21:41:36](https://news.ycombinator.com/item?id=50682381) - [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
