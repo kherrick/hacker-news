@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+* [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
 * [2026-11-29, 12:51:39](https://news.ycombinator.com/item?id=50687448) - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 * [2026-11-29, 11:37:24](https://news.ycombinator.com/item?id=50687017) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
 * [2026-11-29, 10:46:31](https://news.ycombinator.com/item?id=50686688) - [Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
