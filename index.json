@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 16:32:52",
+      "https://news.ycombinator.com/item?id=50689469"
+    ],
+    [
+      "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "https://bbenchoff.com/pages/Salesforce.html"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 16:13:56",
       "https://news.ycombinator.com/item?id=50689285"
     ],
@@ -11,22 +21,22 @@
   ],
   [
     [
+      "2026-11-29, 15:51:41",
+      "https://news.ycombinator.com/item?id=50689083"
+    ],
+    [
+      "A portable SCTP userland stack",
+      "https://github.com/sctplab/usrsctp"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 15:38:02",
       "https://news.ycombinator.com/item?id=50688934"
     ],
     [
       "Perplexity and Cloudflare Decision Models Carry China Bias",
       "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 14:06:26",
-      "https://news.ycombinator.com/item?id=50688015"
-    ],
-    [
-      "Show HN: A free online PDF editor that runs in the browser",
-      "https://pdfbop.com/"
     ]
   ],
   [
@@ -137,16 +147,6 @@
     [
       "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
       "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 03:42:13",
-      "https://news.ycombinator.com/item?id=50684792"
-    ],
-    [
-      "Hacker Laws",
-      "https://github.com/dwmkerr/hacker-laws"
     ]
   ],
   [
