@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-29, 15:38:02](https://news.ycombinator.com/item?id=50688934) - [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
 * [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 * [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
@@ -18,7 +19,6 @@
 * [2026-11-28, 22:12:15](https://news.ycombinator.com/item?id=50682659) - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 * [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
-* [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 14:37:45](https://news.ycombinator.com/item?id=50678153) - [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
