@@ -20,7 +20,6 @@
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
 * [2026-11-26, 21:08:12](https://news.ycombinator.com/item?id=50659844) - [Conductive Dyes Could Turn Hair into EEG Electrodes](https://spectrum.ieee.org/hair-dye-eeg-electroencephalography)
-* [2026-11-26, 20:31:06](https://news.ycombinator.com/item?id=50659438) - [Conway's law just hit your software factory](https://www.robert-glaser.de/conways-law-just-hit-your-software-factory/)
 * [2026-11-26, 18:25:21](https://news.ycombinator.com/item?id=50658063) - [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
 * [2026-11-26, 04:07:44](https://news.ycombinator.com/item?id=50651289) - [Doug Lea's Malloc](https://gee.cs.oswego.edu/dl/html/malloc.html)
@@ -28,6 +27,7 @@
 * [2026-11-25, 18:46:54](https://news.ycombinator.com/item?id=50645860) - [Decoding the Sound of Golf Club Tags](https://ossgolf.com/posts/osstaglab/)
 * [2026-11-25, 17:20:14](https://news.ycombinator.com/item?id=50644839) - [The Engineering of Smartphone Cameras](https://www.pencilofrays.com/smartphone-lens/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
+* [2026-11-25, 02:06:32](https://news.ycombinator.com/item?id=50637487) - [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)
 * [2026-11-25, 00:17:54](https://news.ycombinator.com/item?id=50636799) - [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
 * [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 
