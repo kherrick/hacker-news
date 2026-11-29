@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-29, 10:46:31](https://news.ycombinator.com/item?id=50686688) - [Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+* [2026-11-29, 10:27:46](https://news.ycombinator.com/item?id=50686603) - [Domes](https://www.shelterpub.com/domes)
 * [2026-11-29, 08:41:43](https://news.ycombinator.com/item?id=50686093) - ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
 * [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
@@ -26,7 +27,6 @@
 * [2026-11-25, 20:05:04](https://news.ycombinator.com/item?id=50646798) - [Guitar Hero, but for Hand Bells](https://dingdonghero.com)
 * [2026-11-25, 18:46:54](https://news.ycombinator.com/item?id=50645860) - [Decoding the Sound of Golf Club Tags](https://ossgolf.com/posts/osstaglab/)
 * [2026-11-25, 17:20:14](https://news.ycombinator.com/item?id=50644839) - [The Engineering of Smartphone Cameras](https://www.pencilofrays.com/smartphone-lens/)
-* [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
 * [2026-11-25, 00:17:54](https://news.ycombinator.com/item?id=50636799) - [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
 * [2026-11-24, 15:43:52](https://news.ycombinator.com/item?id=50629853) - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
