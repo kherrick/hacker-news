@@ -41,16 +41,6 @@
   ],
   [
     [
-      "2026-11-29, 18:04:50",
-      "https://news.ycombinator.com/item?id=50690417"
-    ],
-    [
-      "Have You Tried Using Your Agent?",
-      "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 18:03:47",
       "https://news.ycombinator.com/item?id=50690404"
     ],
@@ -251,12 +241,22 @@
   ],
   [
     [
-      "2026-11-27, 15:10:45",
-      "https://news.ycombinator.com/item?id=50667848"
+      "2026-11-28, 14:37:45",
+      "https://news.ycombinator.com/item?id=50678153"
     ],
     [
-      "Revisiting Importance Sampling",
-      "https://lisyarus.github.io/blog/posts/revisiting-importance-sampling.html"
+      "Disk Utility needs loving care and attention",
+      "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/"
+    ]
+  ],
+  [
+    [
+      "2026-11-27, 14:10:37",
+      "https://news.ycombinator.com/item?id=50667154"
+    ],
+    [
+      "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "https://github.com/BobClawblaw/torqwave"
     ]
   ],
   [
