@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 14:14:59](https://news.ycombinator.com/item?id=50688088) - [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
+* [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 * [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
 * [2026-11-29, 13:02:00](https://news.ycombinator.com/item?id=50687538) - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
