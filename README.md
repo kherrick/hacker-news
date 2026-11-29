@@ -2,7 +2,6 @@
 
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
 * [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-* [2026-11-29, 05:08:56](https://news.ycombinator.com/item?id=50685172) - [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 * [2026-11-29, 04:52:21](https://news.ycombinator.com/item?id=50685105) - [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
 * [2026-11-29, 03:42:13](https://news.ycombinator.com/item?id=50684792) - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
@@ -24,6 +23,7 @@
 * [2026-11-26, 15:34:06](https://news.ycombinator.com/item?id=50656350) - [People who refuse to let their gadgets die](https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/)
 * [2026-11-26, 04:07:44](https://news.ycombinator.com/item?id=50651289) - [Doug Lea's Malloc](https://gee.cs.oswego.edu/dl/html/malloc.html)
 * [2026-11-25, 20:05:04](https://news.ycombinator.com/item?id=50646798) - [Guitar Hero, but for Hand Bells](https://dingdonghero.com)
+* [2026-11-25, 18:46:54](https://news.ycombinator.com/item?id=50645860) - [Decoding the Sound of Golf Club Tags](https://ossgolf.com/posts/osstaglab/)
 * [2026-11-25, 17:20:14](https://news.ycombinator.com/item?id=50644839) - [The Engineering of Smartphone Cameras](https://www.pencilofrays.com/smartphone-lens/)
 * [2026-11-25, 14:20:08](https://news.ycombinator.com/item?id=50642567) - [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)
 * [2026-11-25, 13:23:58](https://news.ycombinator.com/item?id=50641990) - [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)

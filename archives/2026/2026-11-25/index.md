@@ -27,6 +27,7 @@
 * [2026-11-25, 19:57:08](https://news.ycombinator.com/item?id=50646662) - [Spending 35B Opus 5.5 Tokens to Write a Symphony](https://danprice.ai/blog/opus-symphony)
 * [2026-11-25, 19:11:27](https://news.ycombinator.com/item?id=50646108) - [Holy Shit Holy Shit Holy Shit Holy Shit [Algorithmic Complexity Lower Bounds]](https://scottaaronson.blog/?p=10379)
 * [2026-11-25, 18:59:43](https://news.ycombinator.com/item?id=50645978) - [SpaceX wins FCC approval to deploy 1M orbital data center satellites](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html)
+* [2026-11-25, 18:46:54](https://news.ycombinator.com/item?id=50645860) - [Decoding the Sound of Golf Club Tags](https://ossgolf.com/posts/osstaglab/)
 * [2026-11-25, 18:20:11](https://news.ycombinator.com/item?id=50645541) - [Multiagent coding is the future](https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/)
 * [2026-11-25, 17:54:29](https://news.ycombinator.com/item?id=50645195) - [How Can Anything Beat n log n?](https://iahmed.me/post/nlogn/)
 * [2026-11-25, 17:43:46](https://news.ycombinator.com/item?id=50645074) - [Britain's Ghost Stations](https://spectator.com/article/britains-ghost-stations-are-fascinating/)
