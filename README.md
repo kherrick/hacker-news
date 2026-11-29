@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-11-29, 15:23:22](https://news.ycombinator.com/item?id=50688802) - [A Clear Case of Treason](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
 * [2026-11-29, 14:06:26](https://news.ycombinator.com/item?id=50688015) - [Show HN: A free online PDF editor that runs in the browser](https://pdfbop.com/)
 * [2026-11-29, 14:01:07](https://news.ycombinator.com/item?id=50687973) - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 * [2026-11-29, 13:43:04](https://news.ycombinator.com/item?id=50687817) - [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
@@ -24,6 +23,7 @@
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 14:37:45](https://news.ycombinator.com/item?id=50678153) - [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
 * [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+* [2026-11-27, 19:52:07](https://news.ycombinator.com/item?id=50670940) - [Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck](https://www.clawdtime.com/)
 * [2026-11-27, 14:10:37](https://news.ycombinator.com/item?id=50667154) - [Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-26, 06:08:18](https://news.ycombinator.com/item?id=50652028) - [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
