@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 08:41:43](https://news.ycombinator.com/item?id=50686093) - ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
+* [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail](http://telecom.csail.mit.edu/judy-sammel.html)
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
 * [2026-11-29, 05:43:28](https://news.ycombinator.com/item?id=50685334) - [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 * [2026-11-29, 05:35:06](https://news.ycombinator.com/item?id=50685303) - [Schneier: Recent outages have economic causes](https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html)
