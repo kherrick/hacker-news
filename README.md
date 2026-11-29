@@ -2,7 +2,6 @@
 
 * [2026-11-29, 21:48:10](https://news.ycombinator.com/item?id=50692592) - [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)
 * [2026-11-29, 21:46:02](https://news.ycombinator.com/item?id=50692564) - [MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
-* [2026-11-29, 20:53:05](https://news.ycombinator.com/item?id=50691994) - [I Fucking Hate Snaps](https://ifuckinghatesnaps.com/)
 * [2026-11-29, 20:16:21](https://news.ycombinator.com/item?id=50691676) - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:28:11](https://news.ycombinator.com/item?id=50690625) - [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)
@@ -23,6 +22,7 @@
 * [2026-11-29, 08:37:49](https://news.ycombinator.com/item?id=50686078) - [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
 * [2026-11-29, 06:58:25](https://news.ycombinator.com/item?id=50685643) - [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
 * [2026-11-29, 02:24:23](https://news.ycombinator.com/item?id=50684400) - [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+* [2026-11-29, 01:14:32](https://news.ycombinator.com/item?id=50683972) - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
 * [2026-11-28, 18:57:47](https://news.ycombinator.com/item?id=50680841) - [\"This message has been on the screen for almost two hours now.\"](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-27, 18:36:01](https://news.ycombinator.com/item?id=50670180) - [A Completely Useless Instruction?](https://www.os2museum.com/wp/a-completely-useless-instruction/)
