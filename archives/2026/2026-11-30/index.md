@@ -6,6 +6,8 @@
 
 * [2026-11-30, 15:41:36](https://news.ycombinator.com/item?id=50701252) - [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
 * [2026-11-30, 15:36:53](https://news.ycombinator.com/item?id=50701168) - [Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M](https://twitter.com/refsrc/status/2127426272737612080)
+* [2026-11-30, 15:33:41](https://news.ycombinator.com/item?id=50701110) - [Self-improving software is inevitable](https://boristane.com/blog/self-improving-software-is-inevitable/)
+* [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)
 * [2026-11-30, 15:06:39](https://news.ycombinator.com/item?id=50700773) - [The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html)
 * [2026-11-30, 14:53:22](https://news.ycombinator.com/item?id=50700582) - [Jensen Huang's Return Is a Disgrace to the Tech Industry](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/)
 * [2026-11-30, 13:35:52](https://news.ycombinator.com/item?id=50699609) - [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
