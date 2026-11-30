@@ -2,7 +2,6 @@
 
 * [2026-11-30, 17:23:22](https://news.ycombinator.com/item?id=50702803) - [Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)
 * [2026-11-30, 16:37:44](https://news.ycombinator.com/item?id=50702056) - [Tech Lost Its Dream Job Status](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct)
-* [2026-11-30, 16:15:09](https://news.ycombinator.com/item?id=50701732) - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
 * [2026-11-30, 15:52:05](https://news.ycombinator.com/item?id=50701430) - [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 * [2026-11-30, 15:33:41](https://news.ycombinator.com/item?id=50701110) - [Self-improving software is inevitable](https://boristane.com/blog/self-improving-software-is-inevitable/)
 * [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)
@@ -22,6 +21,7 @@
 * [2026-11-29, 23:36:19](https://news.ycombinator.com/item?id=50693617) - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
 * [2026-11-29, 23:31:48](https://news.ycombinator.com/item?id=50693569) - [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
 * [2026-11-29, 23:02:27](https://news.ycombinator.com/item?id=50693315) - [Banned from Google?](https://bannedfromgoogle.com/)
+* [2026-11-29, 19:54:02](https://news.ycombinator.com/item?id=50691466) - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
