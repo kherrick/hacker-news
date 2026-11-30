@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 16:15:09](https://news.ycombinator.com/item?id=50701732) - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
 * [2026-11-30, 15:41:36](https://news.ycombinator.com/item?id=50701252) - [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
 * [2026-11-30, 15:36:53](https://news.ycombinator.com/item?id=50701168) - [Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M](https://twitter.com/refsrc/status/2127426272737612080)
 * [2026-11-30, 15:33:41](https://news.ycombinator.com/item?id=50701110) - [Self-improving software is inevitable](https://boristane.com/blog/self-improving-software-is-inevitable/)
