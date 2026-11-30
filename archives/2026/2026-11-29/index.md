@@ -68,4 +68,5 @@
 * [2026-11-29, 01:14:32](https://news.ycombinator.com/item?id=50683972) - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
 * [2026-11-29, 01:10:45](https://news.ycombinator.com/item?id=50683945) - [Cryptography Incident Review Group](https://cirg.org/)
 * [2026-11-29, 00:57:07](https://news.ycombinator.com/item?id=50683882) - [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
+* [2026-11-29, 00:43:42](https://news.ycombinator.com/item?id=50683797) - [How Engineers Designed a Mission to One of Jupiter's Icy Moons](https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl)
 * [2026-11-29, 00:09:06](https://news.ycombinator.com/item?id=50683565) - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)

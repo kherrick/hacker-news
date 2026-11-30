@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
 * [2026-11-30, 23:00:42](https://news.ycombinator.com/item?id=50707904) - [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
+* [2026-11-30, 22:58:26](https://news.ycombinator.com/item?id=50707866) - [Best Buy will officially sell physical media in stores again](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)
 * [2026-11-30, 22:55:32](https://news.ycombinator.com/item?id=50707834) - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
 * [2026-11-30, 22:54:47](https://news.ycombinator.com/item?id=50707829) - [Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/)
 * [2026-11-30, 22:39:12](https://news.ycombinator.com/item?id=50707645) - [Cryptography Incident Review Group Review Group](https://cirgrg.org/)
