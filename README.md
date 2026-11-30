@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-11-30, 13:35:52](https://news.ycombinator.com/item?id=50699609) - [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 * [2026-11-30, 13:10:07](https://news.ycombinator.com/item?id=50699328) - [Valve's Proton 11.0-3 Brings 15 More Games to Linux](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
 * [2026-11-30, 13:09:32](https://news.ycombinator.com/item?id=50699325) - [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)
 * [2026-11-30, 13:05:36](https://news.ycombinator.com/item?id=50699285) - [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
+* [2026-11-30, 12:48:22](https://news.ycombinator.com/item?id=50699102) - [Letter to a Junior Technical Writer](https://passo.uno/letter-to-a-junior-tech-writer/)
 * [2026-11-30, 12:41:57](https://news.ycombinator.com/item?id=50699057) - [AlexNot, a pure-symbolic ARC-AGI solver on par with last year's Top 3 winners](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
@@ -20,6 +20,7 @@
 * [2026-11-29, 23:31:48](https://news.ycombinator.com/item?id=50693569) - [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
 * [2026-11-29, 23:02:27](https://news.ycombinator.com/item?id=50693315) - [Banned from Google?](https://bannedfromgoogle.com/)
 * [2026-11-29, 19:54:02](https://news.ycombinator.com/item?id=50691466) - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+* [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
@@ -28,7 +29,6 @@
 * [2026-11-28, 07:28:36](https://news.ycombinator.com/item?id=50675526) - [So, how fast is numerical computation in Lean?](https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/)
 * [2026-11-28, 02:02:38](https://news.ycombinator.com/item?id=50673685) - [Universal 3D nanoscale assembly with DNA polycubes](https://www.science.org/doi/10.1126/scirobotics.aeh7974)
 * [2026-11-28, 01:08:30](https://news.ycombinator.com/item?id=50673375) - [Historic Great Lakes Bulker Departs for Boneyard](https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard)
-* [2026-11-28, 00:25:06](https://news.ycombinator.com/item?id=50673082) - [Happy 60th Birthday to PDP-10, running ITS and Zork](https://hyperties.org/machine/games/zork/)
 * [2026-11-27, 19:21:54](https://news.ycombinator.com/item?id=50670668) - [Cloth Simulation with XBPD](https://ricar.do/2026/11/26/cloth-sim.html)
 
 ## [Archives](archives/index.md)
