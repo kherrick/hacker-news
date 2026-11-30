@@ -51,6 +51,7 @@
 * [2026-11-28, 10:37:40](https://news.ycombinator.com/item?id=50676390) - [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 * [2026-11-28, 10:24:43](https://news.ycombinator.com/item?id=50676333) - [Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice](https://dev.ua/en/news/durov-1795852825)
 * [2026-11-28, 09:54:19](https://news.ycombinator.com/item?id=50676199) - [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
+* [2026-11-28, 09:42:09](https://news.ycombinator.com/item?id=50676130) - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-28, 08:37:09](https://news.ycombinator.com/item?id=50675831) - [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)
 * [2026-11-28, 06:14:21](https://news.ycombinator.com/item?id=50675195) - [FastLanes: Next-gen File Format [pdf]](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
 * [2026-11-28, 04:12:02](https://news.ycombinator.com/item?id=50674598) - [The Wayback Machine has incorporated deep recursive crawls since late 2020](https://github.com/archiveteam/urls-grab)
