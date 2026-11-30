@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 18:49:06](https://news.ycombinator.com/item?id=50704063) - [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)
 * [2026-11-30, 18:28:15](https://news.ycombinator.com/item?id=50703799) - [A 5090 has more transistors than existed on the planet in 1968](https://piyh.github.io/transistor-history-vs-flagship-devices/)
 * [2026-11-30, 18:22:27](https://news.ycombinator.com/item?id=50703719) - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
 * [2026-11-30, 18:11:45](https://news.ycombinator.com/item?id=50703563) - [DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
 * [2026-11-30, 17:47:14](https://news.ycombinator.com/item?id=50703208) - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
 * [2026-11-30, 17:30:06](https://news.ycombinator.com/item?id=50702913) - [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
-* [2026-11-30, 16:45:17](https://news.ycombinator.com/item?id=50702171) - [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
 * [2026-11-30, 16:04:30](https://news.ycombinator.com/item?id=50701582) - [Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device](https://github.com/satviksinha/dictate)
 * [2026-11-30, 15:52:05](https://news.ycombinator.com/item?id=50701430) - [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 * [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 18:49:06](https://news.ycombinator.com/item?id=50704063) - [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)
 * [2026-11-30, 18:28:15](https://news.ycombinator.com/item?id=50703799) - [A 5090 has more transistors than existed on the planet in 1968](https://piyh.github.io/transistor-history-vs-flagship-devices/)
 * [2026-11-30, 18:22:27](https://news.ycombinator.com/item?id=50703719) - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
