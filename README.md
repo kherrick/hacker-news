@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 20:35:08](https://news.ycombinator.com/item?id=50705876) - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
 * [2026-11-30, 19:48:01](https://news.ycombinator.com/item?id=50705136) - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
 * [2026-11-30, 19:40:15](https://news.ycombinator.com/item?id=50704996) - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
 * [2026-11-30, 19:38:04](https://news.ycombinator.com/item?id=50704958) - [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
@@ -26,7 +27,6 @@
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:05:44](https://news.ycombinator.com/item?id=50698780) - [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-* [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
 * [2026-11-28, 19:18:02](https://news.ycombinator.com/item?id=50681071) - [polykatamari – roll up the world, one vertex at a time](https://polykatamari.bisks.net/)
 * [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
