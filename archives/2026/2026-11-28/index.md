@@ -60,4 +60,5 @@
 * [2026-11-28, 02:03:25](https://news.ycombinator.com/item?id=50673688) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 01:32:56](https://news.ycombinator.com/item?id=50673521) - [Woman evicted after landlord's AI assistant told her she could delay rent](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai)
 * [2026-11-28, 01:20:16](https://news.ycombinator.com/item?id=50673444) - [Alaska seized his plane over some beers. He is asking the Supreme Court for help](https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/)
+* [2026-11-28, 00:25:06](https://news.ycombinator.com/item?id=50673082) - [Happy 60th Birthday to PDP-10, running ITS and Zork](https://hyperties.org/machine/games/zork/)
 * [2026-11-28, 00:12:12](https://news.ycombinator.com/item?id=50672992) - [Civet: TypeScript superset that favors more types and less typing](https://github.com/DanielXMoore/Civet)
