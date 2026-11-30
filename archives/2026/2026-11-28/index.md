@@ -44,6 +44,7 @@
 * [2026-11-28, 13:10:35](https://news.ycombinator.com/item?id=50677252) - [PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower](https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/)
 * [2026-11-28, 12:50:15](https://news.ycombinator.com/item?id=50677091) - [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)
 * [2026-11-28, 12:36:46](https://news.ycombinator.com/item?id=50677014) - [AnthropicAI posted a fraudulent proof of RH](https://twitter.com/QualiaQuanta/status/2126158001035768256)
+* [2026-11-28, 12:21:31](https://news.ycombinator.com/item?id=50676907) - [Why MySQL OR is slower than IN](https://www.percona.com/blog/why-mysql-or-is-slower-than-in/)
 * [2026-11-28, 11:57:04](https://news.ycombinator.com/item?id=50676752) - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 * [2026-11-28, 11:51:27](https://news.ycombinator.com/item?id=50676723) - [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
 * [2026-11-28, 11:42:26](https://news.ycombinator.com/item?id=50676672) - [Farewell](https://github.com/p-e-w/heretic/issues/601)
