@@ -9,7 +9,7 @@
 * [2026-11-30, 19:15:22](https://news.ycombinator.com/item?id=50704546) - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
 * [2026-11-30, 18:56:37](https://news.ycombinator.com/item?id=50704184) - [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
 * [2026-11-30, 18:28:15](https://news.ycombinator.com/item?id=50703799) - [A 5090 has more transistors than existed on the planet in 1972](https://piyh.github.io/transistor-history-vs-flagship-devices/)
-* [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
+* [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today: SSL certificate expired](https://twitter.com/andrewjscott/status/2127358922671497266)
 * [2026-11-30, 18:11:45](https://news.ycombinator.com/item?id=50703563) - [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
 * [2026-11-30, 18:08:05](https://news.ycombinator.com/item?id=50703504) - [FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI](https://github.com/maam00/fujikit)
 * [2026-11-30, 17:30:06](https://news.ycombinator.com/item?id=50702913) - [How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
