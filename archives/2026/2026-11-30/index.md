@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 22:55:32](https://news.ycombinator.com/item?id=50707834) - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
+* [2026-11-30, 22:01:06](https://news.ycombinator.com/item?id=50707119) - [John v Blankenbaker, the maker of the Kenbak-1 computer, has died](https://www.kenbak.com/johnblankenbaker)
 * [2026-11-30, 21:27:13](https://news.ycombinator.com/item?id=50706635) - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
 * [2026-11-30, 21:26:04](https://news.ycombinator.com/item?id=50706614) - [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
 * [2026-11-30, 20:35:08](https://news.ycombinator.com/item?id=50705876) - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)

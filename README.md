@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 22:55:32](https://news.ycombinator.com/item?id=50707834) - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
+* [2026-11-30, 22:01:06](https://news.ycombinator.com/item?id=50707119) - [John v Blankenbaker, the maker of the Kenbak-1 computer, has died](https://www.kenbak.com/johnblankenbaker)
 * [2026-11-30, 21:27:13](https://news.ycombinator.com/item?id=50706635) - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
 * [2026-11-30, 21:26:04](https://news.ycombinator.com/item?id=50706614) - [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
 * [2026-11-30, 20:35:08](https://news.ycombinator.com/item?id=50705876) - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
@@ -17,7 +19,6 @@
 * [2026-11-30, 16:45:17](https://news.ycombinator.com/item?id=50702171) - [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
 * [2026-11-30, 15:52:05](https://news.ycombinator.com/item?id=50701430) - [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 * [2026-11-30, 15:41:36](https://news.ycombinator.com/item?id=50701252) - [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
-* [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)
 * [2026-11-30, 13:35:52](https://news.ycombinator.com/item?id=50699609) - [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 * [2026-11-30, 13:15:32](https://news.ycombinator.com/item?id=50699391) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
@@ -26,7 +27,6 @@
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 05:25:11](https://news.ycombinator.com/item?id=50696035) - [TrenTorch: Learn machine learning by building it](https://trentorch.com/)
-* [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
 * [2026-11-29, 10:33:13](https://news.ycombinator.com/item?id=50686625) - [Rail Cube in Prolog](https://chen.cat/prolog/railcube/)
 * [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
