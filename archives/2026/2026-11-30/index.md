@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 17:47:14](https://news.ycombinator.com/item?id=50703208) - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
+* [2026-11-30, 17:30:06](https://news.ycombinator.com/item?id=50702913) - [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
 * [2026-11-30, 17:23:22](https://news.ycombinator.com/item?id=50702803) - [Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)
 * [2026-11-30, 16:37:44](https://news.ycombinator.com/item?id=50702056) - [Tech Lost Its Dream Job Status](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct)
 * [2026-11-30, 16:30:39](https://news.ycombinator.com/item?id=50701963) - [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)
