@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
 * [2026-11-30, 01:40:11](https://news.ycombinator.com/item?id=50694650) - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
 * [2026-11-30, 01:08:47](https://news.ycombinator.com/item?id=50694426) - [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)
 * [2026-11-30, 00:53:27](https://news.ycombinator.com/item?id=50694304) - [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)

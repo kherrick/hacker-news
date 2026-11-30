@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
 * [2026-11-30, 01:40:11](https://news.ycombinator.com/item?id=50694650) - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
 * [2026-11-30, 01:08:47](https://news.ycombinator.com/item?id=50694426) - [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)
 * [2026-11-30, 00:53:27](https://news.ycombinator.com/item?id=50694304) - [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
@@ -24,7 +25,6 @@
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 00:25:06](https://news.ycombinator.com/item?id=50673082) - [Happy 60th Birthday to PDP-10, running ITS and Zork](https://hyperties.org/machine/games/zork/)
 * [2026-11-27, 20:29:30](https://news.ycombinator.com/item?id=50671342) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
-* [2026-11-27, 18:36:01](https://news.ycombinator.com/item?id=50670180) - [A Completely Useless Instruction?](https://www.os2museum.com/wp/a-completely-useless-instruction/)
 * [2026-11-27, 17:07:31](https://news.ycombinator.com/item?id=50669096) - [How to Brew Solar Powered Coffee](https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/)
 * [2026-11-27, 12:18:04](https://news.ycombinator.com/item?id=50666051) - [Marmot, an Alternative Go Compiler](https://marmot.gaurav.zip/)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
