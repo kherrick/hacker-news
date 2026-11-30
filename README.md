@@ -1,9 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 14:53:22](https://news.ycombinator.com/item?id=50700582) - [Jensen Huang's Return Is a Disgrace to the Tech Industry](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/)
 * [2026-11-30, 13:15:32](https://news.ycombinator.com/item?id=50699391) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 13:12:59](https://news.ycombinator.com/item?id=50699367) - [Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)
 * [2026-11-30, 13:09:32](https://news.ycombinator.com/item?id=50699325) - [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)
-* [2026-11-30, 13:05:36](https://news.ycombinator.com/item?id=50699285) - [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
 * [2026-11-30, 12:48:22](https://news.ycombinator.com/item?id=50699102) - [Letter to a Junior Technical Writer](https://passo.uno/letter-to-a-junior-tech-writer/)
 * [2026-11-30, 12:41:57](https://news.ycombinator.com/item?id=50699057) - [AlexNot is a pure-symbolic ARC-AGI-1/2 solver](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
