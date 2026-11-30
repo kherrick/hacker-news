@@ -24,10 +24,10 @@
 * [2026-11-28, 18:57:47](https://news.ycombinator.com/item?id=50680841) - [\"This message has been on the screen for almost two hours now.\"](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 00:25:06](https://news.ycombinator.com/item?id=50673082) - [Happy 60th Birthday to PDP-10, running ITS and Zork](https://hyperties.org/machine/games/zork/)
+* [2026-11-27, 23:50:17](https://news.ycombinator.com/item?id=50672829) - [Painting 1990s anime scenes in Python](https://www.fofr.ai/greenhouse-after-the-typhoon)
 * [2026-11-27, 20:29:30](https://news.ycombinator.com/item?id=50671342) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-27, 18:36:01](https://news.ycombinator.com/item?id=50670180) - [A Completely Useless Instruction?](https://www.os2museum.com/wp/a-completely-useless-instruction/)
 * [2026-11-27, 17:07:31](https://news.ycombinator.com/item?id=50669096) - [How to Brew Solar Powered Coffee](https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/)
-* [2026-11-27, 12:18:04](https://news.ycombinator.com/item?id=50666051) - [Marmot, an Alternative Go Compiler](https://marmot.gaurav.zip/)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-23, 19:17:04](https://news.ycombinator.com/item?id=50617489) - [Mass Destruction of Weapons](https://computer.rip/2026-11-22-mass-destruction-of-weapons.html)
 
