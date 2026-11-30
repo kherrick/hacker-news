@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 18:56:37",
+      "https://news.ycombinator.com/item?id=50704184"
+    ],
+    [
+      "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 18:49:06",
       "https://news.ycombinator.com/item?id=50704063"
     ],
@@ -65,7 +75,7 @@
       "https://news.ycombinator.com/item?id=50702913"
     ],
     [
-      "Artex, go hack yourself: How we got RCE in ARTEX",
+      "How we got RCE in ARTEX",
       "https://baldur.dk/blog/artex-go-hack-yourself/"
     ]
   ],
@@ -97,6 +107,16 @@
     [
       "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
       "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+    ]
+  ],
+  [
+    [
+      "2026-11-30, 15:41:36",
+      "https://news.ycombinator.com/item?id=50701252"
+    ],
+    [
+      "Cryptanalytic result from Anthropic: paper title leaked",
+      "https://twitter.com/justalexoki/status/2127397764250456277"
     ]
   ],
   [
@@ -145,18 +165,8 @@
       "https://news.ycombinator.com/item?id=50699217"
     ],
     [
-      "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "I built an LLM where Gemini 4 wrote the initial weights as code",
       "https://weights-as-code.pages.dev/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 12:56:40",
-      "https://news.ycombinator.com/item?id=50699176"
-    ],
-    [
-      "AI is now smarter than me",
-      "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
     ]
   ],
   [
@@ -277,16 +287,6 @@
     [
       "The state of Rust allocators in 2026: stabilised",
       "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 02:02:38",
-      "https://news.ycombinator.com/item?id=50673685"
-    ],
-    [
-      "Universal 3D nanoscale assembly with DNA polycubes",
-      "https://www.science.org/doi/10.1126/scirobotics.aeh7974"
     ]
   ],
   [
