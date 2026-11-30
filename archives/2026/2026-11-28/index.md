@@ -18,6 +18,7 @@
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 * [2026-11-28, 20:03:12](https://news.ycombinator.com/item?id=50681474) - [Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)
 * [2026-11-28, 19:55:00](https://news.ycombinator.com/item?id=50681407) - [Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code](https://elliotbonneville.com/a-715-painting/)
+* [2026-11-28, 19:18:02](https://news.ycombinator.com/item?id=50681071) - [polykatamari – roll up the world, one vertex at a time](https://polykatamari.bisks.net/)
 * [2026-11-28, 18:57:47](https://news.ycombinator.com/item?id=50680841) - [\"This message has been on the screen for almost two hours now.\"](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-28, 18:17:58](https://news.ycombinator.com/item?id=50680411) - [Show HN: Pippin – Message your agents from any device](https://pippin.chat)
 * [2026-11-28, 17:53:53](https://news.ycombinator.com/item?id=50680175) - [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)

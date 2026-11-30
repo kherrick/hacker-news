@@ -2,7 +2,6 @@
 
 * [2026-11-30, 19:15:22](https://news.ycombinator.com/item?id=50704546) - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
 * [2026-11-30, 18:56:37](https://news.ycombinator.com/item?id=50704184) - [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
-* [2026-11-30, 18:49:06](https://news.ycombinator.com/item?id=50704063) - [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)
 * [2026-11-30, 18:46:45](https://news.ycombinator.com/item?id=50704044) - [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)
 * [2026-11-30, 18:28:15](https://news.ycombinator.com/item?id=50703799) - [A 5090 has more transistors than existed on the planet in 1968](https://piyh.github.io/transistor-history-vs-flagship-devices/)
 * [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
@@ -28,6 +27,7 @@
 * [2026-11-29, 23:39:37](https://news.ycombinator.com/item?id=50693649) - [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 * [2026-11-29, 23:31:48](https://news.ycombinator.com/item?id=50693569) - [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
 * [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
+* [2026-11-28, 19:18:02](https://news.ycombinator.com/item?id=50681071) - [polykatamari – roll up the world, one vertex at a time](https://polykatamari.bisks.net/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
 * [2026-11-28, 09:42:09](https://news.ycombinator.com/item?id=50676130) - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 
