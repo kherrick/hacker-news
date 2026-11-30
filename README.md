@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 01:40:11](https://news.ycombinator.com/item?id=50694650) - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+* [2026-11-30, 01:08:47](https://news.ycombinator.com/item?id=50694426) - [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)
 * [2026-11-30, 00:53:27](https://news.ycombinator.com/item?id=50694304) - [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
-* [2026-11-29, 23:54:57](https://news.ycombinator.com/item?id=50693812) - [The US Lock of the Web: Let's Talk about Let's Encrypt](https://ache.one/notes/the-us-lock-of-the-web)
 * [2026-11-29, 23:39:37](https://news.ycombinator.com/item?id=50693649) - [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 * [2026-11-29, 23:37:49](https://news.ycombinator.com/item?id=50693631) - [Porting Old Llamasoft Games to iOS](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
 * [2026-11-29, 23:36:54](https://news.ycombinator.com/item?id=50693623) - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
@@ -27,7 +28,6 @@
 * [2026-11-27, 20:29:30](https://news.ycombinator.com/item?id=50671342) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-27, 18:36:01](https://news.ycombinator.com/item?id=50670180) - [A Completely Useless Instruction?](https://www.os2museum.com/wp/a-completely-useless-instruction/)
 * [2026-11-27, 17:07:31](https://news.ycombinator.com/item?id=50669096) - [How to Brew Solar Powered Coffee](https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/)
-* [2026-11-27, 12:18:04](https://news.ycombinator.com/item?id=50666051) - [Marmot, an Alternative Go Compiler](https://marmot.gaurav.zip/)
 * [2026-11-27, 10:47:20](https://news.ycombinator.com/item?id=50665337) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-23, 19:17:04](https://news.ycombinator.com/item?id=50617489) - [Mass Destruction of Weapons](https://computer.rip/2026-11-22-mass-destruction-of-weapons.html)
 
