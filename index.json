@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-11-30, 19:40:15",
+      "https://news.ycombinator.com/item?id=50704996"
+    ],
+    [
+      "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+      "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 19:38:04",
       "https://news.ycombinator.com/item?id=50704958"
     ],
@@ -287,16 +297,6 @@
     [
       "iOS on iPod Nano",
       "https://github.com/nfzerox/iOSOniPodNano"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 09:42:09",
-      "https://news.ycombinator.com/item?id=50676130"
-    ],
-    [
-      "The state of Rust allocators in 2026: stabilised",
-      "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
     ]
   ]
 ]
