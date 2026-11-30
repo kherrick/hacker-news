@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
 * [2026-11-29, 23:54:57](https://news.ycombinator.com/item?id=50693812) - [The US Lock of the Web: Let's Talk about Let's Encrypt](https://ache.one/notes/the-us-lock-of-the-web)
+* [2026-11-29, 23:42:42](https://news.ycombinator.com/item?id=50693701) - [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
 * [2026-11-29, 23:39:37](https://news.ycombinator.com/item?id=50693649) - [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 * [2026-11-29, 23:37:49](https://news.ycombinator.com/item?id=50693631) - [Porting Old Llamasoft Games to iOS](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
 * [2026-11-29, 23:36:54](https://news.ycombinator.com/item?id=50693623) - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
