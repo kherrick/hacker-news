@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 09:02:38](https://news.ycombinator.com/item?id=50697450) - [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
 * [2026-11-30, 04:17:15](https://news.ycombinator.com/item?id=50695689) - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
 * [2026-11-30, 01:40:11](https://news.ycombinator.com/item?id=50694650) - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
@@ -23,7 +24,6 @@
 * [2026-11-28, 09:42:09](https://news.ycombinator.com/item?id=50676130) - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-28, 07:28:36](https://news.ycombinator.com/item?id=50675526) - [So, how fast is numerical computation in Lean?](https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/)
 * [2026-11-28, 01:08:30](https://news.ycombinator.com/item?id=50673375) - [Historic Great Lakes Bulker Departs for Boneyard](https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard)
-* [2026-11-28, 00:37:07](https://news.ycombinator.com/item?id=50673173) - [Show HN: Far Worlds, a co-op voxel RPG that runs in the browser on WebGPU/WebRTC](https://farworlds.com/play)
 * [2026-11-28, 00:25:06](https://news.ycombinator.com/item?id=50673082) - [Happy 60th Birthday to PDP-10, running ITS and Zork](https://hyperties.org/machine/games/zork/)
 * [2026-11-27, 20:29:30](https://news.ycombinator.com/item?id=50671342) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-27, 17:07:31](https://news.ycombinator.com/item?id=50669096) - [How to Brew Solar Powered Coffee](https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/)
