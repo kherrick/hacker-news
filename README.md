@@ -25,9 +25,9 @@
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:05:44](https://news.ycombinator.com/item?id=50698780) - [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge)
+* [2026-11-30, 05:25:11](https://news.ycombinator.com/item?id=50696035) - [TrenTorch: Learn machine learning by building it](https://trentorch.com/)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-* [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
-* [2026-11-28, 19:18:02](https://news.ycombinator.com/item?id=50681071) - [polykatamari – roll up the world, one vertex at a time](https://polykatamari.bisks.net/)
+* [2026-11-28, 19:18:02](https://news.ycombinator.com/item?id=50681071) - [Polykatamari – Roll up the world, one vertex at a time](https://polykatamari.bisks.net/)
 * [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
 

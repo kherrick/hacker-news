@@ -52,6 +52,7 @@
 * [2026-11-30, 12:05:44](https://news.ycombinator.com/item?id=50698780) - [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge)
 * [2026-11-30, 09:28:41](https://news.ycombinator.com/item?id=50697631) - [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
 * [2026-11-30, 09:02:38](https://news.ycombinator.com/item?id=50697450) - [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+* [2026-11-30, 05:25:11](https://news.ycombinator.com/item?id=50696035) - [TrenTorch: Learn machine learning by building it](https://trentorch.com/)
 * [2026-11-30, 04:17:15](https://news.ycombinator.com/item?id=50695689) - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
 * [2026-11-30, 01:40:11](https://news.ycombinator.com/item?id=50694650) - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
