@@ -13,6 +13,7 @@
 * [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)
 * [2026-11-30, 15:06:39](https://news.ycombinator.com/item?id=50700773) - [The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html)
 * [2026-11-30, 14:53:22](https://news.ycombinator.com/item?id=50700582) - [Jensen Huang's Return Is a Disgrace to the Tech Industry](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/)
+* [2026-11-30, 14:41:23](https://news.ycombinator.com/item?id=50700451) - [Topography of Tharsis Region on Mars](https://www.esa.int/da/media/topography-of-tharsis-region-on-mars)
 * [2026-11-30, 13:35:52](https://news.ycombinator.com/item?id=50699609) - [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 * [2026-11-30, 13:15:32](https://news.ycombinator.com/item?id=50699391) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 13:12:59](https://news.ycombinator.com/item?id=50699367) - [Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)
