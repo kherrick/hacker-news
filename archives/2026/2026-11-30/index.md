@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 16:37:44](https://news.ycombinator.com/item?id=50702056) - [Tech Lost Its Dream Job Status](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct)
 * [2026-11-30, 16:30:39](https://news.ycombinator.com/item?id=50701963) - [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)
 * [2026-11-30, 16:15:09](https://news.ycombinator.com/item?id=50701732) - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
 * [2026-11-30, 15:52:05](https://news.ycombinator.com/item?id=50701430) - [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
