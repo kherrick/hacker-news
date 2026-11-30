@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 13:35:52](https://news.ycombinator.com/item?id=50699609) - [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 * [2026-11-30, 13:10:07](https://news.ycombinator.com/item?id=50699328) - [Valve's Proton 11.0-3 Brings 15 More Games to Linux](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
+* [2026-11-30, 13:09:32](https://news.ycombinator.com/item?id=50699325) - [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)
 * [2026-11-30, 13:05:36](https://news.ycombinator.com/item?id=50699285) - [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
 * [2026-11-30, 12:56:40](https://news.ycombinator.com/item?id=50699176) - [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
