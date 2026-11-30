@@ -8,6 +8,7 @@
 * [2026-11-29, 23:36:54](https://news.ycombinator.com/item?id=50693623) - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 * [2026-11-29, 23:36:19](https://news.ycombinator.com/item?id=50693617) - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
 * [2026-11-29, 23:32:07](https://news.ycombinator.com/item?id=50693574) - [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
+* [2026-11-29, 23:06:29](https://news.ycombinator.com/item?id=50693352) - [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)
 * [2026-11-29, 23:03:10](https://news.ycombinator.com/item?id=50693326) - [Are atmospheric CO2 levels lowering our intelligence and making us anxious?](https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious)
 * [2026-11-29, 23:02:27](https://news.ycombinator.com/item?id=50693315) - [Banned from Google?](https://bannedfromgoogle.com/)
 * [2026-11-29, 22:06:00](https://news.ycombinator.com/item?id=50692780) - [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
