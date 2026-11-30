@@ -33,6 +33,7 @@
 * [2026-11-28, 16:09:11](https://news.ycombinator.com/item?id=50679023) - [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 15:55:42](https://news.ycombinator.com/item?id=50678898) - [GTA VI writer behind female protagonist deletes X account after online hate](https://www.cbc.ca/lite/story/9.7438910)
+* [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
 * [2026-11-28, 14:52:45](https://news.ycombinator.com/item?id=50678273) - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
 * [2026-11-28, 14:49:00](https://news.ycombinator.com/item?id=50678242) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-28, 14:42:41](https://news.ycombinator.com/item?id=50678186) - [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous)
