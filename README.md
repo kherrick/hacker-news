@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-30, 19:48:01](https://news.ycombinator.com/item?id=50705136) - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+* [2026-11-30, 19:40:15](https://news.ycombinator.com/item?id=50704996) - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
 * [2026-11-30, 19:38:04](https://news.ycombinator.com/item?id=50704958) - [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 19:18:14](https://news.ycombinator.com/item?id=50704595) - [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
 * [2026-11-30, 19:15:22](https://news.ycombinator.com/item?id=50704546) - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
@@ -29,7 +30,6 @@
 * [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
 * [2026-11-28, 19:18:02](https://news.ycombinator.com/item?id=50681071) - [polykatamari – roll up the world, one vertex at a time](https://polykatamari.bisks.net/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
-* [2026-11-28, 09:42:09](https://news.ycombinator.com/item?id=50676130) - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 
 ## [Archives](archives/index.md)
 

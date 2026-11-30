@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
 * [2026-11-30, 19:48:01](https://news.ycombinator.com/item?id=50705136) - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+* [2026-11-30, 19:40:15](https://news.ycombinator.com/item?id=50704996) - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
 * [2026-11-30, 19:38:04](https://news.ycombinator.com/item?id=50704958) - [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 19:18:14](https://news.ycombinator.com/item?id=50704595) - [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
 * [2026-11-30, 19:15:22](https://news.ycombinator.com/item?id=50704546) - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
