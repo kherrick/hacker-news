@@ -121,16 +121,6 @@
   ],
   [
     [
-      "2026-11-29, 21:48:10",
-      "https://news.ycombinator.com/item?id=50692592"
-    ],
-    [
-      "The End of Robot Learning and the Last Research Agenda",
-      "https://vedder.io/misc/end_of_robot_learning.html"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 19:54:02",
       "https://news.ycombinator.com/item?id=50691466"
     ],
@@ -227,6 +217,16 @@
     [
       "\"This message has been on the screen for almost two hours now.\"",
       "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/"
+    ]
+  ],
+  [
+    [
+      "2026-11-28, 09:42:09",
+      "https://news.ycombinator.com/item?id=50676130"
+    ],
+    [
+      "The state of Rust allocators in 2026: stabilised",
+      "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
     ]
   ],
   [
