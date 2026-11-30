@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 12:09:28](https://news.ycombinator.com/item?id=50698797) - [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
 * [2026-11-30, 09:28:41](https://news.ycombinator.com/item?id=50697631) - [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
 * [2026-11-30, 09:02:38](https://news.ycombinator.com/item?id=50697450) - [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
 * [2026-11-30, 04:17:15](https://news.ycombinator.com/item?id=50695689) - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
