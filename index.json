@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 19:15:22",
+      "https://news.ycombinator.com/item?id=50704546"
+    ],
+    [
+      "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 18:56:37",
       "https://news.ycombinator.com/item?id=50704184"
     ],
@@ -21,22 +31,22 @@
   ],
   [
     [
+      "2026-11-30, 18:46:45",
+      "https://news.ycombinator.com/item?id=50704044"
+    ],
+    [
+      "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 18:28:15",
       "https://news.ycombinator.com/item?id=50703799"
     ],
     [
       "A 5090 has more transistors than existed on the planet in 1968",
       "https://piyh.github.io/transistor-history-vs-flagship-devices/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 18:22:27",
-      "https://news.ycombinator.com/item?id=50703719"
-    ],
-    [
-      "Now It Can Be Told",
-      "https://scottaaronson.blog/?p=10405"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "The state of Rust allocators in 2026: stabilised",
       "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
-    ]
-  ],
-  [
-    [
-      "2026-11-27, 19:21:54",
-      "https://news.ycombinator.com/item?id=50670668"
-    ],
-    [
-      "Cloth Simulation with XBPD",
-      "https://ricar.do/2026/11/26/cloth-sim.html"
     ]
   ]
 ]
