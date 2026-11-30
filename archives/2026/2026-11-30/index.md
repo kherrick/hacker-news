@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 21:27:13](https://news.ycombinator.com/item?id=50706635) - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
+* [2026-11-30, 21:26:04](https://news.ycombinator.com/item?id=50706614) - [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
 * [2026-11-30, 20:35:08](https://news.ycombinator.com/item?id=50705876) - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
 * [2026-11-30, 19:48:01](https://news.ycombinator.com/item?id=50705136) - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
 * [2026-11-30, 19:40:15](https://news.ycombinator.com/item?id=50704996) - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
