@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-11-30, 16:37:44](https://news.ycombinator.com/item?id=50702056) - [Tech Lost Its Dream Job Status](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct)
-* [2026-11-30, 16:30:39](https://news.ycombinator.com/item?id=50701963) - [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)
 * [2026-11-30, 16:15:09](https://news.ycombinator.com/item?id=50701732) - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
 * [2026-11-30, 15:52:05](https://news.ycombinator.com/item?id=50701430) - [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 * [2026-11-30, 15:36:53](https://news.ycombinator.com/item?id=50701168) - [Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M](https://twitter.com/refsrc/status/2127426272737612080)
@@ -9,7 +8,6 @@
 * [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)
 * [2026-11-30, 15:06:39](https://news.ycombinator.com/item?id=50700773) - [The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html)
 * [2026-11-30, 13:15:32](https://news.ycombinator.com/item?id=50699391) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
-* [2026-11-30, 13:09:32](https://news.ycombinator.com/item?id=50699325) - [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
 * [2026-11-30, 12:48:22](https://news.ycombinator.com/item?id=50699102) - [Letter to a Junior Technical Writer](https://passo.uno/letter-to-a-junior-tech-writer/)
 * [2026-11-30, 12:41:57](https://news.ycombinator.com/item?id=50699057) - [AlexNot is a pure-symbolic ARC-AGI-1/2 solver](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
@@ -25,10 +23,12 @@
 * [2026-11-29, 23:31:48](https://news.ycombinator.com/item?id=50693569) - [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
 * [2026-11-29, 23:02:27](https://news.ycombinator.com/item?id=50693315) - [Banned from Google?](https://bannedfromgoogle.com/)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
+* [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
 * [2026-11-28, 09:42:09](https://news.ycombinator.com/item?id=50676130) - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-28, 02:02:38](https://news.ycombinator.com/item?id=50673685) - [Universal 3D nanoscale assembly with DNA polycubes](https://www.science.org/doi/10.1126/scirobotics.aeh7974)
+* [2026-11-28, 01:08:30](https://news.ycombinator.com/item?id=50673375) - [Historic Great Lakes Bulker Departs for Boneyard](https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard)
 * [2026-11-27, 19:21:54](https://news.ycombinator.com/item?id=50670668) - [Cloth Simulation with XBPD](https://ricar.do/2026/11/26/cloth-sim.html)
 
 ## [Archives](archives/index.md)
