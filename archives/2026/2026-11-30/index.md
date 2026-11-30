@@ -12,6 +12,7 @@
 * [2026-11-30, 18:22:27](https://news.ycombinator.com/item?id=50703719) - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
 * [2026-11-30, 18:11:45](https://news.ycombinator.com/item?id=50703563) - [DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
+* [2026-11-30, 18:08:05](https://news.ycombinator.com/item?id=50703504) - [FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI](https://github.com/maam00/fujikit)
 * [2026-11-30, 17:47:14](https://news.ycombinator.com/item?id=50703208) - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
 * [2026-11-30, 17:30:06](https://news.ycombinator.com/item?id=50702913) - [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
 * [2026-11-30, 17:23:22](https://news.ycombinator.com/item?id=50702803) - [Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)
