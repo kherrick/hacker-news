@@ -4,7 +4,6 @@
 * [2026-11-30, 22:58:26](https://news.ycombinator.com/item?id=50707866) - [Best Buy will officially sell physical media in stores again](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)
 * [2026-11-30, 22:55:32](https://news.ycombinator.com/item?id=50707834) - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
 * [2026-11-30, 22:54:47](https://news.ycombinator.com/item?id=50707829) - [Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/)
-* [2026-11-30, 22:39:12](https://news.ycombinator.com/item?id=50707645) - [Cryptography Incident Review Group Review Group](https://cirgrg.org/)
 * [2026-11-30, 22:18:48](https://news.ycombinator.com/item?id=50707363) - [ItaliaCiv](https://italiaciv.it/)
 * [2026-11-30, 21:27:13](https://news.ycombinator.com/item?id=50706635) - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
 * [2026-11-30, 21:26:04](https://news.ycombinator.com/item?id=50706614) - [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
@@ -29,6 +28,7 @@
 * [2026-11-30, 05:25:11](https://news.ycombinator.com/item?id=50696035) - [TrenTorch: Learn machine learning by building it](https://trentorch.com/)
 * [2026-11-29, 10:33:13](https://news.ycombinator.com/item?id=50686625) - [Rail Cube in Prolog](https://chen.cat/prolog/railcube/)
 * [2026-11-29, 00:43:42](https://news.ycombinator.com/item?id=50683797) - [How Engineers Designed a Mission to One of Jupiter's Icy Moons](https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl)
+* [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
 
 ## [Archives](archives/index.md)
