@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 13:10:07](https://news.ycombinator.com/item?id=50699328) - [Valve's Proton 11.0-3 Brings 15 More Games to Linux](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
+* [2026-11-30, 13:05:36](https://news.ycombinator.com/item?id=50699285) - [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
 * [2026-11-30, 12:56:40](https://news.ycombinator.com/item?id=50699176) - [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
@@ -9,7 +11,6 @@
 * [2026-11-30, 09:28:41](https://news.ycombinator.com/item?id=50697631) - [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
 * [2026-11-30, 04:17:15](https://news.ycombinator.com/item?id=50695689) - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-* [2026-11-30, 01:40:11](https://news.ycombinator.com/item?id=50694650) - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
 * [2026-11-29, 23:42:42](https://news.ycombinator.com/item?id=50693701) - [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
 * [2026-11-29, 23:39:37](https://news.ycombinator.com/item?id=50693649) - [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 * [2026-11-29, 23:36:54](https://news.ycombinator.com/item?id=50693623) - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
@@ -22,7 +23,6 @@
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
-* [2026-11-28, 18:57:47](https://news.ycombinator.com/item?id=50680841) - [\"This message has been on the screen for almost two hours now.\"](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-28, 09:42:09](https://news.ycombinator.com/item?id=50676130) - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-28, 07:28:36](https://news.ycombinator.com/item?id=50675526) - [So, how fast is numerical computation in Lean?](https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/)
 * [2026-11-28, 02:02:38](https://news.ycombinator.com/item?id=50673685) - [Universal 3D nanoscale assembly with DNA polycubes](https://www.science.org/doi/10.1126/scirobotics.aeh7974)

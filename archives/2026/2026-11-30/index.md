@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 13:10:07](https://news.ycombinator.com/item?id=50699328) - [Valve's Proton 11.0-3 Brings 15 More Games to Linux](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
+* [2026-11-30, 13:05:36](https://news.ycombinator.com/item?id=50699285) - [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
 * [2026-11-30, 12:56:40](https://news.ycombinator.com/item?id=50699176) - [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
