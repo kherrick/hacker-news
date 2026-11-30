@@ -12,6 +12,7 @@
 * [2026-11-28, 21:17:51](https://news.ycombinator.com/item?id=50682132) - [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
 * [2026-11-28, 21:16:20](https://news.ycombinator.com/item?id=50682114) - [U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury](https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/)
 * [2026-11-28, 21:07:14](https://news.ycombinator.com/item?id=50682041) - [Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/)
+* [2026-11-28, 20:57:03](https://news.ycombinator.com/item?id=50681949) - [Zen of Palm (2003) [pdf]](https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf)
 * [2026-11-28, 20:47:38](https://news.ycombinator.com/item?id=50681878) - [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
 * [2026-11-28, 20:19:37](https://news.ycombinator.com/item?id=50681616) - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 * [2026-11-28, 20:07:37](https://news.ycombinator.com/item?id=50681509) - [Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
