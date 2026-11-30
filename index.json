@@ -141,16 +141,6 @@
   ],
   [
     [
-      "2026-11-29, 18:28:11",
-      "https://news.ycombinator.com/item?id=50690625"
-    ],
-    [
-      "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "https://ailately.com/articles/chip-smuggling-route-to-china"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 18:03:47",
       "https://news.ycombinator.com/item?id=50690404"
     ],
@@ -217,6 +207,16 @@
     [
       "\"This message has been on the screen for almost two hours now.\"",
       "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/"
+    ]
+  ],
+  [
+    [
+      "2026-11-28, 12:21:31",
+      "https://news.ycombinator.com/item?id=50676907"
+    ],
+    [
+      "Why MySQL OR is slower than IN",
+      "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/"
     ]
   ],
   [
