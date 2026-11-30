@@ -18,7 +18,6 @@
 * [2026-11-30, 15:52:05](https://news.ycombinator.com/item?id=50701430) - [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 * [2026-11-30, 15:41:36](https://news.ycombinator.com/item?id=50701252) - [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
 * [2026-11-30, 15:30:16](https://news.ycombinator.com/item?id=50701050) - [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)
-* [2026-11-30, 15:06:39](https://news.ycombinator.com/item?id=50700773) - [The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html)
 * [2026-11-30, 13:35:52](https://news.ycombinator.com/item?id=50699609) - [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 * [2026-11-30, 13:15:32](https://news.ycombinator.com/item?id=50699391) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
@@ -28,6 +27,7 @@
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 05:25:11](https://news.ycombinator.com/item?id=50696035) - [TrenTorch: Learn machine learning by building it](https://trentorch.com/)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+* [2026-11-29, 10:33:13](https://news.ycombinator.com/item?id=50686625) - [Rail Cube in Prolog](https://chen.cat/prolog/railcube/)
 * [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
 
