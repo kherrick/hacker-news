@@ -1,22 +1,22 @@
 [
   [
     [
-      "2026-11-30, 17:23:22",
-      "https://news.ycombinator.com/item?id=50702803"
+      "2026-11-30, 17:47:14",
+      "https://news.ycombinator.com/item?id=50703208"
     ],
     [
-      "Anthropic is pausing the release of advanced AI models to improve safety",
-      "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"
+      "Compare AI models side by side in a spreadsheet format",
+      "https://gentable.ai/"
     ]
   ],
   [
     [
-      "2026-11-30, 16:37:44",
-      "https://news.ycombinator.com/item?id=50702056"
+      "2026-11-30, 17:30:06",
+      "https://news.ycombinator.com/item?id=50702913"
     ],
     [
-      "Tech Lost Its Dream Job Status",
-      "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"
+      "Artex, go hack yourself: How we got RCE in ARTEX",
+      "https://baldur.dk/blog/artex-go-hack-yourself/"
     ]
   ],
   [
@@ -27,16 +27,6 @@
     [
       "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
       "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 15:33:41",
-      "https://news.ycombinator.com/item?id=50701110"
-    ],
-    [
-      "Self-improving software is inevitable",
-      "https://boristane.com/blog/self-improving-software-is-inevitable/"
     ]
   ],
   [
@@ -67,6 +57,16 @@
     [
       "Uncovering Hidden TCP Throttling in the Linux Kernel",
       "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+    ]
+  ],
+  [
+    [
+      "2026-11-30, 13:12:59",
+      "https://news.ycombinator.com/item?id=50699367"
+    ],
+    [
+      "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "https://symphony.stavros.io"
     ]
   ],
   [
