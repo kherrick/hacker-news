@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
+* [2026-11-30, 12:56:40](https://news.ycombinator.com/item?id=50699176) - [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:09:28](https://news.ycombinator.com/item?id=50698797) - [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
@@ -16,7 +18,6 @@
 * [2026-11-29, 23:02:27](https://news.ycombinator.com/item?id=50693315) - [Banned from Google?](https://bannedfromgoogle.com/)
 * [2026-11-29, 19:54:02](https://news.ycombinator.com/item?id=50691466) - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
 * [2026-11-29, 18:35:02](https://news.ycombinator.com/item?id=50690685) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
-* [2026-11-29, 18:03:47](https://news.ycombinator.com/item?id=50690404) - [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/)
 * [2026-11-29, 17:26:09](https://news.ycombinator.com/item?id=50690043) - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 * [2026-11-29, 17:12:02](https://news.ycombinator.com/item?id=50689903) - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 * [2026-11-29, 17:02:54](https://news.ycombinator.com/item?id=50689816) - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
@@ -29,7 +30,6 @@
 * [2026-11-28, 00:25:06](https://news.ycombinator.com/item?id=50673082) - [Happy 60th Birthday to PDP-10, running ITS and Zork](https://hyperties.org/machine/games/zork/)
 * [2026-11-27, 20:29:30](https://news.ycombinator.com/item?id=50671342) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-27, 19:21:54](https://news.ycombinator.com/item?id=50670668) - [Cloth Simulation with XBPD](https://ricar.do/2026/11/26/cloth-sim.html)
-* [2026-11-23, 19:17:04](https://news.ycombinator.com/item?id=50617489) - [Mass Destruction of Weapons](https://computer.rip/2026-11-22-mass-destruction-of-weapons.html)
 
 ## [Archives](archives/index.md)
 
