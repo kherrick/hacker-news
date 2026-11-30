@@ -28,6 +28,7 @@
 * [2026-11-28, 17:45:23](https://news.ycombinator.com/item?id=50680085) - [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
 * [2026-11-28, 17:12:25](https://news.ycombinator.com/item?id=50679708) - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 * [2026-11-28, 17:11:34](https://news.ycombinator.com/item?id=50679698) - [1984 Hosting services are currently being brought back online](https://1984.hosting/)
+* [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
 * [2026-11-28, 16:48:03](https://news.ycombinator.com/item?id=50679459) - [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)
 * [2026-11-28, 16:35:03](https://news.ycombinator.com/item?id=50679288) - [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
 * [2026-11-28, 16:20:35](https://news.ycombinator.com/item?id=50679130) - [The Last Thing They Said](https://socialhome.network/content/31594834)
