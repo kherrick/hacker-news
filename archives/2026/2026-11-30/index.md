@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 19:18:14](https://news.ycombinator.com/item?id=50704595) - [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
 * [2026-11-30, 19:15:22](https://news.ycombinator.com/item?id=50704546) - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
 * [2026-11-30, 18:56:37](https://news.ycombinator.com/item?id=50704184) - [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
 * [2026-11-30, 18:49:06](https://news.ycombinator.com/item?id=50704063) - [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)
