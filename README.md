@@ -2,7 +2,6 @@
 
 * [2026-11-30, 19:15:22](https://news.ycombinator.com/item?id=50704546) - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
 * [2026-11-30, 18:56:37](https://news.ycombinator.com/item?id=50704184) - [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
-* [2026-11-30, 18:46:45](https://news.ycombinator.com/item?id=50704044) - [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)
 * [2026-11-30, 18:28:15](https://news.ycombinator.com/item?id=50703799) - [A 5090 has more transistors than existed on the planet in 1968](https://piyh.github.io/transistor-history-vs-flagship-devices/)
 * [2026-11-30, 18:13:02](https://news.ycombinator.com/item?id=50703573) - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
 * [2026-11-30, 18:11:45](https://news.ycombinator.com/item?id=50703563) - [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
@@ -22,6 +21,7 @@
 * [2026-11-30, 12:41:57](https://news.ycombinator.com/item?id=50699057) - [AlexNot is a pure-symbolic ARC-AGI-1/2 solver](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
+* [2026-11-30, 12:09:28](https://news.ycombinator.com/item?id=50698797) - [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
 * [2026-11-30, 12:05:44](https://news.ycombinator.com/item?id=50698780) - [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
 * [2026-11-29, 23:39:37](https://news.ycombinator.com/item?id=50693649) - [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
