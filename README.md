@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-11-30, 15:06:39](https://news.ycombinator.com/item?id=50700773) - [The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html)
 * [2026-11-30, 14:53:22](https://news.ycombinator.com/item?id=50700582) - [Jensen Huang's Return Is a Disgrace to the Tech Industry](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/)
 * [2026-11-30, 13:15:32](https://news.ycombinator.com/item?id=50699391) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 13:12:59](https://news.ycombinator.com/item?id=50699367) - [Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)
@@ -14,7 +15,6 @@
 * [2026-11-30, 09:28:41](https://news.ycombinator.com/item?id=50697631) - [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
 * [2026-11-30, 04:17:15](https://news.ycombinator.com/item?id=50695689) - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
 * [2026-11-30, 03:49:48](https://news.ycombinator.com/item?id=50695539) - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-* [2026-11-29, 23:42:42](https://news.ycombinator.com/item?id=50693701) - [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
 * [2026-11-29, 23:39:37](https://news.ycombinator.com/item?id=50693649) - [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 * [2026-11-29, 23:36:54](https://news.ycombinator.com/item?id=50693623) - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 * [2026-11-29, 23:36:19](https://news.ycombinator.com/item?id=50693617) - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
