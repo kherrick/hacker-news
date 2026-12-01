@@ -6,9 +6,11 @@
 
 * [2026-11-30, 23:00:42](https://news.ycombinator.com/item?id=50707904) - [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
 * [2026-11-30, 22:58:26](https://news.ycombinator.com/item?id=50707866) - [Best Buy will officially sell physical media in stores again](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)
+* [2026-11-30, 22:58:26](https://news.ycombinator.com/item?id=50707866) - [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
 * [2026-11-30, 22:55:32](https://news.ycombinator.com/item?id=50707834) - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
 * [2026-11-30, 22:54:47](https://news.ycombinator.com/item?id=50707829) - [Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/)
 * [2026-11-30, 22:39:12](https://news.ycombinator.com/item?id=50707645) - [Cryptography Incident Review Group Review Group](https://cirgrg.org/)
+* [2026-11-30, 22:27:19](https://news.ycombinator.com/item?id=50707490) - [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/)
 * [2026-11-30, 22:18:48](https://news.ycombinator.com/item?id=50707363) - [ItaliaCiv](https://italiaciv.it/)
 * [2026-11-30, 22:01:06](https://news.ycombinator.com/item?id=50707119) - [John v Blankenbaker, the maker of the Kenbak-1 computer, has died](https://www.kenbak.com/johnblankenbaker)
 * [2026-11-30, 21:27:13](https://news.ycombinator.com/item?id=50706635) - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)

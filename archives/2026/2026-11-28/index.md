@@ -33,6 +33,7 @@
 * [2026-11-28, 16:35:03](https://news.ycombinator.com/item?id=50679288) - [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
 * [2026-11-28, 16:20:35](https://news.ycombinator.com/item?id=50679130) - [The Last Thing They Said](https://socialhome.network/content/31594834)
 * [2026-11-28, 16:09:11](https://news.ycombinator.com/item?id=50679023) - [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
+* [2026-11-28, 16:00:01](https://news.ycombinator.com/item?id=50678938) - [Show HN: Understanding FAT16 – an interactive filesystem explainer](https://fat16.asciitweezers.com/)
 * [2026-11-28, 15:55:54](https://news.ycombinator.com/item?id=50678901) - [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 * [2026-11-28, 15:55:42](https://news.ycombinator.com/item?id=50678898) - [GTA VI writer behind female protagonist deletes X account after online hate](https://www.cbc.ca/lite/story/9.7438910)
 * [2026-11-28, 14:54:24](https://news.ycombinator.com/item?id=50678290) - [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
