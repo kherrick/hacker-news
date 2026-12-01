@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-01, 00:22:15](https://news.ycombinator.com/item?id=50708911) - [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
+* [2026-12-01, 00:27:51](https://news.ycombinator.com/item?id=50708988) - [Why is the keyboard and telephone numbers in a different order? (2020)](https://retrocomputing.stackexchange.com/questions/15611)
 * [2026-12-01, 00:01:11](https://news.ycombinator.com/item?id=50708657) - [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
 * [2026-11-30, 23:00:42](https://news.ycombinator.com/item?id=50707904) - [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
 * [2026-11-30, 22:58:26](https://news.ycombinator.com/item?id=50707866) - [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
