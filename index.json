@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-01, 00:22:15",
+      "https://news.ycombinator.com/item?id=50708911"
+    ],
+    [
+      "GPT-6 Astra sabotages AI safety efforts",
+      "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 00:01:11",
+      "https://news.ycombinator.com/item?id=50708657"
+    ],
+    [
+      "Advent of Puzzles – an advent calendar with 25 logic puzzles",
+      "https://adventofpuzzles.io/"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 23:00:42",
       "https://news.ycombinator.com/item?id=50707904"
     ],
@@ -16,7 +36,7 @@
     ],
     [
       "Best Buy will officially sell physical media in stores again",
-      "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
+      "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
     ]
   ],
   [
@@ -31,12 +51,12 @@
   ],
   [
     [
-      "2026-11-30, 22:54:47",
-      "https://news.ycombinator.com/item?id=50707829"
+      "2026-11-30, 22:27:19",
+      "https://news.ycombinator.com/item?id=50707490"
     ],
     [
-      "Opus 5.5 is the most condescending model",
-      "https://micjm.com/blog/opus-5.5-most-condescending/"
+      "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "https://bel.belfortlabs.com/"
     ]
   ],
   [
@@ -47,16 +67,6 @@
     [
       "ItaliaCiv",
       "https://italiaciv.it/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 21:27:13",
-      "https://news.ycombinator.com/item?id=50706635"
-    ],
-    [
-      "Writing a paper is no longer a signal",
-      "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"
     ]
   ],
   [
@@ -111,16 +121,6 @@
   ],
   [
     [
-      "2026-11-30, 18:56:37",
-      "https://news.ycombinator.com/item?id=50704184"
-    ],
-    [
-      "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
-    ]
-  ],
-  [
-    [
       "2026-11-30, 18:49:06",
       "https://news.ycombinator.com/item?id=50704063"
     ],
@@ -137,16 +137,6 @@
     [
       "A 5090 has more transistors than existed on the planet in 1972",
       "https://piyh.github.io/transistor-history-vs-flagship-devices/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 18:13:02",
-      "https://news.ycombinator.com/item?id=50703573"
-    ],
-    [
-      "No WiFi on British Airways today: SSL certificate expired",
-      "https://twitter.com/andrewjscott/status/2127358922671497266"
     ]
   ],
   [
@@ -287,6 +277,16 @@
     [
       "How to Crochet Hyperbolic Space",
       "https://crochetcoralreef.org/artscience/hyperbolicspace/"
+    ]
+  ],
+  [
+    [
+      "2026-11-28, 16:00:01",
+      "https://news.ycombinator.com/item?id=50678938"
+    ],
+    [
+      "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+      "https://fat16.asciitweezers.com/"
     ]
   ],
   [
