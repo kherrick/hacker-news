@@ -15,7 +15,7 @@
       "https://news.ycombinator.com/item?id=50708657"
     ],
     [
-      "Advent of Puzzles – an advent calendar with 25 logic puzzles",
+      "Advent of Puzzles – An advent calendar with 25 logic puzzles",
       "https://adventofpuzzles.io/"
     ]
   ],
@@ -47,6 +47,16 @@
     [
       "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
       "https://cirg.org/statements/1/?dedupe"
+    ]
+  ],
+  [
+    [
+      "2026-11-30, 22:54:47",
+      "https://news.ycombinator.com/item?id=50707829"
+    ],
+    [
+      "Opus 5.5 is the most condescending model",
+      "https://micjm.com/blog/opus-5.5-most-condescending/"
     ]
   ],
   [
@@ -147,16 +157,6 @@
     [
       "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
       "https://github.com/maam00/fujikit"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 17:30:06",
-      "https://news.ycombinator.com/item?id=50702913"
-    ],
-    [
-      "How we got RCE in ARTEX",
-      "https://baldur.dk/blog/artex-go-hack-yourself/"
     ]
   ],
   [
