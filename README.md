@@ -24,7 +24,7 @@
 * [2026-11-30, 13:00:19](https://news.ycombinator.com/item?id=50699217) - [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
 * [2026-11-30, 12:24:47](https://news.ycombinator.com/item?id=50698903) - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [2026-11-30, 12:15:41](https://news.ycombinator.com/item?id=50698834) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
-* [2026-11-30, 05:25:11](https://news.ycombinator.com/item?id=50696035) - [TrenTorch: Learn machine learning by building it](https://trentorch.com/)
+* [2026-11-29, 23:45:09](https://news.ycombinator.com/item?id=50693725) - [If It Floats](https://blog.coredump.cx/p/if-it-floats)
 * [2026-11-29, 10:33:13](https://news.ycombinator.com/item?id=50686625) - [Rail Cube in Prolog](https://chen.cat/prolog/railcube/)
 * [2026-11-29, 00:43:42](https://news.ycombinator.com/item?id=50683797) - [How Engineers Designed a Mission to One of Jupiter's Icy Moons](https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl)
 * [2026-11-28, 16:49:41](https://news.ycombinator.com/item?id=50679486) - [How to Crochet Hyperbolic Space](https://crochetcoralreef.org/artscience/hyperbolicspace/)
