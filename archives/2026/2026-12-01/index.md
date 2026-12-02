@@ -4,8 +4,17 @@
 
 ### [Archives](../../index.md) for [2026-12-01](index.md)
 
+* [2026-12-01, 22:15:36](https://news.ycombinator.com/item?id=50721809) - [The Moat Is Sinking](https://sharamp.com/personal/moat/)
+* [2026-12-01, 21:47:47](https://news.ycombinator.com/item?id=50721509) - [Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers](https://www.microcontroland.org/en/projet.html)
+* [2026-12-01, 21:47:38](https://news.ycombinator.com/item?id=50721507) - [Writing a primitive Forth in JavaScript (2024)](https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/)
+* [2026-12-01, 21:20:01](https://news.ycombinator.com/item?id=50721160) - [Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini)
+* [2026-12-01, 21:14:21](https://news.ycombinator.com/item?id=50721097) - [The cost of a story, and how it’s gone since we removed the paywall](https://www.sltrib.com/annual-report-2026/)
+* [2026-12-01, 20:39:45](https://news.ycombinator.com/item?id=50720734) - [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
+* [2026-12-01, 19:07:37](https://news.ycombinator.com/item?id=50719485) - [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
+* [2026-12-01, 18:05:55](https://news.ycombinator.com/item?id=50718594) - [Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
 * [2026-12-01, 17:56:29](https://news.ycombinator.com/item?id=50718464) - [Michael Caine Has Died](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html)
 * [2026-12-01, 17:52:57](https://news.ycombinator.com/item?id=50718410) - [Amazon releases its first open-weight model, Ergo](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+* [2026-12-01, 17:52:30](https://news.ycombinator.com/item?id=50718402) - [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
 * [2026-12-01, 17:06:27](https://news.ycombinator.com/item?id=50717614) - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
 * [2026-12-01, 16:55:20](https://news.ycombinator.com/item?id=50717444) - [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 * [2026-12-01, 16:27:59](https://news.ycombinator.com/item?id=50717029) - [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
