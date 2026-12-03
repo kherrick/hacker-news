@@ -4,6 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-02](index.md)
 
+* [2026-12-02, 21:52:43](https://news.ycombinator.com/item?id=50736864) - [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)
+* [2026-12-02, 21:26:00](https://news.ycombinator.com/item?id=50736464) - [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+* [2026-12-02, 21:22:18](https://news.ycombinator.com/item?id=50736409) - [Sift: The Lisp formatter I kept trying to write (+lint and LSP)](https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/)
+* [2026-12-02, 15:52:27](https://news.ycombinator.com/item?id=50730738) - [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 * [2026-12-02, 14:34:39](https://news.ycombinator.com/item?id=50729515) - [Objections to \"AI\"](https://eugenrochko.com/robots)
 * [2026-12-02, 13:30:34](https://news.ycombinator.com/item?id=50728799) - [Economist finds locking up students' phones adds 1–2 weeks of learning a year](https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking)
 * [2026-12-02, 12:37:23](https://news.ycombinator.com/item?id=50728302) - [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)

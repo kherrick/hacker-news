@@ -1,0 +1,23 @@
+# [Hacker News](../../../README.md)
+
+## [Archives](../../index.md) for [2026](../index.md)
+
+### [Archives](../../index.md) for [2026-12-03](index.md)
+
+* [2026-12-03, 16:37:44](https://news.ycombinator.com/item?id=50748433) - [Laravel for COBOL](https://github.com/pihedy/laravel-cobol)
+* [2026-12-03, 16:22:57](https://news.ycombinator.com/item?id=50748168) - [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+* [2026-12-03, 15:52:34](https://news.ycombinator.com/item?id=50747624) - [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)
+* [2026-12-03, 15:40:23](https://news.ycombinator.com/item?id=50747415) - [Adobe nukes lifetime Acrobat Pro 2020 licenses](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778)
+* [2026-12-03, 14:43:06](https://news.ycombinator.com/item?id=50746447) - [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/)
+* [2026-12-03, 14:15:12](https://news.ycombinator.com/item?id=50746009) - [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)
+* [2026-12-03, 13:25:18](https://news.ycombinator.com/item?id=50745275) - [Workers' share of economic pie has slid to less than 50%](https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236)
+* [2026-12-03, 13:20:42](https://news.ycombinator.com/item?id=50745210) - [Transferring Human Thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/)
+* [2026-12-03, 13:16:56](https://news.ycombinator.com/item?id=50745164) - [All Software Sucks](https://harmful.cat-v.org/software/)
+* [2026-12-03, 12:40:15](https://news.ycombinator.com/item?id=50744748) - [I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)
+* [2026-12-03, 12:28:00](https://news.ycombinator.com/item?id=50744619) - [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
+* [2026-12-03, 12:26:38](https://news.ycombinator.com/item?id=50744609) - [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+* [2026-12-03, 08:18:38](https://news.ycombinator.com/item?id=50742477) - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
+* [2026-12-03, 08:07:51](https://news.ycombinator.com/item?id=50742379) - [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+* [2026-12-03, 07:00:05](https://news.ycombinator.com/item?id=50741799) - [Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/)
+* [2026-12-03, 03:55:54](https://news.ycombinator.com/item?id=50740535) - [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+* [2026-12-03, 01:07:42](https://news.ycombinator.com/item?id=50739205) - [Why the NSA Wants You to Hurry](https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/)
