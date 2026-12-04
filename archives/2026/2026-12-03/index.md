@@ -18,6 +18,7 @@
 * [2026-12-03, 15:52:34](https://news.ycombinator.com/item?id=50747624) - [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)
 * [2026-12-03, 15:40:53](https://news.ycombinator.com/item?id=50747426) - [Fingerprinting Chess Players by Their Move Timings](https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings)
 * [2026-12-03, 15:40:23](https://news.ycombinator.com/item?id=50747415) - [Adobe nukes lifetime Acrobat Pro 2020 licenses](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778)
+* [2026-12-03, 15:11:15](https://news.ycombinator.com/item?id=50746915) - [Examining a vintage RAM chip, I find a counterfeit with a different die (2017)](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html)
 * [2026-12-03, 14:43:06](https://news.ycombinator.com/item?id=50746447) - [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/)
 * [2026-12-03, 14:15:12](https://news.ycombinator.com/item?id=50746009) - [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)
 * [2026-12-03, 13:25:18](https://news.ycombinator.com/item?id=50745275) - [Workers' share of economic pie has slid to less than 50%](https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236)
