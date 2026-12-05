@@ -9,6 +9,7 @@
 * [2026-12-02, 21:22:18](https://news.ycombinator.com/item?id=50736409) - [Sift: The Lisp formatter I kept trying to write (+lint and LSP)](https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/)
 * [2026-12-02, 21:15:08](https://news.ycombinator.com/item?id=50736311) - [Launching S3 Wormhole](https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html)
 * [2026-12-02, 21:04:24](https://news.ycombinator.com/item?id=50736151) - [Man hooks up his 1994 Jeep Cherokee to ChatGPT](https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding)
+* [2026-12-02, 20:40:43](https://news.ycombinator.com/item?id=50735798) - [13 Years' Data Fuels NASA's Prithvi AI Model](https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/)
 * [2026-12-02, 19:43:26](https://news.ycombinator.com/item?id=50734761) - [Show HN: Scene.p10node – A handbook of camera angles, shots and film technique](https://scene.p10node.org/en)
 * [2026-12-02, 15:52:27](https://news.ycombinator.com/item?id=50730738) - [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 * [2026-12-02, 15:40:08](https://news.ycombinator.com/item?id=50730526) - [SSA from Bytecode: Imperative Pearl](https://bernsteinbear.com/blog/ssa-bytecode/)
