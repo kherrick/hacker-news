@@ -1,22 +1,112 @@
 [
   [
     [
+      "2026-12-05, 06:44:19",
+      "https://news.ycombinator.com/item?id=50770970"
+    ],
+    [
+      "Google Play Integrity locks out alternative operating systems",
+      "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 06:29:36",
+      "https://news.ycombinator.com/item?id=50770896"
+    ],
+    [
+      "NSA, NIST, and post-quantum cryptography",
+      "https://blog.cr.yp.to/20220805-nsa.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 05:43:42",
+      "https://news.ycombinator.com/item?id=50770684"
+    ],
+    [
+      "Pipedream Cybersecurity Incident",
+      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 05:29:40",
+      "https://news.ycombinator.com/item?id=50770612"
+    ],
+    [
+      "FreeHand",
+      "https://microsoft.github.io/FreeHand/"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 04:52:49",
+      "https://news.ycombinator.com/item?id=50770393"
+    ],
+    [
+      "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "https://bspicesim.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 04:34:53",
+      "https://news.ycombinator.com/item?id=50770294"
+    ],
+    [
+      "What broke when I enabled PQC for Git and SSH",
+      "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 01:56:13",
+      "https://news.ycombinator.com/item?id=50769342"
+    ],
+    [
+      "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 01:48:41",
+      "https://news.ycombinator.com/item?id=50769304"
+    ],
+    [
+      "Tinybrowser: A browser running directly in the browser",
+      "https://tinybrowser.ericc.ch/"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 01:02:50",
+      "https://news.ycombinator.com/item?id=50769052"
+    ],
+    [
+      "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "https://andonlabs.com/evals/mmm-bench"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 00:32:42",
+      "https://news.ycombinator.com/item?id=50768834"
+    ],
+    [
+      "My OpenAI Dot made a discovery without me asking",
+      "https://echo.ls/dots-cwc/"
+    ]
+  ],
+  [
+    [
       "2026-12-04, 22:28:51",
       "https://news.ycombinator.com/item?id=50767789"
     ],
     [
       "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 22:12:40",
-      "https://news.ycombinator.com/item?id=50767641"
-    ],
-    [
-      "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
     ]
   ],
   [
@@ -31,16 +121,6 @@
   ],
   [
     [
-      "2026-12-04, 21:29:43",
-      "https://news.ycombinator.com/item?id=50767154"
-    ],
-    [
-      "Post-Quantum GitHub SSH",
-      "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
-    ]
-  ],
-  [
-    [
       "2026-12-04, 21:25:29",
       "https://news.ycombinator.com/item?id=50767100"
     ],
@@ -51,62 +131,12 @@
   ],
   [
     [
-      "2026-12-04, 20:58:12",
-      "https://news.ycombinator.com/item?id=50766754"
-    ],
-    [
-      "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "https://offlaneai.com/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 20:35:27",
-      "https://news.ycombinator.com/item?id=50766453"
-    ],
-    [
-      "Minimax M4 Benchmarks on Artificial Analysis",
-      "https://artificialanalysis.ai/models/minimax-m4"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 19:33:25",
-      "https://news.ycombinator.com/item?id=50765708"
-    ],
-    [
-      "C64 3D first person game written in assembly by an LLM",
-      "https://github.com/needlestack/lest-c64"
-    ]
-  ],
-  [
-    [
       "2026-12-04, 19:32:35",
       "https://news.ycombinator.com/item?id=50765700"
     ],
     [
       "Measuring model capabilities for pacing the frontier",
       "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 18:57:46",
-      "https://news.ycombinator.com/item?id=50765213"
-    ],
-    [
-      "Rust (game) is being rewritten in C#",
-      "https://rust.facepunch.com/news/skin-deep#RustEngine"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 18:28:08",
-      "https://news.ycombinator.com/item?id=50764816"
-    ],
-    [
-      "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
     ]
   ],
   [
@@ -161,26 +191,6 @@
   ],
   [
     [
-      "2026-12-04, 17:31:39",
-      "https://news.ycombinator.com/item?id=50763966"
-    ],
-    [
-      "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "https://psycnet.apa.org/fulltext/2026-76741-001.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 16:47:29",
-      "https://news.ycombinator.com/item?id=50763308"
-    ],
-    [
-      "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve"
-    ]
-  ],
-  [
-    [
       "2026-12-04, 16:33:53",
       "https://news.ycombinator.com/item?id=50763084"
     ],
@@ -211,52 +221,12 @@
   ],
   [
     [
-      "2026-12-04, 15:57:57",
-      "https://news.ycombinator.com/item?id=50762554"
-    ],
-    [
-      "HN Jobs Trends",
-      "https://hnjobs.mathieularose.com/"
-    ]
-  ],
-  [
-    [
       "2026-12-04, 15:44:29",
       "https://news.ycombinator.com/item?id=50762368"
     ],
     [
       "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
       "https://cleanyour.tv"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 15:12:21",
-      "https://news.ycombinator.com/item?id=50761885"
-    ],
-    [
-      "Wax: A User-Friendly Syntax for WebAssembly",
-      "https://tarides.com/blog/2026-11-26-wax/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 12:37:52",
-      "https://news.ycombinator.com/item?id=50759957"
-    ],
-    [
-      "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-      "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 11:50:20",
-      "https://news.ycombinator.com/item?id=50759568"
-    ],
-    [
-      "Got PQC?",
-      "https://www.gotpqc.com"
     ]
   ],
   [
@@ -271,32 +241,62 @@
   ],
   [
     [
-      "2026-12-04, 09:15:31",
-      "https://news.ycombinator.com/item?id=50758376"
-    ],
-    [
-      "How I almost found the eMudhra d=4 Private Key",
-      "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 07:29:18",
-      "https://news.ycombinator.com/item?id=50757548"
-    ],
-    [
-      "Avoiding embarrassment is getting expensive",
-      "https://tornikeo.com/avoiding-embarrassment/"
-    ]
-  ],
-  [
-    [
       "2026-12-04, 07:24:44",
       "https://news.ycombinator.com/item?id=50757517"
     ],
     [
       "Intellectual Debt After Generative AI",
       "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 16:25:15",
+      "https://news.ycombinator.com/item?id=50748207"
+    ],
+    [
+      "The Demise of Deno",
+      "https://kitsonkelly.com/posts/demise-of-deno"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 14:35:33",
+      "https://news.ycombinator.com/item?id=50746337"
+    ],
+    [
+      "The IceCube Neutrino Observatory",
+      "https://icecube.wisc.edu/science/icecube/"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 00:58:03",
+      "https://news.ycombinator.com/item?id=50739109"
+    ],
+    [
+      "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 15:01:22",
+      "https://news.ycombinator.com/item?id=50729878"
+    ],
+    [
+      "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "https://nand2mario.github.io/posts/2026/z86/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 08:31:05",
+      "https://news.ycombinator.com/item?id=50726654"
+    ],
+    [
+      "Hammering Pins in Harmony – Printing with the ImageWriter II",
+      "http://nerdlypleasures.blogspot.com/2026/11/hammering-pins-in-harmony-printing-with.html"
     ]
   ]
 ]
