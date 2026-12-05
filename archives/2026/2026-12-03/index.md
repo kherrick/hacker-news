@@ -29,6 +29,7 @@
 * [2026-12-03, 12:40:15](https://news.ycombinator.com/item?id=50744748) - [I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)
 * [2026-12-03, 12:28:00](https://news.ycombinator.com/item?id=50744619) - [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
 * [2026-12-03, 12:26:38](https://news.ycombinator.com/item?id=50744609) - [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+* [2026-12-03, 08:50:22](https://news.ycombinator.com/item?id=50742755) - [Forced Colour Testing](https://www.24a11y.com/2026/forced-colour-testing/)
 * [2026-12-03, 08:18:38](https://news.ycombinator.com/item?id=50742477) - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
 * [2026-12-03, 08:07:51](https://news.ycombinator.com/item?id=50742379) - [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
 * [2026-12-03, 07:00:05](https://news.ycombinator.com/item?id=50741799) - [Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/)
