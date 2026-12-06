@@ -1,12 +1,62 @@
 [
   [
     [
-      "2026-12-06, 03:01:19",
-      "https://news.ycombinator.com/item?id=50780464"
+      "2026-12-06, 09:03:28",
+      "https://news.ycombinator.com/item?id=50782250"
     ],
     [
-      "Practical Quantum Safe Bitcoin",
-      "https://github.com/EspressoSystems/PQSB"
+      "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+      "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 07:53:47",
+      "https://news.ycombinator.com/item?id=50781892"
+    ],
+    [
+      "Intel confirms Hyper-Threading flaw in several CPUs",
+      "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 06:49:14",
+      "https://news.ycombinator.com/item?id=50781605"
+    ],
+    [
+      "Minisign 2 Is Here",
+      "https://00f.net/2026/12/04/minisign2/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 06:12:48",
+      "https://news.ycombinator.com/item?id=50781441"
+    ],
+    [
+      "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 05:37:18",
+      "https://news.ycombinator.com/item?id=50781297"
+    ],
+    [
+      "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 04:03:56",
+      "https://news.ycombinator.com/item?id=50780836"
+    ],
+    [
+      "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "https://microsoft.ai/news/mai-transcribe-2-5/"
     ]
   ],
   [
@@ -21,32 +71,12 @@
   ],
   [
     [
-      "2026-12-06, 02:29:31",
-      "https://news.ycombinator.com/item?id=50780292"
-    ],
-    [
-      "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd"
-    ]
-  ],
-  [
-    [
       "2026-12-06, 02:14:12",
       "https://news.ycombinator.com/item?id=50780204"
     ],
     [
       "Gaia unveils two-billion-star map of our galaxy and beyond",
       "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 02:04:16",
-      "https://news.ycombinator.com/item?id=50780151"
-    ],
-    [
-      "Six Experts on Reclaiming AI for the Public Good",
-      "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/"
     ]
   ],
   [
@@ -91,52 +121,12 @@
   ],
   [
     [
-      "2026-12-05, 23:29:00",
-      "https://news.ycombinator.com/item?id=50779126"
-    ],
-    [
-      "Secret Elliptic Curveballs",
-      "https://www.netmeister.org/blog/curveballs.html"
-    ]
-  ],
-  [
-    [
       "2026-12-05, 23:13:03",
       "https://news.ycombinator.com/item?id=50778976"
     ],
     [
       "I gave Claude a $100 drone and some instructions",
       "https://oleksgorpynich.com/blog/claude-drone"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 22:28:18",
-      "https://news.ycombinator.com/item?id=50778581"
-    ],
-    [
-      "“I know better than you”: Evaluating silent instruction overrides",
-      "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 21:37:19",
-      "https://news.ycombinator.com/item?id=50778105"
-    ],
-    [
-      "RSS Still Works",
-      "https://toolbox.rss.here.now/"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 21:37:08",
-      "https://news.ycombinator.com/item?id=50778103"
-    ],
-    [
-      "Royal Society Publishing Photography Competition Finalists 2026",
-      "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/"
     ]
   ],
   [
@@ -151,22 +141,12 @@
   ],
   [
     [
-      "2026-12-05, 21:14:57",
-      "https://news.ycombinator.com/item?id=50777899"
+      "2026-12-05, 20:59:58",
+      "https://news.ycombinator.com/item?id=50777765"
     ],
     [
-      "I'm Archiving the GTK Bindings",
-      "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 21:10:19",
-      "https://news.ycombinator.com/item?id=50777858"
-    ],
-    [
-      "Science fiction for people who hate science fiction",
-      "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/"
+      "Cryptography rumors are getting more specific",
+      "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
     ]
   ],
   [
@@ -221,32 +201,22 @@
   ],
   [
     [
-      "2026-12-05, 13:19:55",
-      "https://news.ycombinator.com/item?id=50773224"
+      "2026-12-04, 19:27:47",
+      "https://news.ycombinator.com/item?id=50765632"
     ],
     [
-      "Why not rewrite ESLint in Rust?",
-      "https://github.com/eslint/eslint/discussions/21626"
+      "The Busy Beaver Frontier (2020) [pdf]",
+      "https://www.scottaaronson.com/papers/bb.pdf"
     ]
   ],
   [
     [
-      "2026-12-05, 12:51:07",
-      "https://news.ycombinator.com/item?id=50772977"
+      "2026-12-04, 15:57:15",
+      "https://news.ycombinator.com/item?id=50762542"
     ],
     [
-      "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 10:41:53",
-      "https://news.ycombinator.com/item?id=50772169"
-    ],
-    [
-      "Your Attention Costs $100k",
-      "https://tornikeo.com/your-attention-costs-100k/"
+      "They should be dead: how snow insects survive freezing temps",
+      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
     ]
   ],
   [
@@ -261,32 +231,52 @@
   ],
   [
     [
-      "2026-12-03, 09:42:09",
-      "https://news.ycombinator.com/item?id=50743213"
+      "2026-12-04, 01:36:36",
+      "https://news.ycombinator.com/item?id=50755200"
     ],
     [
-      "Proof-oriented programming in Verus vs. Lean",
-      "https://willcrichton.net/notes/verus-lean-bitset/"
+      "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "https://www.youtube.com/watch?v=-1AajkwngqM"
     ]
   ],
   [
     [
-      "2026-12-02, 20:22:47",
-      "https://news.ycombinator.com/item?id=50735473"
+      "2026-12-03, 10:59:21",
+      "https://news.ycombinator.com/item?id=50743840"
     ],
     [
-      "Implementing 128-bit atomics in Cranelift",
-      "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/"
+      "Handling dates and times in SQL queries with PostgreSQL",
+      "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql"
     ]
   ],
   [
     [
-      "2026-12-01, 23:39:10",
-      "https://news.ycombinator.com/item?id=50722754"
+      "2026-12-02, 13:18:58",
+      "https://news.ycombinator.com/item?id=50728683"
     ],
     [
-      "Celestial Navigation",
-      "https://calebkruse.com/10-projects/sextant/"
+      "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 10:05:16",
+      "https://news.ycombinator.com/item?id=50727227"
+    ],
+    [
+      "Two-Photon Mesoscope",
+      "https://github.com/benkrasnow/Two_photon_mesoscope"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 22:32:34",
+      "https://news.ycombinator.com/item?id=50722008"
+    ],
+    [
+      "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
     ]
   ],
   [
@@ -297,6 +287,16 @@
     [
       "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
       "https://github.com/baidu/Unlimited-SVG/"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 15:58:51",
+      "https://news.ycombinator.com/item?id=50716565"
+    ],
+    [
+      "How Hot Are Mitochondria?",
+      "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
     ]
   ]
 ]
