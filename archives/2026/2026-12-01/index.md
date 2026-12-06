@@ -22,6 +22,7 @@
 * [2026-12-01, 16:59:41](https://news.ycombinator.com/item?id=50717499) - [Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG/)
 * [2026-12-01, 16:55:20](https://news.ycombinator.com/item?id=50717444) - [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 * [2026-12-01, 16:27:59](https://news.ycombinator.com/item?id=50717029) - [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
+* [2026-12-01, 16:14:11](https://news.ycombinator.com/item?id=50716851) - [I Randomly Started Caring About Coconut Water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
 * [2026-12-01, 15:58:51](https://news.ycombinator.com/item?id=50716565) - [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)
 * [2026-12-01, 15:41:50](https://news.ycombinator.com/item?id=50716345) - [Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)
 * [2026-12-01, 15:37:49](https://news.ycombinator.com/item?id=50716305) - [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)

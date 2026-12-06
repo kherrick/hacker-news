@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-02](index.md)
 
+* [2026-12-02, 22:04:52](https://news.ycombinator.com/item?id=50737051) - [Making It Easier to Build and Ship Games on Xbox](https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/)
 * [2026-12-02, 21:52:43](https://news.ycombinator.com/item?id=50736864) - [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)
+* [2026-12-02, 21:29:11](https://news.ycombinator.com/item?id=50736518) - [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568)
 * [2026-12-02, 21:26:00](https://news.ycombinator.com/item?id=50736464) - [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 * [2026-12-02, 21:22:18](https://news.ycombinator.com/item?id=50736409) - [Sift: The Lisp formatter I kept trying to write (+lint and LSP)](https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/)
 * [2026-12-02, 21:15:08](https://news.ycombinator.com/item?id=50736311) - [Launching S3 Wormhole](https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html)

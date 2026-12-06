@@ -40,6 +40,7 @@
 * [2026-12-04, 13:21:58](https://news.ycombinator.com/item?id=50760374) - [Why Aren't We Working Less?](https://teodordermendzhiev.com/writing/why-arent-we-working-less/)
 * [2026-12-04, 12:37:52](https://news.ycombinator.com/item?id=50759957) - [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)
 * [2026-12-04, 11:50:20](https://news.ycombinator.com/item?id=50759568) - [Got PQC?](https://www.gotpqc.com)
+* [2026-12-04, 11:26:34](https://news.ycombinator.com/item?id=50759372) - [OpenAI trails internal targets in year-end push to increase revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56)
 * [2026-12-04, 09:34:13](https://news.ycombinator.com/item?id=50758542) - [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
 * [2026-12-04, 09:15:31](https://news.ycombinator.com/item?id=50758376) - [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
 * [2026-12-04, 07:29:18](https://news.ycombinator.com/item?id=50757548) - [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/)
