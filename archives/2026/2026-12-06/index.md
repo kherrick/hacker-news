@@ -4,6 +4,12 @@
 
 ### [Archives](../../index.md) for [2026-12-06](index.md)
 
+* [2026-12-06, 09:03:28](https://news.ycombinator.com/item?id=50782250) - [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+* [2026-12-06, 07:53:47](https://news.ycombinator.com/item?id=50781892) - [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+* [2026-12-06, 06:49:14](https://news.ycombinator.com/item?id=50781605) - [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
+* [2026-12-06, 06:12:48](https://news.ycombinator.com/item?id=50781441) - [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
+* [2026-12-06, 05:37:18](https://news.ycombinator.com/item?id=50781297) - [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+* [2026-12-06, 04:03:56](https://news.ycombinator.com/item?id=50780836) - [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
 * [2026-12-06, 03:01:19](https://news.ycombinator.com/item?id=50780464) - [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB)
 * [2026-12-06, 02:30:00](https://news.ycombinator.com/item?id=50780294) - [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
 * [2026-12-06, 02:29:31](https://news.ycombinator.com/item?id=50780292) - [NSF – Accelerated Bachelor's to PhD (AccelPhD)](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)

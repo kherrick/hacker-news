@@ -30,6 +30,7 @@
 * [2026-12-03, 12:40:15](https://news.ycombinator.com/item?id=50744748) - [I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)
 * [2026-12-03, 12:28:00](https://news.ycombinator.com/item?id=50744619) - [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
 * [2026-12-03, 12:26:38](https://news.ycombinator.com/item?id=50744609) - [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+* [2026-12-03, 10:59:21](https://news.ycombinator.com/item?id=50743840) - [Handling dates and times in SQL queries with PostgreSQL](https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql)
 * [2026-12-03, 09:42:09](https://news.ycombinator.com/item?id=50743213) - [Proof-oriented programming in Verus vs. Lean](https://willcrichton.net/notes/verus-lean-bitset/)
 * [2026-12-03, 08:50:22](https://news.ycombinator.com/item?id=50742755) - [Forced Colour Testing](https://www.24a11y.com/2026/forced-colour-testing/)
 * [2026-12-03, 08:18:38](https://news.ycombinator.com/item?id=50742477) - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)

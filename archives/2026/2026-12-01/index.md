@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-01](index.md)
 
 * [2026-12-01, 23:39:10](https://news.ycombinator.com/item?id=50722754) - [Celestial Navigation](https://calebkruse.com/10-projects/sextant/)
+* [2026-12-01, 22:32:34](https://news.ycombinator.com/item?id=50722008) - [Snakes can cartwheel, hilarious new slow-motion footage shows](https://www.sciencefocus.com/news/snakes-cartwheel-footage)
 * [2026-12-01, 22:15:36](https://news.ycombinator.com/item?id=50721809) - [The Moat Is Sinking](https://sharamp.com/personal/moat/)
 * [2026-12-01, 21:47:47](https://news.ycombinator.com/item?id=50721509) - [Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers](https://www.microcontroland.org/en/projet.html)
 * [2026-12-01, 21:47:38](https://news.ycombinator.com/item?id=50721507) - [Writing a primitive Forth in JavaScript (2024)](https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/)
@@ -21,6 +22,7 @@
 * [2026-12-01, 16:59:41](https://news.ycombinator.com/item?id=50717499) - [Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG/)
 * [2026-12-01, 16:55:20](https://news.ycombinator.com/item?id=50717444) - [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 * [2026-12-01, 16:27:59](https://news.ycombinator.com/item?id=50717029) - [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
+* [2026-12-01, 15:58:51](https://news.ycombinator.com/item?id=50716565) - [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)
 * [2026-12-01, 15:41:50](https://news.ycombinator.com/item?id=50716345) - [Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)
 * [2026-12-01, 15:37:49](https://news.ycombinator.com/item?id=50716305) - [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)
 * [2026-12-01, 14:24:52](https://news.ycombinator.com/item?id=50715415) - [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/)
