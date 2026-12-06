@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-01](index.md)
 
+* [2026-12-01, 23:39:10](https://news.ycombinator.com/item?id=50722754) - [Celestial Navigation](https://calebkruse.com/10-projects/sextant/)
 * [2026-12-01, 22:15:36](https://news.ycombinator.com/item?id=50721809) - [The Moat Is Sinking](https://sharamp.com/personal/moat/)
 * [2026-12-01, 21:47:47](https://news.ycombinator.com/item?id=50721509) - [Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers](https://www.microcontroland.org/en/projet.html)
 * [2026-12-01, 21:47:38](https://news.ycombinator.com/item?id=50721507) - [Writing a primitive Forth in JavaScript (2024)](https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/)
@@ -17,6 +18,7 @@
 * [2026-12-01, 17:52:57](https://news.ycombinator.com/item?id=50718410) - [Amazon releases its first open-weight model, Ergo](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
 * [2026-12-01, 17:52:30](https://news.ycombinator.com/item?id=50718402) - [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
 * [2026-12-01, 17:06:27](https://news.ycombinator.com/item?id=50717614) - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+* [2026-12-01, 16:59:41](https://news.ycombinator.com/item?id=50717499) - [Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG/)
 * [2026-12-01, 16:55:20](https://news.ycombinator.com/item?id=50717444) - [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 * [2026-12-01, 16:27:59](https://news.ycombinator.com/item?id=50717029) - [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
 * [2026-12-01, 15:41:50](https://news.ycombinator.com/item?id=50716345) - [Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)

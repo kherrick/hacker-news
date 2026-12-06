@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-05](index.md)
 
+* [2026-12-05, 23:29:00](https://news.ycombinator.com/item?id=50779126) - [Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)
+* [2026-12-05, 23:13:03](https://news.ycombinator.com/item?id=50778976) - [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)
+* [2026-12-05, 22:28:18](https://news.ycombinator.com/item?id=50778581) - [“I know better than you”: Evaluating silent instruction overrides](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
 * [2026-12-05, 21:38:56](https://news.ycombinator.com/item?id=50778122) - [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com)
 * [2026-12-05, 21:37:19](https://news.ycombinator.com/item?id=50778105) - [RSS Still Works](https://toolbox.rss.here.now/)
 * [2026-12-05, 21:37:08](https://news.ycombinator.com/item?id=50778103) - [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)

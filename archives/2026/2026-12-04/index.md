@@ -31,6 +31,7 @@
 * [2026-12-04, 15:57:57](https://news.ycombinator.com/item?id=50762554) - [HN Jobs Trends](https://hnjobs.mathieularose.com/)
 * [2026-12-04, 15:44:29](https://news.ycombinator.com/item?id=50762368) - [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
 * [2026-12-04, 15:12:21](https://news.ycombinator.com/item?id=50761885) - [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
+* [2026-12-04, 14:55:21](https://news.ycombinator.com/item?id=50761662) - [Owls in Towels](https://owlsintowels.org/)
 * [2026-12-04, 14:37:23](https://news.ycombinator.com/item?id=50761388) - [Richest 0.01% of Americans now hold their largest share of wealth in US history](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j)
 * [2026-12-04, 13:52:04](https://news.ycombinator.com/item?id=50760716) - [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)
 * [2026-12-04, 13:35:38](https://news.ycombinator.com/item?id=50760520) - [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
