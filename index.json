@@ -1,12 +1,162 @@
 [
   [
     [
-      "2026-12-06, 09:03:28",
-      "https://news.ycombinator.com/item?id=50782250"
+      "2026-12-06, 20:48:15",
+      "https://news.ycombinator.com/item?id=50787563"
     ],
     [
-      "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
-      "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+      "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 20:29:13",
+      "https://news.ycombinator.com/item?id=50787397"
+    ],
+    [
+      "NSA weighing restrictions on AI-powered cryptography work",
+      "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 20:21:36",
+      "https://news.ycombinator.com/item?id=50787332"
+    ],
+    [
+      "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 20:02:17",
+      "https://news.ycombinator.com/item?id=50787125"
+    ],
+    [
+      "Learnings from running an LLM honeypot network",
+      "https://vectoral.com/blog/llm-honeypot-network"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 18:38:33",
+      "https://news.ycombinator.com/item?id=50786310"
+    ],
+    [
+      "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 17:44:04",
+      "https://news.ycombinator.com/item?id=50785772"
+    ],
+    [
+      "How fast can you break an elliptic curve?",
+      "https://ecdlp.live/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 17:08:35",
+      "https://news.ycombinator.com/item?id=50785466"
+    ],
+    [
+      "Mid-conversation system instructions in the Gemini API",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 17:04:06",
+      "https://news.ycombinator.com/item?id=50785408"
+    ],
+    [
+      "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "https://artie.com/careers"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 16:38:31",
+      "https://news.ycombinator.com/item?id=50785178"
+    ],
+    [
+      "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 16:35:19",
+      "https://news.ycombinator.com/item?id=50785139"
+    ],
+    [
+      "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "https://cactuscompute.com/blog/mirage"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 16:32:32",
+      "https://news.ycombinator.com/item?id=50785118"
+    ],
+    [
+      "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 16:20:37",
+      "https://news.ycombinator.com/item?id=50785014"
+    ],
+    [
+      "Cracking the cryptogram in a Zürich law firm's window",
+      "https://www.dogatekin.com/blog/zurich-cryptogram/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 16:04:41",
+      "https://news.ycombinator.com/item?id=50784883"
+    ],
+    [
+      "Making open-source models reliable research assistants for mathematicians",
+      "https://hy.tencent.ai/research/hymath?langVersion=en"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 14:28:54",
+      "https://news.ycombinator.com/item?id=50784058"
+    ],
+    [
+      "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 13:36:11",
+      "https://news.ycombinator.com/item?id=50783703"
+    ],
+    [
+      "LLM UI Smells and How to Avoid Them",
+      "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 12:32:50",
+      "https://news.ycombinator.com/item?id=50783316"
+    ],
+    [
+      "Local models are good enough now",
+      "https://www.potluria.com/blog/local-models-are-good-enough-now"
     ]
   ],
   [
@@ -31,16 +181,6 @@
   ],
   [
     [
-      "2026-12-06, 06:12:48",
-      "https://news.ycombinator.com/item?id=50781441"
-    ],
-    [
-      "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
-    ]
-  ],
-  [
-    [
       "2026-12-06, 05:37:18",
       "https://news.ycombinator.com/item?id=50781297"
     ],
@@ -61,42 +201,12 @@
   ],
   [
     [
-      "2026-12-06, 02:30:00",
-      "https://news.ycombinator.com/item?id=50780294"
-    ],
-    [
-      "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-    ]
-  ],
-  [
-    [
       "2026-12-06, 02:14:12",
       "https://news.ycombinator.com/item?id=50780204"
     ],
     [
       "Gaia unveils two-billion-star map of our galaxy and beyond",
       "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 02:03:12",
-      "https://news.ycombinator.com/item?id=50780145"
-    ],
-    [
-      "Open Music Theory",
-      "https://viva.pressbooks.pub/openmusictheory/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 00:37:45",
-      "https://news.ycombinator.com/item?id=50779630"
-    ],
-    [
-      "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "https://github.com/ActionRetro/nugget-linux"
     ]
   ],
   [
@@ -111,26 +221,6 @@
   ],
   [
     [
-      "2026-12-06, 00:06:27",
-      "https://news.ycombinator.com/item?id=50779417"
-    ],
-    [
-      "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "https://ghollbeck.github.io/claude-coke-blog/"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 23:13:03",
-      "https://news.ycombinator.com/item?id=50778976"
-    ],
-    [
-      "I gave Claude a $100 drone and some instructions",
-      "https://oleksgorpynich.com/blog/claude-drone"
-    ]
-  ],
-  [
-    [
       "2026-12-05, 21:31:51",
       "https://news.ycombinator.com/item?id=50778049"
     ],
@@ -141,112 +231,32 @@
   ],
   [
     [
-      "2026-12-05, 20:59:58",
-      "https://news.ycombinator.com/item?id=50777765"
+      "2026-12-04, 11:26:34",
+      "https://news.ycombinator.com/item?id=50759372"
     ],
     [
-      "Cryptography rumors are getting more specific",
-      "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+      "OpenAI trails internal targets in year-end push to increase revenue",
+      "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
     ]
   ],
   [
     [
-      "2026-12-05, 19:30:07",
-      "https://news.ycombinator.com/item?id=50776982"
+      "2026-12-02, 22:04:52",
+      "https://news.ycombinator.com/item?id=50737051"
     ],
     [
-      "The need for at least a third mobile OS option",
-      "https://blog.ovalerio.net/archives/3359"
+      "Making It Easier to Build and Ship Games on Xbox",
+      "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
     ]
   ],
   [
     [
-      "2026-12-05, 19:12:56",
-      "https://news.ycombinator.com/item?id=50776787"
+      "2026-12-02, 21:29:11",
+      "https://news.ycombinator.com/item?id=50736518"
     ],
     [
-      "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "https://dreamstation.systems/personal/dkimdebian.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 17:37:21",
-      "https://news.ycombinator.com/item?id=50775795"
-    ],
-    [
-      "Yes, P-256 is probably cooked",
-      "https://www.int08h.com/post/how-cooked-are-your-keys/"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 17:22:31",
-      "https://news.ycombinator.com/item?id=50775641"
-    ],
-    [
-      "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "https://www.anthropic.com/news/joint-statement-cryptography"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 15:38:36",
-      "https://news.ycombinator.com/item?id=50774578"
-    ],
-    [
-      "Mistral Vibe: The coding agent for chonky codebases",
-      "https://mistral.ai/products/vibe/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 19:27:47",
-      "https://news.ycombinator.com/item?id=50765632"
-    ],
-    [
-      "The Busy Beaver Frontier (2020) [pdf]",
-      "https://www.scottaaronson.com/papers/bb.pdf"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 15:57:15",
-      "https://news.ycombinator.com/item?id=50762542"
-    ],
-    [
-      "They should be dead: how snow insects survive freezing temps",
-      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 14:55:21",
-      "https://news.ycombinator.com/item?id=50761662"
-    ],
-    [
-      "Owls in Towels",
-      "https://owlsintowels.org/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 01:36:36",
-      "https://news.ycombinator.com/item?id=50755200"
-    ],
-    [
-      "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "https://www.youtube.com/watch?v=-1AajkwngqM"
-    ]
-  ],
-  [
-    [
-      "2026-12-03, 10:59:21",
-      "https://news.ycombinator.com/item?id=50743840"
-    ],
-    [
-      "Handling dates and times in SQL queries with PostgreSQL",
-      "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql"
+      "Quantization Everywhere with Rotated Fourier Surrogate",
+      "https://arxiv.org/abs/2612.00568"
     ]
   ],
   [
@@ -261,16 +271,6 @@
   ],
   [
     [
-      "2026-12-02, 10:05:16",
-      "https://news.ycombinator.com/item?id=50727227"
-    ],
-    [
-      "Two-Photon Mesoscope",
-      "https://github.com/benkrasnow/Two_photon_mesoscope"
-    ]
-  ],
-  [
-    [
       "2026-12-01, 22:32:34",
       "https://news.ycombinator.com/item?id=50722008"
     ],
@@ -281,12 +281,12 @@
   ],
   [
     [
-      "2026-12-01, 16:59:41",
-      "https://news.ycombinator.com/item?id=50717499"
+      "2026-12-01, 16:14:11",
+      "https://news.ycombinator.com/item?id=50716851"
     ],
     [
-      "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "https://github.com/baidu/Unlimited-SVG/"
+      "I Randomly Started Caring About Coconut Water",
+      "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
     ]
   ],
   [
