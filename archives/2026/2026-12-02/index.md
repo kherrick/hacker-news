@@ -29,6 +29,8 @@
 * [2026-12-02, 08:31:05](https://news.ycombinator.com/item?id=50726654) - [Hammering Pins in Harmony – Printing with the ImageWriter II](http://nerdlypleasures.blogspot.com/2026/11/hammering-pins-in-harmony-printing-with.html)
 * [2026-12-02, 03:49:59](https://news.ycombinator.com/item?id=50724771) - [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
 * [2026-12-02, 02:50:06](https://news.ycombinator.com/item?id=50724381) - [OpenMono: The open-source mono font](https://openmono.com/)
+* [2026-12-02, 02:10:43](https://news.ycombinator.com/item?id=50724117) - [When your kids cut snowflakes this December, teach them prime factorization](https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/)
 * [2026-12-02, 01:56:11](https://news.ycombinator.com/item?id=50724017) - [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+* [2026-12-02, 00:41:12](https://news.ycombinator.com/item?id=50723401) - [Z86_PC – Full PC Platform and FPGA SoC for Z86](https://github.com/nand2mario/z86_pc)
 * [2026-12-02, 00:13:24](https://news.ycombinator.com/item?id=50723145) - [Making cement in seconds just needs a big microwave](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/)
 * [2026-12-02, 00:08:29](https://news.ycombinator.com/item?id=50723105) - [Finding your ISP router's credentials](https://xetera.dev/article/finding-your-isp-routers-credentials)

@@ -21,6 +21,7 @@
 * [2026-12-01, 17:06:27](https://news.ycombinator.com/item?id=50717614) - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
 * [2026-12-01, 16:59:41](https://news.ycombinator.com/item?id=50717499) - [Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG/)
 * [2026-12-01, 16:55:20](https://news.ycombinator.com/item?id=50717444) - [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+* [2026-12-01, 16:40:06](https://news.ycombinator.com/item?id=50717212) - [A Design for a Mechanical Computer](https://timhutton.github.io/2026/11/30/mechanical-computer.html)
 * [2026-12-01, 16:27:59](https://news.ycombinator.com/item?id=50717029) - [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
 * [2026-12-01, 16:14:11](https://news.ycombinator.com/item?id=50716851) - [I Randomly Started Caring About Coconut Water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
 * [2026-12-01, 15:58:51](https://news.ycombinator.com/item?id=50716565) - [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-03](index.md)
 
+* [2026-12-03, 23:23:49](https://news.ycombinator.com/item?id=50753954) - [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 * [2026-12-03, 23:09:47](https://news.ycombinator.com/item?id=50753804) - [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031)
 * [2026-12-03, 21:41:18](https://news.ycombinator.com/item?id=50752861) - [macOS 27.3: New \"Accessibility\" Permission Warning](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
 * [2026-12-03, 21:20:34](https://news.ycombinator.com/item?id=50752625) - [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot)
@@ -18,6 +19,7 @@
 * [2026-12-03, 16:25:15](https://news.ycombinator.com/item?id=50748207) - [The Demise of Deno](https://kitsonkelly.com/posts/demise-of-deno)
 * [2026-12-03, 16:22:57](https://news.ycombinator.com/item?id=50748168) - [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
 * [2026-12-03, 15:52:34](https://news.ycombinator.com/item?id=50747624) - [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)
+* [2026-12-03, 15:41:59](https://news.ycombinator.com/item?id=50747451) - [Funny Bugs: DMA Myths](https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/)
 * [2026-12-03, 15:40:53](https://news.ycombinator.com/item?id=50747426) - [Fingerprinting Chess Players by Their Move Timings](https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings)
 * [2026-12-03, 15:40:23](https://news.ycombinator.com/item?id=50747415) - [Adobe nukes lifetime Acrobat Pro 2020 licenses](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778)
 * [2026-12-03, 15:11:15](https://news.ycombinator.com/item?id=50746915) - [Examining a vintage RAM chip, I find a counterfeit with a different die (2017)](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html)
@@ -30,6 +32,7 @@
 * [2026-12-03, 12:40:15](https://news.ycombinator.com/item?id=50744748) - [I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)
 * [2026-12-03, 12:28:00](https://news.ycombinator.com/item?id=50744619) - [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
 * [2026-12-03, 12:26:38](https://news.ycombinator.com/item?id=50744609) - [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+* [2026-12-03, 11:34:14](https://news.ycombinator.com/item?id=50744173) - [Chess Openings](https://chess-visualization.joshuadam.com/)
 * [2026-12-03, 10:59:21](https://news.ycombinator.com/item?id=50743840) - [Handling dates and times in SQL queries with PostgreSQL](https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql)
 * [2026-12-03, 09:42:09](https://news.ycombinator.com/item?id=50743213) - [Proof-oriented programming in Verus vs. Lean](https://willcrichton.net/notes/verus-lean-bitset/)
 * [2026-12-03, 08:50:22](https://news.ycombinator.com/item?id=50742755) - [Forced Colour Testing](https://www.24a11y.com/2026/forced-colour-testing/)

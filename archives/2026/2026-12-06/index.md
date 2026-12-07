@@ -31,6 +31,7 @@
 * [2026-12-06, 13:36:11](https://news.ycombinator.com/item?id=50783703) - [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 * [2026-12-06, 12:32:50](https://news.ycombinator.com/item?id=50783316) - [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
 * [2026-12-06, 09:03:28](https://news.ycombinator.com/item?id=50782250) - [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+* [2026-12-06, 07:53:47](https://news.ycombinator.com/item?id=50781892) - [Intel confirms hyper-threading flaw across multiple CPU generations](https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned)
 * [2026-12-06, 07:53:47](https://news.ycombinator.com/item?id=50781892) - [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
 * [2026-12-06, 06:49:14](https://news.ycombinator.com/item?id=50781605) - [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
 * [2026-12-06, 06:12:48](https://news.ycombinator.com/item?id=50781441) - [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
