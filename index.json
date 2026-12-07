@@ -1,12 +1,102 @@
 [
   [
     [
-      "2026-12-06, 20:48:15",
-      "https://news.ycombinator.com/item?id=50787563"
+      "2026-12-07, 01:58:58",
+      "https://news.ycombinator.com/item?id=50790089"
     ],
     [
-      "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-      "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"
+      "Anonymous Lean proof of resolution of singularities",
+      "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 23:45:32",
+      "https://news.ycombinator.com/item?id=50789142"
+    ],
+    [
+      "\"ARR\" Stands for \"Fraud\"",
+      "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 23:06:06",
+      "https://news.ycombinator.com/item?id=50788870"
+    ],
+    [
+      "French chateau owner takes Google to court over fake reviews",
+      "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 22:59:51",
+      "https://news.ycombinator.com/item?id=50788834"
+    ],
+    [
+      "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "https://unseen-japan.com/karte-data-leak-japan-banks/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 22:53:09",
+      "https://news.ycombinator.com/item?id=50788769"
+    ],
+    [
+      "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "https://twitter.com/game00dev/status/2129709935953076495"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 22:32:45",
+      "https://news.ycombinator.com/item?id=50788570"
+    ],
+    [
+      "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 21:36:50",
+      "https://news.ycombinator.com/item?id=50788058"
+    ],
+    [
+      "Show HN: German Enigma Machine Walkthrough",
+      "https://raemond.com/enigma/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 21:33:36",
+      "https://news.ycombinator.com/item?id=50788025"
+    ],
+    [
+      "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "https://github.com/matu6968/open-mt7601u-fw"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 21:29:40",
+      "https://news.ycombinator.com/item?id=50787980"
+    ],
+    [
+      "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 21:26:22",
+      "https://news.ycombinator.com/item?id=50787943"
+    ],
+    [
+      "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "https://ashutoshai.com/showcase/guides/local-family-medical-companion"
     ]
   ],
   [
@@ -31,6 +121,16 @@
   ],
   [
     [
+      "2026-12-06, 20:16:22",
+      "https://news.ycombinator.com/item?id=50787271"
+    ],
+    [
+      "John Scalzi – Five Years a Church Owner",
+      "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/"
+    ]
+  ],
+  [
+    [
       "2026-12-06, 20:02:17",
       "https://news.ycombinator.com/item?id=50787125"
     ],
@@ -45,7 +145,7 @@
       "https://news.ycombinator.com/item?id=50786310"
     ],
     [
-      "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "Robotic dog designed to scare off bears",
       "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
     ]
   ],
@@ -57,16 +157,6 @@
     [
       "How fast can you break an elliptic curve?",
       "https://ecdlp.live/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 17:08:35",
-      "https://news.ycombinator.com/item?id=50785466"
-    ],
-    [
-      "Mid-conversation system instructions in the Gemini API",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     ]
   ],
   [
@@ -87,26 +177,6 @@
     [
       "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 16:35:19",
-      "https://news.ycombinator.com/item?id=50785139"
-    ],
-    [
-      "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-      "https://cactuscompute.com/blog/mirage"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 16:32:32",
-      "https://news.ycombinator.com/item?id=50785118"
-    ],
-    [
-      "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-      "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
     ]
   ],
   [
@@ -145,7 +215,7 @@
       "https://news.ycombinator.com/item?id=50783703"
     ],
     [
-      "LLM UI Smells and How to Avoid Them",
+      "LLM UI smells and how to avoid them",
       "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     ]
   ],
@@ -161,56 +231,6 @@
   ],
   [
     [
-      "2026-12-06, 07:53:47",
-      "https://news.ycombinator.com/item?id=50781892"
-    ],
-    [
-      "Intel confirms Hyper-Threading flaw in several CPUs",
-      "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 06:49:14",
-      "https://news.ycombinator.com/item?id=50781605"
-    ],
-    [
-      "Minisign 2 Is Here",
-      "https://00f.net/2026/12/04/minisign2/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 05:37:18",
-      "https://news.ycombinator.com/item?id=50781297"
-    ],
-    [
-      "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 04:03:56",
-      "https://news.ycombinator.com/item?id=50780836"
-    ],
-    [
-      "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "https://microsoft.ai/news/mai-transcribe-2-5/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 02:14:12",
-      "https://news.ycombinator.com/item?id=50780204"
-    ],
-    [
-      "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-    ]
-  ],
-  [
-    [
       "2026-12-06, 00:06:28",
       "https://news.ycombinator.com/item?id=50779419"
     ],
@@ -221,32 +241,32 @@
   ],
   [
     [
-      "2026-12-05, 21:31:51",
-      "https://news.ycombinator.com/item?id=50778049"
+      "2026-12-04, 20:50:07",
+      "https://news.ycombinator.com/item?id=50766658"
     ],
     [
-      "OpenBridge, a modern standard for industrial UIs",
-      "https://www.openbridge.no"
+      "Style in body is now valid HTML",
+      "https://olliewilliams.xyz/blog/style-in-body-now-valid/"
     ]
   ],
   [
     [
-      "2026-12-04, 11:26:34",
-      "https://news.ycombinator.com/item?id=50759372"
+      "2026-12-04, 19:15:57",
+      "https://news.ycombinator.com/item?id=50765469"
     ],
     [
-      "OpenAI trails internal targets in year-end push to increase revenue",
-      "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+      "Show HN: Plastic disk force chain simulator",
+      "https://forcechains.jkool.dev/"
     ]
   ],
   [
     [
-      "2026-12-02, 22:04:52",
-      "https://news.ycombinator.com/item?id=50737051"
+      "2026-12-04, 00:18:15",
+      "https://news.ycombinator.com/item?id=50754507"
     ],
     [
-      "Making It Easier to Build and Ship Games on Xbox",
-      "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+      "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/"
     ]
   ],
   [
@@ -261,31 +281,11 @@
   ],
   [
     [
-      "2026-12-02, 13:18:58",
-      "https://news.ycombinator.com/item?id=50728683"
-    ],
-    [
-      "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
-    ]
-  ],
-  [
-    [
-      "2026-12-01, 22:32:34",
-      "https://news.ycombinator.com/item?id=50722008"
-    ],
-    [
-      "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
-    ]
-  ],
-  [
-    [
       "2026-12-01, 16:14:11",
       "https://news.ycombinator.com/item?id=50716851"
     ],
     [
-      "I Randomly Started Caring About Coconut Water",
+      "I randomly started caring about coconut water",
       "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
     ]
   ],
