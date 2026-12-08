@@ -7,6 +7,7 @@
 * [2026-12-04, 22:28:51](https://news.ycombinator.com/item?id=50767789) - [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 * [2026-12-04, 22:12:40](https://news.ycombinator.com/item?id=50767641) - [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 * [2026-12-04, 22:01:24](https://news.ycombinator.com/item?id=50767519) - [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
+* [2026-12-04, 21:40:33](https://news.ycombinator.com/item?id=50767286) - [Real Tracks Are Becoming Too Expensive for Racing Games](https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games)
 * [2026-12-04, 21:29:43](https://news.ycombinator.com/item?id=50767154) - [Post-Quantum GitHub SSH](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
 * [2026-12-04, 21:25:29](https://news.ycombinator.com/item?id=50767100) - [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
 * [2026-12-04, 20:58:12](https://news.ycombinator.com/item?id=50766754) - [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/)

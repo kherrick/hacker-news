@@ -31,6 +31,8 @@
 * [2026-12-06, 13:36:11](https://news.ycombinator.com/item?id=50783703) - [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 * [2026-12-06, 12:55:15](https://news.ycombinator.com/item?id=50783437) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
 * [2026-12-06, 12:32:50](https://news.ycombinator.com/item?id=50783316) - [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
+* [2026-12-06, 11:42:08](https://news.ycombinator.com/item?id=50783076) - [Nokia Composer in 512 Bytes](https://zserge.com/posts/nokia/)
+* [2026-12-06, 11:01:42](https://news.ycombinator.com/item?id=50782864) - [Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite](https://news.ycombinator.com/item?id=50782864)
 * [2026-12-06, 09:03:28](https://news.ycombinator.com/item?id=50782250) - [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
 * [2026-12-06, 07:53:47](https://news.ycombinator.com/item?id=50781892) - [Intel confirms hyper-threading flaw across multiple CPU generations](https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned)
 * [2026-12-06, 07:53:47](https://news.ycombinator.com/item?id=50781892) - [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
