@@ -20,6 +20,7 @@
 * [2026-12-02, 14:34:39](https://news.ycombinator.com/item?id=50729515) - [Objections to \"AI\"](https://eugenrochko.com/robots)
 * [2026-12-02, 13:30:34](https://news.ycombinator.com/item?id=50728799) - [Economist finds locking up students' phones adds 1–2 weeks of learning a year](https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking)
 * [2026-12-02, 13:18:58](https://news.ycombinator.com/item?id=50728683) - [Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens](https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens)
+* [2026-12-02, 13:00:07](https://news.ycombinator.com/item?id=50728495) - [No New Crops](https://ambrook.com/offrange/perspective/no-new-crops)
 * [2026-12-02, 12:37:23](https://news.ycombinator.com/item?id=50728302) - [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
 * [2026-12-02, 12:00:58](https://news.ycombinator.com/item?id=50727977) - [Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor](https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244)
 * [2026-12-02, 11:52:13](https://news.ycombinator.com/item?id=50727922) - [The Bitter Lesson Ate Your AI Factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)

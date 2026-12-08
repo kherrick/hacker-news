@@ -34,6 +34,7 @@
 * [2026-12-04, 15:57:57](https://news.ycombinator.com/item?id=50762554) - [HN Jobs Trends](https://hnjobs.mathieularose.com/)
 * [2026-12-04, 15:57:15](https://news.ycombinator.com/item?id=50762542) - [They should be dead: how snow insects survive freezing temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/)
 * [2026-12-04, 15:44:29](https://news.ycombinator.com/item?id=50762368) - [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+* [2026-12-04, 15:33:24](https://news.ycombinator.com/item?id=50762214) - [Dehydrated 'water bears' may be able to survive a millennium on Mars](https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars)
 * [2026-12-04, 15:12:21](https://news.ycombinator.com/item?id=50761885) - [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
 * [2026-12-04, 14:55:21](https://news.ycombinator.com/item?id=50761662) - [Owls in Towels](https://owlsintowels.org/)
 * [2026-12-04, 14:40:18](https://news.ycombinator.com/item?id=50761432) - [Formally verifying Erlang/Elixir programs with embedded Lean proofs](https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean)
