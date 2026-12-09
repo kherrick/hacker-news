@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 17:39:04](https://news.ycombinator.com/item?id=50825765) - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
 * [2026-12-09, 17:17:44](https://news.ycombinator.com/item?id=50825485) - [Fourteen US sailors took their lives during Iran war, Navy confirms](https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides)
 * [2026-12-09, 17:07:12](https://news.ycombinator.com/item?id=50825340) - [Years Long Infiltration of a Clearnet Pedophile Advocacy Network](https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long)
 * [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
