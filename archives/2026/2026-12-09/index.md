@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 18:48:27](https://news.ycombinator.com/item?id=50826852) - [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
 * [2026-12-09, 18:22:51](https://news.ycombinator.com/item?id=50826406) - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 18:18:31](https://news.ycombinator.com/item?id=50826329) - [Trump is using a children's privacy payout to build a monument to himself](https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement)
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
@@ -15,6 +16,7 @@
 * [2026-12-09, 16:43:20](https://news.ycombinator.com/item?id=50824941) - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
 * [2026-12-09, 15:39:56](https://news.ycombinator.com/item?id=50823953) - [YC alum needs help after being pushed out of her startup](https://twitter.com/inferredbylisa/status/2130210665017303193)
+* [2026-12-09, 15:31:10](https://news.ycombinator.com/item?id=50823817) - [Hargreaves Lansdown cyber attack leak: customers details, NI numbers](https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 14:33:33](https://news.ycombinator.com/item?id=50823054) - [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
 * [2026-12-09, 14:32:36](https://news.ycombinator.com/item?id=50823045) - [Americans Increasingly Say They See AI Summaries in Search Results](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/)
