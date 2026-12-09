@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 * [2026-12-09, 21:12:15](https://news.ycombinator.com/item?id=50828924) - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
 * [2026-12-09, 21:04:49](https://news.ycombinator.com/item?id=50828826) - [Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
 * [2026-12-09, 21:02:22](https://news.ycombinator.com/item?id=50828791) - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
