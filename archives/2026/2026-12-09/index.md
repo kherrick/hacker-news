@@ -7,6 +7,7 @@
 * [2026-12-09, 22:38:06](https://news.ycombinator.com/item?id=50830140) - [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
 * [2026-12-09, 22:28:01](https://news.ycombinator.com/item?id=50830002) - [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)
 * [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
+* [2026-12-09, 22:15:02](https://news.ycombinator.com/item?id=50829796) - [Bluefin goes distroless, rebuilt on GNOME OS from source](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 * [2026-12-09, 22:07:02](https://news.ycombinator.com/item?id=50829695) - [Nvidia 10Q](https://www.sec.gov/edgar/browse/?CIK=1045810)
 * [2026-12-09, 22:02:28](https://news.ycombinator.com/item?id=50829626) - [Last Boring Slide](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
 * [2026-12-09, 21:57:34](https://news.ycombinator.com/item?id=50829555) - [Show HN: NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication)
