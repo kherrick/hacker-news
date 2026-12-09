@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 20:34:25](https://news.ycombinator.com/item?id=50828392) - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 * [2026-12-09, 20:29:36](https://news.ycombinator.com/item?id=50828344) - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
 * [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 * [2026-12-09, 19:05:35](https://news.ycombinator.com/item?id=50827147) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
@@ -26,8 +27,10 @@
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 14:33:33](https://news.ycombinator.com/item?id=50823054) - [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
 * [2026-12-09, 14:32:36](https://news.ycombinator.com/item?id=50823045) - [Americans Increasingly Say They See AI Summaries in Search Results](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/)
+* [2026-12-09, 14:30:26](https://news.ycombinator.com/item?id=50823019) - [Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers](https://thestickerkitchen.com)
 * [2026-12-09, 14:23:33](https://news.ycombinator.com/item?id=50822944) - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
 * [2026-12-09, 13:57:57](https://news.ycombinator.com/item?id=50822639) - [SwiftCrossUI](https://swiftcrossui.dev)
+* [2026-12-09, 13:21:22](https://news.ycombinator.com/item?id=50822260) - [Show HN: A modeling kernel for architecture based on paper surfaces, built solo](https://commonplace-technologies.github.io/kernel/testbed/)
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
