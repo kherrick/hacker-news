@@ -10,6 +10,7 @@
 * [2026-12-08, 19:57:30](https://news.ycombinator.com/item?id=50813672) - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 19:19:10](https://news.ycombinator.com/item?id=50813095) - [Vega](https://www.nianticspatial.com/blog/vega)
 * [2026-12-08, 19:15:16](https://news.ycombinator.com/item?id=50813038) - [Why I worry about superhuman AI persuasion](https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion)
+* [2026-12-08, 18:55:56](https://news.ycombinator.com/item?id=50812735) - [A.I. may threaten vital tool for digital security, NSA fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ)
 * [2026-12-08, 17:50:55](https://news.ycombinator.com/item?id=50811663) - [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 * [2026-12-08, 17:19:39](https://news.ycombinator.com/item?id=50811208) - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 * [2026-12-08, 17:15:28](https://news.ycombinator.com/item?id=50811152) - [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
