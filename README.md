@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 21:04:49](https://news.ycombinator.com/item?id=50828826) - [Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
 * [2026-12-09, 20:34:25](https://news.ycombinator.com/item?id=50828392) - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 * [2026-12-09, 20:29:36](https://news.ycombinator.com/item?id=50828344) - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
 * [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
@@ -23,7 +24,6 @@
 * [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
 * [2026-12-08, 19:57:30](https://news.ycombinator.com/item?id=50813672) - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 18:25:27](https://news.ycombinator.com/item?id=50812260) - [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
-* [2026-12-08, 17:00:16](https://news.ycombinator.com/item?id=50810899) - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
 * [2026-12-08, 15:59:14](https://news.ycombinator.com/item?id=50810026) - [Solving the K8s-1M Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-08, 14:48:53](https://news.ycombinator.com/item?id=50809071) - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 * [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
