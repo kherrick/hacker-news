@@ -4,15 +4,18 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 22:28:01](https://news.ycombinator.com/item?id=50830002) - [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)
 * [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
 * [2026-12-09, 22:07:02](https://news.ycombinator.com/item?id=50829695) - [Nvidia 10Q](https://www.sec.gov/edgar/browse/?CIK=1045810)
 * [2026-12-09, 22:02:28](https://news.ycombinator.com/item?id=50829626) - [Last Boring Slide](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
 * [2026-12-09, 21:57:34](https://news.ycombinator.com/item?id=50829555) - [Show HN: NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication)
 * [2026-12-09, 21:55:39](https://news.ycombinator.com/item?id=50829535) - [Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)](https://github.com/RemergentSky/ergotamine)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+* [2026-12-09, 21:28:45](https://news.ycombinator.com/item?id=50829150) - [Spaceballs: The New One – Teaser Trailer [video]](https://www.youtube.com/watch?v=ykEF7XkoZUY)
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 * [2026-12-09, 21:12:15](https://news.ycombinator.com/item?id=50828924) - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
 * [2026-12-09, 21:04:49](https://news.ycombinator.com/item?id=50828826) - [Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
+* [2026-12-09, 21:03:04](https://news.ycombinator.com/item?id=50828804) - [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
 * [2026-12-09, 21:02:22](https://news.ycombinator.com/item?id=50828791) - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
 * [2026-12-09, 20:56:23](https://news.ycombinator.com/item?id=50828710) - [ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting](https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l)
 * [2026-12-09, 20:34:25](https://news.ycombinator.com/item?id=50828392) - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
