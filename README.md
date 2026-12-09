@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
+* [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
 * [2026-12-09, 00:03:49](https://news.ycombinator.com/item?id=50816582) - [Amazon, Microsoft and Google now hold more IPv4 addresses than the US military](https://ipinfo.io/blog/state-of-the-internet-2026)
 * [2026-12-08, 20:58:32](https://news.ycombinator.com/item?id=50814491) - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
 * [2026-12-08, 20:39:37](https://news.ycombinator.com/item?id=50814250) - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
@@ -18,7 +18,7 @@
 * [2026-12-08, 14:25:02](https://news.ycombinator.com/item?id=50808749) - [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
 * [2026-12-08, 14:01:33](https://news.ycombinator.com/item?id=50808399) - [Every infra tool eventually hosts a Minecraft server](https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/)
 * [2026-12-08, 12:57:15](https://news.ycombinator.com/item?id=50807594) - [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
-* [2026-12-08, 12:02:17](https://news.ycombinator.com/item?id=50807128) - [QuestDB (YC S20) Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/)
+* [2026-12-08, 12:47:49](https://news.ycombinator.com/item?id=50807506) - [Show HN: Gaussian Splat of a Blue Morpho Didius](https://superspl.at/scene/5a0f9818)
 * [2026-12-08, 11:43:29](https://news.ycombinator.com/item?id=50806994) - [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
 * [2026-12-08, 08:17:34](https://news.ycombinator.com/item?id=50805617) - [Tell HN: Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
 * [2026-12-08, 05:33:10](https://news.ycombinator.com/item?id=50804628) - [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
