@@ -27,6 +27,7 @@
 * [2026-12-03, 14:35:33](https://news.ycombinator.com/item?id=50746337) - [The IceCube Neutrino Observatory](https://icecube.wisc.edu/science/icecube/)
 * [2026-12-03, 14:15:12](https://news.ycombinator.com/item?id=50746009) - [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)
 * [2026-12-03, 13:25:18](https://news.ycombinator.com/item?id=50745275) - [Workers' share of economic pie has slid to less than 50%](https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236)
+* [2026-12-03, 13:21:09](https://news.ycombinator.com/item?id=50745221) - [Solving the 1B Concurrent Connections (C1B) Problem on My Laptop](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/)
 * [2026-12-03, 13:20:42](https://news.ycombinator.com/item?id=50745210) - [Transferring Human Thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/)
 * [2026-12-03, 13:16:56](https://news.ycombinator.com/item?id=50745164) - [All Software Sucks](https://harmful.cat-v.org/software/)
 * [2026-12-03, 12:40:15](https://news.ycombinator.com/item?id=50744748) - [I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-05](index.md)
 
+* [2026-12-05, 23:57:52](https://news.ycombinator.com/item?id=50779353) - [Repurposing dark fiber for high-resolution surveillance of urban wildlife](https://www.nature.com/articles/s43247-025-02904-y)
 * [2026-12-05, 23:29:00](https://news.ycombinator.com/item?id=50779126) - [Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)
 * [2026-12-05, 23:13:03](https://news.ycombinator.com/item?id=50778976) - [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)
 * [2026-12-05, 22:28:18](https://news.ycombinator.com/item?id=50778581) - [“I know better than you”: Evaluating silent instruction overrides](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
@@ -17,6 +18,7 @@
 * [2026-12-05, 20:59:58](https://news.ycombinator.com/item?id=50777765) - [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
 * [2026-12-05, 20:52:00](https://news.ycombinator.com/item?id=50777717) - [All-Attention Transformer](https://arxiv.org/abs/1907.01470)
 * [2026-12-05, 20:43:01](https://news.ycombinator.com/item?id=50777628) - [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)
+* [2026-12-05, 20:37:56](https://news.ycombinator.com/item?id=50777569) - [Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)
 * [2026-12-05, 19:30:07](https://news.ycombinator.com/item?id=50776982) - [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359)
 * [2026-12-05, 19:27:44](https://news.ycombinator.com/item?id=50776954) - [From a 2000 Motorola T900 pager to an ESP32 Meshtastic node](https://est900.com/writeup)
 * [2026-12-05, 19:12:56](https://news.ycombinator.com/item?id=50776787) - [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
@@ -37,6 +39,7 @@
 * [2026-12-05, 13:36:57](https://news.ycombinator.com/item?id=50773386) - [Just know stuff. (Or, how to achieve success in a machine learning PhD)](https://kidger.site/thoughts/just-know-stuff/)
 * [2026-12-05, 13:28:06](https://news.ycombinator.com/item?id=50773291) - [Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years](https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/)
 * [2026-12-05, 13:19:55](https://news.ycombinator.com/item?id=50773224) - [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626)
+* [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
 * [2026-12-05, 13:06:08](https://news.ycombinator.com/item?id=50773105) - [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)
 * [2026-12-05, 12:51:07](https://news.ycombinator.com/item?id=50772977) - [OpenSSH: \"switch default key type generated to ECDSA NISTP384\"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
 * [2026-12-05, 12:50:49](https://news.ycombinator.com/item?id=50772972) - [Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)

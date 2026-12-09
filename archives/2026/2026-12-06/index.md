@@ -48,6 +48,7 @@
 * [2026-12-06, 02:03:12](https://news.ycombinator.com/item?id=50780145) - [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
 * [2026-12-06, 01:50:05](https://news.ycombinator.com/item?id=50780079) - [First footage of an anglerfish sucking prey into its toothed maw](https://www.cbc.ca/lite/story/9.7447059)
 * [2026-12-06, 00:55:53](https://news.ycombinator.com/item?id=50779738) - [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d)
+* [2026-12-06, 00:54:13](https://news.ycombinator.com/item?id=50779728) - [Show HN: Agora – The Project Explorer (2.5D/3D Civ style)](https://news.ycombinator.com/item?id=50779728)
 * [2026-12-06, 00:37:45](https://news.ycombinator.com/item?id=50779630) - [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
 * [2026-12-06, 00:06:28](https://news.ycombinator.com/item?id=50779419) - [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 * [2026-12-06, 00:06:27](https://news.ycombinator.com/item?id=50779417) - [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)

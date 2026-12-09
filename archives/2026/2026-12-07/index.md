@@ -7,6 +7,7 @@
 * [2026-12-07, 23:56:19](https://news.ycombinator.com/item?id=50802424) - [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
 * [2026-12-07, 23:34:06](https://news.ycombinator.com/item?id=50802204) - [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)
 * [2026-12-07, 21:20:41](https://news.ycombinator.com/item?id=50800830) - [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+* [2026-12-07, 21:11:10](https://news.ycombinator.com/item?id=50800730) - [The War Thunder Forum Closure](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)
 * [2026-12-07, 21:06:26](https://news.ycombinator.com/item?id=50800677) - [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
 * [2026-12-07, 19:49:54](https://news.ycombinator.com/item?id=50799662) - [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
 * [2026-12-07, 19:30:37](https://news.ycombinator.com/item?id=50799396) - [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)

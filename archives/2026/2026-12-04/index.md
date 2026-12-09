@@ -44,6 +44,7 @@
 * [2026-12-04, 13:40:08](https://news.ycombinator.com/item?id=50760568) - [Visited Links Are Purple](https://dbushell.com/2026/11/16/visited-links/)
 * [2026-12-04, 13:35:38](https://news.ycombinator.com/item?id=50760520) - [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
 * [2026-12-04, 13:21:58](https://news.ycombinator.com/item?id=50760374) - [Why Aren't We Working Less?](https://teodordermendzhiev.com/writing/why-arent-we-working-less/)
+* [2026-12-04, 13:00:07](https://news.ycombinator.com/item?id=50760154) - [Repair vs. Replace](https://kaverennedy.substack.com/p/repair-vs-replace)
 * [2026-12-04, 12:37:52](https://news.ycombinator.com/item?id=50759957) - [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)
 * [2026-12-04, 11:50:20](https://news.ycombinator.com/item?id=50759568) - [Got PQC?](https://www.gotpqc.com)
 * [2026-12-04, 11:26:34](https://news.ycombinator.com/item?id=50759372) - [OpenAI trails internal targets in year-end push to increase revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56)
