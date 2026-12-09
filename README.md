@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
 * [2026-12-09, 00:03:49](https://news.ycombinator.com/item?id=50816582) - [Amazon, Microsoft and Google now hold more IPv4 addresses than the US military](https://ipinfo.io/blog/state-of-the-internet-2026)
 * [2026-12-08, 20:58:32](https://news.ycombinator.com/item?id=50814491) - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
 * [2026-12-08, 20:39:37](https://news.ycombinator.com/item?id=50814250) - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
@@ -29,7 +30,6 @@
 * [2026-12-04, 19:53:50](https://news.ycombinator.com/item?id=50765947) - [The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)
 * [2026-12-04, 13:00:07](https://news.ycombinator.com/item?id=50760154) - [Repair vs. Replace](https://kaverennedy.substack.com/p/repair-vs-replace)
 * [2026-12-03, 13:21:09](https://news.ycombinator.com/item?id=50745221) - [Solving the 1B Concurrent Connections (C1B) Problem on My Laptop](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/)
-* [2026-12-02, 14:00:16](https://news.ycombinator.com/item?id=50729107) - [System Settings and its last mile problem](https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/)
 
 ## [Archives](archives/index.md)
 

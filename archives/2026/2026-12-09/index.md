@@ -5,4 +5,5 @@
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
 * [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
+* [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
 * [2026-12-09, 00:03:49](https://news.ycombinator.com/item?id=50816582) - [Amazon, Microsoft and Google now hold more IPv4 addresses than the US military](https://ipinfo.io/blog/state-of-the-internet-2026)
