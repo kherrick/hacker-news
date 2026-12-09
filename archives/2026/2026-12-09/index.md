@@ -4,12 +4,14 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 16:43:20](https://news.ycombinator.com/item?id=50824941) - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
 * [2026-12-09, 15:39:56](https://news.ycombinator.com/item?id=50823953) - [YC alum needs help after being pushed out of her startup](https://twitter.com/inferredbylisa/status/2130210665017303193)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 14:33:33](https://news.ycombinator.com/item?id=50823054) - [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
 * [2026-12-09, 14:32:36](https://news.ycombinator.com/item?id=50823045) - [Americans Increasingly Say They See AI Summaries in Search Results](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/)
 * [2026-12-09, 14:23:33](https://news.ycombinator.com/item?id=50822944) - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
+* [2026-12-09, 13:57:57](https://news.ycombinator.com/item?id=50822639) - [SwiftCrossUI](https://swiftcrossui.dev)
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
