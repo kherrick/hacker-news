@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 14:23:33](https://news.ycombinator.com/item?id=50822944) - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
@@ -9,7 +10,6 @@
 * [2026-12-09, 04:05:02](https://news.ycombinator.com/item?id=50818260) - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
 * [2026-12-09, 03:59:54](https://news.ycombinator.com/item?id=50818230) - [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
 * [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
-* [2026-12-08, 21:23:13](https://news.ycombinator.com/item?id=50814786) - [How the Telephone Changed the World](https://newrepublic.com/article/218036/telephone-changed-world)
 * [2026-12-08, 20:39:37](https://news.ycombinator.com/item?id=50814250) - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
 * [2026-12-08, 20:36:42](https://news.ycombinator.com/item?id=50814216) - [The Unruh effect, without the acceleration](https://physics.aps.org/articles/pdf/10.1103/Physics.19.160)
 * [2026-12-08, 20:18:14](https://news.ycombinator.com/item?id=50813949) - [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/)
