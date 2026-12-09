@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 16:43:20](https://news.ycombinator.com/item?id=50824941) - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 14:23:33](https://news.ycombinator.com/item?id=50822944) - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
@@ -19,6 +18,7 @@
 * [2026-12-08, 18:25:27](https://news.ycombinator.com/item?id=50812260) - [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
 * [2026-12-08, 17:03:55](https://news.ycombinator.com/item?id=50810966) - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 * [2026-12-08, 17:00:16](https://news.ycombinator.com/item?id=50810899) - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
+* [2026-12-08, 16:36:12](https://news.ycombinator.com/item?id=50810573) - [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
 * [2026-12-08, 15:59:14](https://news.ycombinator.com/item?id=50810026) - [Solving the K8s-1M Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-08, 14:48:53](https://news.ycombinator.com/item?id=50809071) - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 * [2026-12-08, 14:25:02](https://news.ycombinator.com/item?id=50808749) - [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
