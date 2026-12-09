@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 04:05:02](https://news.ycombinator.com/item?id=50818260) - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
 * [2026-12-09, 03:39:24](https://news.ycombinator.com/item?id=50818115) - [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)
 * [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
 * [2026-12-09, 00:33:18](https://news.ycombinator.com/item?id=50816789) - [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)
