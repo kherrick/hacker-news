@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 18:18:31](https://news.ycombinator.com/item?id=50826329) - [Trump is using a children's privacy payout to build a monument to himself](https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement)
+* [2026-12-09, 18:22:51](https://news.ycombinator.com/item?id=50826406) - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 17:39:04](https://news.ycombinator.com/item?id=50825765) - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
 * [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
