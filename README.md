@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
@@ -22,6 +21,7 @@
 * [2026-12-08, 14:25:02](https://news.ycombinator.com/item?id=50808749) - [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
 * [2026-12-08, 11:43:29](https://news.ycombinator.com/item?id=50806994) - [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
 * [2026-12-08, 05:33:10](https://news.ycombinator.com/item?id=50804628) - [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
+* [2026-12-07, 21:11:10](https://news.ycombinator.com/item?id=50800730) - [The War Thunder Forum Closure](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)
 * [2026-12-06, 22:25:11](https://news.ycombinator.com/item?id=50788503) - [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
 * [2026-12-06, 15:14:05](https://news.ycombinator.com/item?id=50784426) - [Confessions of a Good Samaritan Coder](https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/)
 * [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
