@@ -26,6 +26,7 @@
 * [2026-12-05, 18:35:59](https://news.ycombinator.com/item?id=50776401) - [OpenIDEA – The IDE you know, rebuilt in Rust](https://openidea.sh/en)
 * [2026-12-05, 17:37:21](https://news.ycombinator.com/item?id=50775795) - [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
 * [2026-12-05, 17:22:31](https://news.ycombinator.com/item?id=50775641) - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+* [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
 * [2026-12-05, 15:38:36](https://news.ycombinator.com/item?id=50774578) - [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
 * [2026-12-05, 15:34:07](https://news.ycombinator.com/item?id=50774533) - [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/)
 * [2026-12-05, 15:20:15](https://news.ycombinator.com/item?id=50774390) - [Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)](https://github.com/gfire-sigs/gvx)

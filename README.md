@@ -27,9 +27,9 @@
 * [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 09:43:25](https://news.ycombinator.com/item?id=50782476) - [Lapis Lazuli Found in Japan for First Time in Niigata](https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/)
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
+* [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
 * [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
 * [2026-12-05, 07:26:42](https://news.ycombinator.com/item?id=50771154) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881)
-* [2026-12-03, 22:35:52](https://news.ycombinator.com/item?id=50753473) - [Cracking the code: How eggshells balance being protective yet breakable](https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable)
 
 ## [Archives](archives/index.md)
 
