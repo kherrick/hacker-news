@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 * [2026-12-09, 18:48:27](https://news.ycombinator.com/item?id=50826852) - [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
 * [2026-12-09, 18:24:12](https://news.ycombinator.com/item?id=50826435) - [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
 * [2026-12-09, 18:22:51](https://news.ycombinator.com/item?id=50826406) - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
@@ -25,7 +26,6 @@
 * [2026-12-08, 15:59:14](https://news.ycombinator.com/item?id=50810026) - [Solving the K8s-1M Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-08, 14:48:53](https://news.ycombinator.com/item?id=50809071) - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 * [2026-12-08, 11:43:29](https://news.ycombinator.com/item?id=50806994) - [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
-* [2026-12-06, 22:25:11](https://news.ycombinator.com/item?id=50788503) - [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
 * [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
