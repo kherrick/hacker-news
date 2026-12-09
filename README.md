@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 00:33:18](https://news.ycombinator.com/item?id=50816789) - [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)
 * [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
 * [2026-12-08, 20:58:32](https://news.ycombinator.com/item?id=50814491) - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
 * [2026-12-08, 20:39:37](https://news.ycombinator.com/item?id=50814250) - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
@@ -16,6 +15,7 @@
 * [2026-12-08, 16:36:12](https://news.ycombinator.com/item?id=50810573) - [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
 * [2026-12-08, 16:04:57](https://news.ycombinator.com/item?id=50810109) - [Plasma physics progress towards fusion energy](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
 * [2026-12-08, 14:48:53](https://news.ycombinator.com/item?id=50809071) - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+* [2026-12-08, 14:45:02](https://news.ycombinator.com/item?id=50809016) - [Measuring the impact of ads on Netflix](https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d)
 * [2026-12-08, 14:25:02](https://news.ycombinator.com/item?id=50808749) - [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
 * [2026-12-08, 14:01:33](https://news.ycombinator.com/item?id=50808399) - [Every infra tool eventually hosts a Minecraft server](https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/)
 * [2026-12-08, 12:57:15](https://news.ycombinator.com/item?id=50807594) - [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
@@ -23,11 +23,11 @@
 * [2026-12-08, 11:43:29](https://news.ycombinator.com/item?id=50806994) - [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
 * [2026-12-08, 05:33:10](https://news.ycombinator.com/item?id=50804628) - [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
 * [2026-12-07, 21:11:10](https://news.ycombinator.com/item?id=50800730) - [The War Thunder Forum Closure](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)
+* [2026-12-06, 03:08:48](https://news.ycombinator.com/item?id=50780499) - [The Impossible Dance: Proving Saari's four-body conjecture after 56 years](https://saariproject.web.illinois.edu/)
 * [2026-12-06, 00:54:13](https://news.ycombinator.com/item?id=50779728) - [Show HN: Agora – The Project Explorer (2.5D/3D Civ style)](https://news.ycombinator.com/item?id=50779728)
 * [2026-12-05, 23:57:52](https://news.ycombinator.com/item?id=50779353) - [Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)](https://www.nature.com/articles/s43247-025-02904-y)
 * [2026-12-05, 20:37:56](https://news.ycombinator.com/item?id=50777569) - [Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)
 * [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
-* [2026-12-04, 19:53:50](https://news.ycombinator.com/item?id=50765947) - [The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)
 * [2026-12-04, 13:00:07](https://news.ycombinator.com/item?id=50760154) - [Repair vs. Replace](https://kaverennedy.substack.com/p/repair-vs-replace)
 * [2026-12-03, 13:21:09](https://news.ycombinator.com/item?id=50745221) - [Solving the 1B Concurrent Connections (C1B) Problem on My Laptop](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/)
 
