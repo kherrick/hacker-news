@@ -7,6 +7,7 @@
 * [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 * [2026-12-09, 19:05:35](https://news.ycombinator.com/item?id=50827147) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-09, 18:48:27](https://news.ycombinator.com/item?id=50826852) - [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
+* [2026-12-09, 18:43:50](https://news.ycombinator.com/item?id=50826766) - [Anthropic CEO Approved Torrenting Pirated Books for AI Training](https://twitter.com/i/trending/2130681329087906197)
 * [2026-12-09, 18:24:12](https://news.ycombinator.com/item?id=50826435) - [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
 * [2026-12-09, 18:22:51](https://news.ycombinator.com/item?id=50826406) - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 18:18:31](https://news.ycombinator.com/item?id=50826329) - [Trump is using a children's privacy payout to build a monument to himself](https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement)
