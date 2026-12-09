@@ -31,16 +31,6 @@
   ],
   [
     [
-      "2026-12-09, 15:41:11",
-      "https://news.ycombinator.com/item?id=50823972"
-    ],
-    [
-      "Hetzner threatened to lock out BetterStack",
-      "https://betterstack.com/blog/hetzner-locks-our-servers/"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 14:59:58",
       "https://news.ycombinator.com/item?id=50823377"
     ],
@@ -71,6 +61,36 @@
   ],
   [
     [
+      "2026-12-09, 12:34:13",
+      "https://news.ycombinator.com/item?id=50821821"
+    ],
+    [
+      "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "https://arxiv.org/abs/2612.13694"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 10:29:58",
+      "https://news.ycombinator.com/item?id=50820868"
+    ],
+    [
+      "Ask HN: What are the best resources/examples for writing well?",
+      "https://news.ycombinator.com/item?id=50820868"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 08:25:08",
+      "https://news.ycombinator.com/item?id=50820041"
+    ],
+    [
+      "We Are All Playable Characters",
+      "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 06:28:47",
       "https://news.ycombinator.com/item?id=50819142"
     ],
@@ -87,16 +107,6 @@
     [
       "Kodak Revives Microfilm for Long-Term Records Preservation",
       "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 04:05:02",
-      "https://news.ycombinator.com/item?id=50818260"
-    ],
-    [
-      "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "https://daemonless.io/"
     ]
   ],
   [
@@ -121,16 +131,6 @@
   ],
   [
     [
-      "2026-12-08, 20:39:37",
-      "https://news.ycombinator.com/item?id=50814250"
-    ],
-    [
-      "Cloudflare CLI (cf) 1.0 is now generally available",
-      "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
-    ]
-  ],
-  [
-    [
       "2026-12-08, 20:38:55",
       "https://news.ycombinator.com/item?id=50814242"
     ],
@@ -147,16 +147,6 @@
     [
       "The Unruh effect, without the acceleration",
       "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 20:18:14",
-      "https://news.ycombinator.com/item?id=50813949"
-    ],
-    [
-      "On Czech Cubist architecture",
-      "https://newcriterion.com/article/czech-please/"
     ]
   ],
   [
@@ -247,6 +237,16 @@
     [
       "Local LLM development is here?",
       "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 22:25:11",
+      "https://news.ycombinator.com/item?id=50788503"
+    ],
+    [
+      "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+      "https://www.johndcook.com/blog/2026/12/06/ed448/"
     ]
   ],
   [
