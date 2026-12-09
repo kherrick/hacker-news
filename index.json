@@ -211,16 +211,6 @@
   ],
   [
     [
-      "2026-12-07, 21:11:10",
-      "https://news.ycombinator.com/item?id=50800730"
-    ],
-    [
-      "The War Thunder Forum Closure",
-      "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315"
-    ]
-  ],
-  [
-    [
       "2026-12-06, 22:25:11",
       "https://news.ycombinator.com/item?id=50788503"
     ],
@@ -287,6 +277,16 @@
     [
       "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
       "https://twitter.com/paulmillr/status/2129049156719427881"
+    ]
+  ],
+  [
+    [
+      "2026-12-04, 08:25:46",
+      "https://news.ycombinator.com/item?id=50758002"
+    ],
+    [
+      "Why put a certificate inside a certificate?",
+      "https://unmitigatedrisk.com/2026/12/why-put-a-certificate-inside-a-certificate/"
     ]
   ],
   [
