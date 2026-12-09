@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-09, 04:05:02](https://news.ycombinator.com/item?id=50818260) - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
-* [2026-12-09, 03:39:24](https://news.ycombinator.com/item?id=50818115) - [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)
 * [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
 * [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
 * [2026-12-08, 20:58:32](https://news.ycombinator.com/item?id=50814491) - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
@@ -26,6 +25,7 @@
 * [2026-12-06, 09:43:25](https://news.ycombinator.com/item?id=50782476) - [Lapis Lazuli Found in Japan for First Time in Niigata](https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/)
 * [2026-12-06, 03:08:48](https://news.ycombinator.com/item?id=50780499) - [The Impossible Dance: Proving Saari's four-body conjecture after 56 years](https://saariproject.web.illinois.edu/)
 * [2026-12-05, 23:57:52](https://news.ycombinator.com/item?id=50779353) - [Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)](https://www.nature.com/articles/s43247-025-02904-y)
+* [2026-12-05, 22:28:39](https://news.ycombinator.com/item?id=50778583) - [Windows Subsystem for macOS](https://github.com/mxhm11cr/WSM)
 * [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
 * [2026-12-05, 07:26:42](https://news.ycombinator.com/item?id=50771154) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881)
 * [2026-12-04, 19:53:50](https://news.ycombinator.com/item?id=50765947) - [The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)
