@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 21:55:39](https://news.ycombinator.com/item?id=50829535) - [Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)](https://github.com/RemergentSky/ergotamine)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+* [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 * [2026-12-09, 21:12:15](https://news.ycombinator.com/item?id=50828924) - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
 * [2026-12-09, 21:04:49](https://news.ycombinator.com/item?id=50828826) - [Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
 * [2026-12-09, 21:02:22](https://news.ycombinator.com/item?id=50828791) - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
