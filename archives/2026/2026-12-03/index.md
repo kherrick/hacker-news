@@ -6,6 +6,7 @@
 
 * [2026-12-03, 23:23:49](https://news.ycombinator.com/item?id=50753954) - [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 * [2026-12-03, 23:09:47](https://news.ycombinator.com/item?id=50753804) - [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031)
+* [2026-12-03, 22:35:52](https://news.ycombinator.com/item?id=50753473) - [Cracking the code: How eggshells balance being protective yet breakable](https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable)
 * [2026-12-03, 21:41:18](https://news.ycombinator.com/item?id=50752861) - [macOS 27.3: New \"Accessibility\" Permission Warning](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
 * [2026-12-03, 21:20:34](https://news.ycombinator.com/item?id=50752625) - [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot)
 * [2026-12-03, 20:30:54](https://news.ycombinator.com/item?id=50751970) - [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
