@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 18:18:31](https://news.ycombinator.com/item?id=50826329) - [Trump is using a children's privacy payout to build a monument to himself](https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement)
 * [2026-12-09, 17:39:04](https://news.ycombinator.com/item?id=50825765) - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
-* [2026-12-09, 17:17:44](https://news.ycombinator.com/item?id=50825485) - [Fourteen US sailors took their lives during Iran war, Navy confirms](https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides)
 * [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
 * [2026-12-09, 17:01:47](https://news.ycombinator.com/item?id=50825254) - [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
