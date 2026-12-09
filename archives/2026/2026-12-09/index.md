@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 22:02:28](https://news.ycombinator.com/item?id=50829626) - [Last Boring Slide](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
 * [2026-12-09, 21:55:39](https://news.ycombinator.com/item?id=50829535) - [Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)](https://github.com/RemergentSky/ergotamine)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
