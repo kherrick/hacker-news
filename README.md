@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-09, 18:18:31](https://news.ycombinator.com/item?id=50826329) - [Trump is using a children's privacy payout to build a monument to himself](https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement)
+* [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 17:39:04](https://news.ycombinator.com/item?id=50825765) - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
 * [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
 * [2026-12-09, 17:01:47](https://news.ycombinator.com/item?id=50825254) - [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
@@ -28,7 +29,6 @@
 * [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
-* [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
 * [2026-12-05, 07:26:42](https://news.ycombinator.com/item?id=50771154) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881)
 
 ## [Archives](archives/index.md)
