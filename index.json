@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-09, 06:18:25",
-      "https://news.ycombinator.com/item?id=50819079"
-    ],
-    [
-      "Our policy now prohibits using Claude to research ways to break cryptography",
-      "https://www.anthropic.com/legal/aup"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 05:08:06",
       "https://news.ycombinator.com/item?id=50818663"
     ],
@@ -297,6 +287,16 @@
     [
       "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
       "https://twitter.com/paulmillr/status/2129049156719427881"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 13:21:09",
+      "https://news.ycombinator.com/item?id=50745221"
+    ],
+    [
+      "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/"
     ]
   ]
 ]
