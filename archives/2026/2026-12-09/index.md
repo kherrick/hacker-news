@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-09, 06:18:25](https://news.ycombinator.com/item?id=50819079) - [Our policy now prohibits using Claude to research ways to break cryptography](https://www.anthropic.com/legal/aup)
 * [2026-12-09, 05:08:06](https://news.ycombinator.com/item?id=50818663) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
