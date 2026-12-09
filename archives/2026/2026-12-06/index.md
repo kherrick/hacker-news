@@ -28,6 +28,7 @@
 * [2026-12-06, 16:32:32](https://news.ycombinator.com/item?id=50785118) - [Project Gutenberg stuck offline after vandal turns book pages into link farm](https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326)
 * [2026-12-06, 16:20:37](https://news.ycombinator.com/item?id=50785014) - [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
 * [2026-12-06, 16:04:41](https://news.ycombinator.com/item?id=50784883) - [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+* [2026-12-06, 15:14:05](https://news.ycombinator.com/item?id=50784426) - [Confessions of a Good Samaritan Coder](https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/)
 * [2026-12-06, 14:53:46](https://news.ycombinator.com/item?id=50784250) - [The drive to 'daylight' London's buried waterways](https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight)
 * [2026-12-06, 14:28:54](https://news.ycombinator.com/item?id=50784058) - [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
 * [2026-12-06, 13:36:11](https://news.ycombinator.com/item?id=50783703) - [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
