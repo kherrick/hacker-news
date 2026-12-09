@@ -48,6 +48,7 @@
 * [2026-12-05, 11:17:23](https://news.ycombinator.com/item?id=50772341) - [Tiling the Plane with Pentagons](https://plus.maths.org/trouble-five)
 * [2026-12-05, 10:41:53](https://news.ycombinator.com/item?id=50772169) - [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
 * [2026-12-05, 08:00:58](https://news.ycombinator.com/item?id=50771319) - [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
+* [2026-12-05, 07:26:42](https://news.ycombinator.com/item?id=50771154) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881)
 * [2026-12-05, 06:44:19](https://news.ycombinator.com/item?id=50770970) - [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
 * [2026-12-05, 06:29:36](https://news.ycombinator.com/item?id=50770896) - [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html)
 * [2026-12-05, 05:43:42](https://news.ycombinator.com/item?id=50770684) - [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
