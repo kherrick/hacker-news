@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 22:28:01](https://news.ycombinator.com/item?id=50830002) - [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)
 * [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
 * [2026-12-09, 22:07:02](https://news.ycombinator.com/item?id=50829695) - [Nvidia 10Q](https://www.sec.gov/edgar/browse/?CIK=1045810)
 * [2026-12-09, 22:02:28](https://news.ycombinator.com/item?id=50829626) - [Last Boring Slide](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
@@ -9,6 +8,7 @@
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 * [2026-12-09, 21:12:15](https://news.ycombinator.com/item?id=50828924) - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
 * [2026-12-09, 21:03:04](https://news.ycombinator.com/item?id=50828804) - [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
+* [2026-12-09, 21:02:22](https://news.ycombinator.com/item?id=50828791) - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
 * [2026-12-09, 20:34:25](https://news.ycombinator.com/item?id=50828392) - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 * [2026-12-09, 20:29:36](https://news.ycombinator.com/item?id=50828344) - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
 * [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
@@ -25,7 +25,7 @@
 * [2026-12-09, 13:21:22](https://news.ycombinator.com/item?id=50822260) - [Show HN: A modeling kernel for architecture based on paper surfaces, built solo](https://commonplace-technologies.github.io/kernel/testbed/)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
-* [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
+* [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
 * [2026-12-08, 15:59:14](https://news.ycombinator.com/item?id=50810026) - [Solving the K8s-1M Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
