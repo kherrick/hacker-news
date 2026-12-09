@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-09, 22:28:01",
-      "https://news.ycombinator.com/item?id=50830002"
-    ],
-    [
-      "In software, anime tits are a good sign",
-      "https://blog.vaxry.net/articles/2026-animeTits"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 22:15:10",
       "https://news.ycombinator.com/item?id=50829799"
     ],
@@ -87,6 +77,16 @@
     [
       ".NET Framework flaw lets unauthenticated attackers run code",
       "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 21:02:22",
+      "https://news.ycombinator.com/item?id=50828791"
+    ],
+    [
+      "How much water and electricity does AI use?",
+      "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
     ]
   ],
   [
@@ -251,12 +251,12 @@
   ],
   [
     [
-      "2026-12-09, 08:25:08",
-      "https://news.ycombinator.com/item?id=50820041"
+      "2026-12-09, 03:30:24",
+      "https://news.ycombinator.com/item?id=50818064"
     ],
     [
-      "We Are All Playable Characters",
-      "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+      "Anneal – Formal verification for Rust programs in Lean 4",
+      "https://github.com/google/anneal"
     ]
   ],
   [
