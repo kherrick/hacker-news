@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-09, 00:32:14",
-      "https://news.ycombinator.com/item?id=50816784"
-    ],
-    [
-      "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
-      "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 00:03:49",
       "https://news.ycombinator.com/item?id=50816582"
     ],
@@ -297,6 +287,16 @@
     [
       "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
       "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 14:00:16",
+      "https://news.ycombinator.com/item?id=50729107"
+    ],
+    [
+      "System Settings and its last mile problem",
+      "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/"
     ]
   ]
 ]
