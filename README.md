@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
 * [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-09, 05:08:06](https://news.ycombinator.com/item?id=50818663) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
@@ -25,6 +24,7 @@
 * [2026-12-07, 21:11:10](https://news.ycombinator.com/item?id=50800730) - [The War Thunder Forum Closure](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)
 * [2026-12-06, 22:25:11](https://news.ycombinator.com/item?id=50788503) - [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
 * [2026-12-06, 15:14:05](https://news.ycombinator.com/item?id=50784426) - [Confessions of a Good Samaritan Coder](https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/)
+* [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 09:43:25](https://news.ycombinator.com/item?id=50782476) - [Lapis Lazuli Found in Japan for First Time in Niigata](https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/)
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)

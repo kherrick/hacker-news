@@ -31,6 +31,7 @@
 * [2026-12-06, 15:14:05](https://news.ycombinator.com/item?id=50784426) - [Confessions of a Good Samaritan Coder](https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/)
 * [2026-12-06, 14:53:46](https://news.ycombinator.com/item?id=50784250) - [The drive to 'daylight' London's buried waterways](https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight)
 * [2026-12-06, 14:28:54](https://news.ycombinator.com/item?id=50784058) - [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
+* [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 13:36:11](https://news.ycombinator.com/item?id=50783703) - [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 * [2026-12-06, 12:55:15](https://news.ycombinator.com/item?id=50783437) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
 * [2026-12-06, 12:32:50](https://news.ycombinator.com/item?id=50783316) - [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
