@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
+* [2026-12-09, 14:33:33](https://news.ycombinator.com/item?id=50823054) - [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-09, 05:08:06](https://news.ycombinator.com/item?id=50818663) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
 * [2026-12-09, 04:05:02](https://news.ycombinator.com/item?id=50818260) - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
