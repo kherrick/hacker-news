@@ -9,6 +9,7 @@
 * [2026-12-06, 22:59:51](https://news.ycombinator.com/item?id=50788834) - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)
 * [2026-12-06, 22:53:09](https://news.ycombinator.com/item?id=50788769) - [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)
 * [2026-12-06, 22:32:45](https://news.ycombinator.com/item?id=50788570) - [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536)
+* [2026-12-06, 22:25:11](https://news.ycombinator.com/item?id=50788503) - [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
 * [2026-12-06, 21:36:50](https://news.ycombinator.com/item?id=50788058) - [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
 * [2026-12-06, 21:33:36](https://news.ycombinator.com/item?id=50788025) - [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
 * [2026-12-06, 21:29:40](https://news.ycombinator.com/item?id=50787980) - [Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html)
