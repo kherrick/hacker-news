@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-09, 00:32:14",
+      "https://news.ycombinator.com/item?id=50816784"
+    ],
+    [
+      "GameStop sells Bitcoin stake for over $300M loss",
+      "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 00:03:49",
+      "https://news.ycombinator.com/item?id=50816582"
+    ],
+    [
+      "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "https://ipinfo.io/blog/state-of-the-internet-2026"
+    ]
+  ],
+  [
+    [
       "2026-12-08, 20:58:32",
       "https://news.ycombinator.com/item?id=50814491"
     ],
@@ -131,16 +151,6 @@
   ],
   [
     [
-      "2026-12-08, 14:45:02",
-      "https://news.ycombinator.com/item?id=50809016"
-    ],
-    [
-      "Measuring the impact of ads on Netflix",
-      "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
-    ]
-  ],
-  [
-    [
       "2026-12-08, 14:25:02",
       "https://news.ycombinator.com/item?id=50808749"
     ],
@@ -171,12 +181,12 @@
   ],
   [
     [
-      "2026-12-08, 12:47:49",
-      "https://news.ycombinator.com/item?id=50807506"
+      "2026-12-08, 12:02:17",
+      "https://news.ycombinator.com/item?id=50807128"
     ],
     [
-      "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "https://superspl.at/scene/5a0f9818"
+      "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "https://questdb.com/careers/core-database-engineer/"
     ]
   ],
   [
@@ -261,6 +271,16 @@
   ],
   [
     [
+      "2026-12-04, 19:53:50",
+      "https://news.ycombinator.com/item?id=50765947"
+    ],
+    [
+      "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+      "https://melmagazine.com/en-us/story/mudflap-girl"
+    ]
+  ],
+  [
+    [
       "2026-12-04, 13:00:07",
       "https://news.ycombinator.com/item?id=50760154"
     ],
@@ -277,26 +297,6 @@
     [
       "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
       "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/"
-    ]
-  ],
-  [
-    [
-      "2026-12-02, 14:11:38",
-      "https://news.ycombinator.com/item?id=50729254"
-    ],
-    [
-      "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "https://shahidhussain.com/projects/platen-reader/"
-    ]
-  ],
-  [
-    [
-      "2026-12-02, 14:00:16",
-      "https://news.ycombinator.com/item?id=50729107"
-    ],
-    [
-      "System Settings and its last mile problem",
-      "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/"
     ]
   ]
 ]
