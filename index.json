@@ -1,22 +1,32 @@
 [
   [
     [
+      "2026-12-09, 15:41:11",
+      "https://news.ycombinator.com/item?id=50823972"
+    ],
+    [
+      "Hetzner threatened to lock out BetterStack",
+      "https://betterstack.com/blog/hetzner-locks-our-servers/"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 15:39:56",
+      "https://news.ycombinator.com/item?id=50823953"
+    ],
+    [
+      "YC alum needs help after being pushed out of her startup",
+      "https://twitter.com/inferredbylisa/status/2130210665017303193"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 14:59:58",
       "https://news.ycombinator.com/item?id=50823377"
     ],
     [
       "Theta. The first foundation model of neural networks",
       "https://weightspacelabs.ai/theta/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 14:33:33",
-      "https://news.ycombinator.com/item?id=50823054"
-    ],
-    [
-      "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
     ]
   ],
   [
@@ -77,6 +87,16 @@
     [
       "Anneal – Formal verification for Rust programs in Lean 4",
       "https://github.com/google/anneal"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 21:23:13",
+      "https://news.ycombinator.com/item?id=50814786"
+    ],
+    [
+      "How the Telephone Changed the World",
+      "https://newrepublic.com/article/218036/telephone-changed-world"
     ]
   ],
   [
@@ -171,12 +191,12 @@
   ],
   [
     [
-      "2026-12-08, 16:04:57",
-      "https://news.ycombinator.com/item?id=50810109"
+      "2026-12-08, 15:59:14",
+      "https://news.ycombinator.com/item?id=50810026"
     ],
     [
-      "Plasma physics progress towards fusion energy",
-      "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria"
+      "Solving the K8s-1M Problem",
+      "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/"
     ]
   ],
   [
@@ -231,32 +251,12 @@
   ],
   [
     [
-      "2026-12-06, 15:14:05",
-      "https://news.ycombinator.com/item?id=50784426"
-    ],
-    [
-      "Confessions of a Good Samaritan Coder",
-      "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/"
-    ]
-  ],
-  [
-    [
       "2026-12-06, 13:36:30",
       "https://news.ycombinator.com/item?id=50783705"
     ],
     [
       "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
       "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 09:43:25",
-      "https://news.ycombinator.com/item?id=50782476"
-    ],
-    [
-      "Lapis Lazuli Found in Japan for First Time in Niigata",
-      "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/"
     ]
   ],
   [
