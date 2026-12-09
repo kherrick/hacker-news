@@ -12,6 +12,7 @@
 * [2026-12-08, 19:57:30](https://news.ycombinator.com/item?id=50813672) - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 19:19:10](https://news.ycombinator.com/item?id=50813095) - [Vega](https://www.nianticspatial.com/blog/vega)
 * [2026-12-08, 18:25:27](https://news.ycombinator.com/item?id=50812260) - [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
+* [2026-12-08, 17:19:39](https://news.ycombinator.com/item?id=50811208) - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 * [2026-12-08, 17:03:55](https://news.ycombinator.com/item?id=50810966) - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 * [2026-12-08, 17:00:16](https://news.ycombinator.com/item?id=50810899) - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
 * [2026-12-08, 16:36:12](https://news.ycombinator.com/item?id=50810573) - [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
@@ -28,7 +29,6 @@
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
 * [2026-12-05, 07:26:42](https://news.ycombinator.com/item?id=50771154) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881)
-* [2026-12-04, 08:25:46](https://news.ycombinator.com/item?id=50758002) - [Why put a certificate inside a certificate?](https://unmitigatedrisk.com/2026/12/why-put-a-certificate-inside-a-certificate/)
 * [2026-12-03, 22:35:52](https://news.ycombinator.com/item?id=50753473) - [Cracking the code: How eggshells balance being protective yet breakable](https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable)
 
 ## [Archives](archives/index.md)
