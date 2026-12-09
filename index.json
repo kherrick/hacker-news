@@ -1,12 +1,32 @@
 [
   [
     [
+      "2026-12-09, 21:55:39",
+      "https://news.ycombinator.com/item?id=50829535"
+    ],
+    [
+      "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
+      "https://github.com/RemergentSky/ergotamine"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 21:29:44",
       "https://news.ycombinator.com/item?id=50829167"
     ],
     [
       "Olo – A whole desktop for Linux, in the spirit of BeOS",
       "https://olo-desktop.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 21:16:45",
+      "https://news.ycombinator.com/item?id=50828982"
+    ],
+    [
+      "After Oakland installed classroom air purifiers, kids missed less school",
+      "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
     ]
   ],
   [
@@ -137,16 +157,6 @@
     [
       "The internet needs new locks. Don't let NSA pick them",
       "https://soghoian.net/blog/internet-needs-new-locks/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 17:06:21",
-      "https://news.ycombinator.com/item?id=50825328"
-    ],
-    [
-      "Anthropic tries to block Claude from being used to crack security systems",
-      "https://www.bbc.com/news/articles/cmg46px4gee7o"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "Understanding the VP ≠ VNP Proof",
       "https://www.daniellowengrub.com/blog/2026/11/29/vnp"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 07:26:42",
-      "https://news.ycombinator.com/item?id=50771154"
-    ],
-    [
-      "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "https://twitter.com/paulmillr/status/2129049156719427881"
     ]
   ]
 ]
