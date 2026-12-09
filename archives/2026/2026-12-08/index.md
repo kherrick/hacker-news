@@ -7,6 +7,7 @@
 * [2026-12-08, 20:58:32](https://news.ycombinator.com/item?id=50814491) - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
 * [2026-12-08, 20:39:37](https://news.ycombinator.com/item?id=50814250) - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
 * [2026-12-08, 20:38:55](https://news.ycombinator.com/item?id=50814242) - [What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling)
+* [2026-12-08, 20:36:42](https://news.ycombinator.com/item?id=50814216) - [The Unruh effect, without the acceleration](https://physics.aps.org/articles/pdf/10.1103/Physics.19.160)
 * [2026-12-08, 20:18:14](https://news.ycombinator.com/item?id=50813949) - [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/)
 * [2026-12-08, 19:57:30](https://news.ycombinator.com/item?id=50813672) - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 19:19:10](https://news.ycombinator.com/item?id=50813095) - [Vega](https://www.nianticspatial.com/blog/vega)
