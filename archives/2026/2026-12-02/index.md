@@ -18,6 +18,8 @@
 * [2026-12-02, 15:40:08](https://news.ycombinator.com/item?id=50730526) - [SSA from Bytecode: Imperative Pearl](https://bernsteinbear.com/blog/ssa-bytecode/)
 * [2026-12-02, 15:01:22](https://news.ycombinator.com/item?id=50729878) - [Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA](https://nand2mario.github.io/posts/2026/z86/)
 * [2026-12-02, 14:34:39](https://news.ycombinator.com/item?id=50729515) - [Objections to \"AI\"](https://eugenrochko.com/robots)
+* [2026-12-02, 14:11:38](https://news.ycombinator.com/item?id=50729254) - [Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac](https://shahidhussain.com/projects/platen-reader/)
+* [2026-12-02, 14:00:16](https://news.ycombinator.com/item?id=50729107) - [System Settings and its last mile problem](https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/)
 * [2026-12-02, 13:30:34](https://news.ycombinator.com/item?id=50728799) - [Economist finds locking up students' phones adds 1–2 weeks of learning a year](https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking)
 * [2026-12-02, 13:18:58](https://news.ycombinator.com/item?id=50728683) - [Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens](https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens)
 * [2026-12-02, 13:00:07](https://news.ycombinator.com/item?id=50728495) - [No New Crops](https://ambrook.com/offrange/perspective/no-new-crops)
