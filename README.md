@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-09, 05:08:06](https://news.ycombinator.com/item?id=50818663) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
 * [2026-12-09, 04:05:02](https://news.ycombinator.com/item?id=50818260) - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
 * [2026-12-09, 03:59:54](https://news.ycombinator.com/item?id=50818230) - [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
@@ -10,7 +11,6 @@
 * [2026-12-08, 19:57:30](https://news.ycombinator.com/item?id=50813672) - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 19:19:10](https://news.ycombinator.com/item?id=50813095) - [Vega](https://www.nianticspatial.com/blog/vega)
 * [2026-12-08, 18:25:27](https://news.ycombinator.com/item?id=50812260) - [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
-* [2026-12-08, 17:50:55](https://news.ycombinator.com/item?id=50811663) - [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 * [2026-12-08, 17:19:39](https://news.ycombinator.com/item?id=50811208) - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 * [2026-12-08, 17:15:28](https://news.ycombinator.com/item?id=50811152) - [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
 * [2026-12-08, 17:03:55](https://news.ycombinator.com/item?id=50810966) - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
