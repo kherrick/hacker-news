@@ -1,11 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
 * [2026-12-09, 22:02:28](https://news.ycombinator.com/item?id=50829626) - [Last Boring Slide](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
+* [2026-12-09, 21:57:34](https://news.ycombinator.com/item?id=50829555) - [Show HN: NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 * [2026-12-09, 21:12:15](https://news.ycombinator.com/item?id=50828924) - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
 * [2026-12-09, 21:04:49](https://news.ycombinator.com/item?id=50828826) - [13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
-* [2026-12-09, 21:02:22](https://news.ycombinator.com/item?id=50828791) - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
 * [2026-12-09, 20:56:23](https://news.ycombinator.com/item?id=50828710) - [ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting](https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l)
 * [2026-12-09, 20:34:25](https://news.ycombinator.com/item?id=50828392) - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 * [2026-12-09, 20:29:36](https://news.ycombinator.com/item?id=50828344) - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
@@ -27,7 +28,6 @@
 * [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
 * [2026-12-08, 19:57:30](https://news.ycombinator.com/item?id=50813672) - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 15:59:14](https://news.ycombinator.com/item?id=50810026) - [Solving the K8s-1M Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
-* [2026-12-06, 13:36:30](https://news.ycombinator.com/item?id=50783705) - [Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)
 * [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
 
