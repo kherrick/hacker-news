@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 20:34:25",
+      "https://news.ycombinator.com/item?id=50828392"
+    ],
+    [
+      "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 20:29:36",
       "https://news.ycombinator.com/item?id=50828344"
     ],
@@ -121,12 +131,32 @@
   ],
   [
     [
+      "2026-12-09, 14:30:26",
+      "https://news.ycombinator.com/item?id=50823019"
+    ],
+    [
+      "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
+      "https://thestickerkitchen.com"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 13:57:57",
       "https://news.ycombinator.com/item?id=50822639"
     ],
     [
       "SwiftCrossUI",
       "https://swiftcrossui.dev"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 13:21:22",
+      "https://news.ycombinator.com/item?id=50822260"
+    ],
+    [
+      "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "https://commonplace-technologies.github.io/kernel/testbed/"
     ]
   ],
   [
@@ -161,16 +191,6 @@
   ],
   [
     [
-      "2026-12-09, 06:28:47",
-      "https://news.ycombinator.com/item?id=50819142"
-    ],
-    [
-      "The Intel 8087 chip: logarithm algorithms",
-      "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 05:08:06",
       "https://news.ycombinator.com/item?id=50818663"
     ],
@@ -181,32 +201,12 @@
   ],
   [
     [
-      "2026-12-09, 03:59:54",
-      "https://news.ycombinator.com/item?id=50818230"
-    ],
-    [
-      "Building a networking switch ASIC chip",
-      "https://essenceia.github.io/projects/expresso/"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 03:30:24",
       "https://news.ycombinator.com/item?id=50818064"
     ],
     [
       "Anneal – Formal verification for Rust programs in Lean 4",
       "https://github.com/google/anneal"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 20:38:55",
-      "https://news.ycombinator.com/item?id=50814242"
-    ],
-    [
-      "What are OnlyFans creators really selling?",
-      "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling"
     ]
   ],
   [
