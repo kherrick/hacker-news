@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 22:28:01",
+      "https://news.ycombinator.com/item?id=50830002"
+    ],
+    [
+      "In software, anime tits are a good sign",
+      "https://blog.vaxry.net/articles/2026-animeTits"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 22:15:10",
       "https://news.ycombinator.com/item?id=50829799"
     ],
@@ -51,6 +61,16 @@
   ],
   [
     [
+      "2026-12-09, 21:28:45",
+      "https://news.ycombinator.com/item?id=50829150"
+    ],
+    [
+      "Spaceballs: The New One – Teaser Trailer [video]",
+      "https://www.youtube.com/watch?v=ykEF7XkoZUY"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 21:16:45",
       "https://news.ycombinator.com/item?id=50828982"
     ],
@@ -71,12 +91,12 @@
   ],
   [
     [
-      "2026-12-09, 21:04:49",
-      "https://news.ycombinator.com/item?id=50828826"
+      "2026-12-09, 21:03:04",
+      "https://news.ycombinator.com/item?id=50828804"
     ],
     [
-      "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
-      "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+      ".NET Framework flaw lets unauthenticated attackers run code",
+      "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
     ]
   ],
   [
@@ -241,42 +261,22 @@
   ],
   [
     [
-      "2026-12-09, 05:08:06",
-      "https://news.ycombinator.com/item?id=50818663"
-    ],
-    [
-      "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 03:30:24",
-      "https://news.ycombinator.com/item?id=50818064"
-    ],
-    [
-      "Anneal – Formal verification for Rust programs in Lean 4",
-      "https://github.com/google/anneal"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 19:57:30",
-      "https://news.ycombinator.com/item?id=50813672"
-    ],
-    [
-      "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "https://web.eecs.umich.edu/~paulgrub/essay.html"
-    ]
-  ],
-  [
-    [
       "2026-12-08, 15:59:14",
       "https://news.ycombinator.com/item?id=50810026"
     ],
     [
       "Solving the K8s-1M Problem",
       "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 13:36:30",
+      "https://news.ycombinator.com/item?id=50783705"
+    ],
+    [
+      "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf"
     ]
   ],
   [
