@@ -26,9 +26,9 @@
 * [2026-12-07, 21:11:10](https://news.ycombinator.com/item?id=50800730) - [The War Thunder Forum Closure](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)
 * [2026-12-06, 00:54:13](https://news.ycombinator.com/item?id=50779728) - [Show HN: Agora – The Project Explorer (2.5D/3D Civ style)](https://news.ycombinator.com/item?id=50779728)
 * [2026-12-05, 23:57:52](https://news.ycombinator.com/item?id=50779353) - [Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)](https://www.nature.com/articles/s43247-025-02904-y)
-* [2026-12-05, 20:37:56](https://news.ycombinator.com/item?id=50777569) - [Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)
 * [2026-12-05, 13:10:58](https://news.ycombinator.com/item?id=50773150) - [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)
 * [2026-12-04, 19:53:50](https://news.ycombinator.com/item?id=50765947) - [The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)
+* [2026-12-04, 13:00:07](https://news.ycombinator.com/item?id=50760154) - [Repair vs. Replace](https://kaverennedy.substack.com/p/repair-vs-replace)
 * [2026-12-03, 13:21:09](https://news.ycombinator.com/item?id=50745221) - [Solving the 1B Concurrent Connections (C1B) Problem on My Laptop](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/)
 
 ## [Archives](archives/index.md)
