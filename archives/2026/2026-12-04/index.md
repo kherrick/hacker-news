@@ -51,6 +51,7 @@
 * [2026-12-04, 11:26:34](https://news.ycombinator.com/item?id=50759372) - [OpenAI trails internal targets in year-end push to increase revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56)
 * [2026-12-04, 09:34:13](https://news.ycombinator.com/item?id=50758542) - [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
 * [2026-12-04, 09:15:31](https://news.ycombinator.com/item?id=50758376) - [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+* [2026-12-04, 08:25:46](https://news.ycombinator.com/item?id=50758002) - [Why put a certificate inside a certificate?](https://unmitigatedrisk.com/2026/12/why-put-a-certificate-inside-a-certificate/)
 * [2026-12-04, 07:29:18](https://news.ycombinator.com/item?id=50757548) - [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/)
 * [2026-12-04, 07:24:44](https://news.ycombinator.com/item?id=50757517) - [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
 * [2026-12-04, 06:34:56](https://news.ycombinator.com/item?id=50757204) - [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
