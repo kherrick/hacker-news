@@ -13,6 +13,7 @@
 * [2026-12-04, 20:58:12](https://news.ycombinator.com/item?id=50766754) - [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/)
 * [2026-12-04, 20:50:07](https://news.ycombinator.com/item?id=50766658) - [Style in body is now valid HTML](https://olliewilliams.xyz/blog/style-in-body-now-valid/)
 * [2026-12-04, 20:35:27](https://news.ycombinator.com/item?id=50766453) - [Minimax M4 Benchmarks on Artificial Analysis](https://artificialanalysis.ai/models/minimax-m4)
+* [2026-12-04, 19:53:50](https://news.ycombinator.com/item?id=50765947) - [The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)
 * [2026-12-04, 19:33:25](https://news.ycombinator.com/item?id=50765708) - [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64)
 * [2026-12-04, 19:32:35](https://news.ycombinator.com/item?id=50765700) - [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 * [2026-12-04, 19:27:47](https://news.ycombinator.com/item?id=50765632) - [The Busy Beaver Frontier (2020) [pdf]](https://www.scottaaronson.com/papers/bb.pdf)
