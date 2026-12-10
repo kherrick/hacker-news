@@ -40,6 +40,7 @@
 * [2026-12-08, 07:54:20](https://news.ycombinator.com/item?id=50805459) - [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
 * [2026-12-08, 07:52:09](https://news.ycombinator.com/item?id=50805448) - [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
 * [2026-12-08, 05:33:10](https://news.ycombinator.com/item?id=50804628) - [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
+* [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – turns whatever's playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 02:03:23](https://news.ycombinator.com/item?id=50803387) - [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
 * [2026-12-08, 01:43:08](https://news.ycombinator.com/item?id=50803268) - [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
 * [2026-12-08, 01:32:55](https://news.ycombinator.com/item?id=50803168) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
