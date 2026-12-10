@@ -14,6 +14,7 @@
 * [2026-12-10, 20:02:47](https://news.ycombinator.com/item?id=50843546) - [Nix Quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html)
 * [2026-12-10, 19:48:39](https://news.ycombinator.com/item?id=50843304) - [David Fowler has decided to leave Microsoft](https://twitter.com/davidfowl/status/2131099696584429998)
+* [2026-12-10, 19:46:33](https://news.ycombinator.com/item?id=50843268) - [Pistograph: Design and 3D print an apex relief](https://pistograph.com)
 * [2026-12-10, 19:46:01](https://news.ycombinator.com/item?id=50843262) - [How to Build a Jet Engine from Scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
 * [2026-12-10, 19:44:36](https://news.ycombinator.com/item?id=50843242) - [Worst. Car Rental. Ever.](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html)
 * [2026-12-10, 19:41:47](https://news.ycombinator.com/item?id=50843191) - [FlowLog is now 4x faster than Soufflé on static analysis](https://github.com/flowlog-rs/flowlog)
