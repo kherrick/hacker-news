@@ -50,6 +50,7 @@
 * [2026-12-09, 13:21:22](https://news.ycombinator.com/item?id=50822260) - [Show HN: A modeling kernel for architecture based on paper surfaces, built solo](https://commonplace-technologies.github.io/kernel/testbed/)
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
+* [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
 * [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)

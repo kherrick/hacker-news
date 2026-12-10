@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 13:32:14](https://news.ycombinator.com/item?id=50838007) - [\"Today is my last day at Anthropic\"](https://twitter.com/RyanRodemoyer2/status/2130823612852523146)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 * [2026-12-10, 12:48:51](https://news.ycombinator.com/item?id=50837498) - [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
 * [2026-12-10, 12:32:16](https://news.ycombinator.com/item?id=50837317) - [Unpatched Critical Vulnerabilities in Orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
@@ -14,7 +15,6 @@
 * [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
 * [2026-12-10, 02:39:35](https://news.ycombinator.com/item?id=50832741) - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
 * [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
-* [2026-12-10, 00:34:37](https://news.ycombinator.com/item?id=50831582) - [Oil Wells Hidden in Plain Sight in L.A](https://lamag.com/technology/hidden-oil-wells/)
 * [2026-12-10, 00:10:33](https://news.ycombinator.com/item?id=50831338) - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
@@ -22,7 +22,7 @@
 * [2026-12-09, 19:05:35](https://news.ycombinator.com/item?id=50827147) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
-* [2026-12-09, 01:41:49](https://news.ycombinator.com/item?id=50817298) - [Oranges (2002)](https://zefrank.com/oranges/)
+* [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 18:34:01](https://news.ycombinator.com/item?id=50812380) - [How to Cite a Fried Egg](https://joinreboot.org/p/how-to-cite-a-fried-egg)
 * [2026-12-08, 13:18:55](https://news.ycombinator.com/item?id=50807851) - [Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/)
