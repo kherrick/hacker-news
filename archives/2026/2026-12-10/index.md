@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 17:04:23](https://news.ycombinator.com/item?id=50840859) - [What 490k people told Anthropic they want from AI](https://institute.anthropic.com/your-thoughts-on-ai/)
 * [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 14:57:43](https://news.ycombinator.com/item?id=50839045) - [Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement](https://whyileftgoogle.ai/)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
