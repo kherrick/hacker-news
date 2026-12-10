@@ -5,7 +5,6 @@
 * [2026-12-10, 05:26:16](https://news.ycombinator.com/item?id=50833907) - [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
 * [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
 * [2026-12-10, 04:24:35](https://news.ycombinator.com/item?id=50833479) - [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
-* [2026-12-10, 04:03:30](https://news.ycombinator.com/item?id=50833330) - [Why haven't quantum computers factored 21 yet?](https://algassert.com/post/2500)
 * [2026-12-10, 02:39:35](https://news.ycombinator.com/item?id=50832741) - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
 * [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
 * [2026-12-10, 00:34:37](https://news.ycombinator.com/item?id=50831582) - [Oil Wells Hidden in Plain Sight in L.A](https://lamag.com/technology/hidden-oil-wells/)
@@ -29,6 +28,7 @@
 * [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – Turns whatever’s playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 03:46:14](https://news.ycombinator.com/item?id=50803988) - [How the Heck Do Touchscreens Work? (An Interactive Exploration)](https://perthirtysix.com/how-the-heck-do-touchscreens-work)
 * [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
+* [2026-12-07, 10:05:13](https://news.ycombinator.com/item?id=50793339) - [Learning differential equations from noisy time series on CPU in O(1) memory](https://causisresearch.com/notes/odes-in-constant-memory/)
 * [2026-12-06, 16:16:35](https://news.ycombinator.com/item?id=50784972) - [Ancient islanders ferried wallabies across the open sea](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)
 
 ## [Archives](archives/index.md)

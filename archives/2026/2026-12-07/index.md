@@ -27,6 +27,7 @@
 * [2026-12-07, 11:53:21](https://news.ycombinator.com/item?id=50794140) - [The smooth 4D Poincaré conjecture is apparently false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)
 * [2026-12-07, 11:35:17](https://news.ycombinator.com/item?id=50793983) - [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
 * [2026-12-07, 10:46:20](https://news.ycombinator.com/item?id=50793627) - [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
+* [2026-12-07, 10:05:13](https://news.ycombinator.com/item?id=50793339) - [Learning differential equations from noisy time series on CPU in O(1) memory](https://causisresearch.com/notes/odes-in-constant-memory/)
 * [2026-12-07, 09:06:27](https://news.ycombinator.com/item?id=50792971) - [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/)
 * [2026-12-07, 08:43:46](https://news.ycombinator.com/item?id=50792816) - [So all software is free as in money now?](https://matduggan.com/so-all-software-is-free-as-in-money-now/)
 * [2026-12-07, 08:28:33](https://news.ycombinator.com/item?id=50792703) - [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)
