@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-10, 17:17:34",
+      "https://news.ycombinator.com/item?id=50841026"
+    ],
+    [
+      "Gemini Transcribe 1",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 17:14:05",
+      "https://news.ycombinator.com/item?id=50840975"
+    ],
+    [
+      "GitHub Issues, Again",
+      "https://news.ycombinator.com/item?id=50840975"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 17:04:23",
       "https://news.ycombinator.com/item?id=50840859"
     ],
@@ -131,16 +151,6 @@
   ],
   [
     [
-      "2026-12-10, 06:20:01",
-      "https://news.ycombinator.com/item?id=50834275"
-    ],
-    [
-      "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "https://github.com/apple-aiml-research/ml-simplefold"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 04:39:10",
       "https://news.ycombinator.com/item?id=50833569"
     ],
@@ -187,16 +197,6 @@
     [
       "Olo – A whole desktop for Linux, in the spirit of BeOS",
       "https://olo-desktop.com/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 21:03:04",
-      "https://news.ycombinator.com/item?id=50828804"
-    ],
-    [
-      ".NET Framework flaw lets unauthenticated attackers run code",
-      "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
     ]
   ],
   [
