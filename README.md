@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [ShinyHunters' FBI hack hit 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
@@ -26,7 +27,6 @@
 * [2026-12-08, 13:18:55](https://news.ycombinator.com/item?id=50807851) - [Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/)
 * [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – Turns whatever’s playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 01:55:28](https://news.ycombinator.com/item?id=50803339) - [Beyond Booleans (2025)](https://overreacted.io/beyond-booleans/)
-* [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 16:44:04](https://news.ycombinator.com/item?id=50797314) - [C# NATS: C# AI and distributed computing](https://github.com/nats-io/nats.net)
 * [2026-12-07, 10:05:13](https://news.ycombinator.com/item?id=50793339) - [Learning differential equations from noisy time series on CPU in O(1) memory](https://causisresearch.com/notes/odes-in-constant-memory/)
