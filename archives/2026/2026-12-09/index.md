@@ -49,6 +49,7 @@
 * [2026-12-09, 13:57:57](https://news.ycombinator.com/item?id=50822639) - [SwiftCrossUI](https://swiftcrossui.dev)
 * [2026-12-09, 13:21:22](https://news.ycombinator.com/item?id=50822260) - [Show HN: A modeling kernel for architecture based on paper surfaces, built solo](https://commonplace-technologies.github.io/kernel/testbed/)
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
+* [2026-12-09, 13:04:29](https://news.ycombinator.com/item?id=50822096) - [Tank Museum now closed as water pours in from 264 separate leaks](https://www.forcesnews.com/technology/land-vehicles/tank-museum-now-closed-until-further-notice-water-pours-264-separate-leaks)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
