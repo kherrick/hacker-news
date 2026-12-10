@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-10, 22:11:26](https://news.ycombinator.com/item?id=50845418) - [Netanyahu is ousted as prime minister of Israel](https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc)
+* [2026-12-10, 22:24:02](https://news.ycombinator.com/item?id=50845570) - [Foreign Hackers Reportedly Breached U.S. Cyber Command](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
+* [2026-12-10, 20:38:34](https://news.ycombinator.com/item?id=50844068) - [Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o)
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:06:35](https://news.ycombinator.com/item?id=50843623) - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
@@ -21,7 +22,6 @@
 * [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-* [2026-12-10, 12:48:51](https://news.ycombinator.com/item?id=50837498) - [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
 * [2026-12-10, 12:11:35](https://news.ycombinator.com/item?id=50837118) - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
 * [2026-12-10, 11:14:54](https://news.ycombinator.com/item?id=50836606) - [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
 * [2026-12-10, 10:10:33](https://news.ycombinator.com/item?id=50836021) - [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
