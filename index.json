@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-10, 20:38:34",
-      "https://news.ycombinator.com/item?id=50844068"
-    ],
-    [
-      "Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel",
-      "https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 20:24:57",
       "https://news.ycombinator.com/item?id=50843876"
     ],
@@ -107,6 +97,16 @@
     [
       "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
       "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 19:38:22",
+      "https://news.ycombinator.com/item?id=50843142"
+    ],
+    [
+      "What's going on here, with this human?",
+      "https://grahamduncan.blog/whats-going-on-here/"
     ]
   ],
   [
@@ -251,6 +251,16 @@
   ],
   [
     [
+      "2026-12-09, 04:29:14",
+      "https://news.ycombinator.com/item?id=50818409"
+    ],
+    [
+      "Making Sense of RP2350 DMA Data Requests",
+      "https://www.linusakesson.net/programming/rp2350/dreq.php"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 01:34:33",
       "https://news.ycombinator.com/item?id=50817238"
     ],
@@ -287,16 +297,6 @@
     [
       "Raspberry Pi 5 sees suspend to RAM support",
       "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 07:42:20",
-      "https://news.ycombinator.com/item?id=50792353"
-    ],
-    [
-      "The Future of Transistor Wires Is the Topological Conductor",
-      "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
     ]
   ]
 ]
