@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
 * [2026-12-10, 04:24:35](https://news.ycombinator.com/item?id=50833479) - [US draft law that could restrict publication of open weights AI models [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 * [2026-12-10, 02:39:35](https://news.ycombinator.com/item?id=50832741) - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
 * [2026-12-10, 02:15:30](https://news.ycombinator.com/item?id=50832504) - [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)
