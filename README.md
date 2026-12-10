@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-10, 13:32:14](https://news.ycombinator.com/item?id=50838007) - [\"Today is my last day at Anthropic\"](https://twitter.com/RyanRodemoyer2/status/2130823612852523146)
+* [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 * [2026-12-10, 12:48:51](https://news.ycombinator.com/item?id=50837498) - [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
 * [2026-12-10, 12:32:16](https://news.ycombinator.com/item?id=50837317) - [Unpatched Critical Vulnerabilities in Orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
