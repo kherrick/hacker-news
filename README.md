@@ -1,8 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-10, 18:25:25](https://news.ycombinator.com/item?id=50842022) - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
+* [2026-12-10, 18:03:56](https://news.ycombinator.com/item?id=50841671) - [Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://www.youtube.com/watch?v=claxN4oxDuY)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
-* [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts non-AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+* [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
+* [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accept non-AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [ShinyHunters' FBI hack hit 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
@@ -19,7 +21,6 @@
 * [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
 * [2026-12-10, 00:43:23](https://news.ycombinator.com/item?id=50831660) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
-* [2026-12-09, 21:03:04](https://news.ycombinator.com/item?id=50828804) - [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 21:06:14](https://news.ycombinator.com/item?id=50814585) - [OpenWrt: Changes to the Security Support Policy](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html)
@@ -28,7 +29,6 @@
 * [2026-12-08, 01:55:28](https://news.ycombinator.com/item?id=50803339) - [Beyond Booleans (2025)](https://overreacted.io/beyond-booleans/)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 16:44:04](https://news.ycombinator.com/item?id=50797314) - [C# NATS: C# AI and distributed computing](https://github.com/nats-io/nats.net)
-* [2026-12-07, 10:05:13](https://news.ycombinator.com/item?id=50793339) - [Learning differential equations from noisy time series on CPU in O(1) memory](https://causisresearch.com/notes/odes-in-constant-memory/)
 * [2026-12-07, 07:42:20](https://news.ycombinator.com/item?id=50792353) - [The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors)
 
 ## [Archives](archives/index.md)

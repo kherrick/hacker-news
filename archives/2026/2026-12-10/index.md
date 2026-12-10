@@ -5,9 +5,11 @@
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
 * [2026-12-10, 18:25:25](https://news.ycombinator.com/item?id=50842022) - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
+* [2026-12-10, 18:03:56](https://news.ycombinator.com/item?id=50841671) - [Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://www.youtube.com/watch?v=claxN4oxDuY)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 * [2026-12-10, 17:14:05](https://news.ycombinator.com/item?id=50840975) - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
 * [2026-12-10, 17:04:23](https://news.ycombinator.com/item?id=50840859) - [What 490k people told Anthropic they want from AI](https://institute.anthropic.com/your-thoughts-on-ai/)
+* [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
 * [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 14:57:43](https://news.ycombinator.com/item?id=50839045) - [Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement](https://whyileftgoogle.ai/)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
