@@ -26,9 +26,9 @@
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 13:57:57](https://news.ycombinator.com/item?id=50822639) - [SwiftCrossUI](https://swiftcrossui.dev)
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
-* [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
 * [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
+* [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
 
 ## [Archives](archives/index.md)
