@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-10, 20:01:47",
+      "https://news.ycombinator.com/item?id=50843521"
+    ],
+    [
+      "Attention (Really) Is All You Need",
+      "https://nickalexander.org/attention-really-is-all-you-need.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 19:46:01",
+      "https://news.ycombinator.com/item?id=50843262"
+    ],
+    [
+      "How to Build a Jet Engine from Scratch [video]",
+      "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 19:17:07",
       "https://news.ycombinator.com/item?id=50842801"
     ],
@@ -157,26 +177,6 @@
     [
       "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 10:04:07",
-      "https://news.ycombinator.com/item?id=50835970"
-    ],
-    [
-      "Why Postgres synchronous replication doesn't have to cost 3x",
-      "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 08:34:00",
-      "https://news.ycombinator.com/item?id=50835309"
-    ],
-    [
-      "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
     ]
   ],
   [
