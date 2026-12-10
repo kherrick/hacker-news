@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
 * [2026-12-10, 20:48:43](https://news.ycombinator.com/item?id=50844197) - [Bring Back Netbooks Please](https://jetgirl.art/bring-back-netbooks-please/)
 * [2026-12-10, 20:38:34](https://news.ycombinator.com/item?id=50844068) - [Nethanyahu Ousted from Power](https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/)
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)

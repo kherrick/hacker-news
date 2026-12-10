@@ -35,6 +35,7 @@
 * [2026-12-07, 08:28:33](https://news.ycombinator.com/item?id=50792703) - [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)
 * [2026-12-07, 07:42:20](https://news.ycombinator.com/item?id=50792353) - [The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors)
 * [2026-12-07, 07:08:03](https://news.ycombinator.com/item?id=50792109) - [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
+* [2026-12-07, 06:03:19](https://news.ycombinator.com/item?id=50791691) - [Refurb weekend: Silicon Graphics Fuel ... times two](http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
 * [2026-12-07, 03:41:28](https://news.ycombinator.com/item?id=50790743) - [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
 * [2026-12-07, 03:31:52](https://news.ycombinator.com/item?id=50790663) - [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
 * [2026-12-07, 03:19:31](https://news.ycombinator.com/item?id=50790598) - [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
