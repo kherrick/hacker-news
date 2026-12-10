@@ -4,7 +4,6 @@
 * [2026-12-10, 10:04:07](https://news.ycombinator.com/item?id=50835970) - [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
 * [2026-12-10, 10:00:28](https://news.ycombinator.com/item?id=50835942) - [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
 * [2026-12-10, 09:37:38](https://news.ycombinator.com/item?id=50835779) - [Stolen ebike recovery, the FLIT way](https://flit.bike/stolen-ebike-recovery-the-flit-way/)
-* [2026-12-10, 09:25:20](https://news.ycombinator.com/item?id=50835699) - [Ask HN: Where Is the AI Productivity?](https://news.ycombinator.com/item?id=50835699)
 * [2026-12-10, 08:34:00](https://news.ycombinator.com/item?id=50835309) - [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)
 * [2026-12-10, 06:20:01](https://news.ycombinator.com/item?id=50834275) - [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
 * [2026-12-10, 05:26:16](https://news.ycombinator.com/item?id=50833907) - [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
@@ -21,7 +20,9 @@
 * [2026-12-09, 18:43:50](https://news.ycombinator.com/item?id=50826766) - [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197)
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
+* [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks like the intelligence explosion will happen in 2027 after all](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
+* [2026-12-09, 01:41:49](https://news.ycombinator.com/item?id=50817298) - [Oranges (2002)](https://zefrank.com/oranges/)
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
 * [2026-12-08, 13:18:55](https://news.ycombinator.com/item?id=50807851) - [Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/)
@@ -29,7 +30,6 @@
 * [2026-12-08, 03:46:14](https://news.ycombinator.com/item?id=50803988) - [How the Heck Do Touchscreens Work? (An Interactive Exploration)](https://perthirtysix.com/how-the-heck-do-touchscreens-work)
 * [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-07, 10:05:13](https://news.ycombinator.com/item?id=50793339) - [Learning differential equations from noisy time series on CPU in O(1) memory](https://causisresearch.com/notes/odes-in-constant-memory/)
-* [2026-12-06, 16:16:35](https://news.ycombinator.com/item?id=50784972) - [Ancient islanders ferried wallabies across the open sea](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)
 
 ## [Archives](archives/index.md)
 
