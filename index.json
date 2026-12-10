@@ -1,12 +1,42 @@
 [
   [
     [
+      "2026-12-10, 19:17:07",
+      "https://news.ycombinator.com/item?id=50842801"
+    ],
+    [
+      "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 19:11:45",
       "https://news.ycombinator.com/item?id=50842707"
     ],
     [
       "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
       "https://maccus.fr/en/deepseek-ipo-250-billion/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 18:59:11",
+      "https://news.ycombinator.com/item?id=50842509"
+    ],
+    [
+      "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "https://twitter.com/superalesha/status/2130956967006908910"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 18:55:46",
+      "https://news.ycombinator.com/item?id=50842439"
+    ],
+    [
+      "Claude likes to silently change your contracts",
+      "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
     ]
   ],
   [
@@ -57,16 +87,6 @@
     [
       "Does YC still accept non-AI startups since most of the hype is all about AI?",
       "https://news.ycombinator.com/item?id=50840177"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 14:31:13",
-      "https://news.ycombinator.com/item?id=50838714"
-    ],
-    [
-      "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
-      "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
     ]
   ],
   [
@@ -181,32 +201,12 @@
   ],
   [
     [
-      "2026-12-10, 01:10:32",
-      "https://news.ycombinator.com/item?id=50831882"
-    ],
-    [
-      "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "https://www.fortiguard.com/psirt/FG-IR-26-290"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 00:43:23",
       "https://news.ycombinator.com/item?id=50831660"
     ],
     [
       "The x86-64 levels do not match the hardware",
       "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 21:29:44",
-      "https://news.ycombinator.com/item?id=50829167"
-    ],
-    [
-      "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "https://olo-desktop.com/"
     ]
   ],
   [
