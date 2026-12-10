@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 09:45:07](https://news.ycombinator.com/item?id=50835828) - [I'm funding my open source CMS with $300K](https://hatamoto.dev/post/funding-hatamoto-300k-no-vc)
 * [2026-12-10, 06:51:04](https://news.ycombinator.com/item?id=50834526) - [macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled](https://lapcatsoftware.com/articles/2026/12/3.html)
 * [2026-12-10, 06:20:01](https://news.ycombinator.com/item?id=50834275) - [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
 * [2026-12-10, 05:26:16](https://news.ycombinator.com/item?id=50833907) - [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
@@ -12,7 +13,6 @@
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 * [2026-12-09, 21:03:04](https://news.ycombinator.com/item?id=50828804) - [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
-* [2026-12-09, 20:29:36](https://news.ycombinator.com/item?id=50828344) - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
 * [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 * [2026-12-09, 19:05:35](https://news.ycombinator.com/item?id=50827147) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-09, 18:43:50](https://news.ycombinator.com/item?id=50826766) - [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197)
