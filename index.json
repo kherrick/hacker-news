@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 19:11:45",
+      "https://news.ycombinator.com/item?id=50842707"
+    ],
+    [
+      "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "https://maccus.fr/en/deepseek-ipo-250-billion/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 18:42:38",
       "https://news.ycombinator.com/item?id=50842243"
     ],
@@ -181,22 +191,12 @@
   ],
   [
     [
-      "2026-12-10, 02:39:35",
-      "https://news.ycombinator.com/item?id=50832741"
+      "2026-12-10, 00:43:23",
+      "https://news.ycombinator.com/item?id=50831660"
     ],
     [
-      "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "https://github.com/facebookresearch/universal-brain"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 01:10:32",
-      "https://news.ycombinator.com/item?id=50831882"
-    ],
-    [
-      "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "https://www.fortiguard.com/psirt/FG-IR-26-290"
+      "The x86-64 levels do not match the hardware",
+      "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
     ]
   ],
   [
@@ -207,6 +207,16 @@
     [
       "Olo – A whole desktop for Linux, in the spirit of BeOS",
       "https://olo-desktop.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 13:04:29",
+      "https://news.ycombinator.com/item?id=50822096"
+    ],
+    [
+      "Tank Museum now closed as water pours in from 264 separate leaks",
+      "https://www.forcesnews.com/technology/land-vehicles/tank-museum-now-closed-until-further-notice-water-pours-264-separate-leaks"
     ]
   ],
   [
@@ -237,16 +247,6 @@
     [
       "OpenWrt: Changes to the Security Support Policy",
       "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 18:34:01",
-      "https://news.ycombinator.com/item?id=50812380"
-    ],
-    [
-      "How to Cite a Fried Egg",
-      "https://joinreboot.org/p/how-to-cite-a-fried-egg"
     ]
   ],
   [
