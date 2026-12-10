@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
+* [2026-12-10, 20:38:34](https://news.ycombinator.com/item?id=50844068) - [Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel](https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/)
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:06:35](https://news.ycombinator.com/item?id=50843623) - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
 * [2026-12-10, 20:05:21](https://news.ycombinator.com/item?id=50843600) - [German restaurant serves up the full grandma experience](https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html)
-* [2026-12-10, 19:46:33](https://news.ycombinator.com/item?id=50843268) - [Pistograph: Design and 3D print an apex relief](https://pistograph.com)
 * [2026-12-10, 19:46:01](https://news.ycombinator.com/item?id=50843262) - [How to Build a Jet Engine from Scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
 * [2026-12-10, 19:44:36](https://news.ycombinator.com/item?id=50843242) - [Worst. Car Rental. Ever.](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html)
 * [2026-12-10, 19:40:09](https://news.ycombinator.com/item?id=50843169) - [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)
