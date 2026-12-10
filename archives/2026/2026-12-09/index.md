@@ -59,6 +59,7 @@
 * [2026-12-09, 03:59:54](https://news.ycombinator.com/item?id=50818230) - [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
 * [2026-12-09, 03:39:24](https://news.ycombinator.com/item?id=50818115) - [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)
 * [2026-12-09, 03:30:24](https://news.ycombinator.com/item?id=50818064) - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+* [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-09, 00:33:18](https://news.ycombinator.com/item?id=50816789) - [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)
 * [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
 * [2026-12-09, 00:32:14](https://news.ycombinator.com/item?id=50816784) - [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
