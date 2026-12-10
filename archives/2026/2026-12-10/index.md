@@ -4,8 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 10:04:07](https://news.ycombinator.com/item?id=50835970) - [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
+* [2026-12-10, 10:00:28](https://news.ycombinator.com/item?id=50835942) - [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
 * [2026-12-10, 09:45:07](https://news.ycombinator.com/item?id=50835828) - [I'm funding my open source CMS with $300K](https://hatamoto.dev/post/funding-hatamoto-300k-no-vc)
 * [2026-12-10, 09:37:38](https://news.ycombinator.com/item?id=50835779) - [Stolen ebike recovery, the FLIT way](https://flit.bike/stolen-ebike-recovery-the-flit-way/)
+* [2026-12-10, 09:25:20](https://news.ycombinator.com/item?id=50835699) - [Ask HN: Where Is the AI Productivity?](https://news.ycombinator.com/item?id=50835699)
 * [2026-12-10, 08:34:00](https://news.ycombinator.com/item?id=50835309) - [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)
 * [2026-12-10, 06:51:04](https://news.ycombinator.com/item?id=50834526) - [macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled](https://lapcatsoftware.com/articles/2026/12/3.html)
 * [2026-12-10, 06:20:01](https://news.ycombinator.com/item?id=50834275) - [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
