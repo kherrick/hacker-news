@@ -5,7 +5,7 @@
 * [2026-12-10, 00:56:54](https://news.ycombinator.com/item?id=50831784) - [Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com)
 * [2026-12-10, 00:38:34](https://news.ycombinator.com/item?id=50831621) - [Nvidia Just Issued a Slew of New Warnings About Problems with Its Business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
 * [2026-12-10, 00:38:07](https://news.ycombinator.com/item?id=50831613) - [Free Domainsproject.org Tool – Domain Overview](https://domainsproject.org/tools/overview)
-* [2026-12-10, 00:15:20](https://news.ycombinator.com/item?id=50831385) - [I rebuilt Chromium in Rust to reduce the memory overhead](https://github.com/ShikeChen01/feather-browser)
+* [2026-12-10, 00:34:37](https://news.ycombinator.com/item?id=50831582) - [Oil Wells Hidden in Plain Sight in L.A](https://lamag.com/technology/hidden-oil-wells/)
 * [2026-12-10, 00:10:33](https://news.ycombinator.com/item?id=50831338) - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
 * [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
 * [2026-12-09, 21:50:25](https://news.ycombinator.com/item?id=50829443) - [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts)
@@ -28,7 +28,7 @@
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
-* [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
+* [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
 * [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
 
 ## [Archives](archives/index.md)
