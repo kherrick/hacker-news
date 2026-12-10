@@ -1,12 +1,12 @@
 [
   [
     [
-      "2026-12-10, 09:45:07",
-      "https://news.ycombinator.com/item?id=50835828"
+      "2026-12-10, 10:04:07",
+      "https://news.ycombinator.com/item?id=50835970"
     ],
     [
-      "I'm funding my open source CMS with $300K",
-      "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc"
+      "Why Postgres synchronous replication doesn't have to cost 3x",
+      "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
     ]
   ],
   [
@@ -17,6 +17,16 @@
     [
       "Stolen ebike recovery, the FLIT way",
       "https://flit.bike/stolen-ebike-recovery-the-flit-way/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 09:25:20",
+      "https://news.ycombinator.com/item?id=50835699"
+    ],
+    [
+      "Ask HN: Where Is the AI Productivity?",
+      "https://news.ycombinator.com/item?id=50835699"
     ]
   ],
   [
@@ -187,16 +197,6 @@
     [
       "Theta – A foundation model trained on neural network weights directly",
       "https://weightspacelabs.ai/theta/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 13:08:53",
-      "https://news.ycombinator.com/item?id=50822139"
-    ],
-    [
-      "Looks like the intelligence explosion will happen in 2027 after all",
-      "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
     ]
   ],
   [
