@@ -14,6 +14,7 @@
 * [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-07, 19:11:24](https://news.ycombinator.com/item?id=50799160) - [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
 * [2026-12-07, 18:46:09](https://news.ycombinator.com/item?id=50798828) - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+* [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 17:37:36](https://news.ycombinator.com/item?id=50797973) - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
 * [2026-12-07, 17:01:25](https://news.ycombinator.com/item?id=50797518) - [Converge (YC S23) is hiring a product engineer (NYC)](https://www.runconverge.com/careers/product-engineer)
 * [2026-12-07, 17:00:54](https://news.ycombinator.com/item?id=50797510) - [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
