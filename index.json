@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 00:10:33",
+      "https://news.ycombinator.com/item?id=50831338"
+    ],
+    [
+      "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 22:38:06",
       "https://news.ycombinator.com/item?id=50830140"
     ],
@@ -47,6 +57,16 @@
     [
       "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
       "https://nearauth.ai/continuous-authentication"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 21:50:25",
+      "https://news.ycombinator.com/item?id=50829443"
+    ],
+    [
+      "Anthropic announces Explore, a Claude artifacts app store",
+      "https://claude.com/resources/articles/explore-artifacts"
     ]
   ],
   [
@@ -237,26 +257,6 @@
     [
       "Ask HN: What are the best resources/examples for writing well?",
       "https://news.ycombinator.com/item?id=50820868"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 08:25:08",
-      "https://news.ycombinator.com/item?id=50820041"
-    ],
-    [
-      "We Are All Playable Characters",
-      "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 03:30:24",
-      "https://news.ycombinator.com/item?id=50818064"
-    ],
-    [
-      "Anneal – Formal verification for Rust programs in Lean 4",
-      "https://github.com/google/anneal"
     ]
   ],
   [
