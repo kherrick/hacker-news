@@ -14,6 +14,7 @@
 * [2026-12-08, 19:19:10](https://news.ycombinator.com/item?id=50813095) - [Vega](https://www.nianticspatial.com/blog/vega)
 * [2026-12-08, 19:15:16](https://news.ycombinator.com/item?id=50813038) - [Why I worry about superhuman AI persuasion](https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion)
 * [2026-12-08, 18:55:56](https://news.ycombinator.com/item?id=50812735) - [A.I. may threaten vital tool for digital security, NSA fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ)
+* [2026-12-08, 18:34:01](https://news.ycombinator.com/item?id=50812380) - [How to Cite a Fried Egg](https://joinreboot.org/p/how-to-cite-a-fried-egg)
 * [2026-12-08, 18:25:27](https://news.ycombinator.com/item?id=50812260) - [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
 * [2026-12-08, 17:50:55](https://news.ycombinator.com/item?id=50811663) - [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 * [2026-12-08, 17:19:39](https://news.ycombinator.com/item?id=50811208) - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
