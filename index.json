@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 17:04:23",
+      "https://news.ycombinator.com/item?id=50840859"
+    ],
+    [
+      "What 490k people told Anthropic they want from AI",
+      "https://institute.anthropic.com/your-thoughts-on-ai/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 16:14:23",
       "https://news.ycombinator.com/item?id=50840177"
     ],
@@ -171,16 +181,6 @@
   ],
   [
     [
-      "2026-12-10, 00:10:33",
-      "https://news.ycombinator.com/item?id=50831338"
-    ],
-    [
-      "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 21:29:44",
       "https://news.ycombinator.com/item?id=50829167"
     ],
@@ -197,16 +197,6 @@
     [
       ".NET Framework flaw lets unauthenticated attackers run code",
       "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 18:16:47",
-      "https://news.ycombinator.com/item?id=50826306"
-    ],
-    [
-      "The internet needs new locks. Don't let NSA pick them",
-      "https://soghoian.net/blog/internet-needs-new-locks/"
     ]
   ],
   [
@@ -297,6 +287,16 @@
     [
       "Learning differential equations from noisy time series on CPU in O(1) memory",
       "https://causisresearch.com/notes/odes-in-constant-memory/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 07:42:20",
+      "https://news.ycombinator.com/item?id=50792353"
+    ],
+    [
+      "The Future of Transistor Wires Is the Topological Conductor",
+      "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
     ]
   ]
 ]
