@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 10:10:33",
+      "https://news.ycombinator.com/item?id=50836021"
+    ],
+    [
+      "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 10:04:07",
       "https://news.ycombinator.com/item?id=50835970"
     ],
@@ -287,16 +297,6 @@
     [
       "Learning differential equations from noisy time series on CPU in O(1) memory",
       "https://causisresearch.com/notes/odes-in-constant-memory/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 16:16:35",
-      "https://news.ycombinator.com/item?id=50784972"
-    ],
-    [
-      "Ancient islanders ferried wallabies across the open sea",
-      "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
     ]
   ]
 ]
