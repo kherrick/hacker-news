@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+* [2026-12-10, 00:15:20](https://news.ycombinator.com/item?id=50831385) - [I rebuilt Chromium in Rust to reduce the memory overhead](https://github.com/ShikeChen01/feather-browser)
 * [2026-12-10, 00:10:33](https://news.ycombinator.com/item?id=50831338) - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
-* [2026-12-09, 22:38:06](https://news.ycombinator.com/item?id=50830140) - [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
 * [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
 * [2026-12-09, 22:15:02](https://news.ycombinator.com/item?id=50829796) - [Bluefin goes distroless, rebuilt on GNOME OS from source](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 * [2026-12-09, 22:07:02](https://news.ycombinator.com/item?id=50829695) - [Nvidia 10Q](https://www.sec.gov/edgar/browse/?CIK=1045810)
@@ -22,7 +23,6 @@
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 17:01:47](https://news.ycombinator.com/item?id=50825254) - [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
-* [2026-12-09, 14:23:33](https://news.ycombinator.com/item?id=50822944) - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
 * [2026-12-09, 13:57:57](https://news.ycombinator.com/item?id=50822639) - [SwiftCrossUI](https://swiftcrossui.dev)
 * [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 12:34:13](https://news.ycombinator.com/item?id=50821821) - [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
