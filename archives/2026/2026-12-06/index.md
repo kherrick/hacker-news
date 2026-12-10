@@ -27,6 +27,7 @@
 * [2026-12-06, 16:35:19](https://news.ycombinator.com/item?id=50785139) - [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](https://cactuscompute.com/blog/mirage)
 * [2026-12-06, 16:32:32](https://news.ycombinator.com/item?id=50785118) - [Project Gutenberg stuck offline after vandal turns book pages into link farm](https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326)
 * [2026-12-06, 16:20:37](https://news.ycombinator.com/item?id=50785014) - [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+* [2026-12-06, 16:16:35](https://news.ycombinator.com/item?id=50784972) - [Ancient islanders ferried wallabies across the open sea](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)
 * [2026-12-06, 16:04:41](https://news.ycombinator.com/item?id=50784883) - [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
 * [2026-12-06, 15:14:05](https://news.ycombinator.com/item?id=50784426) - [Confessions of a Good Samaritan Coder](https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/)
 * [2026-12-06, 14:53:46](https://news.ycombinator.com/item?id=50784250) - [The drive to 'daylight' London's buried waterways](https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight)
