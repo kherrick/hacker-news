@@ -20,7 +20,7 @@
 * [2026-12-09, 18:43:50](https://news.ycombinator.com/item?id=50826766) - [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197)
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
-* [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
+* [2026-12-09, 13:08:53](https://news.ycombinator.com/item?id=50822139) - [Looks like the intelligence explosion will happen in 2027 after all](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
 * [2026-12-09, 01:41:49](https://news.ycombinator.com/item?id=50817298) - [Oranges (2002)](https://zefrank.com/oranges/)
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
