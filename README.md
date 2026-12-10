@@ -11,6 +11,7 @@
 * [2026-12-10, 19:44:36](https://news.ycombinator.com/item?id=50843242) - [Worst. Car Rental. Ever.](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html)
 * [2026-12-10, 19:40:09](https://news.ycombinator.com/item?id=50843169) - [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
+* [2026-12-10, 19:38:22](https://news.ycombinator.com/item?id=50843142) - [What's going on here, with this human?](https://grahamduncan.blog/whats-going-on-here/)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
@@ -29,7 +30,6 @@
 * [2026-12-08, 02:31:32](https://news.ycombinator.com/item?id=50803561) - [Die Hards in Conway's Game of Life](https://conwaylife.com/wiki/Die_hard)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 07:42:20](https://news.ycombinator.com/item?id=50792353) - [The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors)
-* [2026-12-07, 06:03:19](https://news.ycombinator.com/item?id=50791691) - [Refurb weekend: Silicon Graphics Fuel ... times two](http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
 
 ## [Archives](archives/index.md)
 
