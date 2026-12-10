@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 04:39:10",
+      "https://news.ycombinator.com/item?id=50833569"
+    ],
+    [
+      "Run iOS 27 as an App on Android",
+      "https://github.com/tiann/iDroid"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 04:24:35",
       "https://news.ycombinator.com/item?id=50833479"
     ],
@@ -41,16 +51,6 @@
   ],
   [
     [
-      "2026-12-10, 00:56:54",
-      "https://news.ycombinator.com/item?id=50831784"
-    ],
-    [
-      "Show HN: Canaryfile. Post-quantum E2EE file sending",
-      "https://canaryfile.com"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 00:38:34",
       "https://news.ycombinator.com/item?id=50831621"
     ],
@@ -77,16 +77,6 @@
     [
       "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
       "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 22:15:10",
-      "https://news.ycombinator.com/item?id=50829799"
-    ],
-    [
-      "Zerostack Client SDK – the Unix-like library for building agents",
-      "https://crates.io/crates/zerostack-client-sdk"
     ]
   ],
   [
@@ -245,7 +235,7 @@
       "https://news.ycombinator.com/item?id=50822139"
     ],
     [
-      "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "Looks like the intelligence explosion will happen in 2027 after all",
       "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
     ]
   ],
@@ -297,6 +287,16 @@
     [
       "Ancient islanders ferried wallabies across the open sea",
       "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
+    ]
+  ],
+  [
+    [
+      "2026-12-06, 03:20:29",
+      "https://news.ycombinator.com/item?id=50780575"
+    ],
+    [
+      "The 10 Levels of Shader Math",
+      "https://fragcoord.xyz/t/tf1bv2g5"
     ]
   ]
 ]
