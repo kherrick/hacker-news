@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 12:11:35](https://news.ycombinator.com/item?id=50837118) - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
 * [2026-12-10, 11:14:54](https://news.ycombinator.com/item?id=50836606) - [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
 * [2026-12-10, 10:10:33](https://news.ycombinator.com/item?id=50836021) - [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 * [2026-12-10, 10:04:07](https://news.ycombinator.com/item?id=50835970) - [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
