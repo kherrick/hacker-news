@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html)
+* [2026-12-10, 19:46:01](https://news.ycombinator.com/item?id=50843262) - [How to Build a Jet Engine from Scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
 * [2026-12-10, 18:59:11](https://news.ycombinator.com/item?id=50842509) - [Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910)

@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html)
+* [2026-12-10, 19:46:01](https://news.ycombinator.com/item?id=50843262) - [How to Build a Jet Engine from Scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
 * [2026-12-10, 18:59:11](https://news.ycombinator.com/item?id=50842509) - [Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910)
@@ -16,8 +18,6 @@
 * [2026-12-10, 12:11:35](https://news.ycombinator.com/item?id=50837118) - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
 * [2026-12-10, 11:14:54](https://news.ycombinator.com/item?id=50836606) - [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
 * [2026-12-10, 10:10:33](https://news.ycombinator.com/item?id=50836021) - [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-* [2026-12-10, 10:04:07](https://news.ycombinator.com/item?id=50835970) - [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
-* [2026-12-10, 08:34:00](https://news.ycombinator.com/item?id=50835309) - [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)
 * [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
 * [2026-12-10, 00:43:23](https://news.ycombinator.com/item?id=50831660) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
