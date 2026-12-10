@@ -2,7 +2,6 @@
 
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 * [2026-12-10, 17:14:05](https://news.ycombinator.com/item?id=50840975) - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
-* [2026-12-10, 17:04:23](https://news.ycombinator.com/item?id=50840859) - [What 490k people told Anthropic they want from AI](https://institute.anthropic.com/your-thoughts-on-ai/)
 * [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [ShinyHunters' FBI hack hit 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
@@ -20,6 +19,7 @@
 * [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
 * [2026-12-10, 00:43:23](https://news.ycombinator.com/item?id=50831660) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+* [2026-12-09, 21:03:04](https://news.ycombinator.com/item?id=50828804) - [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 18:34:01](https://news.ycombinator.com/item?id=50812380) - [How to Cite a Fried Egg](https://joinreboot.org/p/how-to-cite-a-fried-egg)
