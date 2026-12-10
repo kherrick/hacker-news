@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 18:42:38](https://news.ycombinator.com/item?id=50842243) - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)
 * [2026-12-10, 18:25:25](https://news.ycombinator.com/item?id=50842022) - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
 * [2026-12-10, 18:03:56](https://news.ycombinator.com/item?id=50841671) - [Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://www.youtube.com/watch?v=claxN4oxDuY)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
