@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-10, 02:39:35](https://news.ycombinator.com/item?id=50832741) - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
-* [2026-12-10, 02:15:30](https://news.ycombinator.com/item?id=50832504) - [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)
 * [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
 * [2026-12-10, 01:02:39](https://news.ycombinator.com/item?id=50831834) - [Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease](https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds)
 * [2026-12-10, 00:56:54](https://news.ycombinator.com/item?id=50831784) - [Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com)
@@ -29,6 +28,7 @@
 * [2026-12-09, 10:29:58](https://news.ycombinator.com/item?id=50820868) - [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
 * [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
 * [2026-12-06, 16:16:35](https://news.ycombinator.com/item?id=50784972) - [Ancient islanders ferried wallabies across the open sea](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)
+* [2026-12-06, 03:20:29](https://news.ycombinator.com/item?id=50780575) - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
 * [2026-12-05, 15:42:57](https://news.ycombinator.com/item?id=50774622) - [Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)
 
 ## [Archives](archives/index.md)
