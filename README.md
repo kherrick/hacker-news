@@ -26,7 +26,7 @@
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
 * [2026-12-08, 13:18:55](https://news.ycombinator.com/item?id=50807851) - [Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/)
-* [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – turns whatever's playing into live Strudel code](https://toaster.locust.lol)
+* [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – Turns whatever’s playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 03:46:14](https://news.ycombinator.com/item?id=50803988) - [How the Heck Do Touchscreens Work? (An Interactive Exploration)](https://perthirtysix.com/how-the-heck-do-touchscreens-work)
 * [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-06, 16:16:35](https://news.ycombinator.com/item?id=50784972) - [Ancient islanders ferried wallabies across the open sea](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)
