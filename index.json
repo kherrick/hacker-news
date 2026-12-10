@@ -51,16 +51,6 @@
   ],
   [
     [
-      "2026-12-10, 04:03:30",
-      "https://news.ycombinator.com/item?id=50833330"
-    ],
-    [
-      "Why haven't quantum computers factored 21 yet?",
-      "https://algassert.com/post/2500"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 02:39:35",
       "https://news.ycombinator.com/item?id=50832741"
     ],
@@ -287,6 +277,16 @@
     [
       "A better description of LSM trees",
       "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 10:05:13",
+      "https://news.ycombinator.com/item?id=50793339"
+    ],
+    [
+      "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "https://causisresearch.com/notes/odes-in-constant-memory/"
     ]
   ],
   [
