@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
-* [2026-12-10, 20:38:34](https://news.ycombinator.com/item?id=50844068) - [Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel](https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/)
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:06:35](https://news.ycombinator.com/item?id=50843623) - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
@@ -11,6 +10,7 @@
 * [2026-12-10, 19:44:36](https://news.ycombinator.com/item?id=50843242) - [Worst. Car Rental. Ever.](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html)
 * [2026-12-10, 19:40:09](https://news.ycombinator.com/item?id=50843169) - [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
+* [2026-12-10, 19:38:22](https://news.ycombinator.com/item?id=50843142) - [What's going on here, with this human?](https://grahamduncan.blog/whats-going-on-here/)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
@@ -25,11 +25,11 @@
 * [2026-12-10, 11:14:54](https://news.ycombinator.com/item?id=50836606) - [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
 * [2026-12-10, 10:10:33](https://news.ycombinator.com/item?id=50836021) - [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
+* [2026-12-09, 04:29:14](https://news.ycombinator.com/item?id=50818409) - [Making Sense of RP2350 DMA Data Requests](https://www.linusakesson.net/programming/rp2350/dreq.php)
 * [2026-12-09, 01:34:33](https://news.ycombinator.com/item?id=50817238) - [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/)
 * [2026-12-08, 21:06:14](https://news.ycombinator.com/item?id=50814585) - [OpenWrt: Changes to the Security Support Policy](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html)
 * [2026-12-08, 02:31:32](https://news.ycombinator.com/item?id=50803561) - [Die Hards in Conway's Game of Life](https://conwaylife.com/wiki/Die_hard)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
-* [2026-12-07, 07:42:20](https://news.ycombinator.com/item?id=50792353) - [The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors)
 
 ## [Archives](archives/index.md)
 

@@ -57,6 +57,7 @@
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-09, 06:18:25](https://news.ycombinator.com/item?id=50819079) - [Our policy now prohibits using Claude to research ways to break cryptography](https://www.anthropic.com/legal/aup)
 * [2026-12-09, 05:08:06](https://news.ycombinator.com/item?id=50818663) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+* [2026-12-09, 04:29:14](https://news.ycombinator.com/item?id=50818409) - [Making Sense of RP2350 DMA Data Requests](https://www.linusakesson.net/programming/rp2350/dreq.php)
 * [2026-12-09, 04:05:02](https://news.ycombinator.com/item?id=50818260) - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
 * [2026-12-09, 03:59:54](https://news.ycombinator.com/item?id=50818230) - [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
 * [2026-12-09, 03:39:24](https://news.ycombinator.com/item?id=50818115) - [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)
