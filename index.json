@@ -171,6 +171,16 @@
   ],
   [
     [
+      "2026-12-10, 00:10:33",
+      "https://news.ycombinator.com/item?id=50831338"
+    ],
+    [
+      "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 21:29:44",
       "https://news.ycombinator.com/item?id=50829167"
     ],
@@ -197,16 +207,6 @@
     [
       "The internet needs new locks. Don't let NSA pick them",
       "https://soghoian.net/blog/internet-needs-new-locks/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 14:59:58",
-      "https://news.ycombinator.com/item?id=50823377"
-    ],
-    [
-      "Theta – A foundation model trained on neural network weights directly",
-      "https://weightspacelabs.ai/theta/"
     ]
   ],
   [
