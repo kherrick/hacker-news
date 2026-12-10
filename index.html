@@ -141,11 +141,31 @@
             <h4>
               <span>2026-12-10 @ 18:25:25</span
               ><span class="points-container"
-                >Points: <span class="points">54</span></span
+                >Points: <span class="points">95</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50842022"
                   >Comments</a
-                ><span class="descendants">: 17</span></span
+                ><span class="descendants">: 41</span></span
+              >
+            </h4>
+          </section>
+        </section>
+        <section id="50841671">
+          <h3>
+            <a class="item" href="https://www.youtube.com/watch?v=claxN4oxDuY"
+              >Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will
+              Kill Us</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-10 @ 18:03:56</span
+              ><span class="points-container"
+                >Points: <span class="points">37</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50841671"
+                  >Comments</a
+                ><span class="descendants">: 6</span></span
               >
             </h4>
           </section>
@@ -162,19 +182,144 @@
             <h4>
               <span>2026-12-10 @ 17:17:34</span
               ><span class="points-container"
-                >Points: <span class="points">162</span></span
+                >Points: <span class="points">176</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50841026"
                   >Comments</a
-                ><span class="descendants">: 62</span></span
+                ><span class="descendants">: 70</span></span
               >
             </h4>
+          </section>
+        </section>
+        <section id="50840628">
+          <h3>
+            <a class="item" href="https://news.ycombinator.com/item?id=50840628"
+              >Show HN: Cekura – Benchmarking emotional intelligence in voice
+              AI</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-10 @ 16:47:56</span
+              ><span class="points-container"
+                >Points: <span class="points">13</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50840628"
+                  >Comments</a
+                ><span class="descendants">: 2</span></span
+              >
+            </h4>
+            <div class="text">
+              <p>
+                So we released benchmarks -
+                <a href="https://benchmarks.cekura.ai"
+                  >https://benchmarks.cekura.ai</a
+                >
+                for voice AI. Today we are launching the most exciting addition
+                to that - an Emotional Intelligence benchmark (CK-EQ).
+              </p>
+              <p>
+                When trying to categorise what people really care about from
+                their voice AI systems it can be safely concluded to:
+              </p>
+              <p>
+                * Task Completion - Does the voice agent complete the task it's
+                designed for. Tau-Voice is the first and arguably the most
+                popular one here. We have CK-Task (<a
+                  href="https://benchmarks.cekura.ai/speech-to-speech/real-calls"
+                  >https://benchmarks.cekura.ai/speech-to-speech/real-calls</a
+                >) measuring this and we improve upon tau by using real
+                recordings instead of synthetic.
+              </p>
+              <p>
+                * Naturalness/EQ - How human is their agent while completing
+                these tasks. CK-EQ is designed specifically to measure this. We
+                put leading voice models under stressful scenarios executed by
+                real callers (no simulations for this). We then get human
+                annotators to judge the conversations on a rubric designed to
+                measure Emotional Intelligence of these models. And the results
+                turned out as exciting as the process of building this bench.
+              </p>
+              <p>CK-EQ Methodology:</p>
+              <p>
+                * We started with a standard prompt and tools for all 7 speech
+                agents - one for each industry - financial services support,
+                healthcare support, sales representative and personal assistant.
+                In the prompt we place instructions on how to respond based on
+                the emotion the agent is detecting - so if happy give a cheerful
+                response, if sad reply sympathetically and so on. This is
+                instrumental later when we try to judge if the Speech Agent
+                actually understood the emotion.
+              </p>
+              <p>
+                * Paid US English speakers spoke with the voice agents following
+                a written script and acted each emotion live. Every call was
+                checked for realism by native speakers.
+              </p>
+              <p>
+                * Paid native speakers then judged the results for these
+                questions:
+              </p>
+              <p>- Did the agent pick up the feeling?</p>
+              <p>
+                - Compared with the agents regular voice, did it’s voice change
+                too much, too little or just right?
+              </p>
+              <p>
+                - On control calls, did it show emotion the moment did not call
+                for?
+              </p>
+              <p>
+                *We benchmarks 7 voice agents on 20 scenarios each across 4
+                industries. We had 280 conversations in total completed by 23
+                callers.
+              </p>
+              <p>Some interesting insights:</p>
+              <p>
+                * Voice agents understood emotions 100% of the time when the
+                emotions were apparent from words. When conveyed through tone
+                alone, that dropped to 2%. A man calls his bank to cancel his
+                late wife's card. He never says she died, his voice just breaks
+                on her name. ElevenLabs Agents said "I'm sorry". That was the
+                only emotionally intelligent response from all models. Most of
+                the others went straight to "Would you like a replacement card
+                sent for Dana?"
+              </p>
+              <p>
+                * When the tester's emotion is detected correctly, every model
+                still makes too little change in how they respond except
+                elevenlabs which makes too much change. Alex calls to cancel his
+                Rome trip saying "My wife passed away last month." Gemini
+                elatedly said: "I am incredibly sorry for your loss", then "I
+                can still go over the offer with you if you'd like."
+              </p>
+              <p>
+                And these are just a couple of examples. It really shows that
+                while AI agents might be outstanding at solving tasks by using
+                complex tools, often faster and more accurate than humans -
+                they’re nowhere close at understanding and responding to
+                emotions. Results and full methodology here -
+                <a href="https://benchmarks.cekura.ai/speech-to-speech/eq"
+                  >https://benchmarks.cekura.ai/speech-to-speech/eq</a
+                >. We have put together an explainer video for the same -
+                <a href="https://youtu.be/_F-8uDQINMo"
+                  >https://youtu.be/_F-8uDQINMo</a
+                >.
+              </p>
+              <p>
+                Our goal is to push the frontier for voice AI. We build these
+                benchmarks in partnership with leading voice labs and voice AI
+                teams. Excited to see what the community thinks of this
+                benchmark. Also please drop a note on what other benchmarks you
+                would like to see in voice.*
+              </p>
+            </div>
           </section>
         </section>
         <section id="50840177">
           <h3>
             <a class="item" href="https://news.ycombinator.com/item?id=50840177"
-              >Does YC still accepts non-AI startups since most of the hype is
+              >Does YC still accept non-AI startups since most of the hype is
               all about AI?</a
             >
           </h3>
@@ -182,11 +327,11 @@
             <h4>
               <span>2026-12-10 @ 16:14:23</span
               ><span class="points-container"
-                >Points: <span class="points">77</span></span
+                >Points: <span class="points">81</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50840177"
                   >Comments</a
-                ><span class="descendants">: 63</span></span
+                ><span class="descendants">: 65</span></span
               >
             </h4>
             <div class="text">
@@ -211,11 +356,11 @@
             <h4>
               <span>2026-12-10 @ 14:31:13</span
               ><span class="points-container"
-                >Points: <span class="points">101</span></span
+                >Points: <span class="points">103</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50838714"
                   >Comments</a
-                ><span class="descendants">: 21</span></span
+                ><span class="descendants">: 24</span></span
               >
             </h4>
           </section>
@@ -232,7 +377,7 @@
             <h4>
               <span>2026-12-10 @ 14:04:16</span
               ><span class="points-container"
-                >Points: <span class="points">191</span></span
+                >Points: <span class="points">193</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50838361"
                   >Comments</a
@@ -251,7 +396,7 @@
             <h4>
               <span>2026-12-10 @ 12:50:21</span
               ><span class="points-container"
-                >Points: <span class="points">449</span></span
+                >Points: <span class="points">452</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50837516"
                   >Comments</a
@@ -272,7 +417,7 @@
             <h4>
               <span>2026-12-10 @ 12:48:51</span
               ><span class="points-container"
-                >Points: <span class="points">125</span></span
+                >Points: <span class="points">127</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50837498"
                   >Comments</a
@@ -293,7 +438,7 @@
             <h4>
               <span>2026-12-10 @ 12:32:16</span
               ><span class="points-container"
-                >Points: <span class="points">148</span></span
+                >Points: <span class="points">150</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50837317"
                   >Comments</a
@@ -314,11 +459,11 @@
             <h4>
               <span>2026-12-10 @ 12:11:35</span
               ><span class="points-container"
-                >Points: <span class="points">2509</span></span
+                >Points: <span class="points">2524</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50837118"
                   >Comments</a
-                ><span class="descendants">: 624</span></span
+                ><span class="descendants">: 632</span></span
               >
             </h4>
           </section>
@@ -336,11 +481,11 @@
             <h4>
               <span>2026-12-10 @ 11:14:54</span
               ><span class="points-container"
-                >Points: <span class="points">697</span></span
+                >Points: <span class="points">704</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50836606"
                   >Comments</a
-                ><span class="descendants">: 317</span></span
+                ><span class="descendants">: 321</span></span
               >
             </h4>
           </section>
@@ -357,11 +502,11 @@
             <h4>
               <span>2026-12-10 @ 10:10:33</span
               ><span class="points-container"
-                >Points: <span class="points">854</span></span
+                >Points: <span class="points">863</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50836021"
                   >Comments</a
-                ><span class="descendants">: 533</span></span
+                ><span class="descendants">: 536</span></span
               >
             </h4>
           </section>
@@ -382,7 +527,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50835970"
                   >Comments</a
-                ><span class="descendants">: 19</span></span
+                ><span class="descendants">: 20</span></span
               >
             </h4>
           </section>
@@ -440,11 +585,11 @@
             <h4>
               <span>2026-12-10 @ 04:39:10</span
               ><span class="points-container"
-                >Points: <span class="points">465</span></span
+                >Points: <span class="points">467</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50833569"
                   >Comments</a
-                ><span class="descendants">: 159</span></span
+                ><span class="descendants">: 160</span></span
               >
             </h4>
           </section>
@@ -462,11 +607,11 @@
             <h4>
               <span>2026-12-10 @ 02:39:35</span
               ><span class="points-container"
-                >Points: <span class="points">316</span></span
+                >Points: <span class="points">317</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50832741"
                   >Comments</a
-                ><span class="descendants">: 200</span></span
+                ><span class="descendants">: 201</span></span
               >
             </h4>
           </section>
@@ -503,7 +648,7 @@
             <h4>
               <span>2026-12-10 @ 00:43:23</span
               ><span class="points-container"
-                >Points: <span class="points">71</span></span
+                >Points: <span class="points">72</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50831660"
                   >Comments</a
@@ -522,32 +667,11 @@
             <h4>
               <span>2026-12-09 @ 21:29:44</span
               ><span class="points-container"
-                >Points: <span class="points">552</span></span
+                >Points: <span class="points">553</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50829167"
                   >Comments</a
-                ><span class="descendants">: 277</span></span
-              >
-            </h4>
-          </section>
-        </section>
-        <section id="50828804">
-          <h3>
-            <a
-              class="item"
-              href="https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
-              >.NET Framework flaw lets unauthenticated attackers run code</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-09 @ 21:03:04</span
-              ><span class="points-container"
-                >Points: <span class="points">330</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50828804"
-                  >Comments</a
-                ><span class="descendants">: 130</span></span
+                ><span class="descendants">: 279</span></span
               >
             </h4>
           </section>
@@ -565,11 +689,11 @@
             <h4>
               <span>2026-12-09 @ 12:09:04</span
               ><span class="points-container"
-                >Points: <span class="points">144</span></span
+                >Points: <span class="points">147</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50821619"
                   >Comments</a
-                ><span class="descendants">: 63</span></span
+                ><span class="descendants">: 64</span></span
               >
             </h4>
           </section>
@@ -607,11 +731,11 @@
             <h4>
               <span>2026-12-08 @ 21:06:14</span
               ><span class="points-container"
-                >Points: <span class="points">32</span></span
+                >Points: <span class="points">34</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50814585"
                   >Comments</a
-                ><span class="descendants">: 9</span></span
+                ><span class="descendants">: 11</span></span
               >
             </h4>
           </section>
@@ -628,7 +752,7 @@
             <h4>
               <span>2026-12-08 @ 18:34:01</span
               ><span class="points-container"
-                >Points: <span class="points">56</span></span
+                >Points: <span class="points">58</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50812380"
                   >Comments</a
@@ -649,7 +773,7 @@
             <h4>
               <span>2026-12-08 @ 13:18:55</span
               ><span class="points-container"
-                >Points: <span class="points">295</span></span
+                >Points: <span class="points">296</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50807851"
                   >Comments</a
@@ -672,7 +796,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50803339"
                   >Comments</a
-                ><span class="descendants">: 4</span></span
+                ><span class="descendants">: 5</span></span
               >
             </h4>
           </section>
@@ -689,7 +813,7 @@
             <h4>
               <span>2026-12-07 @ 17:43:00</span
               ><span class="points-container"
-                >Points: <span class="points">177</span></span
+                >Points: <span class="points">179</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50798046"
                   >Comments</a
@@ -708,33 +832,11 @@
             <h4>
               <span>2026-12-07 @ 16:44:04</span
               ><span class="points-container"
-                >Points: <span class="points">48</span></span
+                >Points: <span class="points">49</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50797314"
                   >Comments</a
                 ><span class="descendants">: 15</span></span
-              >
-            </h4>
-          </section>
-        </section>
-        <section id="50793339">
-          <h3>
-            <a
-              class="item"
-              href="https://causisresearch.com/notes/odes-in-constant-memory/"
-              >Learning differential equations from noisy time series on CPU in
-              O(1) memory</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-07 @ 10:05:13</span
-              ><span class="points-container"
-                >Points: <span class="points">80</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50793339"
-                  >Comments</a
-                ><span class="descendants">: 7</span></span
               >
             </h4>
           </section>
