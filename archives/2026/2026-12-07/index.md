@@ -11,6 +11,7 @@
 * [2026-12-07, 21:06:26](https://news.ycombinator.com/item?id=50800677) - [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
 * [2026-12-07, 19:49:54](https://news.ycombinator.com/item?id=50799662) - [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
 * [2026-12-07, 19:30:37](https://news.ycombinator.com/item?id=50799396) - [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
+* [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-07, 19:11:24](https://news.ycombinator.com/item?id=50799160) - [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
 * [2026-12-07, 18:46:09](https://news.ycombinator.com/item?id=50798828) - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
 * [2026-12-07, 17:37:36](https://news.ycombinator.com/item?id=50797973) - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
