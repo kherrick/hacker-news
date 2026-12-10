@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 20:48:43](https://news.ycombinator.com/item?id=50844197) - [Bring Back Netbooks Please](https://jetgirl.art/bring-back-netbooks-please/)
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:06:35](https://news.ycombinator.com/item?id=50843623) - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
@@ -7,7 +8,6 @@
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html)
 * [2026-12-10, 19:46:01](https://news.ycombinator.com/item?id=50843262) - [How to Build a Jet Engine from Scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
 * [2026-12-10, 19:44:36](https://news.ycombinator.com/item?id=50843242) - [Worst. Car Rental. Ever.](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html)
-* [2026-12-10, 19:41:47](https://news.ycombinator.com/item?id=50843191) - [FlowLog is now 4x faster than Soufflé on static analysis](https://github.com/flowlog-rs/flowlog)
 * [2026-12-10, 19:40:09](https://news.ycombinator.com/item?id=50843169) - [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
