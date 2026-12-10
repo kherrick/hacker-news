@@ -44,6 +44,7 @@
 * [2026-12-08, 05:33:10](https://news.ycombinator.com/item?id=50804628) - [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
 * [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – turns whatever's playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 03:46:14](https://news.ycombinator.com/item?id=50803988) - [How the Heck Do Touchscreens Work? (An Interactive Exploration)](https://perthirtysix.com/how-the-heck-do-touchscreens-work)
+* [2026-12-08, 02:31:32](https://news.ycombinator.com/item?id=50803561) - [Die Hards in Conway's Game of Life](https://conwaylife.com/wiki/Die_hard)
 * [2026-12-08, 02:24:56](https://news.ycombinator.com/item?id=50803530) - [Fighting Dinos (website for kids from the American Museum of Natural History)](https://www.amnh.org/explore/ology/paleontology/fighting-dinos2)
 * [2026-12-08, 02:03:23](https://news.ycombinator.com/item?id=50803387) - [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
 * [2026-12-08, 01:55:28](https://news.ycombinator.com/item?id=50803339) - [Beyond Booleans (2025)](https://overreacted.io/beyond-booleans/)
