@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 18:25:25](https://news.ycombinator.com/item?id=50842022) - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
-* [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+* [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts non-AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [ShinyHunters' FBI hack hit 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
@@ -24,7 +25,6 @@
 * [2026-12-08, 21:06:14](https://news.ycombinator.com/item?id=50814585) - [OpenWrt: Changes to the Security Support Policy](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html)
 * [2026-12-08, 18:34:01](https://news.ycombinator.com/item?id=50812380) - [How to Cite a Fried Egg](https://joinreboot.org/p/how-to-cite-a-fried-egg)
 * [2026-12-08, 13:18:55](https://news.ycombinator.com/item?id=50807851) - [Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/)
-* [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – Turns whatever’s playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 01:55:28](https://news.ycombinator.com/item?id=50803339) - [Beyond Booleans (2025)](https://overreacted.io/beyond-booleans/)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 16:44:04](https://news.ycombinator.com/item?id=50797314) - [C# NATS: C# AI and distributed computing](https://github.com/nats-io/nats.net)
