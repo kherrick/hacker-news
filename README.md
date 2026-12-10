@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-10, 14:57:43](https://news.ycombinator.com/item?id=50839045) - [Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement](https://whyileftgoogle.ai/)
+* [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 * [2026-12-10, 12:48:51](https://news.ycombinator.com/item?id=50837498) - [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
@@ -15,11 +17,8 @@
 * [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
 * [2026-12-10, 02:39:35](https://news.ycombinator.com/item?id=50832741) - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
 * [2026-12-10, 01:10:32](https://news.ycombinator.com/item?id=50831882) - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
-* [2026-12-10, 00:10:33](https://news.ycombinator.com/item?id=50831338) - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
-* [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 * [2026-12-09, 21:03:04](https://news.ycombinator.com/item?id=50828804) - [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
-* [2026-12-09, 19:05:35](https://news.ycombinator.com/item?id=50827147) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-09, 18:16:47](https://news.ycombinator.com/item?id=50826306) - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
@@ -29,6 +28,7 @@
 * [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – Turns whatever’s playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
+* [2026-12-07, 16:44:04](https://news.ycombinator.com/item?id=50797314) - [C# NATS: C# AI and distributed computing](https://github.com/nats-io/nats.net)
 * [2026-12-07, 10:05:13](https://news.ycombinator.com/item?id=50793339) - [Learning differential equations from noisy time series on CPU in O(1) memory](https://causisresearch.com/notes/odes-in-constant-memory/)
 
 ## [Archives](archives/index.md)

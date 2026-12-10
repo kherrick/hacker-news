@@ -20,6 +20,7 @@
 * [2026-12-07, 17:00:54](https://news.ycombinator.com/item?id=50797510) - [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 * [2026-12-07, 16:54:26](https://news.ycombinator.com/item?id=50797440) - [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
 * [2026-12-07, 16:44:34](https://news.ycombinator.com/item?id=50797321) - [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
+* [2026-12-07, 16:44:04](https://news.ycombinator.com/item?id=50797314) - [C# NATS: C# AI and distributed computing](https://github.com/nats-io/nats.net)
 * [2026-12-07, 16:26:54](https://news.ycombinator.com/item?id=50797112) - [Exit Signs: A deep dive into the backhaul infrastructure of residential proxies](https://arxiv.org/abs/2612.07426)
 * [2026-12-07, 15:39:06](https://news.ycombinator.com/item?id=50796504) - [Ask HN: Is AI \"Skill\" Irrelevant?](https://news.ycombinator.com/item?id=50796504)
 * [2026-12-07, 15:19:41](https://news.ycombinator.com/item?id=50796259) - [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
