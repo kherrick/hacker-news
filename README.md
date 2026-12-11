@@ -18,7 +18,6 @@
 * [2026-12-10, 19:40:09](https://news.ycombinator.com/item?id=50843169) - [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
-* [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
@@ -30,6 +29,7 @@
 * [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
 * [2026-12-09, 04:42:53](https://news.ycombinator.com/item?id=50818495) - [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://circuitplan.com/)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
+* [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 
 ## [Archives](archives/index.md)
 

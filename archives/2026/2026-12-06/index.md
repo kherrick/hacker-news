@@ -7,6 +7,7 @@
 * [2026-12-06, 23:45:32](https://news.ycombinator.com/item?id=50789142) - [\"ARR\" Stands for \"Fraud\"](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)
 * [2026-12-06, 23:06:06](https://news.ycombinator.com/item?id=50788870) - [French chateau owner takes Google to court over fake reviews](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
 * [2026-12-06, 22:59:51](https://news.ycombinator.com/item?id=50788834) - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)
+* [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 * [2026-12-06, 22:53:09](https://news.ycombinator.com/item?id=50788769) - [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)
 * [2026-12-06, 22:32:45](https://news.ycombinator.com/item?id=50788570) - [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536)
 * [2026-12-06, 22:25:11](https://news.ycombinator.com/item?id=50788503) - [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
