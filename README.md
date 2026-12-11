@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 * [2026-12-11, 22:46:00](https://news.ycombinator.com/item?id=50860362) - [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 * [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
@@ -28,7 +29,6 @@
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
-* [2026-12-08, 13:09:46](https://news.ycombinator.com/item?id=50807740) - [Show HN: Trained a 2B LLM for multilingual grammar checking](https://github.com/arnaudsm/Relecture)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 
 ## [Archives](archives/index.md)
