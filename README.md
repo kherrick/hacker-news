@@ -25,9 +25,9 @@
 * [2026-12-11, 08:57:01](https://news.ycombinator.com/item?id=50850418) - [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 * [2026-12-11, 08:17:03](https://news.ycombinator.com/item?id=50850084) - [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+* [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
 * [2026-12-10, 18:15:05](https://news.ycombinator.com/item?id=50841857) - [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
-* [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
 * [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 
