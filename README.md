@@ -8,6 +8,7 @@
 * [2026-12-10, 23:32:35](https://news.ycombinator.com/item?id=50846306) - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
 * [2026-12-10, 20:48:43](https://news.ycombinator.com/item?id=50844197) - [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
+* [2026-12-10, 20:38:34](https://news.ycombinator.com/item?id=50844068) - [Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o)
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:06:35](https://news.ycombinator.com/item?id=50843623) - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
@@ -29,7 +30,6 @@
 * [2026-12-09, 13:10:00](https://news.ycombinator.com/item?id=50822150) - [Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Generic drug names come from two women in Chicago (2019)](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 10:58:22](https://news.ycombinator.com/item?id=50821077) - [The Leverage Compiler: What the Diamond Age Got Right About the AI Divide](https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/)
-* [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 
 ## [Archives](archives/index.md)
 
