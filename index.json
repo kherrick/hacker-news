@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-11, 20:17:24",
+      "https://news.ycombinator.com/item?id=50858627"
+    ],
+    [
+      "IBM banning communications about HashiCorp incident",
+      "https://twitter.com/GergelyOrosz/status/2131474363119800642"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 19:56:12",
+      "https://news.ycombinator.com/item?id=50858350"
+    ],
+    [
+      "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way",
+      "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 18:57:48",
       "https://news.ycombinator.com/item?id=50857431"
     ],
@@ -37,16 +57,6 @@
     [
       "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
       "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 18:20:53",
-      "https://news.ycombinator.com/item?id=50856923"
-    ],
-    [
-      "Dark Mode for HN (Request)",
-      "https://news.ycombinator.com/item?id=50856923"
     ]
   ],
   [
@@ -247,16 +257,6 @@
     [
       "Is your son an open source AI hacker?",
       "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 18:15:05",
-      "https://news.ycombinator.com/item?id=50841857"
-    ],
-    [
-      "IPLisp: A Lisp 1.5 written in IPL-V",
-      "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp"
     ]
   ],
   [
