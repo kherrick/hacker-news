@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
 * [2026-12-11, 20:17:24](https://news.ycombinator.com/item?id=50858627) - [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)
 * [2026-12-11, 19:56:12](https://news.ycombinator.com/item?id=50858350) - [Designing fault-tolerant industrial networks: Lessons learned the hard way](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
@@ -15,7 +16,6 @@
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
-* [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 13:28:31](https://news.ycombinator.com/item?id=50852616) - [Earliest evidence of human ancestors butchering an elephant, 2.6M years ago](https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/)

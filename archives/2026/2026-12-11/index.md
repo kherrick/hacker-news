@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
 * [2026-12-11, 20:17:24](https://news.ycombinator.com/item?id=50858627) - [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)
 * [2026-12-11, 19:56:12](https://news.ycombinator.com/item?id=50858350) - [Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
