@@ -25,6 +25,7 @@
 * [2026-12-07, 16:26:54](https://news.ycombinator.com/item?id=50797112) - [Exit Signs: A deep dive into the backhaul infrastructure of residential proxies](https://arxiv.org/abs/2612.07426)
 * [2026-12-07, 15:39:06](https://news.ycombinator.com/item?id=50796504) - [Ask HN: Is AI \"Skill\" Irrelevant?](https://news.ycombinator.com/item?id=50796504)
 * [2026-12-07, 15:19:41](https://news.ycombinator.com/item?id=50796259) - [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+* [2026-12-07, 13:33:25](https://news.ycombinator.com/item?id=50795063) - [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds)
 * [2026-12-07, 13:02:00](https://news.ycombinator.com/item?id=50794739) - [P-256, Workhorse Elliptic Curve, Dies at 29](https://www.int08h.com/post/p-256-obituary/)
 * [2026-12-07, 12:12:10](https://news.ycombinator.com/item?id=50794287) - [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
 * [2026-12-07, 11:53:21](https://news.ycombinator.com/item?id=50794140) - [The smooth 4D Poincaré conjecture is apparently false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)
