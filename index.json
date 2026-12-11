@@ -35,7 +35,7 @@
       "https://news.ycombinator.com/item?id=50850547"
     ],
     [
-      "Anthropic claims that their internal model can improve itself",
+      "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "https://www.anthropic.com/news/risk-report-updates"
     ]
   ],
@@ -111,16 +111,6 @@
   ],
   [
     [
-      "2026-12-11, 00:31:36",
-      "https://news.ycombinator.com/item?id=50846892"
-    ],
-    [
-      "Artex: AI autonomous penetration testing system",
-      "https://github.com/BaaRai/ARTEX"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 23:32:35",
       "https://news.ycombinator.com/item?id=50846306"
     ],
@@ -171,16 +161,6 @@
   ],
   [
     [
-      "2026-12-10, 19:39:30",
-      "https://news.ycombinator.com/item?id=50843159"
-    ],
-    [
-      "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 19:37:37",
       "https://news.ycombinator.com/item?id=50843120"
     ],
@@ -201,6 +181,16 @@
   ],
   [
     [
+      "2026-12-10, 18:15:05",
+      "https://news.ycombinator.com/item?id=50841857"
+    ],
+    [
+      "IPLisp: A Lisp 1.5 written in IPL-V",
+      "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 17:17:34",
       "https://news.ycombinator.com/item?id=50841026"
     ],
@@ -211,12 +201,22 @@
   ],
   [
     [
-      "2026-12-10, 14:04:16",
-      "https://news.ycombinator.com/item?id=50838361"
+      "2026-12-10, 15:10:29",
+      "https://news.ycombinator.com/item?id=50839235"
     ],
     [
-      "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      "Show HN: Danish public transport isochrones computed in the browser",
+      "https://www.isochrone.dk/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 14:14:56",
+      "https://news.ycombinator.com/item?id=50838492"
+    ],
+    [
+      "The First Tandy Business Computer",
+      "https://tandy10.com/"
     ]
   ],
   [
