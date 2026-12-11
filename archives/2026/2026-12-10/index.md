@@ -40,6 +40,7 @@
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 * [2026-12-10, 17:14:05](https://news.ycombinator.com/item?id=50840975) - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
 * [2026-12-10, 17:04:23](https://news.ycombinator.com/item?id=50840859) - [What 490k people told Anthropic they want from AI](https://institute.anthropic.com/your-thoughts-on-ai/)
+* [2026-12-10, 16:47:58](https://news.ycombinator.com/item?id=50840629) - [Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA](https://news.ycombinator.com/item?id=50840629)
 * [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
 * [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
 * [2026-12-10, 15:10:29](https://news.ycombinator.com/item?id=50839235) - [Show HN: Danish public transport isochrones computed in the browser](https://www.isochrone.dk/)
