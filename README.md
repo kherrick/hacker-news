@@ -2,6 +2,7 @@
 
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
 * [2026-12-11, 09:13:04](https://news.ycombinator.com/item?id=50850547) - [Anthropic claims that their internal model can improve itself](https://www.anthropic.com/news/risk-report-updates)
+* [2026-12-11, 08:57:01](https://news.ycombinator.com/item?id=50850418) - [OpenFace – a permanent archive for open-source AI models](https://openface.co/)
 * [2026-12-11, 08:17:03](https://news.ycombinator.com/item?id=50850084) - [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 * [2026-12-11, 06:19:26](https://news.ycombinator.com/item?id=50849320) - [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
@@ -15,7 +16,6 @@
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
-* [2026-12-10, 19:40:09](https://news.ycombinator.com/item?id=50843169) - [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
