@@ -63,6 +63,7 @@
 * [2026-12-09, 08:25:08](https://news.ycombinator.com/item?id=50820041) - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
 * [2026-12-09, 06:28:47](https://news.ycombinator.com/item?id=50819142) - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-09, 06:18:25](https://news.ycombinator.com/item?id=50819079) - [Our policy now prohibits using Claude to research ways to break cryptography](https://www.anthropic.com/legal/aup)
+* [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
 * [2026-12-09, 05:08:06](https://news.ycombinator.com/item?id=50818663) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
 * [2026-12-09, 04:42:53](https://news.ycombinator.com/item?id=50818495) - [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://circuitplan.com/)
 * [2026-12-09, 04:29:14](https://news.ycombinator.com/item?id=50818409) - [Making Sense of RP2350 DMA Data Requests](https://www.linusakesson.net/programming/rp2350/dreq.php)
