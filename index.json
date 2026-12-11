@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 23:32:35",
+      "https://news.ycombinator.com/item?id=50846306"
+    ],
+    [
+      "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 22:24:02",
       "https://news.ycombinator.com/item?id=50845570"
     ],
@@ -87,16 +97,6 @@
     [
       "Attention really is all you need",
       "https://nickalexander.org/attention-really-is-all-you-need.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 19:46:01",
-      "https://news.ycombinator.com/item?id=50843262"
-    ],
-    [
-      "How Boom Supersonic is building a jet engine from scratch [video]",
-      "https://www.youtube.com/watch?v=-ieJwYq4j-o"
     ]
   ],
   [
@@ -211,16 +211,6 @@
   ],
   [
     [
-      "2026-12-10, 12:48:51",
-      "https://news.ycombinator.com/item?id=50837498"
-    ],
-    [
-      "Programming Vehicles in Games",
-      "https://wassimulator.com/blog/programming-vehicles-in-games"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 12:11:35",
       "https://news.ycombinator.com/item?id=50837118"
     ],
@@ -247,6 +237,16 @@
     [
       "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
       "https://thanosapollo.org/posts/romacs-intro/"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 13:10:00",
+      "https://news.ycombinator.com/item?id=50822150"
+    ],
+    [
+      "Building an optical device to set high altitude balloon's camera",
+      "https://www.growmesh.io/posts/balloon-camera-focus"
     ]
   ],
   [
