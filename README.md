@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 12:28:05](https://news.ycombinator.com/item?id=50852005) - [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 * [2026-12-11, 12:16:48](https://news.ycombinator.com/item?id=50851912) - [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
@@ -27,7 +28,6 @@
 * [2026-12-09, 11:32:07](https://news.ycombinator.com/item?id=50821328) - [No Source Code? No Problem. Adding Features Through Reverse Engineering](https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec)
 * [2026-12-09, 09:57:31](https://news.ycombinator.com/item?id=50820636) - [A tale of two production designs: Ramayana and Whalefall](https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/)
 * [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
-* [2026-12-09, 04:42:53](https://news.ycombinator.com/item?id=50818495) - [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://circuitplan.com/)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 * [2026-12-06, 15:00:13](https://news.ycombinator.com/item?id=50784322) - [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](https://dl.acm.org/doi/10.1145/3600006.3613150)
 
