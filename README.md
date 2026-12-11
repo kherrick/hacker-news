@@ -16,7 +16,6 @@
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
-* [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 13:28:31](https://news.ycombinator.com/item?id=50852616) - [Earliest evidence of human ancestors butchering an elephant, 2.6M years ago](https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
@@ -28,6 +27,7 @@
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
 * [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
+* [2026-12-09, 04:42:53](https://news.ycombinator.com/item?id=50818495) - [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://circuitplan.com/)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm back to daily-driving a BlackBerry, kind of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 * [2026-12-07, 13:33:25](https://news.ycombinator.com/item?id=50795063) - [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds)
 
