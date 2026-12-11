@@ -11,7 +11,6 @@
 * [2026-12-11, 17:36:09](https://news.ycombinator.com/item?id=50856305) - [Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
 * [2026-12-11, 17:16:55](https://news.ycombinator.com/item?id=50856029) - [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
 * [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)
-* [2026-12-11, 16:36:22](https://news.ycombinator.com/item?id=50855390) - [Claude suspected I was removing DRM from Kindle books (I own) & shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
 * [2026-12-11, 15:58:02](https://news.ycombinator.com/item?id=50854844) - [France24 Proves Iran Is Using Starlink to Target U.S. Troops](https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/)
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
@@ -28,6 +27,7 @@
 * [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
 * [2026-12-10, 18:15:05](https://news.ycombinator.com/item?id=50841857) - [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
+* [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
 * [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 
