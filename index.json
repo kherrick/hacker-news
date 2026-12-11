@@ -1,22 +1,22 @@
 [
   [
     [
+      "2026-12-11, 17:03:34",
+      "https://news.ycombinator.com/item?id=50855832"
+    ],
+    [
+      "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 16:36:22",
       "https://news.ycombinator.com/item?id=50855390"
     ],
     [
       "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
       "https://twitter.com/jcenters/status/2131159012800626885"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 16:31:13",
-      "https://news.ycombinator.com/item?id=50855316"
-    ],
-    [
-      "Gumtree Data Security Incident",
-      "https://www.gumtree.com/info/safety/protecting-users/"
     ]
   ],
   [
@@ -101,16 +101,6 @@
   ],
   [
     [
-      "2026-12-11, 12:16:48",
-      "https://news.ycombinator.com/item?id=50851912"
-    ],
-    [
-      "Whoops We All Relied on Microsoft and Got Burned Again",
-      "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 09:42:28",
       "https://news.ycombinator.com/item?id=50850750"
     ],
@@ -125,7 +115,7 @@
       "https://news.ycombinator.com/item?id=50850418"
     ],
     [
-      "OpenFace – a permanent archive for open-source AI models",
+      "OpenFace – A permanent archive for open-source AI models",
       "https://openface.co/"
     ]
   ],
@@ -227,6 +217,16 @@
     [
       "IPLisp: A Lisp 1.5 written in IPL-V",
       "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 17:17:34",
+      "https://news.ycombinator.com/item?id=50841026"
+    ],
+    [
+      "Gemini Transcribe 1",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
     ]
   ],
   [
