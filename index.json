@@ -15,7 +15,7 @@
       "https://news.ycombinator.com/item?id=50858350"
     ],
     [
-      "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way",
+      "Designing fault-tolerant industrial networks: Lessons learned the hard way",
       "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn"
     ]
   ],
@@ -101,32 +101,12 @@
   ],
   [
     [
-      "2026-12-11, 17:16:55",
-      "https://news.ycombinator.com/item?id=50856029"
-    ],
-    [
-      "UK police are using phone-extraction technology against activists",
-      "https://zeteo.uk/p/revealed-how-uk-police-use-phone"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 17:12:56",
       "https://news.ycombinator.com/item?id=50855968"
     ],
     [
-      "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+      "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "https://arxiv.org/abs/2509.24372"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 15:58:02",
-      "https://news.ycombinator.com/item?id=50854844"
-    ],
-    [
-      "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
-      "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/"
     ]
   ],
   [
@@ -167,6 +147,16 @@
     [
       "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
       "https://github-unwrapped.netlify.app"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 14:57:28",
+      "https://news.ycombinator.com/item?id=50853931"
+    ],
+    [
+      "Radius",
+      "https://earendil.com/posts/radius/"
     ]
   ],
   [
@@ -215,7 +205,7 @@
       "https://news.ycombinator.com/item?id=50852409"
     ],
     [
-      "Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters",
+      "Decoding FAT12's 1.5-byte table entries by hand",
       "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries"
     ]
   ],
@@ -261,6 +251,16 @@
   ],
   [
     [
+      "2026-12-10, 18:15:05",
+      "https://news.ycombinator.com/item?id=50841857"
+    ],
+    [
+      "IPLisp: A Lisp 1.5 written in IPL-V",
+      "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 11:40:19",
       "https://news.ycombinator.com/item?id=50836838"
     ],
@@ -295,7 +295,7 @@
       "https://news.ycombinator.com/item?id=50799027"
     ],
     [
-      "I'm Back to Daily-Driving a BlackBerry Kind Of",
+      "I'm back to daily-driving a BlackBerry, kind of",
       "https://www.scd31.com/posts/daily-driving-a-blackberry-again"
     ]
   ]
