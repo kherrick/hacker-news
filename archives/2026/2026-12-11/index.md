@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:36:09](https://news.ycombinator.com/item?id=50856305) - [Secret Squares: Why Do Quadratic Forms Rule Physics? – Galileo Unbound](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
 * [2026-12-11, 17:16:55](https://news.ycombinator.com/item?id=50856029) - [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
 * [2026-12-11, 17:03:34](https://news.ycombinator.com/item?id=50855832) - [I asked my agent for a Kubernetes cluster. It built me Buubernetes](https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to)
