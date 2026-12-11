@@ -4,10 +4,14 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+* [2026-12-11, 18:51:46](https://news.ycombinator.com/item?id=50857341) - [What insurance claims say about Waymo safety](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
+* [2026-12-11, 18:43:09](https://news.ycombinator.com/item?id=50857213) - [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)
 * [2026-12-11, 18:23:01](https://news.ycombinator.com/item?id=50856949) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:20:53](https://news.ycombinator.com/item?id=50856923) - [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
 * [2026-12-11, 18:09:45](https://news.ycombinator.com/item?id=50856761) - [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
+* [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
 * [2026-12-11, 17:36:09](https://news.ycombinator.com/item?id=50856305) - [Secret Squares: Why Do Quadratic Forms Rule Physics? – Galileo Unbound](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
 * [2026-12-11, 17:16:55](https://news.ycombinator.com/item?id=50856029) - [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
 * [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)

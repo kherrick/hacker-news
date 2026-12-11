@@ -43,6 +43,7 @@
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
 * [2026-12-09, 15:39:56](https://news.ycombinator.com/item?id=50823953) - [YC alum needs help after being pushed out of her startup](https://twitter.com/inferredbylisa/status/2130210665017303193)
 * [2026-12-09, 15:31:10](https://news.ycombinator.com/item?id=50823817) - [Hargreaves Lansdown cyber attack leak: customers details, NI numbers](https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html)
+* [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
 * [2026-12-09, 14:59:58](https://news.ycombinator.com/item?id=50823377) - [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 * [2026-12-09, 14:48:54](https://news.ycombinator.com/item?id=50823234) - [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
 * [2026-12-09, 14:33:33](https://news.ycombinator.com/item?id=50823054) - [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
