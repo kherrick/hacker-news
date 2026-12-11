@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-11, 01:00:30](https://news.ycombinator.com/item?id=50847154) - [Bots are spamming HN posters:(](https://eskibars.github.io/eskibars/HN-50694644/)
 * [2026-12-11, 00:31:36](https://news.ycombinator.com/item?id=50846892) - [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
 * [2026-12-10, 23:32:35](https://news.ycombinator.com/item?id=50846306) - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
@@ -17,6 +16,7 @@
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
+* [2026-12-10, 18:42:38](https://news.ycombinator.com/item?id=50842243) - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [2026-12-10, 18:25:25](https://news.ycombinator.com/item?id=50842022) - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
