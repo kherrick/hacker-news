@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-11, 00:55:09](https://news.ycombinator.com/item?id=50847102) - [pi_agent_rust – Native AI coding agent CLI written in Rust](https://github.com/Dicklesworthstone/pi_agent_rust)
+* [2026-12-11, 01:00:30](https://news.ycombinator.com/item?id=50847154) - [Bots are spamming HN posters:(](https://eskibars.github.io/eskibars/HN-50694644/)
 * [2026-12-11, 00:31:36](https://news.ycombinator.com/item?id=50846892) - [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
 * [2026-12-10, 23:32:35](https://news.ycombinator.com/item?id=50846306) - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
