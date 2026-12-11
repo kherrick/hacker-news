@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 22:46:00",
+      "https://news.ycombinator.com/item?id=50860362"
+    ],
+    [
+      "PostHog got attacked and what we're doing about it",
+      "https://posthog.com/blog/posthog-attack-dec-2026"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 21:40:53",
       "https://news.ycombinator.com/item?id=50859662"
     ],
@@ -35,7 +45,7 @@
       "https://news.ycombinator.com/item?id=50859326"
     ],
     [
-      "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+      "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
     ]
   ],
@@ -81,16 +91,6 @@
   ],
   [
     [
-      "2026-12-11, 18:51:46",
-      "https://news.ycombinator.com/item?id=50857341"
-    ],
-    [
-      "What insurance claims say about Waymo safety",
-      "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 18:23:01",
       "https://news.ycombinator.com/item?id=50856949"
     ],
@@ -115,7 +115,7 @@
       "https://news.ycombinator.com/item?id=50856699"
     ],
     [
-      "Crush v1.0.0",
+      "Crush v1.0",
       "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
     ]
   ],
@@ -151,12 +151,22 @@
   ],
   [
     [
-      "2026-12-11, 15:56:55",
-      "https://news.ycombinator.com/item?id=50854826"
+      "2026-12-11, 16:36:22",
+      "https://news.ycombinator.com/item?id=50855390"
     ],
     [
-      "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-      "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/"
+      "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "https://twitter.com/jcenters/status/2131159012800626885"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 15:57:15",
+      "https://news.ycombinator.com/item?id=50854831"
+    ],
+    [
+      "Ask HN: Technical books for learning AI?",
+      "https://news.ycombinator.com/item?id=50854831"
     ]
   ],
   [
@@ -167,6 +177,16 @@
     [
       "Drones that land on live power lines and recharge from the magnetic field",
       "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 14:57:28",
+      "https://news.ycombinator.com/item?id=50853931"
+    ],
+    [
+      "Radius",
+      "https://earendil.com/posts/radius/"
     ]
   ],
   [
@@ -187,16 +207,6 @@
     [
       "A Statement from Cryptography Researchers",
       "https://cryptography-letter.ai"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 13:11:30",
-      "https://news.ycombinator.com/item?id=50852409"
-    ],
-    [
-      "Decoding FAT12's 1.5-byte table entries by hand",
-      "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries"
     ]
   ],
   [
@@ -227,16 +237,6 @@
     [
       "Compromising Global Passport, Visa and Immigration Systems",
       "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 20:19:53",
-      "https://news.ycombinator.com/item?id=50843816"
-    ],
-    [
-      "Show HN: My experiment in adapting HackerTube's model to other fields",
-      "https://producertube.org/"
     ]
   ],
   [
