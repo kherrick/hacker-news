@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 00:55:09",
+      "https://news.ycombinator.com/item?id=50847102"
+    ],
+    [
+      "pi_agent_rust – Native AI coding agent CLI written in Rust",
+      "https://github.com/Dicklesworthstone/pi_agent_rust"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 00:31:36",
       "https://news.ycombinator.com/item?id=50846892"
     ],
@@ -111,6 +121,16 @@
   ],
   [
     [
+      "2026-12-10, 19:46:01",
+      "https://news.ycombinator.com/item?id=50843262"
+    ],
+    [
+      "How Boom Supersonic is building a jet engine from scratch [video]",
+      "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 19:44:36",
       "https://news.ycombinator.com/item?id=50843242"
     ],
@@ -157,16 +177,6 @@
     [
       "The vulnerability flood is 40 years of technical debt [pdf]",
       "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 18:42:38",
-      "https://news.ycombinator.com/item?id=50842243"
-    ],
-    [
-      "CSS Wrapped 2026",
-      "https://developer.chrome.com/blog/css-wrapped-2026"
     ]
   ],
   [
@@ -277,16 +287,6 @@
     [
       "Making Sense of RP2350 DMA Data Requests",
       "https://www.linusakesson.net/programming/rp2350/dreq.php"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 21:06:14",
-      "https://news.ycombinator.com/item?id=50814585"
-    ],
-    [
-      "OpenWrt: Changes to the Security Support Policy",
-      "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html"
     ]
   ],
   [
