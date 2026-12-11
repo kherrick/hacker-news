@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
 * [2026-12-11, 06:19:26](https://news.ycombinator.com/item?id=50849320) - [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 * [2026-12-11, 04:39:47](https://news.ycombinator.com/item?id=50848651) - [Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)
@@ -29,7 +30,6 @@
 * [2026-12-09, 09:57:31](https://news.ycombinator.com/item?id=50820636) - [A tale of two production designs: Ramayana and Whalefall](https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/)
 * [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
 * [2026-12-09, 04:42:53](https://news.ycombinator.com/item?id=50818495) - [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://circuitplan.com/)
-* [2026-12-08, 14:08:22](https://news.ycombinator.com/item?id=50808510) - [TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation](https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/)
 
 ## [Archives](archives/index.md)
 
