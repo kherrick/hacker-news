@@ -51,16 +51,6 @@
   ],
   [
     [
-      "2026-12-11, 17:03:34",
-      "https://news.ycombinator.com/item?id=50855832"
-    ],
-    [
-      "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-      "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 16:36:22",
       "https://news.ycombinator.com/item?id=50855390"
     ],
@@ -247,6 +237,16 @@
     [
       "IPLisp: A Lisp 1.5 written in IPL-V",
       "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 15:10:29",
+      "https://news.ycombinator.com/item?id=50839235"
+    ],
+    [
+      "Show HN: Danish public transport isochrones computed in the browser",
+      "https://www.isochrone.dk/"
     ]
   ],
   [
