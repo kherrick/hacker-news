@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 16:36:22](https://news.ycombinator.com/item?id=50855390) - [Claude suspected I was removing DRM from Kindle books (I own) & shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
+* [2026-12-11, 16:31:13](https://news.ycombinator.com/item?id=50855316) - [Gumtree Data Security Incident](https://www.gumtree.com/info/safety/protecting-users/)
 * [2026-12-11, 15:58:02](https://news.ycombinator.com/item?id=50854844) - [France24 Proves Iran Is Using Starlink to Target U.S. Troops](https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
@@ -21,13 +23,11 @@
 * [2026-12-10, 19:12:12](https://news.ycombinator.com/item?id=50842713) - [Behind the Curtain: Unsafe AI Houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [2026-12-10, 18:15:05](https://news.ycombinator.com/item?id=50841857) - [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
-* [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 * [2026-12-10, 15:10:29](https://news.ycombinator.com/item?id=50839235) - [Show HN: Danish public transport isochrones computed in the browser](https://www.isochrone.dk/)
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
 * [2026-12-09, 09:05:19](https://news.ycombinator.com/item?id=50820306) - [Turning gestures into words: Tanzanian youths bridge communication gaps](https://english.news.cn/africa/20261209/ec8e77ebf7894fa798814eec2fb50335/c.html)
-* [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 * [2026-12-06, 15:00:13](https://news.ycombinator.com/item?id=50784322) - [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](https://dl.acm.org/doi/10.1145/3600006.3613150)
 

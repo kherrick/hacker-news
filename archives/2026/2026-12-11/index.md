@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 16:36:22](https://news.ycombinator.com/item?id=50855390) - [Claude suspected I was removing DRM from Kindle books (I own) & shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
+* [2026-12-11, 16:31:13](https://news.ycombinator.com/item?id=50855316) - [Gumtree Data Security Incident](https://www.gumtree.com/info/safety/protecting-users/)
 * [2026-12-11, 15:58:02](https://news.ycombinator.com/item?id=50854844) - [France24 Proves Iran Is Using Starlink to Target U.S. Troops](https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
