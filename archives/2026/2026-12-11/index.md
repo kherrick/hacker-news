@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 12:28:05](https://news.ycombinator.com/item?id=50852005) - [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 * [2026-12-11, 12:11:22](https://news.ycombinator.com/item?id=50851871) - [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
 * [2026-12-11, 09:13:04](https://news.ycombinator.com/item?id=50850547) - [Anthropic claims that their internal model can improve itself](https://www.anthropic.com/news/risk-report-updates)
