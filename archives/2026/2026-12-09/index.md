@@ -38,6 +38,7 @@
 * [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
 * [2026-12-09, 17:01:47](https://news.ycombinator.com/item?id=50825254) - [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 * [2026-12-09, 16:43:20](https://news.ycombinator.com/item?id=50824941) - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
+* [2026-12-09, 16:29:45](https://news.ycombinator.com/item?id=50824719) - [The Meaning of Replacing Software](https://etbe.coker.com.au/2026/12/09/meaning-replacing-software/)
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
 * [2026-12-09, 15:39:56](https://news.ycombinator.com/item?id=50823953) - [YC alum needs help after being pushed out of her startup](https://twitter.com/inferredbylisa/status/2130210665017303193)
 * [2026-12-09, 15:31:10](https://news.ycombinator.com/item?id=50823817) - [Hargreaves Lansdown cyber attack leak: customers details, NI numbers](https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html)
