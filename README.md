@@ -18,6 +18,7 @@
 * [2026-12-11, 08:17:03](https://news.ycombinator.com/item?id=50850084) - [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 * [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
+* [2026-12-11, 01:42:06](https://news.ycombinator.com/item?id=50847451) - [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
 * [2026-12-10, 20:48:43](https://news.ycombinator.com/item?id=50844197) - [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
@@ -29,7 +30,6 @@
 * [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
 * [2026-12-09, 09:05:19](https://news.ycombinator.com/item?id=50820306) - [Turning gestures into words: Tanzanian youths bridge communication gaps](https://english.news.cn/africa/20261209/ec8e77ebf7894fa798814eec2fb50335/c.html)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
-* [2026-12-06, 15:00:13](https://news.ycombinator.com/item?id=50784322) - [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](https://dl.acm.org/doi/10.1145/3600006.3613150)
 
 ## [Archives](archives/index.md)
 
