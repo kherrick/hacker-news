@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+* [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 18:51:46](https://news.ycombinator.com/item?id=50857341) - [What insurance claims say about Waymo safety](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
 * [2026-12-11, 18:43:09](https://news.ycombinator.com/item?id=50857213) - [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)
 * [2026-12-11, 18:23:01](https://news.ycombinator.com/item?id=50856949) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
