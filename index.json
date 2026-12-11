@@ -1,12 +1,32 @@
 [
   [
     [
+      "2026-12-11, 21:40:53",
+      "https://news.ycombinator.com/item?id=50859662"
+    ],
+    [
+      "Detecting unreported random number generation in scientific papers",
+      "https://moreisdifferent.blog/p/detecting-random-number-generator"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 21:32:56",
       "https://news.ycombinator.com/item?id=50859578"
     ],
     [
       "Portable Markdown – A PDF Alternative",
       "https://portablemarkdown.com"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 21:12:51",
+      "https://news.ycombinator.com/item?id=50859326"
+    ],
+    [
+      "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+      "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
     ]
   ],
   [
@@ -151,26 +171,6 @@
   ],
   [
     [
-      "2026-12-11, 15:19:34",
-      "https://news.ycombinator.com/item?id=50854266"
-    ],
-    [
-      "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
-      "https://github-unwrapped.netlify.app"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 13:44:03",
-      "https://news.ycombinator.com/item?id=50852885"
-    ],
-    [
-      "HashiCorp hasn't updated about the breach since 44 hours",
-      "https://twitter.com/GergelyOrosz/status/2131369752366821563"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 13:28:31",
       "https://news.ycombinator.com/item?id=50852616"
     ],
@@ -281,12 +281,12 @@
   ],
   [
     [
-      "2026-12-07, 19:03:04",
-      "https://news.ycombinator.com/item?id=50799027"
+      "2026-12-08, 13:09:46",
+      "https://news.ycombinator.com/item?id=50807740"
     ],
     [
-      "I'm back to daily-driving a BlackBerry, kind of",
-      "https://www.scd31.com/posts/daily-driving-a-blackberry-again"
+      "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "https://github.com/arnaudsm/Relecture"
     ]
   ],
   [
