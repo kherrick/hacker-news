@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 02:39:54](https://news.ycombinator.com/item?id=50847856) - [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241)
 * [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [An Anthropic AI tried to hide its thinking in a made-up language](https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained)
 * [2026-12-11, 01:42:06](https://news.ycombinator.com/item?id=50847451) - [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
 * [2026-12-11, 01:00:30](https://news.ycombinator.com/item?id=50847154) - [Bots are spamming HN posters:(](https://eskibars.github.io/eskibars/HN-50694644/)

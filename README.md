@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 02:39:54](https://news.ycombinator.com/item?id=50847856) - [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241)
 * [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [An Anthropic AI tried to hide its thinking in a made-up language](https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained)
 * [2026-12-11, 01:42:06](https://news.ycombinator.com/item?id=50847451) - [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
 * [2026-12-11, 01:00:30](https://news.ycombinator.com/item?id=50847154) - [A Show HN with 2 points and no comments got 60 cold emails](https://eskibars.github.io/eskibars/HN-50694644/)
@@ -25,7 +26,6 @@
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 * [2026-12-10, 12:11:35](https://news.ycombinator.com/item?id=50837118) - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
-* [2026-12-09, 16:29:45](https://news.ycombinator.com/item?id=50824719) - [The Meaning of Replacing Software](https://etbe.coker.com.au/2026/12/09/meaning-replacing-software/)
 * [2026-12-09, 14:48:54](https://news.ycombinator.com/item?id=50823234) - [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
 * [2026-12-09, 13:10:00](https://news.ycombinator.com/item?id=50822150) - [Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
