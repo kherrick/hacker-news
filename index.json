@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-11, 01:42:06",
+      "https://news.ycombinator.com/item?id=50847451"
+    ],
+    [
+      "Pretraining Data Can Play a Large Role in Misalignment",
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 01:00:30",
+      "https://news.ycombinator.com/item?id=50847154"
+    ],
+    [
+      "Bots are spamming HN posters:(",
+      "https://eskibars.github.io/eskibars/HN-50694644/"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 00:31:36",
       "https://news.ycombinator.com/item?id=50846892"
     ],
@@ -161,16 +181,6 @@
   ],
   [
     [
-      "2026-12-10, 18:42:38",
-      "https://news.ycombinator.com/item?id=50842243"
-    ],
-    [
-      "CSS Wrapped 2026",
-      "https://developer.chrome.com/blog/css-wrapped-2026"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 18:28:53",
       "https://news.ycombinator.com/item?id=50842081"
     ],
@@ -287,16 +297,6 @@
     [
       "Raspberry Pi 5 sees suspend to RAM support",
       "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 19:56:15",
-      "https://news.ycombinator.com/item?id=50787075"
-    ],
-    [
-      "A Quantitative Analysis of Workload Distribution in Christmas Cracker Orchestras",
-      "https://owenlacey.dev/christmas-carol-analysis/"
     ]
   ]
 ]
