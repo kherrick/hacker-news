@@ -24,12 +24,12 @@
 * [2026-12-11, 12:28:05](https://news.ycombinator.com/item?id=50852005) - [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 * [2026-12-11, 08:57:01](https://news.ycombinator.com/item?id=50850418) - [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 * [2026-12-11, 08:17:03](https://news.ycombinator.com/item?id=50850084) - [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
-* [2026-12-10, 16:47:58](https://news.ycombinator.com/item?id=50840629) - [Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA](https://news.ycombinator.com/item?id=50840629)
 * [2026-12-10, 15:10:29](https://news.ycombinator.com/item?id=50839235) - [Show HN: Danish public transport isochrones computed in the browser](https://www.isochrone.dk/)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
 * [2026-12-08, 13:09:46](https://news.ycombinator.com/item?id=50807740) - [Show HN: Trained a 2B LLM for multilingual grammar checking](https://github.com/arnaudsm/Relecture)
+* [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 
 ## [Archives](archives/index.md)
 
