@@ -6,6 +6,7 @@
 
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 * [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+* [2026-12-11, 21:23:24](https://news.ycombinator.com/item?id=50859459) - [A Kind Thing More People Should Do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
 * [2026-12-11, 21:12:51](https://news.ycombinator.com/item?id=50859326) - [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 * [2026-12-11, 20:17:24](https://news.ycombinator.com/item?id=50858627) - [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)
 * [2026-12-11, 19:56:12](https://news.ycombinator.com/item?id=50858350) - [Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)
@@ -33,6 +34,7 @@
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
+* [2026-12-11, 13:41:53](https://news.ycombinator.com/item?id=50852850) - [Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite](https://harakamail.com)
 * [2026-12-11, 13:28:31](https://news.ycombinator.com/item?id=50852616) - [Earliest evidence of human ancestors butchering an elephant, 2.6M years ago](https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
 * [2026-12-11, 13:11:30](https://news.ycombinator.com/item?id=50852409) - [Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters](https://bjoern-goetz.com/articles/decoding-fat12-fat-entries)
