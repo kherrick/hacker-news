@@ -23,6 +23,7 @@
 * [2026-12-09, 20:56:23](https://news.ycombinator.com/item?id=50828710) - [ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting](https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l)
 * [2026-12-09, 20:34:25](https://news.ycombinator.com/item?id=50828392) - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 * [2026-12-09, 20:29:36](https://news.ycombinator.com/item?id=50828344) - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
+* [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
 * [2026-12-09, 19:55:07](https://news.ycombinator.com/item?id=50827884) - [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 * [2026-12-09, 19:05:35](https://news.ycombinator.com/item?id=50827147) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-09, 18:48:27](https://news.ycombinator.com/item?id=50826852) - [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
