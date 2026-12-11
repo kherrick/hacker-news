@@ -23,6 +23,7 @@
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
+* [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)

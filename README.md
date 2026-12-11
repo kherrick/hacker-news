@@ -14,7 +14,7 @@
 * [2026-12-11, 15:58:02](https://news.ycombinator.com/item?id=50854844) - [France24 Proves Iran Is Using Starlink to Target U.S. Troops](https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/)
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
-* [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
+* [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
@@ -27,8 +27,8 @@
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 * [2026-12-10, 18:15:05](https://news.ycombinator.com/item?id=50841857) - [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
-* [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
 * [2026-12-09, 15:27:15](https://news.ycombinator.com/item?id=50823760) - [The Oscillating Pendulum Is Bamboozling](https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling)
+* [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 
 ## [Archives](archives/index.md)
