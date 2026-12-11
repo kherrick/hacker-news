@@ -20,7 +20,6 @@
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
-* [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek weighs $250B IPO valuation, filing by early February, sources say](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 * [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
@@ -28,6 +27,7 @@
 * [2026-12-10, 11:14:54](https://news.ycombinator.com/item?id=50836606) - [New Danish social network Theta reaches 86k users in two days](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/)
 * [2026-12-09, 14:48:54](https://news.ycombinator.com/item?id=50823234) - [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
 * [2026-12-09, 11:32:07](https://news.ycombinator.com/item?id=50821328) - [No Source Code? No Problem. Adding Features Through Reverse Engineering](https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec)
+* [2026-12-09, 09:57:31](https://news.ycombinator.com/item?id=50820636) - [A tale of two production designs: Ramayana and Whalefall](https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/)
 * [2026-12-09, 04:42:53](https://news.ycombinator.com/item?id=50818495) - [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://circuitplan.com/)
 * [2026-12-08, 14:08:22](https://news.ycombinator.com/item?id=50808510) - [TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation](https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/)
 
