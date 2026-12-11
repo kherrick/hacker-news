@@ -29,6 +29,7 @@
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 13:28:31](https://news.ycombinator.com/item?id=50852616) - [Earliest evidence of human ancestors butchering an elephant, 2.6M years ago](https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
+* [2026-12-11, 13:11:30](https://news.ycombinator.com/item?id=50852409) - [Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters](https://bjoern-goetz.com/articles/decoding-fat12-fat-entries)
 * [2026-12-11, 12:28:05](https://news.ycombinator.com/item?id=50852005) - [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 * [2026-12-11, 12:16:48](https://news.ycombinator.com/item?id=50851912) - [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
 * [2026-12-11, 12:11:22](https://news.ycombinator.com/item?id=50851871) - [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)
