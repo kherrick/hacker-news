@@ -3,7 +3,6 @@
 * [2026-12-11, 00:55:09](https://news.ycombinator.com/item?id=50847102) - [pi_agent_rust – Native AI coding agent CLI written in Rust](https://github.com/Dicklesworthstone/pi_agent_rust)
 * [2026-12-11, 00:31:36](https://news.ycombinator.com/item?id=50846892) - [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
 * [2026-12-10, 23:32:35](https://news.ycombinator.com/item?id=50846306) - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
-* [2026-12-10, 22:24:02](https://news.ycombinator.com/item?id=50845570) - [Foreign Hackers Reportedly Breached U.S. Cyber Command](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
 * [2026-12-10, 20:48:43](https://news.ycombinator.com/item?id=50844197) - [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
 * [2026-12-10, 20:38:34](https://news.ycombinator.com/item?id=50844068) - [Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o)
@@ -21,6 +20,7 @@
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [2026-12-10, 18:25:25](https://news.ycombinator.com/item?id=50842022) - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+* [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 * [2026-12-10, 12:11:35](https://news.ycombinator.com/item?id=50837118) - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
@@ -28,8 +28,8 @@
 * [2026-12-09, 14:48:54](https://news.ycombinator.com/item?id=50823234) - [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
 * [2026-12-09, 13:10:00](https://news.ycombinator.com/item?id=50822150) - [Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus)
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
-* [2026-12-09, 04:29:14](https://news.ycombinator.com/item?id=50818409) - [Making Sense of RP2350 DMA Data Requests](https://www.linusakesson.net/programming/rp2350/dreq.php)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
+* [2026-12-06, 19:56:15](https://news.ycombinator.com/item?id=50787075) - [A Quantitative Analysis of Workload Distribution in Christmas Cracker Orchestras](https://owenlacey.dev/christmas-carol-analysis/)
 
 ## [Archives](archives/index.md)
 

@@ -19,6 +19,7 @@
 * [2026-12-06, 20:21:36](https://news.ycombinator.com/item?id=50787332) - [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
 * [2026-12-06, 20:16:22](https://news.ycombinator.com/item?id=50787271) - [John Scalzi – Five Years a Church Owner](https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/)
 * [2026-12-06, 20:02:17](https://news.ycombinator.com/item?id=50787125) - [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network)
+* [2026-12-06, 19:56:15](https://news.ycombinator.com/item?id=50787075) - [A Quantitative Analysis of Workload Distribution in Christmas Cracker Orchestras](https://owenlacey.dev/christmas-carol-analysis/)
 * [2026-12-06, 18:38:33](https://news.ycombinator.com/item?id=50786310) - [Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan](https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/)
 * [2026-12-06, 17:44:04](https://news.ycombinator.com/item?id=50785772) - [How fast can you break an elliptic curve?](https://ecdlp.live/)
 * [2026-12-06, 17:08:35](https://news.ycombinator.com/item?id=50785466) - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
