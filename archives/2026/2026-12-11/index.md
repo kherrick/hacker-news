@@ -1,0 +1,7 @@
+# [Hacker News](../../../README.md)
+
+## [Archives](../../index.md) for [2026](../index.md)
+
+### [Archives](../../index.md) for [2026-12-11](index.md)
+
+* [2026-12-11, 00:31:36](https://news.ycombinator.com/item?id=50846892) - [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)

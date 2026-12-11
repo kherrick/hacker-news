@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 00:31:36](https://news.ycombinator.com/item?id=50846892) - [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
 * [2026-12-10, 23:32:35](https://news.ycombinator.com/item?id=50846306) - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-10, 22:24:02](https://news.ycombinator.com/item?id=50845570) - [Foreign Hackers Reportedly Breached U.S. Cyber Command](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
 * [2026-12-10, 21:16:05](https://news.ycombinator.com/item?id=50844617) - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
@@ -28,7 +29,6 @@
 * [2026-12-09, 12:09:04](https://news.ycombinator.com/item?id=50821619) - [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)
 * [2026-12-09, 04:29:14](https://news.ycombinator.com/item?id=50818409) - [Making Sense of RP2350 DMA Data Requests](https://www.linusakesson.net/programming/rp2350/dreq.php)
 * [2026-12-08, 21:06:14](https://news.ycombinator.com/item?id=50814585) - [OpenWrt: Changes to the Security Support Policy](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html)
-* [2026-12-08, 02:31:32](https://news.ycombinator.com/item?id=50803561) - [Die Hards in Conway's Game of Life](https://conwaylife.com/wiki/Die_hard)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 
 ## [Archives](archives/index.md)
