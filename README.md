@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
+* [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
@@ -9,7 +10,6 @@
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean has died](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
 * [2026-12-11, 08:57:01](https://news.ycombinator.com/item?id=50850418) - [OpenFace – a permanent archive for open-source AI models](https://openface.co/)
 * [2026-12-11, 08:17:03](https://news.ycombinator.com/item?id=50850084) - [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
-* [2026-12-11, 06:19:26](https://news.ycombinator.com/item?id=50849320) - [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 * [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
 * [2026-12-11, 01:42:06](https://news.ycombinator.com/item?id=50847451) - [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
