@@ -13,6 +13,7 @@
 * [2026-12-07, 19:30:37](https://news.ycombinator.com/item?id=50799396) - [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
 * [2026-12-07, 19:28:19](https://news.ycombinator.com/item?id=50799357) - [A better description of LSM trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-07, 19:11:24](https://news.ycombinator.com/item?id=50799160) - [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
+* [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 * [2026-12-07, 18:46:09](https://news.ycombinator.com/item?id=50798828) - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 17:37:36](https://news.ycombinator.com/item?id=50797973) - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
