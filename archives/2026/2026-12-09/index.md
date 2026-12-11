@@ -48,6 +48,7 @@
 * [2026-12-09, 14:32:36](https://news.ycombinator.com/item?id=50823045) - [Americans Increasingly Say They See AI Summaries in Search Results](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/)
 * [2026-12-09, 14:30:26](https://news.ycombinator.com/item?id=50823019) - [Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers](https://thestickerkitchen.com)
 * [2026-12-09, 14:23:33](https://news.ycombinator.com/item?id=50822944) - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
+* [2026-12-09, 14:11:54](https://news.ycombinator.com/item?id=50822795) - [Contra Brown on Aligning the Swarm](https://fi-le.net/swarm/)
 * [2026-12-09, 13:57:57](https://news.ycombinator.com/item?id=50822639) - [SwiftCrossUI](https://swiftcrossui.dev)
 * [2026-12-09, 13:21:22](https://news.ycombinator.com/item?id=50822260) - [Show HN: A modeling kernel for architecture based on paper surfaces, built solo](https://commonplace-technologies.github.io/kernel/testbed/)
 * [2026-12-09, 13:10:00](https://news.ycombinator.com/item?id=50822150) - [Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus)
