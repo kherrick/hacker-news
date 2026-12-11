@@ -49,6 +49,7 @@
 * [2026-12-10, 14:51:31](https://news.ycombinator.com/item?id=50838973) - [Understanding your code matters more then ever](https://wasp.sh/blog/2026/12/03/should-you-read-ai-code)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
+* [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 * [2026-12-10, 13:32:14](https://news.ycombinator.com/item?id=50838007) - [\"Today is my last day at Anthropic\"](https://twitter.com/RyanRodemoyer2/status/2130823612852523146)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
