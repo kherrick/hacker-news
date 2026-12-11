@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 15:58:02](https://news.ycombinator.com/item?id=50854844) - [France24 Proves Iran Is Using Starlink to Target U.S. Troops](https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
@@ -25,7 +26,6 @@
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
-* [2026-12-09, 11:32:07](https://news.ycombinator.com/item?id=50821328) - [No Source Code? No Problem. Adding Features Through Reverse Engineering](https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec)
 * [2026-12-09, 09:05:19](https://news.ycombinator.com/item?id=50820306) - [Turning gestures into words: Tanzanian youths bridge communication gaps](https://english.news.cn/africa/20261209/ec8e77ebf7894fa798814eec2fb50335/c.html)
 * [2026-12-09, 06:11:44](https://news.ycombinator.com/item?id=50819034) - [Tensordyne is making AI more efficient using logarithms](https://www.zach.be/p/tensordyne-is-making-ai-compute-more)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
