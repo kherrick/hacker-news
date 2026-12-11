@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 18:23:01](https://news.ycombinator.com/item?id=50856949) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:20:53](https://news.ycombinator.com/item?id=50856923) - [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
+* [2026-12-11, 18:09:45](https://news.ycombinator.com/item?id=50856761) - [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:36:09](https://news.ycombinator.com/item?id=50856305) - [Secret Squares: Why Do Quadratic Forms Rule Physics? – Galileo Unbound](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
 * [2026-12-11, 17:16:55](https://news.ycombinator.com/item?id=50856029) - [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)

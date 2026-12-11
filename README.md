@@ -1,6 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-11, 18:23:01](https://news.ycombinator.com/item?id=50856949) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:20:53](https://news.ycombinator.com/item?id=50856923) - [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
+* [2026-12-11, 18:09:45](https://news.ycombinator.com/item?id=50856761) - [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:36:09](https://news.ycombinator.com/item?id=50856305) - [Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
 * [2026-12-11, 17:16:55](https://news.ycombinator.com/item?id=50856029) - [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
@@ -24,11 +26,9 @@
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
 * [2026-12-10, 18:15:05](https://news.ycombinator.com/item?id=50841857) - [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
-* [2026-12-10, 15:10:29](https://news.ycombinator.com/item?id=50839235) - [Show HN: Danish public transport isochrones computed in the browser](https://www.isochrone.dk/)
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
 * [2026-12-10, 11:40:19](https://news.ycombinator.com/item?id=50836838) - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-09, 20:19:51](https://news.ycombinator.com/item?id=50828233) - [Snail Box](https://aegir.org/words/snail-box)
-* [2026-12-09, 09:05:19](https://news.ycombinator.com/item?id=50820306) - [Turning gestures into words: Tanzanian youths bridge communication gaps](https://english.news.cn/africa/20261209/ec8e77ebf7894fa798814eec2fb50335/c.html)
 * [2026-12-07, 19:03:04](https://news.ycombinator.com/item?id=50799027) - [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)
 
 ## [Archives](archives/index.md)
