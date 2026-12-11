@@ -17,7 +17,7 @@
 * [2026-12-10, 20:24:57](https://news.ycombinator.com/item?id=50843876) - [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [2026-12-10, 20:13:06](https://news.ycombinator.com/item?id=50843712) - [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
-* [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
+* [2026-12-10, 19:12:12](https://news.ycombinator.com/item?id=50842713) - [Behind the Curtain: Unsafe AI Houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)
 * [2026-12-10, 18:28:53](https://news.ycombinator.com/item?id=50842081) - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [2026-12-10, 18:15:05](https://news.ycombinator.com/item?id=50841857) - [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
 * [2026-12-10, 17:17:34](https://news.ycombinator.com/item?id=50841026) - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
