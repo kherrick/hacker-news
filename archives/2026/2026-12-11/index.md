@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 06:19:26](https://news.ycombinator.com/item?id=50849320) - [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is Your Son an Open Source AI Hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 * [2026-12-11, 04:39:47](https://news.ycombinator.com/item?id=50848651) - [Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)
 * [2026-12-11, 02:39:54](https://news.ycombinator.com/item?id=50847856) - [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241)
