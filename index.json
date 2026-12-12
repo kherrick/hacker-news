@@ -61,16 +61,6 @@
   ],
   [
     [
-      "2026-12-12, 03:38:42",
-      "https://news.ycombinator.com/item?id=50862399"
-    ],
-    [
-      "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "https://rdui.app"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 01:34:36",
       "https://news.ycombinator.com/item?id=50861666"
     ],
@@ -201,12 +191,32 @@
   ],
   [
     [
+      "2026-12-11, 15:56:12",
+      "https://news.ycombinator.com/item?id=50854813"
+    ],
+    [
+      "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 14:57:28",
       "https://news.ycombinator.com/item?id=50853931"
     ],
     [
       "Radius",
       "https://earendil.com/posts/radius/"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 14:46:17",
+      "https://news.ycombinator.com/item?id=50853798"
+    ],
+    [
+      "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "https://engineersneedart.com/blog/phosphor/phosphor.html"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "My bike was stolen. I tracked it down and got it back",
       "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 19:08:46",
-      "https://news.ycombinator.com/item?id=50786618"
-    ],
-    [
-      "The Ardent Titan, part 1",
-      "https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/"
     ]
   ]
 ]
