@@ -14,6 +14,7 @@
 * [2026-12-09, 21:57:34](https://news.ycombinator.com/item?id=50829555) - [Show HN: NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication)
 * [2026-12-09, 21:55:39](https://news.ycombinator.com/item?id=50829535) - [Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)](https://github.com/RemergentSky/ergotamine)
 * [2026-12-09, 21:50:25](https://news.ycombinator.com/item?id=50829443) - [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts)
+* [2026-12-09, 21:45:48](https://news.ycombinator.com/item?id=50829379) - [Managing Ubuntu Desktops \"As Code\"](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 21:29:44](https://news.ycombinator.com/item?id=50829167) - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 * [2026-12-09, 21:28:45](https://news.ycombinator.com/item?id=50829150) - [Spaceballs: The New One – Teaser Trailer [video]](https://www.youtube.com/watch?v=ykEF7XkoZUY)
 * [2026-12-09, 21:16:45](https://news.ycombinator.com/item?id=50828982) - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
