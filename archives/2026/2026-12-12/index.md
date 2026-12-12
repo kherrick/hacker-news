@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 19:23:53](https://news.ycombinator.com/item?id=50868625) - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)
 * [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Tesla Megapack: Large-Scale Energy Storage](https://www.tesla.com/megapack)
 * [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Introducing Powercore | Tesla Megapack](https://www.youtube.com/watch?v=ttP8a-bwyMs)
 * [2026-12-12, 18:43:23](https://news.ycombinator.com/item?id=50868206) - [Anthropic employees using newfound wealth to build sprawling doomsday compounds](https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds)
