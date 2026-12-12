@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 23:24:58",
+      "https://news.ycombinator.com/item?id=50870982"
+    ],
+    [
+      "Why JRR Tolkien never goes out of date",
+      "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 22:48:46",
       "https://news.ycombinator.com/item?id=50870672"
     ],
@@ -51,16 +61,6 @@
   ],
   [
     [
-      "2026-12-12, 21:35:37",
-      "https://news.ycombinator.com/item?id=50869920"
-    ],
-    [
-      "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 21:13:04",
       "https://news.ycombinator.com/item?id=50869674"
     ],
@@ -81,12 +81,12 @@
   ],
   [
     [
-      "2026-12-12, 20:33:39",
-      "https://news.ycombinator.com/item?id=50869295"
+      "2026-12-12, 20:57:52",
+      "https://news.ycombinator.com/item?id=50869526"
     ],
     [
-      "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "https://github.com/Pauli1Go/a12z-linux"
+      "The Making of a Market Maker (2025)",
+      "https://colossus.com/article/thomas-peterffy-market-maker/"
     ]
   ],
   [
@@ -281,22 +281,22 @@
   ],
   [
     [
-      "2026-12-10, 04:33:44",
-      "https://news.ycombinator.com/item?id=50833541"
-    ],
-    [
-      "At the Mountains of Madness",
-      "https://antithesis.com/blog/madness/"
-    ]
-  ],
-  [
-    [
       "2026-12-08, 11:00:19",
       "https://news.ycombinator.com/item?id=50806711"
     ],
     [
       "Interoperable Context",
       "https://interoperable-context.org/en/letter"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 15:44:50",
+      "https://news.ycombinator.com/item?id=50796581"
+    ],
+    [
+      "Building a 3″ 1S Toothpick FPV Drone",
+      "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/"
     ]
   ]
 ]
