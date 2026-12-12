@@ -75,7 +75,7 @@
       "https://news.ycombinator.com/item?id=50860741"
     ],
     [
-      "TensorFlow Enters Maintenance Mode",
+      "What's new in TensorFlow 2.22",
       "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
     ]
   ],
@@ -147,16 +147,6 @@
     [
       "Jank is being renamed to ClojureNative",
       "https://jank-lang.org/blog/2026-12-11-clojurenative/"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 18:09:45",
-      "https://news.ycombinator.com/item?id=50856761"
-    ],
-    [
-      "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
     ]
   ],
   [
@@ -247,6 +237,16 @@
     [
       "Show HN: I built a retro game console for my kids",
       "https://simedw.com/2026/12/10/skiva-retro-console/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 14:00:07",
+      "https://news.ycombinator.com/item?id=50838312"
+    ],
+    [
+      "The Swamp of Brilliant Ideas",
+      "https://ssg.dev/the-swamp-of-brilliant-ideas/"
     ]
   ],
   [
