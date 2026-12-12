@@ -14,6 +14,7 @@
 * [2026-12-12, 18:26:32](https://news.ycombinator.com/item?id=50868034) - [Fi.net is a P2P messenger of new gen](https://github.com/ficecompany/finet)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:58:30](https://news.ycombinator.com/item?id=50867755) - [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/)
+* [2026-12-12, 17:55:04](https://news.ycombinator.com/item?id=50867722) - [Set Up Your Own DNS over HTTPS (DoH) Service](https://altchan.org/hh/65)
 * [2026-12-12, 17:52:08](https://news.ycombinator.com/item?id=50867684) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [A critical Home Assistant bug](https://lwn.net/Articles/1113166/)
