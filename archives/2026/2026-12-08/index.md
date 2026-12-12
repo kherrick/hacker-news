@@ -46,6 +46,7 @@
 * [2026-12-08, 08:17:34](https://news.ycombinator.com/item?id=50805617) - [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
 * [2026-12-08, 07:54:20](https://news.ycombinator.com/item?id=50805459) - [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
 * [2026-12-08, 07:52:09](https://news.ycombinator.com/item?id=50805448) - [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
+* [2026-12-08, 05:59:36](https://news.ycombinator.com/item?id=50804794) - [Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies](https://github.com/fiber-net-gateway/fiber-gateway-cpp)
 * [2026-12-08, 05:33:10](https://news.ycombinator.com/item?id=50804628) - [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
 * [2026-12-08, 03:48:29](https://news.ycombinator.com/item?id=50804005) - [Toaster – turns whatever's playing into live Strudel code](https://toaster.locust.lol)
 * [2026-12-08, 03:46:14](https://news.ycombinator.com/item?id=50803988) - [How the Heck Do Touchscreens Work? (An Interactive Exploration)](https://perthirtysix.com/how-the-heck-do-touchscreens-work)

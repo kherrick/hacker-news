@@ -27,8 +27,8 @@
 * [2026-12-11, 12:28:05](https://news.ycombinator.com/item?id=50852005) - [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 * [2026-12-11, 08:57:01](https://news.ycombinator.com/item?id=50850418) - [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
-* [2026-12-08, 17:03:27](https://news.ycombinator.com/item?id=50810960) - [Show HN: Atlas of Spheres (homotopy groups, lean)](https://spheres.konradvoelkel.com/)
 * [2026-12-08, 10:53:37](https://news.ycombinator.com/item?id=50806671) - [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
+* [2026-12-08, 05:59:36](https://news.ycombinator.com/item?id=50804794) - [Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies](https://github.com/fiber-net-gateway/fiber-gateway-cpp)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 
 ## [Archives](archives/index.md)
