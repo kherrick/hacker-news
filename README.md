@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 18:43:23](https://news.ycombinator.com/item?id=50868206) - [Anthropic employees using newfound wealth to build sprawling doomsday compounds](https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:52:08](https://news.ycombinator.com/item?id=50867684) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
@@ -27,7 +28,6 @@
 * [2026-12-09, 22:08:26](https://news.ycombinator.com/item?id=50829712) - [Theorems That Scale](https://theorem.dev/blog/theorems-that-scale/)
 * [2026-12-09, 21:39:32](https://news.ycombinator.com/item?id=50829295) - [Topology and Homotopy Groups of Spheres](https://tobilehman.com/math/homotopy/)
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
-* [2026-12-08, 17:23:30](https://news.ycombinator.com/item?id=50811287) - [A brief story about file formats and shipping containers](https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers)
 * [2026-12-08, 07:40:02](https://news.ycombinator.com/item?id=50805363) - [Show HN: I built a Simulink alternative that runs in the browser](https://modeloop.app/)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 
