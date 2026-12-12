@@ -62,6 +62,7 @@
 * [2026-12-10, 10:10:33](https://news.ycombinator.com/item?id=50836021) - [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 * [2026-12-10, 10:04:07](https://news.ycombinator.com/item?id=50835970) - [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
 * [2026-12-10, 10:00:28](https://news.ycombinator.com/item?id=50835942) - [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
+* [2026-12-10, 09:47:36](https://news.ycombinator.com/item?id=50835846) - [Investigating an early 2000s video game licensing system](https://yingtongli.me/blog/2026/11/02/drm7.html)
 * [2026-12-10, 09:45:07](https://news.ycombinator.com/item?id=50835828) - [I'm funding my open source CMS with $300K](https://hatamoto.dev/post/funding-hatamoto-300k-no-vc)
 * [2026-12-10, 09:37:38](https://news.ycombinator.com/item?id=50835779) - [Stolen ebike recovery, the FLIT way](https://flit.bike/stolen-ebike-recovery-the-flit-way/)
 * [2026-12-10, 09:25:20](https://news.ycombinator.com/item?id=50835699) - [Ask HN: Where Is the AI Productivity?](https://news.ycombinator.com/item?id=50835699)
