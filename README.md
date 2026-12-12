@@ -3,7 +3,6 @@
 * [2026-12-12, 02:04:11](https://news.ycombinator.com/item?id=50861843) - [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
 * [2026-12-12, 01:34:36](https://news.ycombinator.com/item?id=50861666) - [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
-* [2026-12-12, 01:08:24](https://news.ycombinator.com/item?id=50861492) - [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)
 * [2026-12-11, 23:26:07](https://news.ycombinator.com/item?id=50860741) - [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
 * [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 * [2026-12-11, 22:46:00](https://news.ycombinator.com/item?id=50860362) - [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
@@ -28,6 +27,7 @@
 * [2026-12-11, 08:57:01](https://news.ycombinator.com/item?id=50850418) - [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
+* [2026-12-08, 17:03:27](https://news.ycombinator.com/item?id=50810960) - [Show HN: Atlas of Spheres (homotopy groups, lean)](https://spheres.konradvoelkel.com/)
 * [2026-12-08, 10:53:37](https://news.ycombinator.com/item?id=50806671) - [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 

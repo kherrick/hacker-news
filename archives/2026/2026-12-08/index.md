@@ -21,6 +21,7 @@
 * [2026-12-08, 17:19:39](https://news.ycombinator.com/item?id=50811208) - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 * [2026-12-08, 17:15:28](https://news.ycombinator.com/item?id=50811152) - [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
 * [2026-12-08, 17:03:55](https://news.ycombinator.com/item?id=50810966) - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+* [2026-12-08, 17:03:27](https://news.ycombinator.com/item?id=50810960) - [Show HN: Atlas of Spheres (homotopy groups, lean)](https://spheres.konradvoelkel.com/)
 * [2026-12-08, 17:00:16](https://news.ycombinator.com/item?id=50810899) - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
 * [2026-12-08, 16:59:41](https://news.ycombinator.com/item?id=50810882) - [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)
 * [2026-12-08, 16:36:12](https://news.ycombinator.com/item?id=50810573) - [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
