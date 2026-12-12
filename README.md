@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where We Live, and Where We Don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
@@ -16,7 +17,6 @@
 * [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 * [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
-* [2026-12-11, 21:23:24](https://news.ycombinator.com/item?id=50859459) - [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 * [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
