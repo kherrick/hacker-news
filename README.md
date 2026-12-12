@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
 * [2026-12-12, 11:27:47](https://news.ycombinator.com/item?id=50864702) - [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
 * [2026-12-12, 10:35:10](https://news.ycombinator.com/item?id=50864434) - [Show HN: Building a Peer to Peer \"Internet\"](https://github.com/plainprince/pwb)
 * [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
@@ -16,8 +17,6 @@
 * [2026-12-11, 21:12:51](https://news.ycombinator.com/item?id=50859326) - [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 * [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-* [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
-* [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 15:56:12](https://news.ycombinator.com/item?id=50854813) - [Off-CPU latency profiling on Linux is an unsolved problem (by choice)](https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
@@ -26,6 +25,7 @@
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean has died](https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:00:07](https://news.ycombinator.com/item?id=50838312) - [The Swamp of Brilliant Ideas](https://ssg.dev/the-swamp-of-brilliant-ideas/)
+* [2026-12-09, 22:08:26](https://news.ycombinator.com/item?id=50829712) - [Theorems That Scale](https://theorem.dev/blog/theorems-that-scale/)
 * [2026-12-09, 21:45:48](https://news.ycombinator.com/item?id=50829379) - [Managing Ubuntu Desktops \"As Code\"](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
 * [2026-12-08, 17:23:30](https://news.ycombinator.com/item?id=50811287) - [A brief story about file formats and shipping containers](https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers)
