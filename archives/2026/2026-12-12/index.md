@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 22:17:45](https://news.ycombinator.com/item?id=50870327) - [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:36:41](https://news.ycombinator.com/item?id=50869932) - [Ask HN: How unsafe are old devices?](https://news.ycombinator.com/item?id=50869932)
 * [2026-12-12, 21:35:37](https://news.ycombinator.com/item?id=50869920) - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
@@ -13,6 +14,7 @@
 * [2026-12-12, 21:00:02](https://news.ycombinator.com/item?id=50869544) - [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)
 * [2026-12-12, 20:57:52](https://news.ycombinator.com/item?id=50869526) - [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
 * [2026-12-12, 20:49:23](https://news.ycombinator.com/item?id=50869444) - [Nordtally filters 1,505 bot patterns in about 29 microseconds](https://nordtally.com/blog/bot-filter)
+* [2026-12-12, 20:33:39](https://news.ycombinator.com/item?id=50869295) - [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
 * [2026-12-12, 20:27:23](https://news.ycombinator.com/item?id=50869237) - [Solid PODS – Open standard file system to solve Major Data Breaches](https://solidcommunity.au/)
 * [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 20:15:32](https://news.ycombinator.com/item?id=50869132) - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
