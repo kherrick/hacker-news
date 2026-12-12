@@ -9,6 +9,7 @@
 * [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 * [2026-12-12, 21:00:02](https://news.ycombinator.com/item?id=50869544) - [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)
 * [2026-12-12, 20:57:52](https://news.ycombinator.com/item?id=50869526) - [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
+* [2026-12-12, 20:33:39](https://news.ycombinator.com/item?id=50869295) - [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
 * [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 18:35:46](https://news.ycombinator.com/item?id=50868134) - [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
@@ -28,7 +29,6 @@
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-10, 19:07:16](https://news.ycombinator.com/item?id=50842627) - [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
-* [2026-12-08, 11:00:19](https://news.ycombinator.com/item?id=50806711) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-07, 15:44:50](https://news.ycombinator.com/item?id=50796581) - [Building a 3″ 1S Toothpick FPV Drone](https://www.jakobmaier.at/posts/3-inch-toothpick-drone/)
 
 ## [Archives](archives/index.md)
