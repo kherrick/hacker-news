@@ -2,7 +2,6 @@
 
 * [2026-12-12, 02:04:11](https://news.ycombinator.com/item?id=50861843) - [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
 * [2026-12-12, 01:34:36](https://news.ycombinator.com/item?id=50861666) - [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
-* [2026-12-12, 01:22:24](https://news.ycombinator.com/item?id=50861594) - [Biology · Left to Solve](https://lefttosolve.com/biology)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 * [2026-12-12, 01:08:24](https://news.ycombinator.com/item?id=50861492) - [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)
 * [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
@@ -18,6 +17,7 @@
 * [2026-12-11, 18:09:45](https://news.ycombinator.com/item?id=50856761) - [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
+* [2026-12-11, 17:36:09](https://news.ycombinator.com/item?id=50856305) - [Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
 * [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)
 * [2026-12-11, 16:36:22](https://news.ycombinator.com/item?id=50855390) - [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
