@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 23:26:07](https://news.ycombinator.com/item?id=50860741) - [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
 * [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 * [2026-12-11, 22:46:00](https://news.ycombinator.com/item?id=50860362) - [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
