@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+* [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [2026-12-12, 15:44:21](https://news.ycombinator.com/item?id=50866496) - [Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
 * [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where We Live, and Where We Don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
-* [2026-12-12, 11:27:47](https://news.ycombinator.com/item?id=50864702) - [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
 * [2026-12-12, 10:35:10](https://news.ycombinator.com/item?id=50864434) - [Show HN: Building a Peer to Peer \"Internet\"](https://github.com/plainprince/pwb)
 * [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 * [2026-12-12, 10:14:16](https://news.ycombinator.com/item?id=50864336) - [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)

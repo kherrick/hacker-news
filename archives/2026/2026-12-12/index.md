@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+* [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [A critical Home Assistant bug](https://lwn.net/Articles/1113166/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [2026-12-12, 15:44:21](https://news.ycombinator.com/item?id=50866496) - [Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
