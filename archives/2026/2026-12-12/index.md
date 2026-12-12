@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+* [2026-12-12, 21:12:15](https://news.ycombinator.com/item?id=50869666) - [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)
+* [2026-12-12, 20:57:52](https://news.ycombinator.com/item?id=50869526) - [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
 * [2026-12-12, 20:15:32](https://news.ycombinator.com/item?id=50869132) - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
 * [2026-12-12, 20:03:57](https://news.ycombinator.com/item?id=50869011) - [Deconstructing Creativity [pdf]](https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf)
 * [2026-12-12, 19:23:53](https://news.ycombinator.com/item?id=50868625) - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)

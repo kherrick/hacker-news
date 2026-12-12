@@ -76,6 +76,7 @@
 * [2026-12-10, 06:20:01](https://news.ycombinator.com/item?id=50834275) - [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
 * [2026-12-10, 05:26:16](https://news.ycombinator.com/item?id=50833907) - [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
 * [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
+* [2026-12-10, 04:33:44](https://news.ycombinator.com/item?id=50833541) - [At the Mountains of Madness](https://antithesis.com/blog/madness/)
 * [2026-12-10, 04:24:35](https://news.ycombinator.com/item?id=50833479) - [US draft law that could restrict publication of open weights AI models [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 * [2026-12-10, 04:03:30](https://news.ycombinator.com/item?id=50833330) - [Why haven't quantum computers factored 21 yet?](https://algassert.com/post/2500)
 * [2026-12-10, 02:39:35](https://news.ycombinator.com/item?id=50832741) - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
