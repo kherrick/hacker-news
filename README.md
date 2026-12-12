@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
-* [2026-12-12, 06:23:05](https://news.ycombinator.com/item?id=50863119) - [Show HN: Turning an old iPad into an always-on wall dashboard](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html)
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
 * [2026-12-12, 03:38:42](https://news.ycombinator.com/item?id=50862399) - [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
@@ -28,6 +27,7 @@
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-09, 21:45:48](https://news.ycombinator.com/item?id=50829379) - [Managing Ubuntu Desktops \"As Code\"](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
+* [2026-12-08, 10:53:37](https://news.ycombinator.com/item?id=50806671) - [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 * [2026-12-06, 19:08:46](https://news.ycombinator.com/item?id=50786618) - [The Ardent Titan, part 1](https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/)
 
