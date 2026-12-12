@@ -40,6 +40,7 @@
 * [2026-12-08, 12:02:17](https://news.ycombinator.com/item?id=50807128) - [QuestDB (YC S20) Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/)
 * [2026-12-08, 11:59:16](https://news.ycombinator.com/item?id=50807101) - [Deep Research Agents to Try in 2027](https://extranous.com/blog/top-deep-research-ai-tools-2027/)
 * [2026-12-08, 11:43:29](https://news.ycombinator.com/item?id=50806994) - [Local LLM Development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
+* [2026-12-08, 10:53:37](https://news.ycombinator.com/item?id=50806671) - [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
 * [2026-12-08, 08:17:34](https://news.ycombinator.com/item?id=50805617) - [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
 * [2026-12-08, 07:54:20](https://news.ycombinator.com/item?id=50805459) - [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
 * [2026-12-08, 07:52:09](https://news.ycombinator.com/item?id=50805448) - [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
