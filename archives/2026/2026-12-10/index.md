@@ -18,6 +18,7 @@
 * [2026-12-10, 20:05:21](https://news.ycombinator.com/item?id=50843600) - [German restaurant serves up the full grandma experience](https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9)
 * [2026-12-10, 20:02:47](https://news.ycombinator.com/item?id=50843546) - [Nix Quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 20:01:47](https://news.ycombinator.com/item?id=50843521) - [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html)
+* [2026-12-10, 19:53:11](https://news.ycombinator.com/item?id=50843385) - [Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo)
 * [2026-12-10, 19:48:39](https://news.ycombinator.com/item?id=50843304) - [David Fowler has decided to leave Microsoft](https://twitter.com/davidfowl/status/2131099696584429998)
 * [2026-12-10, 19:46:33](https://news.ycombinator.com/item?id=50843268) - [Pistograph: Design and 3D print an apex relief](https://pistograph.com)
 * [2026-12-10, 19:46:01](https://news.ycombinator.com/item?id=50843262) - [How to Build a Jet Engine from Scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
