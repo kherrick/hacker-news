@@ -48,6 +48,7 @@
 * [2026-12-10, 14:57:43](https://news.ycombinator.com/item?id=50839045) - [Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement](https://whyileftgoogle.ai/)
 * [2026-12-10, 14:51:31](https://news.ycombinator.com/item?id=50838973) - [Understanding your code matters more then ever](https://wasp.sh/blog/2026/12/03/should-you-read-ai-code)
 * [2026-12-10, 14:31:13](https://news.ycombinator.com/item?id=50838714) - [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
+* [2026-12-10, 14:23:05](https://news.ycombinator.com/item?id=50838588) - [Scientists Buried 2000 Pairs of Underwear Across Switzerland to Test Soil Health](https://www.infomance.com/news/scientists-buried-2000-pairs-of-underwear-across-switzerland-to-test-soil-health-heres-what-happened/)
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
