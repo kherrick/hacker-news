@@ -4,7 +4,6 @@
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
-* [2026-12-12, 12:44:34](https://news.ycombinator.com/item?id=50865159) - [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
 * [2026-12-12, 11:27:47](https://news.ycombinator.com/item?id=50864702) - [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
 * [2026-12-12, 10:35:10](https://news.ycombinator.com/item?id=50864434) - [Show HN: Building a Peer to Peer \"Internet\"](https://github.com/plainprince/pwb)
@@ -29,6 +28,7 @@
 * [2026-12-09, 21:39:32](https://news.ycombinator.com/item?id=50829295) - [Topology and Homotopy Groups of Spheres](https://tobilehman.com/math/homotopy/)
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
 * [2026-12-08, 17:23:30](https://news.ycombinator.com/item?id=50811287) - [A brief story about file formats and shipping containers](https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers)
+* [2026-12-08, 07:40:02](https://news.ycombinator.com/item?id=50805363) - [Show HN: I built a Simulink alternative that runs in the browser](https://modeloop.app/)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
 
 ## [Archives](archives/index.md)
