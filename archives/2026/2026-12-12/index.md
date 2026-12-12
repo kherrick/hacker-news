@@ -7,6 +7,7 @@
 * [2026-12-12, 10:35:10](https://news.ycombinator.com/item?id=50864434) - [Show HN: Building a Peer to Peer \"Internet\"](https://github.com/plainprince/pwb)
 * [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 * [2026-12-12, 10:19:00](https://news.ycombinator.com/item?id=50864361) - [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
+* [2026-12-12, 10:14:16](https://news.ycombinator.com/item?id=50864336) - [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
 * [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
 * [2026-12-12, 07:46:04](https://news.ycombinator.com/item?id=50863489) - [Is AI killing Advent of Code? It's half the size it used to be](https://blog.peng.ly/advent-of-code-is-shrinking/)
 * [2026-12-12, 06:23:05](https://news.ycombinator.com/item?id=50863119) - [Show HN: Turning an old iPad into an always-on wall dashboard](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html)
