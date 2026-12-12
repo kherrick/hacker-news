@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search Smuggling: How Your AI Rigs Its Research to Prove Its Point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
 * [2026-12-12, 05:00:39](https://news.ycombinator.com/item?id=50862783) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-12, 02:04:11](https://news.ycombinator.com/item?id=50861843) - [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
@@ -19,7 +20,6 @@
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
 * [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)
-* [2026-12-11, 16:36:22](https://news.ycombinator.com/item?id=50855390) - [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
