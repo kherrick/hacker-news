@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 12:44:34](https://news.ycombinator.com/item?id=50865159) - [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
 * [2026-12-12, 11:27:47](https://news.ycombinator.com/item?id=50864702) - [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
 * [2026-12-12, 10:35:10](https://news.ycombinator.com/item?id=50864434) - [Show HN: Building a Peer to Peer \"Internet\"](https://github.com/plainprince/pwb)
