@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 11:27:47",
+      "https://news.ycombinator.com/item?id=50864702"
+    ],
+    [
+      "Majority of proposed data centres in Texas do not have customers",
+      "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 10:35:10",
       "https://news.ycombinator.com/item?id=50864434"
     ],
@@ -177,16 +187,6 @@
     [
       "Lean is cool, but have you heard of Dafny?",
       "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 17:12:56",
-      "https://news.ycombinator.com/item?id=50855968"
-    ],
-    [
-      "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "https://arxiv.org/abs/2509.24372"
     ]
   ],
   [
