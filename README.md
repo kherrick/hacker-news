@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
 * [2026-12-12, 12:44:34](https://news.ycombinator.com/item?id=50865159) - [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
 * [2026-12-12, 11:27:47](https://news.ycombinator.com/item?id=50864702) - [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
@@ -21,7 +22,6 @@
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 14:46:17](https://news.ycombinator.com/item?id=50853798) - [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
-* [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean has died](https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:00:07](https://news.ycombinator.com/item?id=50838312) - [The Swamp of Brilliant Ideas](https://ssg.dev/the-swamp-of-brilliant-ideas/)
 * [2026-12-09, 22:08:26](https://news.ycombinator.com/item?id=50829712) - [Theorems That Scale](https://theorem.dev/blog/theorems-that-scale/)
