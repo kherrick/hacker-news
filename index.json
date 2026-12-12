@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-12, 17:04:55",
+      "https://news.ycombinator.com/item?id=50867211"
+    ],
+    [
+      "A critical Home Assistant bug",
+      "https://lwn.net/Articles/1113166/"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 15:44:21",
+      "https://news.ycombinator.com/item?id=50866496"
+    ],
+    [
+      "Southern Ocean nears ominous shell-dissolving threshold",
+      "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 15:10:30",
       "https://news.ycombinator.com/item?id=50866224"
     ],
@@ -151,16 +171,6 @@
   ],
   [
     [
-      "2026-12-11, 21:23:24",
-      "https://news.ycombinator.com/item?id=50859459"
-    ],
-    [
-      "A kind thing more people should do",
-      "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 18:57:48",
       "https://news.ycombinator.com/item?id=50857431"
     ],
@@ -187,16 +197,6 @@
     [
       "Ask HN: Technical books for learning AI?",
       "https://news.ycombinator.com/item?id=50854831"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 15:56:12",
-      "https://news.ycombinator.com/item?id=50854813"
-    ],
-    [
-      "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-      "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/"
     ]
   ],
   [
