@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [A critical Home Assistant bug](https://lwn.net/Articles/1113166/)
+* [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [2026-12-12, 15:44:21](https://news.ycombinator.com/item?id=50866496) - [Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
 * [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where We Live, and Where We Don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
@@ -19,7 +20,6 @@
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 * [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
-* [2026-12-11, 15:56:12](https://news.ycombinator.com/item?id=50854813) - [Off-CPU latency profiling on Linux is an unsolved problem (by choice)](https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/)
 * [2026-12-11, 14:46:17](https://news.ycombinator.com/item?id=50853798) - [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
