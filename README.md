@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
+* [2026-12-12, 07:46:04](https://news.ycombinator.com/item?id=50863489) - [Is AI killing Advent of Code? It's half the size it used to be](https://blog.peng.ly/advent-of-code-is-shrinking/)
 * [2026-12-12, 06:23:05](https://news.ycombinator.com/item?id=50863119) - [Show HN: Turning an old iPad into an always-on wall dashboard](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html)
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
@@ -9,7 +10,6 @@
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 * [2026-12-11, 23:26:07](https://news.ycombinator.com/item?id=50860741) - [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
 * [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-* [2026-12-11, 22:46:00](https://news.ycombinator.com/item?id=50860362) - [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 * [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
 * [2026-12-11, 21:23:24](https://news.ycombinator.com/item?id=50859459) - [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
