@@ -12,6 +12,7 @@
 * [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Introducing Powercore | Tesla Megapack](https://www.youtube.com/watch?v=ttP8a-bwyMs)
 * [2026-12-12, 18:50:08](https://news.ycombinator.com/item?id=50868281) - [Using ESP32 and MicroPython for Low-Cost Industrial Sensor Prototyping](https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping)
 * [2026-12-12, 18:43:23](https://news.ycombinator.com/item?id=50868206) - [Anthropic employees using newfound wealth to build sprawling doomsday compounds](https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds)
+* [2026-12-12, 18:35:46](https://news.ycombinator.com/item?id=50868134) - [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)
 * [2026-12-12, 18:26:32](https://news.ycombinator.com/item?id=50868034) - [Fi.net is a P2P messenger of new gen](https://github.com/ficecompany/finet)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:58:30](https://news.ycombinator.com/item?id=50867755) - [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/)
