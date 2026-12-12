@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 10:20:18",
+      "https://news.ycombinator.com/item?id=50864368"
+    ],
+    [
+      "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 10:19:00",
       "https://news.ycombinator.com/item?id=50864361"
     ],
@@ -147,16 +157,6 @@
     [
       "Jank is being renamed to ClojureNative",
       "https://jank-lang.org/blog/2026-12-11-clojurenative/"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 18:09:45",
-      "https://news.ycombinator.com/item?id=50856761"
-    ],
-    [
-      "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
     ]
   ],
   [
