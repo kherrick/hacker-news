@@ -2,7 +2,6 @@
 
 * [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 * [2026-12-12, 10:19:00](https://news.ycombinator.com/item?id=50864361) - [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
-* [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
 * [2026-12-12, 03:38:42](https://news.ycombinator.com/item?id=50862399) - [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
@@ -23,6 +22,7 @@
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
+* [2026-12-11, 12:28:05](https://news.ycombinator.com/item?id=50852005) - [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean has died](https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-09, 21:45:48](https://news.ycombinator.com/item?id=50829379) - [Managing Ubuntu Desktops \"As Code\"](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
