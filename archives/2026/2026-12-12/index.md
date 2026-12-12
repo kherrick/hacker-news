@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
 * [2026-12-12, 20:15:32](https://news.ycombinator.com/item?id=50869132) - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
+* [2026-12-12, 20:03:57](https://news.ycombinator.com/item?id=50869011) - [Deconstructing Creativity [pdf]](https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf)
 * [2026-12-12, 19:23:53](https://news.ycombinator.com/item?id=50868625) - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)
 * [2026-12-12, 19:07:04](https://news.ycombinator.com/item?id=50868442) - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
 * [2026-12-12, 19:00:40](https://news.ycombinator.com/item?id=50868371) - [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)
