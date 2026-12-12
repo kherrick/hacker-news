@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
 * [2026-12-12, 22:26:36](https://news.ycombinator.com/item?id=50870425) - [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
 * [2026-12-12, 22:17:45](https://news.ycombinator.com/item?id=50870327) - [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
