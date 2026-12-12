@@ -41,16 +41,6 @@
   ],
   [
     [
-      "2026-12-12, 14:19:14",
-      "https://news.ycombinator.com/item?id=50865757"
-    ],
-    [
-      "What are your favorite niche books?",
-      "https://news.ycombinator.com/item?id=50865757"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 14:06:24",
       "https://news.ycombinator.com/item?id=50865651"
     ],
@@ -197,6 +187,16 @@
     [
       "Ask HN: Technical books for learning AI?",
       "https://news.ycombinator.com/item?id=50854831"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 15:56:12",
+      "https://news.ycombinator.com/item?id=50854813"
+    ],
+    [
+      "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/"
     ]
   ],
   [
