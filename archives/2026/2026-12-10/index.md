@@ -32,6 +32,7 @@
 * [2026-12-10, 19:12:12](https://news.ycombinator.com/item?id=50842713) - [Behind the Curtain: Unsafe AI Houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek weighs $250B IPO valuation, filing by early February, sources say](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
+* [2026-12-10, 19:07:16](https://news.ycombinator.com/item?id=50842627) - [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
 * [2026-12-10, 18:59:11](https://news.ycombinator.com/item?id=50842509) - [Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910)
 * [2026-12-10, 18:55:46](https://news.ycombinator.com/item?id=50842439) - [Claude likes to silently change your contracts](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165)
 * [2026-12-10, 18:42:38](https://news.ycombinator.com/item?id=50842243) - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)

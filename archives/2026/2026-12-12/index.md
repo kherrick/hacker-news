@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 20:15:32](https://news.ycombinator.com/item?id=50869132) - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
 * [2026-12-12, 19:23:53](https://news.ycombinator.com/item?id=50868625) - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)
 * [2026-12-12, 19:07:04](https://news.ycombinator.com/item?id=50868442) - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
 * [2026-12-12, 19:00:40](https://news.ycombinator.com/item?id=50868371) - [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)
@@ -42,6 +43,7 @@
 * [2026-12-12, 05:00:39](https://news.ycombinator.com/item?id=50862783) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-12, 03:38:42](https://news.ycombinator.com/item?id=50862399) - [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
 * [2026-12-12, 02:04:11](https://news.ycombinator.com/item?id=50861843) - [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
+* [2026-12-12, 01:44:48](https://news.ycombinator.com/item?id=50861722) - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 01:34:36](https://news.ycombinator.com/item?id=50861666) - [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
 * [2026-12-12, 01:22:24](https://news.ycombinator.com/item?id=50861594) - [Biology · Left to Solve](https://lefttosolve.com/biology)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
