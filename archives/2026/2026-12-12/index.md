@@ -29,6 +29,7 @@
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
 * [2026-12-12, 11:27:47](https://news.ycombinator.com/item?id=50864702) - [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
 * [2026-12-12, 10:35:10](https://news.ycombinator.com/item?id=50864434) - [Show HN: Building a Peer to Peer \"Internet\"](https://github.com/plainprince/pwb)
+* [2026-12-12, 10:24:49](https://news.ycombinator.com/item?id=50864383) - [Acorn Computers co-founder Chris Curry has died](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 * [2026-12-12, 10:19:00](https://news.ycombinator.com/item?id=50864361) - [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
 * [2026-12-12, 10:14:16](https://news.ycombinator.com/item?id=50864336) - [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
@@ -44,3 +45,4 @@
 * [2026-12-12, 01:22:24](https://news.ycombinator.com/item?id=50861594) - [Biology · Left to Solve](https://lefttosolve.com/biology)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 * [2026-12-12, 01:08:24](https://news.ycombinator.com/item?id=50861492) - [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)
+* [2026-12-12, 00:43:59](https://news.ycombinator.com/item?id=50861338) - [Railway Websites: host static sites for free](https://blog.railway.com/p/railway-websites)

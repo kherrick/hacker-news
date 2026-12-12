@@ -7,6 +7,7 @@
 * [2026-12-11, 23:26:07](https://news.ycombinator.com/item?id=50860741) - [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
 * [2026-12-11, 23:10:41](https://news.ycombinator.com/item?id=50860580) - [Cosmopolitan v5.0.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 * [2026-12-11, 22:46:00](https://news.ycombinator.com/item?id=50860362) - [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
+* [2026-12-11, 22:04:24](https://news.ycombinator.com/item?id=50859956) - [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956)
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 * [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
 * [2026-12-11, 21:23:24](https://news.ycombinator.com/item?id=50859459) - [A Kind Thing More People Should Do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
