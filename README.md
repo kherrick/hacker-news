@@ -6,7 +6,7 @@
 * [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Introducing Powercore | Tesla Megapack](https://www.youtube.com/watch?v=ttP8a-bwyMs)
 * [2026-12-12, 18:50:08](https://news.ycombinator.com/item?id=50868281) - [Using ESP32 and MicroPython for Low-Cost Industrial Sensor Prototyping](https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping)
 * [2026-12-12, 18:26:32](https://news.ycombinator.com/item?id=50868034) - [Fi.net is a P2P messenger of new gen](https://github.com/ficecompany/finet)
-* [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+* [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:58:30](https://news.ycombinator.com/item?id=50867755) - [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/)
 * [2026-12-12, 17:55:04](https://news.ycombinator.com/item?id=50867722) - [Set Up Your Own DNS over HTTPS (DoH) Service](https://altchan.org/hh/65)
 * [2026-12-12, 17:52:08](https://news.ycombinator.com/item?id=50867684) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
