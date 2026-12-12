@@ -10,6 +10,7 @@
 * [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 * [2026-12-12, 21:12:56](https://news.ycombinator.com/item?id=50869673) - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/)
 * [2026-12-12, 21:12:15](https://news.ycombinator.com/item?id=50869666) - [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)
+* [2026-12-12, 21:00:02](https://news.ycombinator.com/item?id=50869544) - [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)
 * [2026-12-12, 20:57:52](https://news.ycombinator.com/item?id=50869526) - [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
 * [2026-12-12, 20:49:23](https://news.ycombinator.com/item?id=50869444) - [Nordtally filters 1,505 bot patterns in about 29 microseconds](https://nordtally.com/blog/bot-filter)
 * [2026-12-12, 20:27:23](https://news.ycombinator.com/item?id=50869237) - [Solid PODS – Open standard file system to solve Major Data Breaches](https://solidcommunity.au/)
