@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 * [2026-12-12, 10:19:00](https://news.ycombinator.com/item?id=50864361) - [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
 * [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
@@ -15,7 +16,6 @@
 * [2026-12-11, 21:12:51](https://news.ycombinator.com/item?id=50859326) - [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 * [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-* [2026-12-11, 18:09:45](https://news.ycombinator.com/item?id=50856761) - [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
 * [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)

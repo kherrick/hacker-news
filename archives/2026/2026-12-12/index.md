@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 10:20:18](https://news.ycombinator.com/item?id=50864368) - [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 * [2026-12-12, 10:19:00](https://news.ycombinator.com/item?id=50864361) - [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
 * [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
 * [2026-12-12, 07:46:04](https://news.ycombinator.com/item?id=50863489) - [Is AI killing Advent of Code? It's half the size it used to be](https://blog.peng.ly/advent-of-code-is-shrinking/)
