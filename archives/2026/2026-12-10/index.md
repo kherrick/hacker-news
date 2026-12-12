@@ -51,6 +51,7 @@
 * [2026-12-10, 14:14:56](https://news.ycombinator.com/item?id=50838492) - [The First Tandy Business Computer](https://tandy10.com/)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:04:16](https://news.ycombinator.com/item?id=50838361) - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+* [2026-12-10, 14:00:07](https://news.ycombinator.com/item?id=50838312) - [The Swamp of Brilliant Ideas](https://ssg.dev/the-swamp-of-brilliant-ideas/)
 * [2026-12-10, 13:32:14](https://news.ycombinator.com/item?id=50838007) - [\"Today is my last day at Anthropic\"](https://twitter.com/RyanRodemoyer2/status/2130823612852523146)
 * [2026-12-10, 12:50:21](https://news.ycombinator.com/item?id=50837516) - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 * [2026-12-10, 12:48:51](https://news.ycombinator.com/item?id=50837498) - [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
