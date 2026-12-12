@@ -2,13 +2,13 @@
 
 * [2026-12-12, 20:15:32](https://news.ycombinator.com/item?id=50869132) - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
 * [2026-12-12, 19:07:04](https://news.ycombinator.com/item?id=50868442) - [Show HN: OiaPeda, a tiny jukebox on your home WiFi](https://github.com/victorcarrico/oiapeda)
-* [2026-12-12, 18:26:32](https://news.ycombinator.com/item?id=50868034) - [Fi.net is a P2P messenger of new gen](https://github.com/ficecompany/finet)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:58:30](https://news.ycombinator.com/item?id=50867755) - [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/)
 * [2026-12-12, 17:52:08](https://news.ycombinator.com/item?id=50867684) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+* [2026-12-12, 15:44:21](https://news.ycombinator.com/item?id=50866496) - [Southern Ocean nears shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
 * [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where we live, and where we don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
@@ -28,7 +28,7 @@
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-10, 19:53:11](https://news.ycombinator.com/item?id=50843385) - [Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo)
 * [2026-12-10, 19:07:16](https://news.ycombinator.com/item?id=50842627) - [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
-* [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+* [2026-12-08, 11:00:19](https://news.ycombinator.com/item?id=50806711) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-08, 07:40:02](https://news.ycombinator.com/item?id=50805363) - [Show HN: I built a Simulink alternative that runs in the browser](https://modeloop.app/)
 
 ## [Archives](archives/index.md)
