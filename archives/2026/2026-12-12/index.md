@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 22:26:36](https://news.ycombinator.com/item?id=50870425) - [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
 * [2026-12-12, 22:17:45](https://news.ycombinator.com/item?id=50870327) - [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:36:41](https://news.ycombinator.com/item?id=50869932) - [Ask HN: How unsafe are old devices?](https://news.ycombinator.com/item?id=50869932)
