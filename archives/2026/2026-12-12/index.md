@@ -13,6 +13,7 @@
 * [2026-12-12, 20:57:52](https://news.ycombinator.com/item?id=50869526) - [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
 * [2026-12-12, 20:49:23](https://news.ycombinator.com/item?id=50869444) - [Nordtally filters 1,505 bot patterns in about 29 microseconds](https://nordtally.com/blog/bot-filter)
 * [2026-12-12, 20:27:23](https://news.ycombinator.com/item?id=50869237) - [Solid PODS – Open standard file system to solve Major Data Breaches](https://solidcommunity.au/)
+* [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 20:15:32](https://news.ycombinator.com/item?id=50869132) - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
 * [2026-12-12, 20:03:57](https://news.ycombinator.com/item?id=50869011) - [Deconstructing Creativity [pdf]](https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf)
 * [2026-12-12, 19:23:53](https://news.ycombinator.com/item?id=50868625) - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)

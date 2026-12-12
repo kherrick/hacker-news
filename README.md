@@ -5,7 +5,7 @@
 * [2026-12-12, 21:35:37](https://news.ycombinator.com/item?id=50869920) - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 * [2026-12-12, 21:12:56](https://news.ycombinator.com/item?id=50869673) - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/)
-* [2026-12-12, 20:27:23](https://news.ycombinator.com/item?id=50869237) - [Solid PODS – Open standard file system to solve Major Data Breaches](https://solidcommunity.au/)
+* [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 20:03:57](https://news.ycombinator.com/item?id=50869011) - [Deconstructing Creativity [pdf]](https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf)
 * [2026-12-12, 19:07:04](https://news.ycombinator.com/item?id=50868442) - [Show HN: OiaPeda, a tiny jukebox on your home WiFi](https://github.com/victorcarrico/oiapeda)
 * [2026-12-12, 18:35:46](https://news.ycombinator.com/item?id=50868134) - [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)
