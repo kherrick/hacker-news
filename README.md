@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
 * [2026-12-12, 12:44:34](https://news.ycombinator.com/item?id=50865159) - [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
@@ -25,7 +26,6 @@
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:00:07](https://news.ycombinator.com/item?id=50838312) - [The Swamp of Brilliant Ideas](https://ssg.dev/the-swamp-of-brilliant-ideas/)
 * [2026-12-09, 22:08:26](https://news.ycombinator.com/item?id=50829712) - [Theorems That Scale](https://theorem.dev/blog/theorems-that-scale/)
-* [2026-12-09, 21:45:48](https://news.ycombinator.com/item?id=50829379) - [Managing Ubuntu Desktops \"As Code\"](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 21:39:32](https://news.ycombinator.com/item?id=50829295) - [Topology and Homotopy Groups of Spheres](https://tobilehman.com/math/homotopy/)
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
 * [2026-12-08, 17:23:30](https://news.ycombinator.com/item?id=50811287) - [A brief story about file formats and shipping containers](https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers)

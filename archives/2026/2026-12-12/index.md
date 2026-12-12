@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
 * [2026-12-12, 12:44:34](https://news.ycombinator.com/item?id=50865159) - [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
