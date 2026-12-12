@@ -6,7 +6,6 @@
 * [2026-12-12, 10:14:16](https://news.ycombinator.com/item?id=50864336) - [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
-* [2026-12-12, 03:38:42](https://news.ycombinator.com/item?id=50862399) - [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
 * [2026-12-12, 01:34:36](https://news.ycombinator.com/item?id=50861666) - [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 * [2026-12-11, 23:26:07](https://news.ycombinator.com/item?id=50860741) - [What's new in TensorFlow 2.22](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
@@ -20,7 +19,9 @@
 * [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
 * [2026-12-11, 17:12:56](https://news.ycombinator.com/item?id=50855968) - [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
+* [2026-12-11, 15:56:12](https://news.ycombinator.com/item?id=50854813) - [Off-CPU latency profiling on Linux is an unsolved problem (by choice)](https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
+* [2026-12-11, 14:46:17](https://news.ycombinator.com/item?id=50853798) - [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean has died](https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
@@ -29,7 +30,6 @@
 * [2026-12-09, 17:17:53](https://news.ycombinator.com/item?id=50825488) - [I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
 * [2026-12-08, 17:23:30](https://news.ycombinator.com/item?id=50811287) - [A brief story about file formats and shipping containers](https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers)
 * [2026-12-06, 22:56:38](https://news.ycombinator.com/item?id=50788801) - [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)
-* [2026-12-06, 19:08:46](https://news.ycombinator.com/item?id=50786618) - [The Ardent Titan, part 1](https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/)
 
 ## [Archives](archives/index.md)
 
