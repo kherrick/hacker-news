@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 07:46:51](https://news.ycombinator.com/item?id=50863491) - [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search Smuggling: How Your AI Rigs Its Research to Prove Its Point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
 * [2026-12-12, 05:00:39](https://news.ycombinator.com/item?id=50862783) - [Interoperable Context](https://interoperable-context.org/en/letter)
