@@ -129,28 +129,6 @@
       <h1><a href="https://kherrick.github.io/hacker-news/">Hacker News</a></h1>
       <section id="latest">
         <h2>Latest</h2>
-        <section id="50864702">
-          <h3>
-            <a
-              class="item"
-              href="https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914"
-              >Majority of proposed data centres in Texas do not have
-              customers</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-12 @ 11:27:47</span
-              ><span class="points-container"
-                >Points: <span class="points">10</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50864702"
-                  >Comments</a
-                ><span class="descendants">: 2</span></span
-              >
-            </h4>
-          </section>
-        </section>
         <section id="50864434">
           <h3>
             <a class="item" href="https://github.com/plainprince/pwb"
@@ -161,11 +139,11 @@
             <h4>
               <span>2026-12-12 @ 10:35:10</span
               ><span class="points-container"
-                >Points: <span class="points">25</span></span
+                >Points: <span class="points">27</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50864434"
                   >Comments</a
-                ><span class="descendants">: 11</span></span
+                ><span class="descendants">: 14</span></span
               >
             </h4>
           </section>
@@ -205,7 +183,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50864361"
                   >Comments</a
-                ><span class="descendants">: 7</span></span
+                ><span class="descendants">: 8</span></span
               >
             </h4>
             <div class="text">
@@ -252,11 +230,11 @@
             <h4>
               <span>2026-12-12 @ 10:14:16</span
               ><span class="points-container"
-                >Points: <span class="points">27</span></span
+                >Points: <span class="points">31</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50864336"
                   >Comments</a
-                ><span class="descendants">: 15</span></span
+                ><span class="descendants">: 19</span></span
               >
             </h4>
           </section>
@@ -273,7 +251,7 @@
             <h4>
               <span>2026-12-12 @ 06:09:21</span
               ><span class="points-container"
-                >Points: <span class="points">221</span></span
+                >Points: <span class="points">233</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50863065"
                   >Comments</a
@@ -292,13 +270,84 @@
             <h4>
               <span>2026-12-12 @ 05:16:54</span
               ><span class="points-container"
-                >Points: <span class="points">165</span></span
+                >Points: <span class="points">173</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50862859"
                   >Comments</a
-                ><span class="descendants">: 55</span></span
+                ><span class="descendants">: 56</span></span
               >
             </h4>
+          </section>
+        </section>
+        <section id="50862399">
+          <h3>
+            <a class="item" href="https://rdui.app"
+              >Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-12 @ 03:38:42</span
+              ><span class="points-container"
+                >Points: <span class="points">19</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50862399"
+                  >Comments</a
+                ><span class="descendants">: 3</span></span
+              >
+            </h4>
+            <div class="text">
+              <p>
+                I've contributed to GollyGang/Ready, a VTK/OpenCL app that runs
+                RD simulations from .vti scene files. With Claude Code, I turned
+                a lot of my Ready scenes into a web app, so now we can play with
+                RD on any desktop (best with a GPU) or a newish phone. It is
+                still licensed with GPL3, same as Ready.
+              </p>
+              <p>
+                The source is here:
+                <a href="https://github.com/danwills/rdui"
+                  >https://github.com/danwills/rdui</a
+                >
+              </p>
+              <p>
+                And there's a landing-page with clips here:
+                <a href="https://danwills.github.io/rdui/"
+                  >https://danwills.github.io/rdui/</a
+                >
+              </p>
+              <p>
+                The magnifying-glass in the 'Rules' menu finds anything by
+                name.. some of the interesting experiments are:
+              </p>
+              <p>
+                - Saturable Schrödinger: Has some lovely oscillating solitons.
+                The Stamp tool has a soliton maker for this rule, so you can
+                place them and collide them.. for example in "Schrödinger
+                soliton collisions" - super fun, and it genuinely improved my
+                intuition about how waves can behave like particles when trapped
+                in a soliton!
+              </p>
+              <p>
+                - Sand: the series ended with some (IMO) very beautiful results.
+              </p>
+              <p>
+                - U cavity 6 (empties its cavity sooner): run at 512px or
+                bigger, it reliably keeps cycling through its planned events!
+              </p>
+              <p>
+                WebGPU should work by default in Chrome and Edge on Windows, Mac
+                and Android. Firefox works but is slower, and Safari should work
+                from iOS/macOS 26. Chrome on Linux needs flags, so here's a
+                command that opens it in its own profile:
+              </p>
+              <p></p>
+              <pre><code>  google-chrome-stable --user-data-dir=$HOME/.config/chrome-webgpu --enable-unsafe-webgpu --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan --new-window "https://rdui.app"
+
+</code></pre>
+              I'd love to hear any thoughts or ideas! And I'd also love to
+              collaborate with anyone who's interested! (email in my profile)
+            </div>
           </section>
         </section>
         <section id="50861666">
@@ -312,7 +361,7 @@
             <h4>
               <span>2026-12-12 @ 01:34:36</span
               ><span class="points-container"
-                >Points: <span class="points">73</span></span
+                >Points: <span class="points">74</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50861666"
                   >Comments</a
@@ -333,11 +382,11 @@
             <h4>
               <span>2026-12-12 @ 01:09:04</span
               ><span class="points-container"
-                >Points: <span class="points">323</span></span
+                >Points: <span class="points">328</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50861500"
                   >Comments</a
-                ><span class="descendants">: 71</span></span
+                ><span class="descendants">: 72</span></span
               >
             </h4>
           </section>
@@ -354,7 +403,7 @@
             <h4>
               <span>2026-12-11 @ 23:26:07</span
               ><span class="points-container"
-                >Points: <span class="points">146</span></span
+                >Points: <span class="points">147</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50860741"
                   >Comments</a
@@ -379,7 +428,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50860580"
                   >Comments</a
-                ><span class="descendants">: 77</span></span
+                ><span class="descendants">: 78</span></span
               >
             </h4>
           </section>
@@ -397,11 +446,11 @@
             <h4>
               <span>2026-12-11 @ 21:40:53</span
               ><span class="points-container"
-                >Points: <span class="points">365</span></span
+                >Points: <span class="points">366</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50859662"
                   >Comments</a
-                ><span class="descendants">: 91</span></span
+                ><span class="descendants">: 92</span></span
               >
             </h4>
           </section>
@@ -416,11 +465,11 @@
             <h4>
               <span>2026-12-11 @ 21:32:56</span
               ><span class="points-container"
-                >Points: <span class="points">449</span></span
+                >Points: <span class="points">450</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50859578"
                   >Comments</a
-                ><span class="descendants">: 202</span></span
+                ><span class="descendants">: 203</span></span
               >
             </h4>
           </section>
@@ -459,11 +508,11 @@
             <h4>
               <span>2026-12-11 @ 21:12:51</span
               ><span class="points-container"
-                >Points: <span class="points">436</span></span
+                >Points: <span class="points">438</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50859326"
                   >Comments</a
-                ><span class="descendants">: 200</span></span
+                ><span class="descendants">: 202</span></span
               >
             </h4>
           </section>
@@ -480,11 +529,11 @@
             <h4>
               <span>2026-12-11 @ 18:57:48</span
               ><span class="points-container"
-                >Points: <span class="points">1519</span></span
+                >Points: <span class="points">1522</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50857431"
                   >Comments</a
-                ><span class="descendants">: 834</span></span
+                ><span class="descendants">: 837</span></span
               >
             </h4>
             <div class="text">
@@ -506,7 +555,7 @@
             <h4>
               <span>2026-12-11 @ 18:53:40</span
               ><span class="points-container"
-                >Points: <span class="points">394</span></span
+                >Points: <span class="points">395</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50857365"
                   >Comments</a
@@ -566,7 +615,7 @@
             <h4>
               <span>2026-12-11 @ 15:57:15</span
               ><span class="points-container"
-                >Points: <span class="points">246</span></span
+                >Points: <span class="points">248</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50854831"
                   >Comments</a
@@ -633,7 +682,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50850750"
                   >Comments</a
-                ><span class="descendants">: 179</span></span
+                ><span class="descendants">: 182</span></span
               >
             </h4>
             <div class="text">
@@ -656,7 +705,7 @@
             <h4>
               <span>2026-12-10 @ 14:04:33</span
               ><span class="points-container"
-                >Points: <span class="points">290</span></span
+                >Points: <span class="points">293</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50838363"
                   >Comments</a
@@ -680,7 +729,7 @@
             <h4>
               <span>2026-12-10 @ 14:00:07</span
               ><span class="points-container"
-                >Points: <span class="points">12</span></span
+                >Points: <span class="points">13</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50838312"
                   >Comments</a
@@ -701,11 +750,11 @@
             <h4>
               <span>2026-12-09 @ 21:45:48</span
               ><span class="points-container"
-                >Points: <span class="points">50</span></span
+                >Points: <span class="points">51</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50829379"
                   >Comments</a
-                ><span class="descendants">: 26</span></span
+                ><span class="descendants">: 27</span></span
               >
             </h4>
           </section>
@@ -726,7 +775,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50825488"
                   >Comments</a
-                ><span class="descendants">: 142</span></span
+                ><span class="descendants">: 143</span></span
               >
             </h4>
           </section>
@@ -764,11 +813,11 @@
             <h4>
               <span>2026-12-06 @ 22:56:38</span
               ><span class="points-container"
-                >Points: <span class="points">238</span></span
+                >Points: <span class="points">239</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50788801"
                   >Comments</a
-                ><span class="descendants">: 272</span></span
+                ><span class="descendants">: 274</span></span
               >
             </h4>
           </section>
