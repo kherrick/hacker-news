@@ -69,6 +69,7 @@
 * [2026-12-10, 09:25:20](https://news.ycombinator.com/item?id=50835699) - [Ask HN: Where Is the AI Productivity?](https://news.ycombinator.com/item?id=50835699)
 * [2026-12-10, 08:34:00](https://news.ycombinator.com/item?id=50835309) - [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)
 * [2026-12-10, 06:51:04](https://news.ycombinator.com/item?id=50834526) - [macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled](https://lapcatsoftware.com/articles/2026/12/3.html)
+* [2026-12-10, 06:33:39](https://news.ycombinator.com/item?id=50834397) - [I almost got free McDonald's for life](https://tahag.dev/posts/mcdelivery-almost-free-order-bug)
 * [2026-12-10, 06:20:01](https://news.ycombinator.com/item?id=50834275) - [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
 * [2026-12-10, 05:26:16](https://news.ycombinator.com/item?id=50833907) - [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
 * [2026-12-10, 04:39:10](https://news.ycombinator.com/item?id=50833569) - [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
