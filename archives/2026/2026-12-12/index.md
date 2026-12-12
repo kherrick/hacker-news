@@ -7,6 +7,7 @@
 * [2026-12-12, 06:09:21](https://news.ycombinator.com/item?id=50863065) - [Search Smuggling: How Your AI Rigs Its Research to Prove Its Point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 * [2026-12-12, 05:16:54](https://news.ycombinator.com/item?id=50862859) - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
 * [2026-12-12, 05:00:39](https://news.ycombinator.com/item?id=50862783) - [Interoperable Context](https://interoperable-context.org/en/letter)
+* [2026-12-12, 03:38:42](https://news.ycombinator.com/item?id=50862399) - [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
 * [2026-12-12, 02:04:11](https://news.ycombinator.com/item?id=50861843) - [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
 * [2026-12-12, 01:34:36](https://news.ycombinator.com/item?id=50861666) - [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
 * [2026-12-12, 01:22:24](https://news.ycombinator.com/item?id=50861594) - [Biology · Left to Solve](https://lefttosolve.com/biology)
