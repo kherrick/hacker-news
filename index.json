@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 14:46:13",
+      "https://news.ycombinator.com/item?id=50866006"
+    ],
+    [
+      "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "https://github.com/dadanobel/ptolemy"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 14:19:14",
       "https://news.ycombinator.com/item?id=50865757"
     ],
@@ -197,16 +207,6 @@
     [
       "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
       "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 14:57:28",
-      "https://news.ycombinator.com/item?id=50853931"
-    ],
-    [
-      "Radius",
-      "https://earendil.com/posts/radius/"
     ]
   ],
   [
