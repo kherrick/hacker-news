@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Tesla Megapack: Large-Scale Energy Storage](https://www.tesla.com/megapack)
 * [2026-12-12, 18:43:23](https://news.ycombinator.com/item?id=50868206) - [Anthropic employees using newfound wealth to build sprawling doomsday compounds](https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:52:08](https://news.ycombinator.com/item?id=50867684) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
@@ -21,7 +22,6 @@
 * [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 15:57:15](https://news.ycombinator.com/item?id=50854831) - [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
 * [2026-12-11, 14:46:17](https://news.ycombinator.com/item?id=50853798) - [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)
-* [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
 * [2026-12-10, 19:53:11](https://news.ycombinator.com/item?id=50843385) - [Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo)
 * [2026-12-10, 14:04:33](https://news.ycombinator.com/item?id=50838363) - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 * [2026-12-10, 14:00:07](https://news.ycombinator.com/item?id=50838312) - [The Swamp of Brilliant Ideas](https://ssg.dev/the-swamp-of-brilliant-ideas/)
