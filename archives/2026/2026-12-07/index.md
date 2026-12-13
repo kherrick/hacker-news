@@ -17,6 +17,7 @@
 * [2026-12-07, 18:46:09](https://news.ycombinator.com/item?id=50798828) - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
 * [2026-12-07, 17:43:00](https://news.ycombinator.com/item?id=50798046) - [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 * [2026-12-07, 17:37:36](https://news.ycombinator.com/item?id=50797973) - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
+* [2026-12-07, 17:09:31](https://news.ycombinator.com/item?id=50797621) - [The Beauty of Curtis's Botanical Magazine](https://blog.alexbeals.com/posts/curtis-botanical)
 * [2026-12-07, 17:01:25](https://news.ycombinator.com/item?id=50797518) - [Converge (YC S23) is hiring a product engineer (NYC)](https://www.runconverge.com/careers/product-engineer)
 * [2026-12-07, 17:00:54](https://news.ycombinator.com/item?id=50797510) - [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 * [2026-12-07, 16:54:26](https://news.ycombinator.com/item?id=50797440) - [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
