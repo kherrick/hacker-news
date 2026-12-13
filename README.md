@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-13, 17:17:10](https://news.ycombinator.com/item?id=50878809) - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 * [2026-12-13, 14:21:09](https://news.ycombinator.com/item?id=50876712) - [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
@@ -19,7 +20,6 @@
 * [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
-* [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [2026-12-12, 01:44:48](https://news.ycombinator.com/item?id=50861722) - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
