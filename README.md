@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-* [2026-12-13, 04:48:48](https://news.ycombinator.com/item?id=50872955) - [SciFi Book Awards Browser](https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid)
+* [2026-12-13, 05:05:25](https://news.ycombinator.com/item?id=50873021) - [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
 * [2026-12-13, 04:34:55](https://news.ycombinator.com/item?id=50872883) - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
 * [2026-12-13, 04:10:39](https://news.ycombinator.com/item?id=50872758) - [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
 * [2026-12-13, 03:11:46](https://news.ycombinator.com/item?id=50872481) - [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
@@ -24,8 +24,8 @@
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 01:44:48](https://news.ycombinator.com/item?id=50861722) - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
-* [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-10, 19:07:16](https://news.ycombinator.com/item?id=50842627) - [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
+* [2026-12-10, 12:00:16](https://news.ycombinator.com/item?id=50837019) - [How to Build a Free Flight SIM](https://googlemapsmania.blogspot.com/2026/11/how-to-build-free-flight-sim.html)
 * [2026-12-09, 19:05:51](https://news.ycombinator.com/item?id=50827153) - [Play accordion on your laptop keyboard](https://tylerwhughes.com/accordion/)
 * [2026-12-09, 17:32:46](https://news.ycombinator.com/item?id=50825662) - [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/)
 * [2026-12-08, 16:45:00](https://news.ycombinator.com/item?id=50810679) - [The Squishy Physics Behind Sticky Notes](https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes)
