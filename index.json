@@ -1,12 +1,42 @@
 [
   [
     [
+      "2026-12-13, 04:34:55",
+      "https://news.ycombinator.com/item?id=50872883"
+    ],
+    [
+      "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 03:11:46",
+      "https://news.ycombinator.com/item?id=50872481"
+    ],
+    [
+      "SSH-only operating system for the Macintosh SE",
+      "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 03:09:09",
       "https://news.ycombinator.com/item?id=50872467"
     ],
     [
       "Unblockable Communication with Gravity [pdf]",
       "https://arxiv.org/abs/2511.16710"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 03:06:42",
+      "https://news.ycombinator.com/item?id=50872453"
+    ],
+    [
+      "PGPony: Real PGP encryption, in your pocket",
+      "https://pgpony.app/"
     ]
   ],
   [
@@ -101,16 +131,6 @@
   ],
   [
     [
-      "2026-12-12, 20:57:52",
-      "https://news.ycombinator.com/item?id=50869526"
-    ],
-    [
-      "The Making of a Market Maker (2025)",
-      "https://colossus.com/article/thomas-peterffy-market-maker/"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 20:33:39",
       "https://news.ycombinator.com/item?id=50869295"
     ],
@@ -181,16 +201,6 @@
   ],
   [
     [
-      "2026-12-12, 14:46:13",
-      "https://news.ycombinator.com/item?id=50866006"
-    ],
-    [
-      "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "https://github.com/dadanobel/ptolemy"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 14:19:14",
       "https://news.ycombinator.com/item?id=50865757"
     ],
@@ -207,16 +217,6 @@
     [
       "Show HN: No Slop UI",
       "https://no-slop-ui.dev/"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 06:23:05",
-      "https://news.ycombinator.com/item?id=50863119"
-    ],
-    [
-      "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
     ]
   ],
   [
