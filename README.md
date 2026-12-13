@@ -9,7 +9,6 @@
 * [2026-12-13, 03:11:46](https://news.ycombinator.com/item?id=50872481) - [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
 * [2026-12-13, 03:09:09](https://news.ycombinator.com/item?id=50872467) - [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
 * [2026-12-13, 02:51:43](https://news.ycombinator.com/item?id=50872367) - [Where does P-256 live in a passport?](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
-* [2026-12-13, 01:05:38](https://news.ycombinator.com/item?id=50871734) - [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
 * [2026-12-13, 01:03:29](https://news.ycombinator.com/item?id=50871717) - [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
 * [2026-12-13, 00:21:40](https://news.ycombinator.com/item?id=50871407) - [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
 * [2026-12-12, 23:24:58](https://news.ycombinator.com/item?id=50870982) - [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
@@ -28,6 +27,7 @@
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 * [2026-12-11, 18:13:06](https://news.ycombinator.com/item?id=50856800) - [HumanWare BrailleNote Apex and FreeBSD via Bluetooth](https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html)
 * [2026-12-09, 19:05:51](https://news.ycombinator.com/item?id=50827153) - [Play accordion on your laptop keyboard](https://tylerwhughes.com/accordion/)
+* [2026-12-09, 18:08:33](https://news.ycombinator.com/item?id=50826178) - [Playing Whack-a-Mole with Syslinux](https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/)
 * [2026-12-09, 17:32:46](https://news.ycombinator.com/item?id=50825662) - [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/)
 * [2026-12-07, 15:44:50](https://news.ycombinator.com/item?id=50796581) - [Building a 3″ 1S Toothpick FPV Drone](https://www.jakobmaier.at/posts/3-inch-toothpick-drone/)
 
