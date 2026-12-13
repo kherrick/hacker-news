@@ -47,6 +47,7 @@
 * [2026-12-10, 16:47:58](https://news.ycombinator.com/item?id=50840629) - [Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA](https://news.ycombinator.com/item?id=50840629)
 * [2026-12-10, 16:47:56](https://news.ycombinator.com/item?id=50840628) - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
 * [2026-12-10, 16:14:23](https://news.ycombinator.com/item?id=50840177) - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+* [2026-12-10, 15:55:53](https://news.ycombinator.com/item?id=50839955) - [3D Printed Octocontrabass Clarinet [video]](https://www.youtube.com/watch?v=-MZY_Eo-awA)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
 * [2026-12-10, 15:28:41](https://news.ycombinator.com/item?id=50839509) - [Lap: A Lisp Assembly Program for x86-64](http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html)
 * [2026-12-10, 15:13:11](https://news.ycombinator.com/item?id=50839265) - [How I spent 20 months making an ultra-cheap SLAM camera](https://mightycamera.com/story)
