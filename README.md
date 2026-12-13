@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-13, 21:06:28](https://news.ycombinator.com/item?id=50881264) - [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
 * [2026-12-13, 21:00:31](https://news.ycombinator.com/item?id=50881178) - [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036)
 * [2026-12-13, 20:14:45](https://news.ycombinator.com/item?id=50880582) - [Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026](https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/)
@@ -29,7 +30,6 @@
 * [2026-12-10, 15:28:41](https://news.ycombinator.com/item?id=50839509) - [Lap: A Lisp Assembly Program for x86-64](http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html)
 * [2026-12-08, 18:20:46](https://news.ycombinator.com/item?id=50812187) - [An FSK radio on a tiny open-source chip](https://zerotoasiccourse.com/fsk-radio/)
 * [2026-12-08, 16:54:49](https://news.ycombinator.com/item?id=50810823) - [TldrTLS: TLS in Plain English](https://tldrtls.com/)
-* [2026-12-08, 14:44:02](https://news.ycombinator.com/item?id=50809004) - [Show HN: A mashup between array-oriented lang and Korean Hangul](https://garo-lang.interjectedfuture.com/)
 
 ## [Archives](archives/index.md)
 
