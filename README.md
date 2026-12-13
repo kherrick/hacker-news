@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+* [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 * [2026-12-13, 14:21:09](https://news.ycombinator.com/item?id=50876712) - [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
 * [2026-12-13, 14:14:38](https://news.ycombinator.com/item?id=50876644) - [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
 * [2026-12-13, 13:10:05](https://news.ycombinator.com/item?id=50875995) - [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
@@ -16,7 +17,6 @@
 * [2026-12-12, 23:24:58](https://news.ycombinator.com/item?id=50870982) - [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
 * [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-* [2026-12-12, 20:33:39](https://news.ycombinator.com/item?id=50869295) - [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
 * [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)

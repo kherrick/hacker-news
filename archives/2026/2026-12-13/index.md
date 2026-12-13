@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+* [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 * [2026-12-13, 14:22:07](https://news.ycombinator.com/item?id=50876719) - [Has anyone written a complex software system with Claude?](https://news.ycombinator.com/item?id=50876719)
 * [2026-12-13, 14:21:09](https://news.ycombinator.com/item?id=50876712) - [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
 * [2026-12-13, 14:15:04](https://news.ycombinator.com/item?id=50876647) - [Running Qwen 3.5 4B locally with Ollama and OpenCode](https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html)
