@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 18:47:49",
+      "https://news.ycombinator.com/item?id=50879674"
+    ],
+    [
+      "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "https://www.air.security/blog-posts/ai-hulud"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 18:11:13",
       "https://news.ycombinator.com/item?id=50879332"
     ],
@@ -97,16 +107,6 @@
     [
       "Disappearing White Christmas",
       "https://www.adriankrebs.ch/blog/white-christmas/"
-    ]
-  ],
-  [
-    [
-      "2026-12-13, 08:54:24",
-      "https://news.ycombinator.com/item?id=50874099"
-    ],
-    [
-      "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
     ]
   ],
   [
