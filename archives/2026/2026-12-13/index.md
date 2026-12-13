@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
 * [2026-12-13, 17:17:10](https://news.ycombinator.com/item?id=50878809) - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
+* [2026-12-13, 17:06:04](https://news.ycombinator.com/item?id=50878719) - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 * [2026-12-13, 14:22:07](https://news.ycombinator.com/item?id=50876719) - [Has anyone written a complex software system with Claude?](https://news.ycombinator.com/item?id=50876719)
