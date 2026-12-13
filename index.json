@@ -1,6 +1,36 @@
 [
   [
     [
+      "2026-12-13, 21:00:41",
+      "https://news.ycombinator.com/item?id=50881180"
+    ],
+    [
+      "Native macOS on OnePlus Pad 2 Pro",
+      "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 21:00:31",
+      "https://news.ycombinator.com/item?id=50881178"
+    ],
+    [
+      "Bild AI (YC W25) Is a Founding Product Engineer",
+      "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 20:14:45",
+      "https://news.ycombinator.com/item?id=50880582"
+    ],
+    [
+      "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 19:58:37",
       "https://news.ycombinator.com/item?id=50880426"
     ],
@@ -67,16 +97,6 @@
     [
       "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "https://www.air.security/blog-posts/ai-hulud"
-    ]
-  ],
-  [
-    [
-      "2026-12-13, 17:06:04",
-      "https://news.ycombinator.com/item?id=50878719"
-    ],
-    [
-      "'The era of NDAs is over': Tech companies retrench under pressure",
-      "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006"
     ]
   ],
   [
@@ -201,16 +221,6 @@
   ],
   [
     [
-      "2026-12-12, 22:48:46",
-      "https://news.ycombinator.com/item?id=50870672"
-    ],
-    [
-      "The extended Riemann hypothesis",
-      "https://math.mit.edu/~drew/erh/"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 21:44:48",
       "https://news.ycombinator.com/item?id=50870018"
     ],
@@ -227,26 +237,6 @@
     [
       "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 20:19:27",
-      "https://news.ycombinator.com/item?id=50869171"
-    ],
-    [
-      "Cat Petting Simulator",
-      "https://pet-the-cat.pages.dev/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 22:45:21",
-      "https://news.ycombinator.com/item?id=50845823"
-    ],
-    [
-      "The history–and pleasures–of traveling and reading",
-      "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/"
     ]
   ],
   [
@@ -287,6 +277,16 @@
     [
       "An FSK radio on a tiny open-source chip",
       "https://zerotoasiccourse.com/fsk-radio/"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 16:54:49",
+      "https://news.ycombinator.com/item?id=50810823"
+    ],
+    [
+      "TldrTLS: TLS in Plain English",
+      "https://tldrtls.com/"
     ]
   ],
   [
