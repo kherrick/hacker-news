@@ -1,22 +1,22 @@
 [
   [
     [
+      "2026-12-13, 11:30:43",
+      "https://news.ycombinator.com/item?id=50875205"
+    ],
+    [
+      "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 10:33:27",
       "https://news.ycombinator.com/item?id=50874752"
     ],
     [
       "Disappearing White Christmas",
       "https://www.adriankrebs.ch/blog/white-christmas/"
-    ]
-  ],
-  [
-    [
-      "2026-12-13, 09:30:38",
-      "https://news.ycombinator.com/item?id=50874344"
-    ],
-    [
-      "Ace Music V1 Flash: Local open weight text to song",
-      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
     ]
   ],
   [
@@ -101,16 +101,6 @@
   ],
   [
     [
-      "2026-12-13, 04:10:39",
-      "https://news.ycombinator.com/item?id=50872758"
-    ],
-    [
-      "An Agreement with André, and What's Next",
-      "https://rubycentral.org/news/an-agreement-and-whats-next/"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 03:11:46",
       "https://news.ycombinator.com/item?id=50872481"
     ],
@@ -177,6 +167,16 @@
     [
       "Zinc: An OCaml Bytecode CPU on FPGA",
       "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 20:33:39",
+      "https://news.ycombinator.com/item?id=50869295"
+    ],
+    [
+      "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "https://github.com/Pauli1Go/a12z-linux"
     ]
   ],
   [
