@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
-* [2026-12-13, 21:00:34](https://news.ycombinator.com/item?id=50881179) - [OpenDNS Service Unavailable to Users in Belgium](https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519)
 * [2026-12-13, 21:00:31](https://news.ycombinator.com/item?id=50881178) - [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036)
 * [2026-12-13, 20:14:45](https://news.ycombinator.com/item?id=50880582) - [Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026](https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/)
 * [2026-12-13, 19:58:37](https://news.ycombinator.com/item?id=50880426) - [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
@@ -22,6 +21,7 @@
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
+* [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
