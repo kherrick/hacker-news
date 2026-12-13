@@ -31,16 +31,6 @@
   ],
   [
     [
-      "2026-12-13, 04:48:48",
-      "https://news.ycombinator.com/item?id=50872955"
-    ],
-    [
-      "SciFi Book Awards Browser",
-      "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 04:34:55",
       "https://news.ycombinator.com/item?id=50872883"
     ],
@@ -167,6 +157,16 @@
     [
       "Zinc: An OCaml Bytecode CPU on FPGA",
       "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 20:33:39",
+      "https://news.ycombinator.com/item?id=50869295"
+    ],
+    [
+      "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "https://github.com/Pauli1Go/a12z-linux"
     ]
   ],
   [
