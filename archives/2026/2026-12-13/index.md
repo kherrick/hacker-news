@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 08:54:24](https://news.ycombinator.com/item?id=50874099) - [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
 * [2026-12-13, 06:54:47](https://news.ycombinator.com/item?id=50873458) - [Oxford Handbooks – OUP](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
 * [2026-12-13, 05:05:25](https://news.ycombinator.com/item?id=50873021) - [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
