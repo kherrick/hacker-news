@@ -31,16 +31,6 @@
   ],
   [
     [
-      "2026-12-13, 04:45:55",
-      "https://news.ycombinator.com/item?id=50872944"
-    ],
-    [
-      "Inside Nokia's 60 KB General MIDI Soundbank",
-      "https://www.mattmontag.com/music/nokia-chippy-soundbank"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 04:34:55",
       "https://news.ycombinator.com/item?id=50872883"
     ],
@@ -157,6 +147,16 @@
     [
       "Zinc: An OCaml Bytecode CPU on FPGA",
       "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 20:33:39",
+      "https://news.ycombinator.com/item?id=50869295"
+    ],
+    [
+      "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "https://github.com/Pauli1Go/a12z-linux"
     ]
   ],
   [
