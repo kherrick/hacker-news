@@ -10,6 +10,7 @@
 * [2026-12-11, 22:04:24](https://news.ycombinator.com/item?id=50859956) - [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956)
 * [2026-12-11, 21:40:53](https://news.ycombinator.com/item?id=50859662) - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 * [2026-12-11, 21:32:56](https://news.ycombinator.com/item?id=50859578) - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+* [2026-12-11, 21:26:20](https://news.ycombinator.com/item?id=50859485) - [Periodic Table of Endangered Elements](https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html)
 * [2026-12-11, 21:23:24](https://news.ycombinator.com/item?id=50859459) - [A Kind Thing More People Should Do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
 * [2026-12-11, 21:12:51](https://news.ycombinator.com/item?id=50859326) - [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 * [2026-12-11, 20:17:24](https://news.ycombinator.com/item?id=50858627) - [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)
