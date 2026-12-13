@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 05:05:25](https://news.ycombinator.com/item?id=50873021) - [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
+* [2026-12-13, 04:45:55](https://news.ycombinator.com/item?id=50872944) - [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank)
 * [2026-12-13, 04:34:55](https://news.ycombinator.com/item?id=50872883) - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
 * [2026-12-13, 03:11:46](https://news.ycombinator.com/item?id=50872481) - [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
 * [2026-12-13, 03:09:09](https://news.ycombinator.com/item?id=50872467) - [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
