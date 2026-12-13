@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 19:06:06](https://news.ycombinator.com/item?id=50879862) - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
+* [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
 * [2026-12-13, 18:47:49](https://news.ycombinator.com/item?id=50879674) - [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)
 * [2026-12-13, 18:11:13](https://news.ycombinator.com/item?id=50879332) - [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
 * [2026-12-13, 17:49:48](https://news.ycombinator.com/item?id=50879112) - [TikTok permanently banned Palestinian-American Hamzah Saadah with 7M followers](https://twitter.com/JimmyJ4thewin/status/2131855610748514452)
