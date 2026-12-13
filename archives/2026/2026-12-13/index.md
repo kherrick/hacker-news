@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 02:51:43](https://news.ycombinator.com/item?id=50872367) - [Where does P-256 live in a passport?](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
 * [2026-12-13, 01:05:38](https://news.ycombinator.com/item?id=50871734) - [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
 * [2026-12-13, 01:03:29](https://news.ycombinator.com/item?id=50871717) - [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
 * [2026-12-13, 00:35:14](https://news.ycombinator.com/item?id=50871509) - [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)
