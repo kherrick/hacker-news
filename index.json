@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 09:30:38",
+      "https://news.ycombinator.com/item?id=50874344"
+    ],
+    [
+      "Ace Music V1 Flash: Local open weight text to song",
+      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 08:54:24",
       "https://news.ycombinator.com/item?id=50874099"
     ],
@@ -261,16 +271,6 @@
   ],
   [
     [
-      "2026-12-09, 19:05:51",
-      "https://news.ycombinator.com/item?id=50827153"
-    ],
-    [
-      "Play accordion on your laptop keyboard",
-      "https://tylerwhughes.com/accordion/"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 18:08:33",
       "https://news.ycombinator.com/item?id=50826178"
     ],
@@ -291,12 +291,12 @@
   ],
   [
     [
-      "2026-12-07, 15:44:50",
-      "https://news.ycombinator.com/item?id=50796581"
+      "2026-12-08, 08:16:49",
+      "https://news.ycombinator.com/item?id=50805616"
     ],
     [
-      "Building a 3″ 1S Toothpick FPV Drone",
-      "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/"
+      "The CertiRocq Verified Compiler",
+      "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
     ]
   ]
 ]
