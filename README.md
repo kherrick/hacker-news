@@ -27,9 +27,9 @@
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 01:44:48](https://news.ycombinator.com/item?id=50861722) - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
+* [2026-12-11, 00:06:49](https://news.ycombinator.com/item?id=50846639) - [The GradScaler implosion: how filtered-out NaN gradients became NaN weights](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans)
 * [2026-12-09, 17:32:46](https://news.ycombinator.com/item?id=50825662) - [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/)
 * [2026-12-08, 08:16:49](https://news.ycombinator.com/item?id=50805616) - [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)
-* [2026-12-07, 15:44:50](https://news.ycombinator.com/item?id=50796581) - [Building a 3″ 1S Toothpick FPV Drone](https://www.jakobmaier.at/posts/3-inch-toothpick-drone/)
 
 ## [Archives](archives/index.md)
 
