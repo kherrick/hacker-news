@@ -11,6 +11,7 @@
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:36:41](https://news.ycombinator.com/item?id=50869932) - [Ask HN: How unsafe are old devices?](https://news.ycombinator.com/item?id=50869932)
 * [2026-12-12, 21:35:37](https://news.ycombinator.com/item?id=50869920) - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
+* [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 * [2026-12-12, 21:12:56](https://news.ycombinator.com/item?id=50869673) - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/)
 * [2026-12-12, 21:12:15](https://news.ycombinator.com/item?id=50869666) - [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)

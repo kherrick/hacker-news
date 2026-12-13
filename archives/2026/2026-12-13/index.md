@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 19:58:37](https://news.ycombinator.com/item?id=50880426) - [Ask HN: What Are You Working On? (December 2026)](https://news.ycombinator.com/item?id=50880426)
 * [2026-12-13, 19:39:58](https://news.ycombinator.com/item?id=50880229) - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 * [2026-12-13, 19:06:06](https://news.ycombinator.com/item?id=50879862) - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
 * [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
@@ -13,6 +14,7 @@
 * [2026-12-13, 17:49:48](https://news.ycombinator.com/item?id=50879112) - [TikTok permanently banned Palestinian-American Hamzah Saadah with 7M followers](https://twitter.com/JimmyJ4thewin/status/2131855610748514452)
 * [2026-12-13, 17:17:10](https://news.ycombinator.com/item?id=50878809) - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
 * [2026-12-13, 17:06:04](https://news.ycombinator.com/item?id=50878719) - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+* [2026-12-13, 16:38:05](https://news.ycombinator.com/item?id=50878383) - [A Language for Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 * [2026-12-13, 15:46:35](https://news.ycombinator.com/item?id=50877748) - [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
@@ -37,6 +39,7 @@
 * [2026-12-13, 04:34:55](https://news.ycombinator.com/item?id=50872883) - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What Are You Optimistic About?](https://news.ycombinator.com/item?id=50872798)
 * [2026-12-13, 04:10:39](https://news.ycombinator.com/item?id=50872758) - [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
+* [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
 * [2026-12-13, 03:11:46](https://news.ycombinator.com/item?id=50872481) - [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
 * [2026-12-13, 03:09:09](https://news.ycombinator.com/item?id=50872467) - [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
 * [2026-12-13, 03:06:42](https://news.ycombinator.com/item?id=50872453) - [PGPony: Real PGP encryption, in your pocket](https://pgpony.app/)
