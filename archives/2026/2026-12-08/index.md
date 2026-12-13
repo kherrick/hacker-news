@@ -33,6 +33,7 @@
 * [2026-12-08, 15:36:00](https://news.ycombinator.com/item?id=50809711) - [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)
 * [2026-12-08, 14:48:53](https://news.ycombinator.com/item?id=50809071) - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 * [2026-12-08, 14:45:02](https://news.ycombinator.com/item?id=50809016) - [Measuring the impact of ads on Netflix](https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d)
+* [2026-12-08, 14:44:02](https://news.ycombinator.com/item?id=50809004) - [Show HN: A mashup between array-oriented lang and Korean Hangul](https://garo-lang.interjectedfuture.com/)
 * [2026-12-08, 14:25:02](https://news.ycombinator.com/item?id=50808749) - [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
 * [2026-12-08, 14:10:47](https://news.ycombinator.com/item?id=50808547) - [Early Humans May Have Kept Souvenirs to Help Remember Their Lives](https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html)
 * [2026-12-08, 14:08:22](https://news.ycombinator.com/item?id=50808510) - [TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation](https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/)
