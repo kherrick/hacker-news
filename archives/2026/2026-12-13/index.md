@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+* [2026-12-13, 14:14:38](https://news.ycombinator.com/item?id=50876644) - [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
 * [2026-12-13, 13:22:22](https://news.ycombinator.com/item?id=50876124) - [Ask HN: Best Podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
 * [2026-12-13, 13:10:05](https://news.ycombinator.com/item?id=50875995) - [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
 * [2026-12-13, 12:37:27](https://news.ycombinator.com/item?id=50875702) - [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
