@@ -6,7 +6,7 @@
 * [2026-12-13, 08:54:24](https://news.ycombinator.com/item?id=50874099) - [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
 * [2026-12-13, 06:54:47](https://news.ycombinator.com/item?id=50873458) - [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-* [2026-12-13, 05:05:25](https://news.ycombinator.com/item?id=50873021) - [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
+* [2026-12-13, 04:45:55](https://news.ycombinator.com/item?id=50872944) - [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank)
 * [2026-12-13, 04:45:00](https://news.ycombinator.com/item?id=50872936) - [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode)
 * [2026-12-13, 04:34:55](https://news.ycombinator.com/item?id=50872883) - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
