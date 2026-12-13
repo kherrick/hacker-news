@@ -131,16 +131,6 @@
   ],
   [
     [
-      "2026-12-12, 17:52:08",
-      "https://news.ycombinator.com/item?id=50867684"
-    ],
-    [
-      "QEMU is wasting your time",
-      "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 17:42:47",
       "https://news.ycombinator.com/item?id=50867581"
     ],
@@ -277,6 +267,16 @@
     [
       "How I spent 20 months making an ultra-cheap SLAM camera",
       "https://mightycamera.com/story"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 17:32:46",
+      "https://news.ycombinator.com/item?id=50825662"
+    ],
+    [
+      "Teaching distributed SQLite to agree on what time it is",
+      "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
     ]
   ],
   [
