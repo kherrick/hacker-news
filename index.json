@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-13, 14:28:14",
+      "https://news.ycombinator.com/item?id=50876802"
+    ],
+    [
+      "First Steps on a New Server",
+      "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 14:14:38",
+      "https://news.ycombinator.com/item?id=50876644"
+    ],
+    [
+      "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 13:22:22",
       "https://news.ycombinator.com/item?id=50876124"
     ],
@@ -161,16 +181,6 @@
   ],
   [
     [
-      "2026-12-12, 20:33:39",
-      "https://news.ycombinator.com/item?id=50869295"
-    ],
-    [
-      "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "https://github.com/Pauli1Go/a12z-linux"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 20:19:27",
       "https://news.ycombinator.com/item?id=50869171"
     ],
@@ -257,16 +267,6 @@
     [
       "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
       "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 17:32:46",
-      "https://news.ycombinator.com/item?id=50825662"
-    ],
-    [
-      "Teaching distributed SQLite to agree on what time it is",
-      "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
     ]
   ],
   [
