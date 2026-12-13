@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-13, 01:05:38](https://news.ycombinator.com/item?id=50871734) - [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
+* [2026-12-13, 01:03:29](https://news.ycombinator.com/item?id=50871717) - [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
 * [2026-12-13, 00:21:40](https://news.ycombinator.com/item?id=50871407) - [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
 * [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
 * [2026-12-12, 22:26:36](https://news.ycombinator.com/item?id=50870425) - [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
 * [2026-12-12, 22:17:45](https://news.ycombinator.com/item?id=50870327) - [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-* [2026-12-12, 21:36:41](https://news.ycombinator.com/item?id=50869932) - [Ask HN: How unsafe are old devices?](https://news.ycombinator.com/item?id=50869932)
 * [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 * [2026-12-12, 20:57:52](https://news.ycombinator.com/item?id=50869526) - [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
 * [2026-12-12, 20:33:39](https://news.ycombinator.com/item?id=50869295) - [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
