@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
 * [2026-12-13, 19:58:37](https://news.ycombinator.com/item?id=50880426) - [Ask HN: What Are You Working On? (December 2026)](https://news.ycombinator.com/item?id=50880426)
+* [2026-12-13, 19:57:19](https://news.ycombinator.com/item?id=50880412) - [Global Azure Outage](https://azure.status.microsoft/en-us/status)
 * [2026-12-13, 19:39:58](https://news.ycombinator.com/item?id=50880229) - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 * [2026-12-13, 19:06:06](https://news.ycombinator.com/item?id=50879862) - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
 * [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)

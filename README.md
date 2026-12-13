@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-13, 19:58:37](https://news.ycombinator.com/item?id=50880426) - [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
+* [2026-12-13, 19:57:19](https://news.ycombinator.com/item?id=50880412) - [Global Azure Outage](https://azure.status.microsoft/en-us/status)
 * [2026-12-13, 19:39:58](https://news.ycombinator.com/item?id=50880229) - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 * [2026-12-13, 19:06:06](https://news.ycombinator.com/item?id=50879862) - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
 * [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
@@ -23,7 +24,6 @@
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
-* [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 * [2026-12-10, 22:45:21](https://news.ycombinator.com/item?id=50845823) - [The history–and pleasures–of traveling and reading](https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/)
 * [2026-12-10, 15:55:53](https://news.ycombinator.com/item?id=50839955) - [3D Printed Octocontrabass Clarinet [video]](https://www.youtube.com/watch?v=-MZY_Eo-awA)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
