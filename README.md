@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-13, 22:58:35](https://news.ycombinator.com/item?id=50882583) - [Kaiser nurses set to strike over AI](https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/)
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
 * [2026-12-13, 21:00:34](https://news.ycombinator.com/item?id=50881179) - [OpenDNS Service Unavailable to Users in Belgium](https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519)
 * [2026-12-13, 21:00:31](https://news.ycombinator.com/item?id=50881178) - [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036)
@@ -16,9 +15,10 @@
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First steps on a new server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 * [2026-12-13, 14:14:38](https://news.ycombinator.com/item?id=50876644) - [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
-* [2026-12-13, 13:22:22](https://news.ycombinator.com/item?id=50876124) - [Ask HN: Best Podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
+* [2026-12-13, 13:22:22](https://news.ycombinator.com/item?id=50876124) - [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
 * [2026-12-13, 11:30:43](https://news.ycombinator.com/item?id=50875205) - [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
 * [2026-12-13, 10:33:27](https://news.ycombinator.com/item?id=50874752) - [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
+* [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
