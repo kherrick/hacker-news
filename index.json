@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-13, 14:22:07",
-      "https://news.ycombinator.com/item?id=50876719"
-    ],
-    [
-      "Has anyone written a complex software system with Claude?",
-      "https://news.ycombinator.com/item?id=50876719"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 14:21:09",
       "https://news.ycombinator.com/item?id=50876712"
     ],
@@ -197,6 +187,16 @@
     [
       "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 17:04:55",
+      "https://news.ycombinator.com/item?id=50867211"
+    ],
+    [
+      "Critical security update in Home Assistant 2026.12.2",
+      "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
     ]
   ],
   [
