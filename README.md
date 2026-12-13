@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-13, 13:10:05](https://news.ycombinator.com/item?id=50875995) - [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
+* [2026-12-13, 12:37:27](https://news.ycombinator.com/item?id=50875702) - [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
 * [2026-12-13, 11:30:43](https://news.ycombinator.com/item?id=50875205) - [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
 * [2026-12-13, 10:33:27](https://news.ycombinator.com/item?id=50874752) - [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
 * [2026-12-13, 08:54:24](https://news.ycombinator.com/item?id=50874099) - [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
 * [2026-12-13, 06:54:47](https://news.ycombinator.com/item?id=50873458) - [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-* [2026-12-13, 04:45:55](https://news.ycombinator.com/item?id=50872944) - [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank)
 * [2026-12-13, 04:45:00](https://news.ycombinator.com/item?id=50872936) - [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode)
 * [2026-12-13, 04:34:55](https://news.ycombinator.com/item?id=50872883) - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
