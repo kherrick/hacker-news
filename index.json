@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 08:54:24",
+      "https://news.ycombinator.com/item?id=50874099"
+    ],
+    [
+      "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 06:54:47",
       "https://news.ycombinator.com/item?id=50873458"
     ],
@@ -247,16 +257,6 @@
     [
       "How Diplomats See the World",
       "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 18:13:06",
-      "https://news.ycombinator.com/item?id=50856800"
-    ],
-    [
-      "HumanWare BrailleNote Apex and FreeBSD via Bluetooth",
-      "https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html"
     ]
   ],
   [
