@@ -6,6 +6,8 @@
 
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:22:07](https://news.ycombinator.com/item?id=50876719) - [Has anyone written a complex software system with Claude?](https://news.ycombinator.com/item?id=50876719)
+* [2026-12-13, 14:21:09](https://news.ycombinator.com/item?id=50876712) - [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
+* [2026-12-13, 14:15:04](https://news.ycombinator.com/item?id=50876647) - [Running Qwen 3.5 4B locally with Ollama and OpenCode](https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html)
 * [2026-12-13, 14:14:38](https://news.ycombinator.com/item?id=50876644) - [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
 * [2026-12-13, 13:22:22](https://news.ycombinator.com/item?id=50876124) - [Ask HN: Best Podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
 * [2026-12-13, 13:10:05](https://news.ycombinator.com/item?id=50875995) - [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
