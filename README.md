@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-13, 00:35:14](https://news.ycombinator.com/item?id=50871509) - [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)
 * [2026-12-13, 00:21:40](https://news.ycombinator.com/item?id=50871407) - [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
 * [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
 * [2026-12-12, 22:26:36](https://news.ycombinator.com/item?id=50870425) - [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
@@ -18,6 +17,7 @@
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+* [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where we live, and where we don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 12:34:40](https://news.ycombinator.com/item?id=50865101) - [Show HN: No Slop UI](https://no-slop-ui.dev/)
