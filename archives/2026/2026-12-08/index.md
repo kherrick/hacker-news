@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-08](index.md)
 
 * [2026-12-08, 21:23:13](https://news.ycombinator.com/item?id=50814786) - [How the Telephone Changed the World](https://newrepublic.com/article/218036/telephone-changed-world)
+* [2026-12-08, 21:08:35](https://news.ycombinator.com/item?id=50814615) - [A patching playbook built from 500 merged fixes](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)
 * [2026-12-08, 21:06:14](https://news.ycombinator.com/item?id=50814585) - [OpenWrt: Changes to the Security Support Policy](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html)
 * [2026-12-08, 20:58:32](https://news.ycombinator.com/item?id=50814491) - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
 * [2026-12-08, 20:39:37](https://news.ycombinator.com/item?id=50814250) - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
