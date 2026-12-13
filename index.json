@@ -151,6 +151,16 @@
   ],
   [
     [
+      "2026-12-12, 22:17:45",
+      "https://news.ycombinator.com/item?id=50870327"
+    ],
+    [
+      "BMDS – Bare Metal Do Stuff",
+      "https://github.com/jthwho/bmds"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 21:44:48",
       "https://news.ycombinator.com/item?id=50870018"
     ],
@@ -277,16 +287,6 @@
     [
       "Teaching distributed SQLite to agree on what time it is",
       "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 21:08:35",
-      "https://news.ycombinator.com/item?id=50814615"
-    ],
-    [
-      "A patching playbook built from 500 merged fixes",
-      "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
     ]
   ],
   [
