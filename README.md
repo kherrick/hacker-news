@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-13, 03:09:09](https://news.ycombinator.com/item?id=50872467) - [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
 * [2026-12-13, 02:51:43](https://news.ycombinator.com/item?id=50872367) - [Where does P-256 live in a passport?](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
 * [2026-12-13, 01:05:38](https://news.ycombinator.com/item?id=50871734) - [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
 * [2026-12-13, 01:03:29](https://news.ycombinator.com/item?id=50871717) - [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
@@ -17,7 +18,6 @@
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
-* [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where we live, and where we don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 12:34:40](https://news.ycombinator.com/item?id=50865101) - [Show HN: No Slop UI](https://no-slop-ui.dev/)
