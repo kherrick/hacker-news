@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 13:10:05",
+      "https://news.ycombinator.com/item?id=50875995"
+    ],
+    [
+      "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 11:30:43",
       "https://news.ycombinator.com/item?id=50875205"
     ],
@@ -57,16 +67,6 @@
     [
       "OriDomi – fold the DOM like paper",
       "https://oridomi.dmotz.net/"
-    ]
-  ],
-  [
-    [
-      "2026-12-13, 04:45:55",
-      "https://news.ycombinator.com/item?id=50872944"
-    ],
-    [
-      "Inside Nokia's 60 KB General MIDI Soundbank",
-      "https://www.mattmontag.com/music/nokia-chippy-soundbank"
     ]
   ],
   [
@@ -147,16 +147,6 @@
     [
       "The extended Riemann hypothesis",
       "https://math.mit.edu/~drew/erh/"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 22:17:45",
-      "https://news.ycombinator.com/item?id=50870327"
-    ],
-    [
-      "BMDS – Bare Metal Do Stuff",
-      "https://github.com/jthwho/bmds"
     ]
   ],
   [
@@ -287,6 +277,16 @@
     [
       "Teaching distributed SQLite to agree on what time it is",
       "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 21:08:35",
+      "https://news.ycombinator.com/item?id=50814615"
+    ],
+    [
+      "A patching playbook built from 500 merged fixes",
+      "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
     ]
   ],
   [
