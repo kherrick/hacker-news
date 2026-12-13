@@ -181,16 +181,6 @@
   ],
   [
     [
-      "2026-12-12, 20:33:39",
-      "https://news.ycombinator.com/item?id=50869295"
-    ],
-    [
-      "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "https://github.com/Pauli1Go/a12z-linux"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 20:19:27",
       "https://news.ycombinator.com/item?id=50869171"
     ],
@@ -287,6 +277,16 @@
     [
       "Teaching distributed SQLite to agree on what time it is",
       "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 21:08:35",
+      "https://news.ycombinator.com/item?id=50814615"
+    ],
+    [
+      "A patching playbook built from 500 merged fixes",
+      "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
     ]
   ],
   [
