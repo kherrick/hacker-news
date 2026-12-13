@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 22:58:35](https://news.ycombinator.com/item?id=50882583) - [Kaiser nurses set to strike over AI](https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/)
 * [2026-12-13, 21:06:28](https://news.ycombinator.com/item?id=50881264) - [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
 * [2026-12-13, 21:00:34](https://news.ycombinator.com/item?id=50881179) - [OpenDNS Service Unavailable to Users in Belgium](https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519)
@@ -46,6 +47,7 @@
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What Are You Optimistic About?](https://news.ycombinator.com/item?id=50872798)
 * [2026-12-13, 04:10:39](https://news.ycombinator.com/item?id=50872758) - [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
+* [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
 * [2026-12-13, 03:11:46](https://news.ycombinator.com/item?id=50872481) - [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
 * [2026-12-13, 03:09:09](https://news.ycombinator.com/item?id=50872467) - [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
 * [2026-12-13, 03:06:42](https://news.ycombinator.com/item?id=50872453) - [PGPony: Real PGP encryption, in your pocket](https://pgpony.app/)
