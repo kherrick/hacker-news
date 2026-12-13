@@ -15,6 +15,7 @@
 * [2026-12-13, 00:21:40](https://news.ycombinator.com/item?id=50871407) - [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
 * [2026-12-12, 23:24:58](https://news.ycombinator.com/item?id=50870982) - [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
 * [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/)
+* [2026-12-12, 22:17:45](https://news.ycombinator.com/item?id=50870327) - [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:13:04](https://news.ycombinator.com/item?id=50869674) - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 * [2026-12-12, 20:33:39](https://news.ycombinator.com/item?id=50869295) - [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
@@ -28,7 +29,6 @@
 * [2026-12-11, 21:26:20](https://news.ycombinator.com/item?id=50859485) - [Periodic Table of Endangered Elements](https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html)
 * [2026-12-11, 00:06:49](https://news.ycombinator.com/item?id=50846639) - [The GradScaler implosion: how filtered-out NaN gradients became NaN weights](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans)
 * [2026-12-09, 17:32:46](https://news.ycombinator.com/item?id=50825662) - [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/)
-* [2026-12-08, 21:08:35](https://news.ycombinator.com/item?id=50814615) - [A patching playbook built from 500 merged fixes](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)
 * [2026-12-08, 08:16:49](https://news.ycombinator.com/item?id=50805616) - [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)
 
 ## [Archives](archives/index.md)
