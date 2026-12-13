@@ -2,6 +2,7 @@
 
 * [2026-12-13, 19:06:06](https://news.ycombinator.com/item?id=50879862) - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
 * [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
+* [2026-12-13, 18:50:14](https://news.ycombinator.com/item?id=50879699) - [Consider the Lobster [pdf]](https://www.columbia.edu/~col8/lobsterarticle.pdf)
 * [2026-12-13, 18:47:49](https://news.ycombinator.com/item?id=50879674) - [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)
 * [2026-12-13, 17:06:04](https://news.ycombinator.com/item?id=50878719) - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
 * [2026-12-13, 15:46:35](https://news.ycombinator.com/item?id=50877748) - [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)
@@ -21,7 +22,6 @@
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 20:19:27](https://news.ycombinator.com/item?id=50869171) - [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
 * [2026-12-12, 18:11:14](https://news.ycombinator.com/item?id=50867875) - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
-* [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 * [2026-12-10, 22:45:21](https://news.ycombinator.com/item?id=50845823) - [The history–and pleasures–of traveling and reading](https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
