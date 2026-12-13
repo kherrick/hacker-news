@@ -47,6 +47,7 @@
 * [2026-12-08, 11:00:19](https://news.ycombinator.com/item?id=50806711) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-08, 10:53:37](https://news.ycombinator.com/item?id=50806671) - [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
 * [2026-12-08, 08:17:34](https://news.ycombinator.com/item?id=50805617) - [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+* [2026-12-08, 08:16:49](https://news.ycombinator.com/item?id=50805616) - [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)
 * [2026-12-08, 07:54:20](https://news.ycombinator.com/item?id=50805459) - [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
 * [2026-12-08, 07:52:09](https://news.ycombinator.com/item?id=50805448) - [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
 * [2026-12-08, 07:40:02](https://news.ycombinator.com/item?id=50805363) - [Show HN: I built a Simulink alternative that runs in the browser](https://modeloop.app/)
