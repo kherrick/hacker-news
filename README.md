@@ -25,10 +25,10 @@
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 01:44:48](https://news.ycombinator.com/item?id=50861722) - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
+* [2026-12-11, 18:13:06](https://news.ycombinator.com/item?id=50856800) - [HumanWare BrailleNote Apex and FreeBSD via Bluetooth](https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html)
 * [2026-12-10, 12:00:16](https://news.ycombinator.com/item?id=50837019) - [How to Build a Free Flight SIM](https://googlemapsmania.blogspot.com/2026/11/how-to-build-free-flight-sim.html)
 * [2026-12-09, 19:05:51](https://news.ycombinator.com/item?id=50827153) - [Play accordion on your laptop keyboard](https://tylerwhughes.com/accordion/)
 * [2026-12-09, 17:32:46](https://news.ycombinator.com/item?id=50825662) - [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/)
-* [2026-12-08, 16:45:00](https://news.ycombinator.com/item?id=50810679) - [The Squishy Physics Behind Sticky Notes](https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes)
 * [2026-12-07, 15:44:50](https://news.ycombinator.com/item?id=50796581) - [Building a 3″ 1S Toothpick FPV Drone](https://www.jakobmaier.at/posts/3-inch-toothpick-drone/)
 
 ## [Archives](archives/index.md)

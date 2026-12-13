@@ -20,6 +20,7 @@
 * [2026-12-11, 18:43:09](https://news.ycombinator.com/item?id=50857213) - [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)
 * [2026-12-11, 18:23:01](https://news.ycombinator.com/item?id=50856949) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:20:53](https://news.ycombinator.com/item?id=50856923) - [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
+* [2026-12-11, 18:13:06](https://news.ycombinator.com/item?id=50856800) - [HumanWare BrailleNote Apex and FreeBSD via Bluetooth](https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html)
 * [2026-12-11, 18:09:45](https://news.ycombinator.com/item?id=50856761) - [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
 * [2026-12-11, 18:05:42](https://news.ycombinator.com/item?id=50856699) - [Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
 * [2026-12-11, 17:42:32](https://news.ycombinator.com/item?id=50856392) - [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
