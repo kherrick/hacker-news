@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-13, 10:42:29",
+      "https://news.ycombinator.com/item?id=50874821"
+    ],
+    [
+      "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+      "https://github.com/51bodila/all-uncensored-ai"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 10:33:27",
+      "https://news.ycombinator.com/item?id=50874752"
+    ],
+    [
+      "Disappearing White Christmas",
+      "https://www.adriankrebs.ch/blog/white-christmas/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 09:30:38",
       "https://news.ycombinator.com/item?id=50874344"
     ],
@@ -151,16 +171,6 @@
   ],
   [
     [
-      "2026-12-12, 22:17:45",
-      "https://news.ycombinator.com/item?id=50870327"
-    ],
-    [
-      "BMDS – Bare Metal Do Stuff",
-      "https://github.com/jthwho/bmds"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 21:44:48",
       "https://news.ycombinator.com/item?id=50870018"
     ],
@@ -277,16 +287,6 @@
     [
       "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
       "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 17:32:46",
-      "https://news.ycombinator.com/item?id=50825662"
-    ],
-    [
-      "Teaching distributed SQLite to agree on what time it is",
-      "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
     ]
   ],
   [
