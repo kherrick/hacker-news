@@ -271,6 +271,16 @@
   ],
   [
     [
+      "2026-12-11, 00:06:49",
+      "https://news.ycombinator.com/item?id=50846639"
+    ],
+    [
+      "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 17:32:46",
       "https://news.ycombinator.com/item?id=50825662"
     ],
@@ -287,16 +297,6 @@
     [
       "The CertiRocq Verified Compiler",
       "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 15:44:50",
-      "https://news.ycombinator.com/item?id=50796581"
-    ],
-    [
-      "Building a 3″ 1S Toothpick FPV Drone",
-      "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/"
     ]
   ]
 ]
