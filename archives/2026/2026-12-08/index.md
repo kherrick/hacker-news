@@ -27,6 +27,7 @@
 * [2026-12-08, 17:03:27](https://news.ycombinator.com/item?id=50810960) - [Show HN: Atlas of Spheres (homotopy groups, lean)](https://spheres.konradvoelkel.com/)
 * [2026-12-08, 17:00:16](https://news.ycombinator.com/item?id=50810899) - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
 * [2026-12-08, 16:59:41](https://news.ycombinator.com/item?id=50810882) - [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)
+* [2026-12-08, 16:54:49](https://news.ycombinator.com/item?id=50810823) - [TldrTLS: TLS in Plain English](https://tldrtls.com/)
 * [2026-12-08, 16:45:00](https://news.ycombinator.com/item?id=50810679) - [The Squishy Physics Behind Sticky Notes](https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes)
 * [2026-12-08, 16:36:12](https://news.ycombinator.com/item?id=50810573) - [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
 * [2026-12-08, 16:04:57](https://news.ycombinator.com/item?id=50810109) - [Plasma physics progress towards fusion energy](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
