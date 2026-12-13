@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 11:30:43](https://news.ycombinator.com/item?id=50875205) - [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
 * [2026-12-13, 10:42:29](https://news.ycombinator.com/item?id=50874821) - [All-uncensored-AI: Your own uncensored AI on your computer or phone. One](https://github.com/51bodila/all-uncensored-ai)
 * [2026-12-13, 10:33:27](https://news.ycombinator.com/item?id=50874752) - [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
 * [2026-12-13, 09:30:38](https://news.ycombinator.com/item?id=50874344) - [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)
