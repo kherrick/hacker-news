@@ -24,7 +24,7 @@
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 01:44:48](https://news.ycombinator.com/item?id=50861722) - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 * [2026-12-12, 01:09:04](https://news.ycombinator.com/item?id=50861500) - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
-* [2026-12-11, 00:01:20](https://news.ycombinator.com/item?id=50846574) - [The Libels of James VI and I](https://www.historytoday.com/archive/feature/libels-james-vi-and-i)
+* [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-10, 19:07:16](https://news.ycombinator.com/item?id=50842627) - [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
 * [2026-12-09, 19:05:51](https://news.ycombinator.com/item?id=50827153) - [Play accordion on your laptop keyboard](https://tylerwhughes.com/accordion/)
 * [2026-12-09, 17:32:46](https://news.ycombinator.com/item?id=50825662) - [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/)
