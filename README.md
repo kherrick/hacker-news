@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-13, 18:47:49](https://news.ycombinator.com/item?id=50879674) - [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)
 * [2026-12-13, 18:11:13](https://news.ycombinator.com/item?id=50879332) - [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
 * [2026-12-13, 17:06:04](https://news.ycombinator.com/item?id=50878719) - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
 * [2026-12-13, 15:46:35](https://news.ycombinator.com/item?id=50877748) - [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)
@@ -10,7 +11,6 @@
 * [2026-12-13, 12:37:27](https://news.ycombinator.com/item?id=50875702) - [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
 * [2026-12-13, 11:30:43](https://news.ycombinator.com/item?id=50875205) - [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
 * [2026-12-13, 10:33:27](https://news.ycombinator.com/item?id=50874752) - [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
-* [2026-12-13, 08:54:24](https://news.ycombinator.com/item?id=50874099) - [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
 * [2026-12-13, 06:54:47](https://news.ycombinator.com/item?id=50873458) - [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
 * [2026-12-13, 04:34:55](https://news.ycombinator.com/item?id=50872883) - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
