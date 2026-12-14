@@ -6,6 +6,7 @@
 
 * [2026-12-14, 17:30:31](https://news.ycombinator.com/item?id=50893491) - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
 * [2026-12-14, 17:25:06](https://news.ycombinator.com/item?id=50893397) - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
+* [2026-12-14, 17:23:32](https://news.ycombinator.com/item?id=50893372) - [3M open-weight models, and what's inside one](https://ngrok.com/blog/open-weight-models)
 * [2026-12-14, 16:57:57](https://news.ycombinator.com/item?id=50892901) - [Selected design of future euro banknotes](https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html)
 * [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
