@@ -15,7 +15,7 @@
       "https://news.ycombinator.com/item?id=50896804"
     ],
     [
-      "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
       "https://github.com/ds-kimi/keytremor"
     ]
   ],
@@ -37,6 +37,16 @@
     [
       "Ant Colony Simulation",
       "https://antcolonysimulation.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 19:25:33",
+      "https://news.ycombinator.com/item?id=50895419"
+    ],
+    [
+      "Technical Review at Oxide",
+      "https://rfd.shared.oxide.computer/rfd/0801"
     ]
   ],
   [
@@ -167,16 +177,6 @@
     [
       "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "https://agentjam.com"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 15:39:14",
-      "https://news.ycombinator.com/item?id=50891531"
-    ],
-    [
-      "Recalculating How We Use WebAssembly",
-      "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
     ]
   ],
   [
