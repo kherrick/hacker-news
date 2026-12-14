@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
 * [2026-12-14, 19:42:00](https://news.ycombinator.com/item?id=50895783) - [The Grateful Dead's long spiritual trip](https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/)
+* [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
 * [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [OpenAI Skydive](https://openai.com/index/meet-skydive/)
 * [2026-12-14, 18:45:56](https://news.ycombinator.com/item?id=50894740) - [Simulating iOS and Android](https://peachsim.com/why)
 * [2026-12-14, 18:43:02](https://news.ycombinator.com/item?id=50894685) - [Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%](https://jobs.mobiusengine.ai/research/manager-jobs)
