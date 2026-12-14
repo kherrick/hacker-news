@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBook can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
 * [2026-12-14, 19:42:00](https://news.ycombinator.com/item?id=50895783) - [The Grateful Dead's long spiritual trip](https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/)
 * [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
