@@ -4,6 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+* [2026-12-14, 12:20:10](https://news.ycombinator.com/item?id=50888828) - [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
+* [2026-12-14, 12:19:32](https://news.ycombinator.com/item?id=50888820) - [Show HN: Clackety – Mechanical keyboard sounds for the web](https://clackety.hunvreus.workers.dev/)
+* [2026-12-14, 12:19:32](https://news.ycombinator.com/item?id=50888819) - [AI Is Not Intelligent](https://firstthings.com/ai-is-not-intelligent/)
+* [2026-12-14, 12:19:29](https://news.ycombinator.com/item?id=50888817) - [AI Doomer arguments are surprisingly unpersuasive](https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/)
 * [2026-12-14, 11:52:31](https://news.ycombinator.com/item?id=50888574) - [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
 * [2026-12-14, 11:23:15](https://news.ycombinator.com/item?id=50888384) - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
