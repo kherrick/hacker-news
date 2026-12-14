@@ -43,6 +43,7 @@
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [A critical Home Assistant bug](https://lwn.net/Articles/1113166/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+* [2026-12-12, 16:39:56](https://news.ycombinator.com/item?id=50866993) - [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)
 * [2026-12-12, 15:44:21](https://news.ycombinator.com/item?id=50866496) - [Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
 * [2026-12-12, 15:10:30](https://news.ycombinator.com/item?id=50866224) - [Where We Live, and Where We Don't](https://wherewelive.bogachev.fr/)
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)

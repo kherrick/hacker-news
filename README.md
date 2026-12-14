@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 22:02:43](https://news.ycombinator.com/item?id=50897868) - [360-JEPA: Latent Prediction Is All You Need (2026)](https://deepcybo-physai.github.io/360-JEPA/)
 * [2026-12-14, 21:12:33](https://news.ycombinator.com/item?id=50897197) - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
 * [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
@@ -26,10 +27,9 @@
 * [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
 * [2026-12-12, 21:58:41](https://news.ycombinator.com/item?id=50870150) - [Using Metadata in RTF](https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/)
 * [2026-12-12, 18:08:10](https://news.ycombinator.com/item?id=50867840) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
+* [2026-12-12, 16:39:56](https://news.ycombinator.com/item?id=50866993) - [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)
 * [2026-12-11, 17:14:25](https://news.ycombinator.com/item?id=50855993) - [Generating Images Without Neural Networks: A Probabilistic Approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69)
 * [2026-12-11, 11:01:21](https://news.ycombinator.com/item?id=50851329) - [German, Anyone? (2006)](https://www.science.org/content/blog-post/german-anyone)
-* [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The 18th-century moral panic over reading novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
-* [2026-12-09, 16:56:52](https://news.ycombinator.com/item?id=50825167) - [One Postgres branch after another](https://boringsql.com/posts/how-postgresql-branching/)
 
 ## [Archives](archives/index.md)
 
