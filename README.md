@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
-* [2026-12-14, 19:42:00](https://news.ycombinator.com/item?id=50895783) - [The Grateful Dead's long spiritual trip](https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/)
 * [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
 * [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [Skydive](https://openai.com/index/meet-skydive/)
 * [2026-12-14, 18:45:56](https://news.ycombinator.com/item?id=50894740) - [Simulating iOS and Android](https://peachsim.com/why)
@@ -22,6 +21,7 @@
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
+* [2026-12-14, 14:00:42](https://news.ycombinator.com/item?id=50890071) - [Rails-formal: TLA+ models of concurrent designs in Ruby on Rails](https://github.com/rafaelfranca/rails-formal)
 * [2026-12-14, 13:59:18](https://news.ycombinator.com/item?id=50890044) - [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
