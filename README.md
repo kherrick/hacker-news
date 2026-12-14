@@ -4,7 +4,6 @@
 * [2026-12-14, 00:34:02](https://news.ycombinator.com/item?id=50883381) - [Blood: A memory-safe systems language](https://blood-lang.org/)
 * [2026-12-14, 00:31:21](https://news.ycombinator.com/item?id=50883369) - [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
 * [2026-12-14, 00:25:12](https://news.ycombinator.com/item?id=50883325) - [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
-* [2026-12-14, 00:24:34](https://news.ycombinator.com/item?id=50883318) - [Ask HN: What IDE are you using?](https://news.ycombinator.com/item?id=50883318)
 * [2026-12-13, 23:31:19](https://news.ycombinator.com/item?id=50882876) - [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
 * [2026-12-13, 21:00:31](https://news.ycombinator.com/item?id=50881178) - [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036)
@@ -30,6 +29,7 @@
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
 * [2026-12-11, 08:17:16](https://news.ycombinator.com/item?id=50850086) - [Reprogramming Kernels for Rubin](https://modal.com/blog/reprogramming-rubin)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
+* [2026-12-08, 16:54:49](https://news.ycombinator.com/item?id=50810823) - [TldrTLS: TLS in Plain English](https://tldrtls.com/)
 
 ## [Archives](archives/index.md)
 
