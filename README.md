@@ -1,9 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 18:28:49](https://news.ycombinator.com/item?id=50894458) - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
+* [2026-12-14, 18:25:33](https://news.ycombinator.com/item?id=50894420) - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
 * [2026-12-14, 18:15:13](https://news.ycombinator.com/item?id=50894248) - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 18:00:33](https://news.ycombinator.com/item?id=50893962) - [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
 * [2026-12-14, 17:30:31](https://news.ycombinator.com/item?id=50893491) - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
 * [2026-12-14, 17:25:06](https://news.ycombinator.com/item?id=50893397) - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
+* [2026-12-14, 17:23:32](https://news.ycombinator.com/item?id=50893372) - [3M open-weight models, and what's inside one](https://ngrok.com/blog/open-weight-models)
 * [2026-12-14, 17:12:31](https://news.ycombinator.com/item?id=50893169) - [Gemini Agent](https://gemini.google/overview/agent/)
 * [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
@@ -17,7 +20,6 @@
 * [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
-* [2026-12-14, 14:10:09](https://news.ycombinator.com/item?id=50890206) - [Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)
 * [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
 * [2026-12-14, 14:00:42](https://news.ycombinator.com/item?id=50890071) - [Rails-formal: TLA+ models of concurrent designs in Ruby on Rails](https://github.com/rafaelfranca/rails-formal)
 * [2026-12-14, 13:59:18](https://news.ycombinator.com/item?id=50890044) - [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)
@@ -27,9 +29,7 @@
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [WSJ: How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
 * [2026-12-11, 15:00:21](https://news.ycombinator.com/item?id=50853966) - [Anteater Lab – a variation on Langton's Ant that gobbles up the whole board](https://sites.google.com/view/anteater-lab/)
-* [2026-12-10, 22:46:59](https://news.ycombinator.com/item?id=50845839) - [How do cryptographic algorithms get broken? – Lessons from MD4 and MD5](https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html)
 * [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
-* [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
 
 ## [Archives](archives/index.md)
 

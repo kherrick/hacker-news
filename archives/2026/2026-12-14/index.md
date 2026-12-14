@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 18:28:49](https://news.ycombinator.com/item?id=50894458) - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
+* [2026-12-14, 18:25:33](https://news.ycombinator.com/item?id=50894420) - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
 * [2026-12-14, 18:15:13](https://news.ycombinator.com/item?id=50894248) - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 18:01:20](https://news.ycombinator.com/item?id=50893978) - [New version of Monica, the personal CRM](https://www.monicahq.com/en/blog/open-to-everyone/)
 * [2026-12-14, 18:00:33](https://news.ycombinator.com/item?id=50893962) - [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
