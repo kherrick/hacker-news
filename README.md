@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 * [2026-12-14, 13:47:14](https://news.ycombinator.com/item?id=50889875) - [Falsehoods programmers believe about fonts (2018)](https://github.com/RoelN/Font-Falsehoods)
 * [2026-12-14, 13:06:50](https://news.ycombinator.com/item?id=50889337) - [Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
@@ -28,7 +29,6 @@
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
 * [2026-12-09, 00:29:28](https://news.ycombinator.com/item?id=50816768) - [Live Imitation: Robot Learning in Minutes](https://aneeshers.github.io/live-imitation/)
 * [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
-* [2026-12-08, 11:00:19](https://news.ycombinator.com/item?id=50806711) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-06, 21:47:15](https://news.ycombinator.com/item?id=50788156) - [Slatedb, Etcd in Rust](https://github.com/slatedb/slatedb)
 
 ## [Archives](archives/index.md)
