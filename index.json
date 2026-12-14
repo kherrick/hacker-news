@@ -1,12 +1,32 @@
 [
   [
     [
+      "2026-12-14, 20:04:48",
+      "https://news.ycombinator.com/item?id=50896194"
+    ],
+    [
+      "Ant Colony Simulation",
+      "https://antcolonysimulation.com/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 19:42:00",
       "https://news.ycombinator.com/item?id=50895783"
     ],
     [
       "The Grateful Dead's long spiritual trip",
       "https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 19:14:50",
+      "https://news.ycombinator.com/item?id=50895210"
+    ],
+    [
+      "I got hacked and now treat local security with more care",
+      "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
     ]
   ],
   [
@@ -27,16 +47,6 @@
     [
       "Simulating iOS and Android",
       "https://peachsim.com/why"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 18:43:02",
-      "https://news.ycombinator.com/item?id=50894685"
-    ],
-    [
-      "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
-      "https://jobs.mobiusengine.ai/research/manager-jobs"
     ]
   ],
   [
@@ -211,16 +221,6 @@
   ],
   [
     [
-      "2026-12-14, 14:00:42",
-      "https://news.ycombinator.com/item?id=50890071"
-    ],
-    [
-      "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-      "https://github.com/rafaelfranca/rails-formal"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 13:59:18",
       "https://news.ycombinator.com/item?id=50890044"
     ],
@@ -271,12 +271,12 @@
   ],
   [
     [
-      "2026-12-14, 06:52:28",
-      "https://news.ycombinator.com/item?id=50886353"
+      "2026-12-12, 18:08:10",
+      "https://news.ycombinator.com/item?id=50867840"
     ],
     [
-      "WSJ: How AI is impacting Math 55 at Harvard",
-      "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+      "An offline computer fed through a webcam data diode",
+      "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html"
     ]
   ],
   [
