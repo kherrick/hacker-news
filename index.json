@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-14, 20:59:53",
+      "https://news.ycombinator.com/item?id=50897024"
+    ],
+    [
+      "PqSniff – find TLS and SSH connections on your network that are post-quantum",
+      "https://github.com/xydac/pqsniff"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 20:43:21",
       "https://news.ycombinator.com/item?id=50896804"
     ],
@@ -191,26 +201,6 @@
   ],
   [
     [
-      "2026-12-14, 14:50:12",
-      "https://news.ycombinator.com/item?id=50890747"
-    ],
-    [
-      "Ask HN: How do you deal with AI anxiety?",
-      "https://news.ycombinator.com/item?id=50890747"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 14:47:50",
-      "https://news.ycombinator.com/item?id=50890715"
-    ],
-    [
-      "An O(N) implicit representation for the Koch Snowflake",
-      "https://www.mattkeeter.com/blog/2026-11-23-snowflake/"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 14:04:36",
       "https://news.ycombinator.com/item?id=50890140"
     ],
@@ -297,6 +287,16 @@
     [
       "The Strange 18-Century Moral Panic over Reading Novels",
       "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 16:56:52",
+      "https://news.ycombinator.com/item?id=50825167"
+    ],
+    [
+      "One Postgres branch after another",
+      "https://boringsql.com/posts/how-postgresql-branching/"
     ]
   ]
 ]
