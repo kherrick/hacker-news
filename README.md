@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 11:23:15](https://news.ycombinator.com/item?id=50888384) - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
-* [2026-12-14, 04:45:40](https://news.ycombinator.com/item?id=50885345) - [Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)
 * [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:33:06](https://news.ycombinator.com/item?id=50883376) - [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
 * [2026-12-13, 23:31:19](https://news.ycombinator.com/item?id=50882876) - [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)

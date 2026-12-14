@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 11:23:15](https://news.ycombinator.com/item?id=50888384) - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-14, 08:18:11](https://news.ycombinator.com/item?id=50887013) - [An Update from Woolworths Group](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html)
 * [2026-12-14, 06:06:12](https://news.ycombinator.com/item?id=50886001) - [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)
 * [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
