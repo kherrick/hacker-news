@@ -25,9 +25,9 @@
 * [2026-12-11, 14:27:57](https://news.ycombinator.com/item?id=50853562) - [Loading the Dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/)
 * [2026-12-11, 13:40:14](https://news.ycombinator.com/item?id=50852820) - [Soddy's Hexlet](https://www.futilitycloset.com/2026/11/23/soddys-hexlet/)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
-* [2026-12-11, 04:56:28](https://news.ycombinator.com/item?id=50848756) - [New Written Message from Helen Keller Found in Montana](https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library)
 * [2026-12-10, 19:32:50](https://news.ycombinator.com/item?id=50843049) - [Cryptography for normies – A brief primer on keys, tactics, and threats](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
+* [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
 * [2026-12-08, 11:00:19](https://news.ycombinator.com/item?id=50806711) - [Interoperable Context](https://interoperable-context.org/en/letter)
 * [2026-12-06, 21:47:15](https://news.ycombinator.com/item?id=50788156) - [Slatedb, Etcd in Rust](https://github.com/slatedb/slatedb)
 
