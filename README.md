@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 00:31:21](https://news.ycombinator.com/item?id=50883369) - [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
+* [2026-12-14, 00:25:12](https://news.ycombinator.com/item?id=50883325) - [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
 * [2026-12-14, 00:24:34](https://news.ycombinator.com/item?id=50883318) - [Ask HN: What IDE are you using?](https://news.ycombinator.com/item?id=50883318)
 * [2026-12-13, 23:31:19](https://news.ycombinator.com/item?id=50882876) - [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
@@ -22,14 +24,12 @@
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
-* [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 * [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-11, 15:08:53](https://news.ycombinator.com/item?id=50854081) - [Show HN: Factorio-Like with Unreliable Components](https://think-twice.me/public/rely/beta/)
 * [2026-12-11, 14:56:38](https://news.ycombinator.com/item?id=50853917) - [The first week of 23/5 overnight trading](https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
 * [2026-12-08, 18:20:46](https://news.ycombinator.com/item?id=50812187) - [An FSK radio on a tiny open-source chip](https://zerotoasiccourse.com/fsk-radio/)
-* [2026-12-08, 16:54:49](https://news.ycombinator.com/item?id=50810823) - [TldrTLS: TLS in Plain English](https://tldrtls.com/)
 
 ## [Archives](archives/index.md)
 
