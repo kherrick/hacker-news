@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 23:31:19](https://news.ycombinator.com/item?id=50882876) - [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
 * [2026-12-13, 22:58:35](https://news.ycombinator.com/item?id=50882583) - [Kaiser nurses set to strike over AI](https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/)
 * [2026-12-13, 21:06:28](https://news.ycombinator.com/item?id=50881264) - [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)
 * [2026-12-13, 21:00:41](https://news.ycombinator.com/item?id=50881180) - [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
