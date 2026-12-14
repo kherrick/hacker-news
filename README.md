@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-14, 11:23:15](https://news.ycombinator.com/item?id=50888384) - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
+* [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
 * [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:33:06](https://news.ycombinator.com/item?id=50883376) - [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
@@ -11,7 +12,6 @@
 * [2026-12-13, 19:58:37](https://news.ycombinator.com/item?id=50880426) - [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
 * [2026-12-13, 19:39:58](https://news.ycombinator.com/item?id=50880229) - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 * [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
-* [2026-12-13, 18:50:14](https://news.ycombinator.com/item?id=50879699) - [Consider the Lobster (2004) [pdf]](https://www.columbia.edu/~col8/lobsterarticle.pdf)
 * [2026-12-13, 15:46:35](https://news.ycombinator.com/item?id=50877748) - [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First steps on a new server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
