@@ -50,6 +50,7 @@
 * [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 13:41:53](https://news.ycombinator.com/item?id=50852850) - [Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite](https://harakamail.com)
+* [2026-12-11, 13:40:14](https://news.ycombinator.com/item?id=50852820) - [Soddy's Hexlet](https://www.futilitycloset.com/2026/11/23/soddys-hexlet/)
 * [2026-12-11, 13:28:31](https://news.ycombinator.com/item?id=50852616) - [Earliest evidence of human ancestors butchering an elephant, 2.6M years ago](https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/)
 * [2026-12-11, 13:13:34](https://news.ycombinator.com/item?id=50852427) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai)
 * [2026-12-11, 13:11:30](https://news.ycombinator.com/item?id=50852409) - [Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters](https://bjoern-goetz.com/articles/decoding-fat12-fat-entries)
