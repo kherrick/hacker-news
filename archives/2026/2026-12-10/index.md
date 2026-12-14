@@ -29,6 +29,7 @@
 * [2026-12-10, 19:39:30](https://news.ycombinator.com/item?id=50843159) - [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 * [2026-12-10, 19:38:22](https://news.ycombinator.com/item?id=50843142) - [What's going on here, with this human?](https://grahamduncan.blog/whats-going-on-here/)
 * [2026-12-10, 19:37:37](https://news.ycombinator.com/item?id=50843120) - [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
+* [2026-12-10, 19:32:50](https://news.ycombinator.com/item?id=50843049) - [Cryptography for normies – A brief primer on keys, tactics, and threats](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
 * [2026-12-10, 19:17:07](https://news.ycombinator.com/item?id=50842801) - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
 * [2026-12-10, 19:12:12](https://news.ycombinator.com/item?id=50842713) - [Behind the Curtain: Unsafe AI Houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)
 * [2026-12-10, 19:11:45](https://news.ycombinator.com/item?id=50842707) - [DeepSeek weighs $250B IPO valuation, filing by early February, sources say](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)

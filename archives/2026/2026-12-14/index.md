@@ -6,8 +6,10 @@
 
 * [2026-12-14, 06:06:12](https://news.ycombinator.com/item?id=50886001) - [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)
 * [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
+* [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/)
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortoiseGit for Everyone](https://github.com/TurkeyMan/tortilla)
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
+* [2026-12-14, 04:45:40](https://news.ycombinator.com/item?id=50885345) - [Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)
 * [2026-12-14, 03:58:33](https://news.ycombinator.com/item?id=50884989) - [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
 * [2026-12-14, 01:54:29](https://news.ycombinator.com/item?id=50884028) - [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)
 * [2026-12-14, 01:37:28](https://news.ycombinator.com/item?id=50883914) - [Young viewers are rapidly losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
