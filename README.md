@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [OpenAI Skydive](https://openai.com/index/meet-skydive/)
+* [2026-12-14, 18:45:56](https://news.ycombinator.com/item?id=50894740) - [Simulating iOS and Android](https://peachsim.com/why)
 * [2026-12-14, 18:43:02](https://news.ycombinator.com/item?id=50894685) - [Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%](https://jobs.mobiusengine.ai/research/manager-jobs)
 * [2026-12-14, 18:28:49](https://news.ycombinator.com/item?id=50894458) - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
 * [2026-12-14, 18:25:33](https://news.ycombinator.com/item?id=50894420) - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
@@ -9,7 +11,6 @@
 * [2026-12-14, 17:25:06](https://news.ycombinator.com/item?id=50893397) - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
 * [2026-12-14, 17:12:31](https://news.ycombinator.com/item?id=50893169) - [Gemini Agent](https://gemini.google/overview/agent/)
 * [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
-* [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:32:17](https://news.ycombinator.com/item?id=50892409) - [Tell Congress: No ID Checks for Open Models – OSAI Defense](https://osaidefense.org/campaigns/stop-the-trace-act/)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
 * [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
@@ -29,7 +30,6 @@
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [WSJ: How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
 * [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
-* [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
 
 ## [Archives](archives/index.md)
 

@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [OpenAI Skydive](https://openai.com/index/meet-skydive/)
+* [2026-12-14, 18:45:56](https://news.ycombinator.com/item?id=50894740) - [Simulating iOS and Android](https://peachsim.com/why)
 * [2026-12-14, 18:43:02](https://news.ycombinator.com/item?id=50894685) - [Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%](https://jobs.mobiusengine.ai/research/manager-jobs)
 * [2026-12-14, 18:28:49](https://news.ycombinator.com/item?id=50894458) - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
 * [2026-12-14, 18:25:33](https://news.ycombinator.com/item?id=50894420) - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
