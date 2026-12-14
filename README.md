@@ -21,7 +21,6 @@
 * [2026-12-13, 14:14:38](https://news.ycombinator.com/item?id=50876644) - [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
 * [2026-12-13, 13:22:22](https://news.ycombinator.com/item?id=50876124) - [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
 * [2026-12-13, 11:30:43](https://news.ycombinator.com/item?id=50875205) - [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
-* [2026-12-13, 10:33:27](https://news.ycombinator.com/item?id=50874752) - [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
 * [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
@@ -30,6 +29,7 @@
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
 * [2026-12-07, 17:51:24](https://news.ycombinator.com/item?id=50798138) - [The Tiny Chip That Powers Montreal Subway Tickets (2024)](https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html)
+* [2026-12-06, 21:47:15](https://news.ycombinator.com/item?id=50788156) - [Slatedb, Etcd in Rust](https://github.com/slatedb/slatedb)
 
 ## [Archives](archives/index.md)
 
