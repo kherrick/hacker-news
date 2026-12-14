@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
 * [2026-12-09, 23:23:06](https://news.ycombinator.com/item?id=50830732) - [My trivial, but fun, new finding in number theory](https://garyrobinson.net/2026/12/09/my-trivial-but-fun-new-finding-in-number-theory/)
+* [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
 * [2026-12-09, 22:38:06](https://news.ycombinator.com/item?id=50830140) - [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
 * [2026-12-09, 22:28:01](https://news.ycombinator.com/item?id=50830002) - [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)
 * [2026-12-09, 22:15:10](https://news.ycombinator.com/item?id=50829799) - [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)

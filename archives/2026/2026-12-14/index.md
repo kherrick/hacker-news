@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 18:15:13](https://news.ycombinator.com/item?id=50894248) - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 18:01:20](https://news.ycombinator.com/item?id=50893978) - [New version of Monica, the personal CRM](https://www.monicahq.com/en/blog/open-to-everyone/)
 * [2026-12-14, 18:00:33](https://news.ycombinator.com/item?id=50893962) - [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
 * [2026-12-14, 17:30:31](https://news.ycombinator.com/item?id=50893491) - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
@@ -53,6 +54,7 @@
 * [2026-12-14, 11:23:15](https://news.ycombinator.com/item?id=50888384) - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 08:18:11](https://news.ycombinator.com/item?id=50887013) - [An Update from Woolworths Group](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html)
+* [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [WSJ: How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
 * [2026-12-14, 06:06:12](https://news.ycombinator.com/item?id=50886001) - [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)
 * [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
 * [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/)
