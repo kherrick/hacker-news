@@ -11,6 +11,7 @@
 * [2026-12-14, 20:42:31](https://news.ycombinator.com/item?id=50896787) - [Show HN: SVG that boots Linux](https://svglinux.pages.dev)
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
 * [2026-12-14, 19:42:00](https://news.ycombinator.com/item?id=50895783) - [The Grateful Dead's long spiritual trip](https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/)
+* [2026-12-14, 19:25:33](https://news.ycombinator.com/item?id=50895419) - [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
 * [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [OpenAI Skydive](https://openai.com/index/meet-skydive/)
 * [2026-12-14, 18:45:56](https://news.ycombinator.com/item?id=50894740) - [Simulating iOS and Android](https://peachsim.com/why)
