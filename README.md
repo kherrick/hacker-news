@@ -2,7 +2,6 @@
 
 * [2026-12-14, 06:06:12](https://news.ycombinator.com/item?id=50886001) - [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)
 * [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
-* [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
 * [2026-12-14, 01:37:28](https://news.ycombinator.com/item?id=50883914) - [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
 * [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:33:06](https://news.ycombinator.com/item?id=50883376) - [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
@@ -24,6 +23,7 @@
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
 * [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-12, 19:38:39](https://news.ycombinator.com/item?id=50868782) - [Serial Diners Official Rules](https://probability.ca/diners/rules.html)
+* [2026-12-11, 16:02:49](https://news.ycombinator.com/item?id=50854905) - [An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks](https://github.com/Generated-Computers/GCPU)
 * [2026-12-11, 15:41:03](https://news.ycombinator.com/item?id=50854572) - [Show HN: A logic puzzle game where you guide lasers with mirrors and portals](https://lasergrid.app/?from=rd-hn2)
 * [2026-12-11, 14:52:22](https://news.ycombinator.com/item?id=50853857) - [An Interactive HDD Simulator](https://bitrotlab.com/hdd-simulator/)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
