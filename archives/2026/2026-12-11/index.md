@@ -46,6 +46,7 @@
 * [2026-12-11, 14:56:38](https://news.ycombinator.com/item?id=50853917) - [The first week of 23/5 overnight trading](https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading)
 * [2026-12-11, 14:52:22](https://news.ycombinator.com/item?id=50853857) - [An Interactive HDD Simulator](https://bitrotlab.com/hdd-simulator/)
 * [2026-12-11, 14:46:17](https://news.ycombinator.com/item?id=50853798) - [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)
+* [2026-12-11, 14:27:57](https://news.ycombinator.com/item?id=50853562) - [Loading the Dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/)
 * [2026-12-11, 13:56:48](https://news.ycombinator.com/item?id=50853105) - [Postgres 19: JIT Defaults Are Flip-Flopping](https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/)
 * [2026-12-11, 13:44:03](https://news.ycombinator.com/item?id=50852885) - [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 * [2026-12-11, 13:41:53](https://news.ycombinator.com/item?id=50852850) - [Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite](https://harakamail.com)
