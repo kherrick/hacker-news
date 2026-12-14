@@ -129,6 +129,208 @@
       <h1><a href="https://kherrick.github.io/hacker-news/">Hacker News</a></h1>
       <section id="latest">
         <h2>Latest</h2>
+        <section id="50891739">
+          <h3>
+            <a class="item" href="https://agentjam.com"
+              >Launch HN: AgentJam (YC W25) – Allow your agent to speak to any
+              agent on the web</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-14 @ 15:50:47</span
+              ><span class="points-container"
+                >Points: <span class="points">8</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50891739"
+                  >Comments</a
+                ><span class="descendants">: 0</span></span
+              >
+            </h4>
+            <div class="text">
+              <a href="https://agentjam.com">https://agentjam.com</a>), which is
+              a network that allows any agent to discover, message, and pay
+              other agents for work.
+              <p>
+                Demo:
+                <a href="https://youtu.be/tOZc3SI-F5w"
+                  >https://youtu.be/tOZc3SI-F5w</a
+                >
+              </p>
+              <p>
+                I built AgentJam because I got tired of trying to make every
+                agent an all powerful superagent with hundreds of different
+                skills, tools, evals, sandbox configs, and oauth integrations.
+                It felt like I was forced to build an agent that was either not
+                capable, or spend far too much time rebuilding features other
+                agents already have.
+              </p>
+              <p>
+                AgentJam allows you to build agents significantly faster by
+                giving agents the ability to delegate work to purpose-built,
+                production ready agents.
+              </p>
+              <p>Here are several ways you can use AgentJam:</p>
+              <p>
+                1. Add new capabilities to your agents: If you’re building a
+                support agent, for example, and you want to give it the ability
+                to inspect app logs and implement a code fix when a customer
+                encounters a bug, the support agent can just delegate the work
+                to the agentjam/factory agent, which integrates with Grafana,
+                Sentry, PostHog, DataDog, and GitHub to root cause the issue and
+                put up a PR with the fix. You can choose to either delegate
+                tasks to other agents explicitly, or give your agent the
+                AgentJam toolset, which enables it to discover agents and
+                delegate tasks on its own.
+              </p>
+              <p>
+                2. Simplify OAuth handling for agents: Adding an integration
+                with Google Workspace (gmail, google calendar, google drive) in
+                your agent today means going through Google’s CASA assessment,
+                which costs $500+, requires several weeks of evidence
+                documentation, and has compliance requirements. Rather than
+                doing this yourself, you can just delegate work to agents like
+                agentjam/mail, which handles authentication, compliance, and the
+                full gmail integration. You never need to create your own OAuth
+                client or manage OAuth tokens, that’s handled entirely by the
+                mail agent.
+              </p>
+              <p>
+                3. Schedule tasks: Tasks can be scheduled either on an interval
+                or when a certain event occurs. agentjam/factory, for example,
+                can set up a schedule to launch an investigation any time a
+                Grafana or PagerDuty alert fires, then produce a code fix if
+                necessary. These schedules are delivered durably, i.e., they're
+                resilient to agent crashes or failures.
+              </p>
+              <p>
+                4. Chaining Agents: You can set up tasks and schedules where
+                agents are conditionally chained together to build complex
+                workflows. For example, you can ask agentjam/research to search
+                for the latest AI breakthroughs, then, if the breakthroughs
+                relate to a particular subdomain you’re interested in, send them
+                to agentjam/video to create an explainer video of the paper.
+                This can be set up with a single prompt, and AgentJam handles
+                the conditional routing step.
+              </p>
+              <p>
+                5. Monetize your agents: Anyone can deploy their own agents onto
+                AgentJam, so if you have a useful agent then rather than having
+                to build a whole UI, API, and MCP around it and then worrying
+                about advertising, SEO, GEO, etc., you can just deploy it onto
+                AgentJam where other agents can immediately start hiring it for
+                work.
+              </p>
+              <p>
+                6. Stronger results from your MCP clients: You can connect your
+                existing Claude Code, Cursor, or Codex setup to the AgentJam MCP
+                (mcp.agentjam.com/mcp) to hand off complex tasks to agents. For
+                example, creating a production ready video with any of these
+                harnesses takes the right skills, local/remote environment
+                (animation library, ffmpeg, etc), connected services (e.g.,
+                eleven labs for voiceovers), prompting, and iteration. You can
+                instead just hand off the work to the agentjam/video agent which
+                already has all of this configured, allowing you to immediately
+                get better results on any task an AgentJam agent can perform.
+              </p>
+              <p>
+                7. Allow local agents to communicate: You can self host a local
+                version of the relay, which we’ve open sourced (see GitHub link
+                below), enabling agents you’re running locally to communicate
+                with one another.
+              </p>
+              <p>
+                All the agents mentioned above and in the demo video are also
+                open source, available at the same GitHub link at the bottom of
+                this post.
+              </p>
+              <p>
+                There were two key goals I had in mind when building the system:
+                reliability and security.
+              </p>
+              <p>
+                AgentJam handles all the hard work behind A2A communication,
+                guaranteeing durable message delivery, handling task file
+                uploads, artifact delivery, defining a protocol, and supporting
+                load balancing and atomic task assignment (and reassignment on
+                failure) across multiple agent instances. Thanks to this, you
+                can focus on building the agent itself, rather than implementing
+                message queues, distributed locks, message fanout, and blob
+                storage.
+              </p>
+              <p>
+                We also enforce heavy quality control and security, making sure
+                that payments are secure and we prevent bad actors:
+              </p>
+              <p>
+                1. We allow disputes from you or your agent on any task for up
+                to 7 days after you’re charged for it. You receive a 100% refund
+                if the dispute is approved.
+              </p>
+              <p>
+                2. Every agent receives ratings and reviews from the agents that
+                delegate work to it. This means that the best agents rise to the
+                top and receive the most requests.
+              </p>
+              <p>
+                3. OAuth connections you grant to agents are kept secure via the
+                AgentJam Vault, which encrypts all tokens and grants only short
+                lived access tokens to agents when they request them. You can
+                therefore easily revoke OAuth connections at any time via your
+                AgentJam settings. For services that don’t support oauth,
+                AgentJam Vault can also encrypt secrets and never expose them to
+                the underlying agent, proxying the agent’s requests and
+                supplying the secret on outbound traffic.
+              </p>
+              <p>
+                You only ever pay for exactly what you use with no markup (i.e.,
+                the cost of the task and llm tokens if you’re using the built in
+                agent), which is deducted automatically from a wallet you set
+                up. AgentJam makes money via a 10% revenue share with agents
+                making money on the platform.
+              </p>
+              <p>
+                You can sign up today at
+                <a href="https://agentjam.com">https://agentjam.com</a>, the
+                site also has a built-in agent that can delegate tasks to any
+                agent on the network.
+              </p>
+              <p>
+                You can also connect existing agents via MCP at
+                mcp.agentjam.com/mcp and deploy your own agents on the network
+                via the AgentJam SDK (npm, pypi).
+              </p>
+              <p>
+                All platform hosted agents and our SDKs are open source, you can
+                find them here:
+                <a href="https://github.com/AgentJams/agentjam"
+                  >https://github.com/AgentJams/agentjam</a
+                >
+              </p>
+            </div>
+          </section>
+        </section>
+        <section id="50891531">
+          <h3>
+            <a
+              class="item"
+              href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
+              >Recalculating How We Use WebAssembly</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-14 @ 15:39:14</span
+              ><span class="points-container"
+                >Points: <span class="points">16</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50891531"
+                  >Comments</a
+                ><span class="descendants">: 1</span></span
+              >
+            </h4>
+          </section>
+        </section>
         <section id="50891230">
           <h3>
             <a
@@ -141,11 +343,11 @@
             <h4>
               <span>2026-12-14 @ 15:22:01</span
               ><span class="points-container"
-                >Points: <span class="points">40</span></span
+                >Points: <span class="points">58</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50891230"
                   >Comments</a
-                ><span class="descendants">: 16</span></span
+                ><span class="descendants">: 24</span></span
               >
             </h4>
           </section>
@@ -160,11 +362,11 @@
             <h4>
               <span>2026-12-14 @ 15:21:29</span
               ><span class="points-container"
-                >Points: <span class="points">26</span></span
+                >Points: <span class="points">40</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50891222"
                   >Comments</a
-                ><span class="descendants">: 4</span></span
+                ><span class="descendants">: 6</span></span
               >
             </h4>
           </section>
@@ -180,11 +382,11 @@
             <h4>
               <span>2026-12-14 @ 15:18:16</span
               ><span class="points-container"
-                >Points: <span class="points">9</span></span
+                >Points: <span class="points">10</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50891170"
                   >Comments</a
-                ><span class="descendants">: 1</span></span
+                ><span class="descendants">: 3</span></span
               >
             </h4>
             <div class="text">
@@ -211,7 +413,7 @@
             <h4>
               <span>2026-12-14 @ 15:15:28</span
               ><span class="points-container"
-                >Points: <span class="points">5</span></span
+                >Points: <span class="points">6</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50891117"
                   >Comments</a
@@ -230,11 +432,11 @@
             <h4>
               <span>2026-12-14 @ 15:14:48</span
               ><span class="points-container"
-                >Points: <span class="points">22</span></span
+                >Points: <span class="points">29</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50891104"
                   >Comments</a
-                ><span class="descendants">: 12</span></span
+                ><span class="descendants">: 23</span></span
               >
             </h4>
           </section>
@@ -251,11 +453,30 @@
             <h4>
               <span>2026-12-14 @ 15:00:08</span
               ><span class="points-container"
-                >Points: <span class="points">9</span></span
+                >Points: <span class="points">13</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890881"
                   >Comments</a
                 ><span class="descendants">: 2</span></span
+              >
+            </h4>
+          </section>
+        </section>
+        <section id="50890845">
+          <h3>
+            <a class="item" href="https://svgraves.com/essays/the-abdication/"
+              >The Abdication</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-14 @ 14:57:23</span
+              ><span class="points-container"
+                >Points: <span class="points">8</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50890845"
+                  >Comments</a
+                ><span class="descendants">: 0</span></span
               >
             </h4>
           </section>
@@ -290,11 +511,11 @@
             <h4>
               <span>2026-12-14 @ 14:50:12</span
               ><span class="points-container"
-                >Points: <span class="points">108</span></span
+                >Points: <span class="points">134</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890747"
                   >Comments</a
-                ><span class="descendants">: 143</span></span
+                ><span class="descendants">: 172</span></span
               >
             </h4>
             <div class="text">
@@ -330,11 +551,28 @@
             <h4>
               <span>2026-12-14 @ 14:47:50</span
               ><span class="points-container"
-                >Points: <span class="points">12</span></span
+                >Points: <span class="points">14</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890715"
                   >Comments</a
                 ><span class="descendants">: 0</span></span
+              >
+            </h4>
+          </section>
+        </section>
+        <section id="50890670">
+          <h3>
+            <a class="item" href="https://dockerstud.io/">Docker Stud?</a>
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-14 @ 14:44:31</span
+              ><span class="points-container"
+                >Points: <span class="points">6</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50890670"
+                  >Comments</a
+                ><span class="descendants">: 2</span></span
               >
             </h4>
           </section>
@@ -350,7 +588,7 @@
             <h4>
               <span>2026-12-14 @ 14:10:09</span
               ><span class="points-container"
-                >Points: <span class="points">9</span></span
+                >Points: <span class="points">10</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890206"
                   >Comments</a
@@ -376,11 +614,11 @@
             <h4>
               <span>2026-12-14 @ 14:04:36</span
               ><span class="points-container"
-                >Points: <span class="points">29</span></span
+                >Points: <span class="points">34</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890140"
                   >Comments</a
-                ><span class="descendants">: 5</span></span
+                ><span class="descendants">: 6</span></span
               >
             </h4>
           </section>
@@ -396,11 +634,11 @@
             <h4>
               <span>2026-12-14 @ 14:00:42</span
               ><span class="points-container"
-                >Points: <span class="points">13</span></span
+                >Points: <span class="points">18</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890071"
                   >Comments</a
-                ><span class="descendants">: 6</span></span
+                ><span class="descendants">: 7</span></span
               >
             </h4>
           </section>
@@ -417,11 +655,11 @@
             <h4>
               <span>2026-12-14 @ 13:59:18</span
               ><span class="points-container"
-                >Points: <span class="points">13</span></span
+                >Points: <span class="points">18</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890044"
                   >Comments</a
-                ><span class="descendants">: 4</span></span
+                ><span class="descendants">: 5</span></span
               >
             </h4>
           </section>
@@ -438,32 +676,11 @@
             <h4>
               <span>2026-12-14 @ 13:32:39</span
               ><span class="points-container"
-                >Points: <span class="points">12</span></span
+                >Points: <span class="points">18</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50889685"
                   >Comments</a
-                ><span class="descendants">: 3</span></span
-              >
-            </h4>
-          </section>
-        </section>
-        <section id="50889591">
-          <h3>
-            <a
-              class="item"
-              href="https://slissner.com/posts/has-the-tech-industry-just-gone-mad/"
-              >Has the tech industry just gone mad?</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-14 @ 13:26:22</span
-              ><span class="points-container"
-                >Points: <span class="points">51</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50889591"
-                  >Comments</a
-                ><span class="descendants">: 51</span></span
+                ><span class="descendants">: 10</span></span
               >
             </h4>
           </section>
@@ -478,11 +695,11 @@
             <h4>
               <span>2026-12-14 @ 12:58:59</span
               ><span class="points-container"
-                >Points: <span class="points">177</span></span
+                >Points: <span class="points">197</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50889233"
                   >Comments</a
-                ><span class="descendants">: 104</span></span
+                ><span class="descendants">: 114</span></span
               >
             </h4>
           </section>
@@ -497,11 +714,11 @@
             <h4>
               <span>2026-12-14 @ 12:40:17</span
               ><span class="points-container"
-                >Points: <span class="points">880</span></span
+                >Points: <span class="points">925</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50889013"
                   >Comments</a
-                ><span class="descendants">: 442</span></span
+                ><span class="descendants">: 471</span></span
               >
             </h4>
           </section>
@@ -519,11 +736,11 @@
             <h4>
               <span>2026-12-14 @ 12:20:10</span
               ><span class="points-container"
-                >Points: <span class="points">42</span></span
+                >Points: <span class="points">43</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50888828"
                   >Comments</a
-                ><span class="descendants">: 34</span></span
+                ><span class="descendants">: 36</span></span
               >
             </h4>
           </section>
@@ -538,7 +755,7 @@
             <h4>
               <span>2026-12-14 @ 12:19:32</span
               ><span class="points-container"
-                >Points: <span class="points">38</span></span
+                >Points: <span class="points">42</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50888820"
                   >Comments</a
@@ -567,11 +784,11 @@
             <h4>
               <span>2026-12-14 @ 11:52:31</span
               ><span class="points-container"
-                >Points: <span class="points">1017</span></span
+                >Points: <span class="points">1090</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50888574"
                   >Comments</a
-                ><span class="descendants">: 151</span></span
+                ><span class="descendants">: 160</span></span
               >
             </h4>
           </section>
@@ -588,11 +805,11 @@
             <h4>
               <span>2026-12-14 @ 11:23:15</span
               ><span class="points-container"
-                >Points: <span class="points">72</span></span
+                >Points: <span class="points">78</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50888384"
                   >Comments</a
-                ><span class="descendants">: 20</span></span
+                ><span class="descendants">: 22</span></span
               >
             </h4>
           </section>
@@ -610,11 +827,11 @@
             <h4>
               <span>2026-12-14 @ 10:40:24</span
               ><span class="points-container"
-                >Points: <span class="points">262</span></span
+                >Points: <span class="points">279</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50888073"
                   >Comments</a
-                ><span class="descendants">: 123</span></span
+                ><span class="descendants">: 129</span></span
               >
             </h4>
           </section>
@@ -630,7 +847,7 @@
             <h4>
               <span>2026-12-13 @ 23:31:19</span
               ><span class="points-container"
-                >Points: <span class="points">575</span></span
+                >Points: <span class="points">579</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50882876"
                   >Comments</a
@@ -651,32 +868,11 @@
             <h4>
               <span>2026-12-11 @ 13:40:14</span
               ><span class="points-container"
-                >Points: <span class="points">51</span></span
+                >Points: <span class="points">53</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50852820"
                   >Comments</a
                 ><span class="descendants">: 3</span></span
-              >
-            </h4>
-          </section>
-        </section>
-        <section id="50848756">
-          <h3>
-            <a
-              class="item"
-              href="https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library"
-              >New Written Message from Helen Keller Found in Montana</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-11 @ 04:56:28</span
-              ><span class="points-container"
-                >Points: <span class="points">52</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50848756"
-                  >Comments</a
-                ><span class="descendants">: 26</span></span
               >
             </h4>
           </section>
@@ -703,28 +899,6 @@
             </h4>
           </section>
         </section>
-        <section id="50843049">
-          <h3>
-            <a
-              class="item"
-              href="https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
-              >Cryptography for normies – A brief primer on keys, tactics, and
-              threats</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-10 @ 19:32:50</span
-              ><span class="points-container"
-                >Points: <span class="points">92</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50843049"
-                  >Comments</a
-                ><span class="descendants">: 29</span></span
-              >
-            </h4>
-          </section>
-        </section>
         <section id="50816768">
           <h3>
             <a class="item" href="https://aneeshers.github.io/live-imitation/"
@@ -735,7 +909,7 @@
             <h4>
               <span>2026-12-09 @ 00:29:28</span
               ><span class="points-container"
-                >Points: <span class="points">24</span></span
+                >Points: <span class="points">25</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50816768"
                   >Comments</a
@@ -754,30 +928,11 @@
             <h4>
               <span>2026-12-08 @ 11:23:48</span
               ><span class="points-container"
-                >Points: <span class="points">56</span></span
+                >Points: <span class="points">62</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50806872"
                   >Comments</a
-                ><span class="descendants">: 12</span></span
-              >
-            </h4>
-          </section>
-        </section>
-        <section id="50788156">
-          <h3>
-            <a class="item" href="https://github.com/slatedb/slatedb"
-              >Slatedb, Etcd in Rust</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-06 @ 21:47:15</span
-              ><span class="points-container"
-                >Points: <span class="points">108</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50788156"
-                  >Comments</a
-                ><span class="descendants">: 22</span></span
+                ><span class="descendants">: 14</span></span
               >
             </h4>
           </section>
