@@ -42,6 +42,7 @@
 * [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
 * [2026-12-11, 15:08:53](https://news.ycombinator.com/item?id=50854081) - [Show HN: Factorio-Like with Unreliable Components](https://think-twice.me/public/rely/beta/)
+* [2026-12-11, 15:00:21](https://news.ycombinator.com/item?id=50853966) - [Anteater Lab – a variation on Langton's Ant that gobbles up the whole board](https://sites.google.com/view/anteater-lab/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
 * [2026-12-11, 14:56:38](https://news.ycombinator.com/item?id=50853917) - [The first week of 23/5 overnight trading](https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading)
 * [2026-12-11, 14:52:22](https://news.ycombinator.com/item?id=50853857) - [An Interactive HDD Simulator](https://bitrotlab.com/hdd-simulator/)

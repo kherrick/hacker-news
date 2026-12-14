@@ -6,7 +6,9 @@
 
 * [2026-12-14, 16:57:57](https://news.ycombinator.com/item?id=50892901) - [Selected design of future euro banknotes](https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html)
 * [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
+* [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:33:46](https://news.ycombinator.com/item?id=50892425) - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
+* [2026-12-14, 16:32:17](https://news.ycombinator.com/item?id=50892409) - [Tell Congress: No ID Checks for Open Models – OSAI Defense](https://osaidefense.org/campaigns/stop-the-trace-act/)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
 * [2026-12-14, 15:44:38](https://news.ycombinator.com/item?id=50891618) - [Politeness Is a Security Risk: Every Reply Feeds the Profiling Machine](https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine)
 * [2026-12-14, 15:42:09](https://news.ycombinator.com/item?id=50891585) - [Fable 5 distilled into Qwen4 called a \"coding beast\"](https://www.davidborish.com/post/fable-5-distilled-into-open-weight-qwen4-lands-on-hugging-face)
