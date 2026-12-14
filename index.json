@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-14, 15:44:38",
+      "https://news.ycombinator.com/item?id=50891618"
+    ],
+    [
+      "Politeness Is a Security Risk: Every Reply Feeds the Profiling Machine",
+      "https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 15:39:14",
       "https://news.ycombinator.com/item?id=50891531"
     ],
@@ -141,16 +151,6 @@
   ],
   [
     [
-      "2026-12-14, 14:02:47",
-      "https://news.ycombinator.com/item?id=50890109"
-    ],
-    [
-      "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
-      "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 14:00:42",
       "https://news.ycombinator.com/item?id=50890071"
     ],
@@ -211,16 +211,6 @@
   ],
   [
     [
-      "2026-12-14, 12:19:32",
-      "https://news.ycombinator.com/item?id=50888820"
-    ],
-    [
-      "Show HN: Clackety – Mechanical keyboard sounds for the web",
-      "https://clackety.hunvreus.workers.dev/"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 11:52:31",
       "https://news.ycombinator.com/item?id=50888574"
     ],
@@ -247,6 +237,16 @@
     [
       "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
       "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 15:56:12",
+      "https://news.ycombinator.com/item?id=50854813"
+    ],
+    [
+      "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/"
     ]
   ],
   [
