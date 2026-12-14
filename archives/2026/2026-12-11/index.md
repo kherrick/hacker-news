@@ -67,6 +67,7 @@
 * [2026-12-11, 07:54:01](https://news.ycombinator.com/item?id=50849911) - [I Back Up 20 Docker Services to Dropbox Automatically](https://xahidex.com/blog/docker-homelab-backup-dropbox)
 * [2026-12-11, 06:19:26](https://news.ycombinator.com/item?id=50849320) - [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 * [2026-12-11, 05:00:21](https://news.ycombinator.com/item?id=50848787) - [Is Your Son an Open Source AI Hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+* [2026-12-11, 04:56:28](https://news.ycombinator.com/item?id=50848756) - [New Written Message from Helen Keller Found in Montana](https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library)
 * [2026-12-11, 04:39:47](https://news.ycombinator.com/item?id=50848651) - [Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)
 * [2026-12-11, 02:39:54](https://news.ycombinator.com/item?id=50847856) - [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241)
 * [2026-12-11, 01:58:35](https://news.ycombinator.com/item?id=50847550) - [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
