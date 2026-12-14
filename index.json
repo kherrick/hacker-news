@@ -1,6 +1,56 @@
 [
   [
     [
+      "2026-12-14, 12:40:17",
+      "https://news.ycombinator.com/item?id=50889013"
+    ],
+    [
+      "DeepSeek-v4.1-Flash-1214",
+      "https://api-docs.deepseek.com/zh-cn/updates/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 12:20:10",
+      "https://news.ycombinator.com/item?id=50888828"
+    ],
+    [
+      "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 12:19:32",
+      "https://news.ycombinator.com/item?id=50888820"
+    ],
+    [
+      "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "https://clackety.hunvreus.workers.dev/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 12:19:32",
+      "https://news.ycombinator.com/item?id=50888819"
+    ],
+    [
+      "AI Is Not Intelligent",
+      "https://firstthings.com/ai-is-not-intelligent/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 12:19:29",
+      "https://news.ycombinator.com/item?id=50888817"
+    ],
+    [
+      "AI Doomer arguments are surprisingly unpersuasive",
+      "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 11:52:31",
       "https://news.ycombinator.com/item?id=50888574"
     ],
@@ -81,16 +131,6 @@
   ],
   [
     [
-      "2026-12-13, 21:00:31",
-      "https://news.ycombinator.com/item?id=50881178"
-    ],
-    [
-      "Bild AI (YC W25) Is a Founding Product Engineer",
-      "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 19:58:37",
       "https://news.ycombinator.com/item?id=50880426"
     ],
@@ -121,32 +161,12 @@
   ],
   [
     [
-      "2026-12-13, 15:46:35",
-      "https://news.ycombinator.com/item?id=50877748"
-    ],
-    [
-      "Rust Needs to Decentralize",
-      "https://jyn.dev/rust-needs-to-decentralize/"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 14:28:14",
       "https://news.ycombinator.com/item?id=50876802"
     ],
     [
       "First steps on a new server",
       "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
-    ]
-  ],
-  [
-    [
-      "2026-12-13, 14:26:20",
-      "https://news.ycombinator.com/item?id=50876782"
-    ],
-    [
-      "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
     ]
   ],
   [
@@ -187,26 +207,6 @@
     [
       "Opus and Sonnet keep breaking written rules in skills",
       "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 21:18:38",
-      "https://news.ycombinator.com/item?id=50869724"
-    ],
-    [
-      "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 19:38:39",
-      "https://news.ycombinator.com/item?id=50868782"
-    ],
-    [
-      "Serial Diners Official Rules",
-      "https://probability.ca/diners/rules.html"
     ]
   ],
   [
