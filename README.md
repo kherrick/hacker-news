@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 18:43:02](https://news.ycombinator.com/item?id=50894685) - [Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%](https://jobs.mobiusengine.ai/research/manager-jobs)
 * [2026-12-14, 18:28:49](https://news.ycombinator.com/item?id=50894458) - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
 * [2026-12-14, 18:25:33](https://news.ycombinator.com/item?id=50894420) - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
 * [2026-12-14, 18:15:13](https://news.ycombinator.com/item?id=50894248) - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
@@ -27,7 +28,6 @@
 * [2026-12-14, 11:52:31](https://news.ycombinator.com/item?id=50888574) - [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [WSJ: How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
-* [2026-12-11, 15:00:21](https://news.ycombinator.com/item?id=50853966) - [Anteater Lab – a variation on Langton's Ant that gobbles up the whole board](https://sites.google.com/view/anteater-lab/)
 * [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
 * [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
 
