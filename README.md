@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-14, 01:54:29](https://news.ycombinator.com/item?id=50884028) - [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)
+* [2026-12-14, 03:58:33](https://news.ycombinator.com/item?id=50884989) - [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
 * [2026-12-14, 01:37:28](https://news.ycombinator.com/item?id=50883914) - [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
 * [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:34:02](https://news.ycombinator.com/item?id=50883381) - [Blood: A memory-safe systems language](https://blood-lang.org/)
