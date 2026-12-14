@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBook can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
+* [2026-12-14, 20:42:31](https://news.ycombinator.com/item?id=50896787) - [Show HN: SVG that boots Linux](https://svglinux.pages.dev)
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
 * [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
 * [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [Skydive](https://openai.com/index/meet-skydive/)
@@ -17,7 +18,6 @@
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
 * [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
-* [2026-12-14, 15:18:16](https://news.ycombinator.com/item?id=50891170) - [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)
 * [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
