@@ -8,9 +8,10 @@
 * [2026-12-14, 18:00:33](https://news.ycombinator.com/item?id=50893962) - [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
 * [2026-12-14, 17:30:31](https://news.ycombinator.com/item?id=50893491) - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
 * [2026-12-14, 17:25:06](https://news.ycombinator.com/item?id=50893397) - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
+* [2026-12-14, 17:23:32](https://news.ycombinator.com/item?id=50893372) - [3M open-weight models, and what's inside one](https://ngrok.com/blog/open-weight-models)
 * [2026-12-14, 17:12:31](https://news.ycombinator.com/item?id=50893169) - [Gemini Agent](https://gemini.google/overview/agent/)
 * [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
-* [2026-12-14, 16:32:17](https://news.ycombinator.com/item?id=50892409) - [Tell Congress: No ID Checks for Open Models – OSAI Defense](https://osaidefense.org/campaigns/stop-the-trace-act/)
+* [2026-12-14, 16:32:17](https://news.ycombinator.com/item?id=50892409) - [Tell Congress: No ID Checks for Open Models](https://osaidefense.org/campaigns/stop-the-trace-act/)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
 * [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
@@ -29,7 +30,6 @@
 * [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [WSJ: How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
 * [2026-12-11, 17:14:25](https://news.ycombinator.com/item?id=50855993) - [Generating Images Without Neural Networks: A Probabilistic Approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69)
 * [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
-* [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
 
 ## [Archives](archives/index.md)
 
