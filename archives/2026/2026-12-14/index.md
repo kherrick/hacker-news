@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 20:59:53](https://news.ycombinator.com/item?id=50897024) - [PqSniff – find TLS and SSH connections on your network that are post-quantum](https://github.com/xydac/pqsniff)
 * [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBook can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
 * [2026-12-14, 20:42:31](https://news.ycombinator.com/item?id=50896787) - [Show HN: SVG that boots Linux](https://svglinux.pages.dev)
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)

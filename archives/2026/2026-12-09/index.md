@@ -48,6 +48,7 @@
 * [2026-12-09, 17:07:12](https://news.ycombinator.com/item?id=50825340) - [Years Long Infiltration of a Clearnet Pedophile Advocacy Network](https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long)
 * [2026-12-09, 17:06:21](https://news.ycombinator.com/item?id=50825328) - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
 * [2026-12-09, 17:01:47](https://news.ycombinator.com/item?id=50825254) - [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
+* [2026-12-09, 16:56:52](https://news.ycombinator.com/item?id=50825167) - [One Postgres branch after another](https://boringsql.com/posts/how-postgresql-branching/)
 * [2026-12-09, 16:43:20](https://news.ycombinator.com/item?id=50824941) - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
 * [2026-12-09, 16:29:45](https://news.ycombinator.com/item?id=50824719) - [The Meaning of Replacing Software](https://etbe.coker.com.au/2026/12/09/meaning-replacing-software/)
 * [2026-12-09, 15:41:11](https://news.ycombinator.com/item?id=50823972) - [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)

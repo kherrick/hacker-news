@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 20:59:53](https://news.ycombinator.com/item?id=50897024) - [PqSniff – find TLS and SSH connections on your network that are post-quantum](https://github.com/xydac/pqsniff)
 * [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBook can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
 * [2026-12-14, 20:42:31](https://news.ycombinator.com/item?id=50896787) - [Show HN: SVG that boots Linux](https://svglinux.pages.dev)
 * [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
@@ -19,8 +20,6 @@
 * [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
 * [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
-* [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
-* [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
 * [2026-12-14, 13:59:18](https://news.ycombinator.com/item?id=50890044) - [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
@@ -30,6 +29,7 @@
 * [2026-12-12, 18:08:10](https://news.ycombinator.com/item?id=50867840) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
 * [2026-12-11, 17:14:25](https://news.ycombinator.com/item?id=50855993) - [Generating Images Without Neural Networks: A Probabilistic Approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69)
 * [2026-12-09, 23:06:52](https://news.ycombinator.com/item?id=50830528) - [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)
+* [2026-12-09, 16:56:52](https://news.ycombinator.com/item?id=50825167) - [One Postgres branch after another](https://boringsql.com/posts/how-postgresql-branching/)
 
 ## [Archives](archives/index.md)
 
