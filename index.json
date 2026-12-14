@@ -121,16 +121,6 @@
   ],
   [
     [
-      "2026-12-14, 17:23:32",
-      "https://news.ycombinator.com/item?id=50893372"
-    ],
-    [
-      "3M open-weight models, and what's inside one",
-      "https://ngrok.com/blog/open-weight-models"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 17:12:31",
       "https://news.ycombinator.com/item?id=50893169"
     ],
@@ -161,6 +151,16 @@
   ],
   [
     [
+      "2026-12-14, 16:01:18",
+      "https://news.ycombinator.com/item?id=50891904"
+    ],
+    [
+      "LLM Memory Calculator",
+      "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 15:50:47",
       "https://news.ycombinator.com/item?id=50891739"
     ],
@@ -181,32 +181,12 @@
   ],
   [
     [
-      "2026-12-14, 15:00:08",
-      "https://news.ycombinator.com/item?id=50890881"
-    ],
-    [
-      "Force People to Form Models",
-      "https://bugsingrass.substack.com/p/some-things-i-noticed-taing"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 14:04:36",
       "https://news.ycombinator.com/item?id=50890140"
     ],
     [
       "GPUI Kit 1.0",
       "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 13:59:18",
-      "https://news.ycombinator.com/item?id=50890044"
-    ],
-    [
-      "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
     ]
   ],
   [
@@ -247,6 +227,26 @@
     [
       "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
       "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 06:52:28",
+      "https://news.ycombinator.com/item?id=50886353"
+    ],
+    [
+      "How AI is impacting Math 55 at Harvard",
+      "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 21:58:41",
+      "https://news.ycombinator.com/item?id=50870150"
+    ],
+    [
+      "Using Metadata in RTF",
+      "https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/"
     ]
   ],
   [
