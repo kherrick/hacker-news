@@ -2,7 +2,6 @@
 
 * [2026-12-14, 01:54:29](https://news.ycombinator.com/item?id=50884028) - [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)
 * [2026-12-14, 01:37:28](https://news.ycombinator.com/item?id=50883914) - [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
-* [2026-12-14, 01:18:15](https://news.ycombinator.com/item?id=50883757) - [At 17, Hannah Cairo Solved a Major Math Mystery (2025)](https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/)
 * [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:34:02](https://news.ycombinator.com/item?id=50883381) - [Blood: A memory-safe systems language](https://blood-lang.org/)
 * [2026-12-14, 00:33:06](https://news.ycombinator.com/item?id=50883376) - [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
@@ -27,6 +26,7 @@
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
 * [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-12, 19:38:39](https://news.ycombinator.com/item?id=50868782) - [Serial Diners Official Rules](https://probability.ca/diners/rules.html)
+* [2026-12-11, 15:41:03](https://news.ycombinator.com/item?id=50854572) - [Show HN: A logic puzzle game where you guide lasers with mirrors and portals](https://lasergrid.app/?from=rd-hn2)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
 * [2026-12-07, 17:51:24](https://news.ycombinator.com/item?id=50798138) - [The Tiny Chip That Powers Montreal Subway Tickets (2024)](https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html)

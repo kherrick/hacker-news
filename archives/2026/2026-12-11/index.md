@@ -37,6 +37,7 @@
 * [2026-12-11, 15:56:55](https://news.ycombinator.com/item?id=50854826) - [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/)
 * [2026-12-11, 15:56:12](https://news.ycombinator.com/item?id=50854813) - [Off-CPU latency profiling on Linux is an unsolved problem (by choice)](https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/)
 * [2026-12-11, 15:49:40](https://news.ycombinator.com/item?id=50854703) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
+* [2026-12-11, 15:41:03](https://news.ycombinator.com/item?id=50854572) - [Show HN: A logic puzzle game where you guide lasers with mirrors and portals](https://lasergrid.app/?from=rd-hn2)
 * [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
 * [2026-12-11, 15:08:53](https://news.ycombinator.com/item?id=50854081) - [Show HN: Factorio-Like with Unreliable Components](https://think-twice.me/public/rely/beta/)
