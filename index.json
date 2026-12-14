@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-14, 15:50:47",
+      "https://news.ycombinator.com/item?id=50891739"
+    ],
+    [
+      "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "https://agentjam.com"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 15:39:14",
+      "https://news.ycombinator.com/item?id=50891531"
+    ],
+    [
+      "Recalculating How We Use WebAssembly",
+      "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 15:22:01",
       "https://news.ycombinator.com/item?id=50891230"
     ],
@@ -61,6 +81,16 @@
   ],
   [
     [
+      "2026-12-14, 14:57:23",
+      "https://news.ycombinator.com/item?id=50890845"
+    ],
+    [
+      "The Abdication",
+      "https://svgraves.com/essays/the-abdication/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 14:54:06",
       "https://news.ycombinator.com/item?id=50890802"
     ],
@@ -87,6 +117,16 @@
     [
       "An O(N) implicit representation for the Koch Snowflake",
       "https://www.mattkeeter.com/blog/2026-11-23-snowflake/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 14:44:31",
+      "https://news.ycombinator.com/item?id=50890670"
+    ],
+    [
+      "Docker Stud?",
+      "https://dockerstud.io/"
     ]
   ],
   [
@@ -137,16 +177,6 @@
     [
       "AI Wealth Is Transforming Philanthropy",
       "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 13:26:22",
-      "https://news.ycombinator.com/item?id=50889591"
-    ],
-    [
-      "Has the tech industry just gone mad?",
-      "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/"
     ]
   ],
   [
@@ -241,32 +271,12 @@
   ],
   [
     [
-      "2026-12-11, 04:56:28",
-      "https://news.ycombinator.com/item?id=50848756"
-    ],
-    [
-      "New Written Message from Helen Keller Found in Montana",
-      "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library"
-    ]
-  ],
-  [
-    [
       "2026-12-10, 22:46:59",
       "https://news.ycombinator.com/item?id=50845839"
     ],
     [
       "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
       "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 19:32:50",
-      "https://news.ycombinator.com/item?id=50843049"
-    ],
-    [
-      "Cryptography for normies – A brief primer on keys, tactics, and threats",
-      "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "Strudel Flow: a flow-based musical sequencer",
       "https://xyflow.com/strudel-flow"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 21:47:15",
-      "https://news.ycombinator.com/item?id=50788156"
-    ],
-    [
-      "Slatedb, Etcd in Rust",
-      "https://github.com/slatedb/slatedb"
     ]
   ]
 ]
