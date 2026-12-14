@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 * [2026-12-14, 12:20:10](https://news.ycombinator.com/item?id=50888828) - [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
 * [2026-12-14, 12:19:32](https://news.ycombinator.com/item?id=50888820) - [Show HN: Clackety – Mechanical keyboard sounds for the web](https://clackety.hunvreus.workers.dev/)
@@ -19,7 +20,6 @@
 * [2026-12-13, 13:22:22](https://news.ycombinator.com/item?id=50876124) - [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
-* [2026-12-12, 21:18:38](https://news.ycombinator.com/item?id=50869724) - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 * [2026-12-11, 15:41:03](https://news.ycombinator.com/item?id=50854572) - [Show HN: A logic puzzle game where you guide lasers with mirrors and portals](https://lasergrid.app/?from=rd-hn2)
 * [2026-12-11, 14:27:57](https://news.ycombinator.com/item?id=50853562) - [Loading the Dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/)
 * [2026-12-11, 13:40:14](https://news.ycombinator.com/item?id=50852820) - [Soddy's Hexlet](https://www.futilitycloset.com/2026/11/23/soddys-hexlet/)
