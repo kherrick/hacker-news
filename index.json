@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-14, 20:43:21",
+      "https://news.ycombinator.com/item?id=50896804"
+    ],
+    [
+      "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "https://github.com/ds-kimi/keytremor"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 20:04:48",
       "https://news.ycombinator.com/item?id=50896194"
     ],
@@ -207,16 +217,6 @@
     [
       "GPUI Kit 1.0",
       "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 14:00:42",
-      "https://news.ycombinator.com/item?id=50890071"
-    ],
-    [
-      "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-      "https://github.com/rafaelfranca/rails-formal"
     ]
   ],
   [
