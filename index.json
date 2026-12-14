@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-14, 18:01:20",
+      "https://news.ycombinator.com/item?id=50893978"
+    ],
+    [
+      "New version of Monica, the personal CRM",
+      "https://www.monicahq.com/en/blog/open-to-everyone/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 18:00:33",
+      "https://news.ycombinator.com/item?id=50893962"
+    ],
+    [
+      "I cut GTA Online loading times by 70% (2021)",
+      "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 17:30:31",
       "https://news.ycombinator.com/item?id=50893491"
     ],
@@ -27,6 +47,16 @@
     [
       "3M open-weight models, and what's inside one",
       "https://ngrok.com/blog/open-weight-models"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 17:12:31",
+      "https://news.ycombinator.com/item?id=50893169"
+    ],
+    [
+      "Gemini Agent",
+      "https://gemini.google/overview/agent/"
     ]
   ],
   [
@@ -81,16 +111,6 @@
   ],
   [
     [
-      "2026-12-14, 15:32:14",
-      "https://news.ycombinator.com/item?id=50891433"
-    ],
-    [
-      "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
-      "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 15:22:01",
       "https://news.ycombinator.com/item?id=50891230"
     ],
@@ -107,6 +127,16 @@
     [
       "Service Degradation on Microsoft 365",
       "https://status.cloud.microsoft/#2026-12-14"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 15:14:48",
+      "https://news.ycombinator.com/item?id=50891104"
+    ],
+    [
+      "If Lisp and C made a super-baby",
+      "https://x2c-lang.dev/"
     ]
   ],
   [
@@ -161,16 +191,6 @@
   ],
   [
     [
-      "2026-12-14, 14:02:47",
-      "https://news.ycombinator.com/item?id=50890109"
-    ],
-    [
-      "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
-      "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 14:00:42",
       "https://news.ycombinator.com/item?id=50890071"
     ],
@@ -207,16 +227,6 @@
     [
       "DeepSeek-v4.1-Flash-1214",
       "https://api-docs.deepseek.com/zh-cn/updates/"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 12:20:10",
-      "https://news.ycombinator.com/item?id=50888828"
-    ],
-    [
-      "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
     ]
   ],
   [
@@ -277,16 +287,6 @@
     [
       "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
       "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 00:29:28",
-      "https://news.ycombinator.com/item?id=50816768"
-    ],
-    [
-      "Live Imitation: Robot Learning in Minutes",
-      "https://aneeshers.github.io/live-imitation/"
     ]
   ],
   [
