@@ -6,7 +6,10 @@
 
 * [2026-12-14, 15:22:01](https://news.ycombinator.com/item?id=50891230) - [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
+* [2026-12-14, 15:18:16](https://news.ycombinator.com/item?id=50891170) - [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)
+* [2026-12-14, 15:15:28](https://news.ycombinator.com/item?id=50891117) - [Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/)
 * [2026-12-14, 15:14:48](https://news.ycombinator.com/item?id=50891104) - [If Lisp and C made a super-baby](https://x2c-lang.dev/)
+* [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
 * [2026-12-14, 14:59:43](https://news.ycombinator.com/item?id=50890870) - [Yup, it's DNS. Azure DNS experiencing issues](https://azure.status.microsoft/en-gb/status)
 * [2026-12-14, 14:54:06](https://news.ycombinator.com/item?id=50890802) - [Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
@@ -18,6 +21,7 @@
 * [2026-12-14, 14:00:42](https://news.ycombinator.com/item?id=50890071) - [Rails-formal: TLA+ models of concurrent designs in Ruby on Rails](https://github.com/rafaelfranca/rails-formal)
 * [2026-12-14, 13:59:18](https://news.ycombinator.com/item?id=50890044) - [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)
 * [2026-12-14, 13:47:14](https://news.ycombinator.com/item?id=50889875) - [Falsehoods programmers believe about fonts (2018)](https://github.com/RoelN/Font-Falsehoods)
+* [2026-12-14, 13:32:39](https://news.ycombinator.com/item?id=50889685) - [AI Wealth Is Transforming Philanthropy](https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy)
 * [2026-12-14, 13:26:22](https://news.ycombinator.com/item?id=50889591) - [Has the tech industry just gone mad?](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/)
 * [2026-12-14, 13:06:50](https://news.ycombinator.com/item?id=50889337) - [Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
