@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-14, 22:02:43",
+      "https://news.ycombinator.com/item?id=50897868"
+    ],
+    [
+      "360-JEPA: Latent Prediction Is All You Need (2026)",
+      "https://deepcybo-physai.github.io/360-JEPA/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 21:12:33",
       "https://news.ycombinator.com/item?id=50897197"
     ],
@@ -261,6 +271,16 @@
   ],
   [
     [
+      "2026-12-12, 16:39:56",
+      "https://news.ycombinator.com/item?id=50866993"
+    ],
+    [
+      "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
+      "https://ieeexplore.ieee.org/document/11839121"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 17:14:25",
       "https://news.ycombinator.com/item?id=50855993"
     ],
@@ -277,26 +297,6 @@
     [
       "German, Anyone? (2006)",
       "https://www.science.org/content/blog-post/german-anyone"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 23:06:52",
-      "https://news.ycombinator.com/item?id=50830528"
-    ],
-    [
-      "The 18th-century moral panic over reading novels",
-      "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 16:56:52",
-      "https://news.ycombinator.com/item?id=50825167"
-    ],
-    [
-      "One Postgres branch after another",
-      "https://boringsql.com/posts/how-postgresql-branching/"
     ]
   ]
 ]
