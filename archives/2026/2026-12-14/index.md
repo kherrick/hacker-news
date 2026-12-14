@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:31:21](https://news.ycombinator.com/item?id=50883369) - [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
 * [2026-12-14, 00:25:12](https://news.ycombinator.com/item?id=50883325) - [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
 * [2026-12-14, 00:24:34](https://news.ycombinator.com/item?id=50883318) - [Ask HN: What IDE are you using?](https://news.ycombinator.com/item?id=50883318)

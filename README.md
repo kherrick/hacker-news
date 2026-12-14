@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:31:21](https://news.ycombinator.com/item?id=50883369) - [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
 * [2026-12-14, 00:25:12](https://news.ycombinator.com/item?id=50883325) - [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
 * [2026-12-14, 00:24:34](https://news.ycombinator.com/item?id=50883318) - [Ask HN: What IDE are you using?](https://news.ycombinator.com/item?id=50883318)
@@ -8,7 +9,6 @@
 * [2026-12-13, 21:00:31](https://news.ycombinator.com/item?id=50881178) - [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036)
 * [2026-12-13, 20:14:45](https://news.ycombinator.com/item?id=50880582) - [Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026](https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/)
 * [2026-12-13, 19:58:37](https://news.ycombinator.com/item?id=50880426) - [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
-* [2026-12-13, 19:57:19](https://news.ycombinator.com/item?id=50880412) - [Global Azure Outage](https://azure.status.microsoft/en-us/status)
 * [2026-12-13, 19:39:58](https://news.ycombinator.com/item?id=50880229) - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 * [2026-12-13, 19:06:06](https://news.ycombinator.com/item?id=50879862) - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
 * [2026-12-13, 18:56:23](https://news.ycombinator.com/item?id=50879762) - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
@@ -28,8 +28,8 @@
 * [2026-12-11, 15:08:53](https://news.ycombinator.com/item?id=50854081) - [Show HN: Factorio-Like with Unreliable Components](https://think-twice.me/public/rely/beta/)
 * [2026-12-11, 14:56:38](https://news.ycombinator.com/item?id=50853917) - [The first week of 23/5 overnight trading](https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
+* [2026-12-11, 08:17:16](https://news.ycombinator.com/item?id=50850086) - [Reprogramming Kernels for Rubin](https://modal.com/blog/reprogramming-rubin)
 * [2026-12-10, 15:54:36](https://news.ycombinator.com/item?id=50839932) - [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
-* [2026-12-08, 18:20:46](https://news.ycombinator.com/item?id=50812187) - [An FSK radio on a tiny open-source chip](https://zerotoasiccourse.com/fsk-radio/)
 
 ## [Archives](archives/index.md)
 
