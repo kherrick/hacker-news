@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 22:02:43](https://news.ycombinator.com/item?id=50897868) - [360-JEPA: Latent Prediction Is All You Need (2026)](https://deepcybo-physai.github.io/360-JEPA/)
 * [2026-12-14, 21:12:33](https://news.ycombinator.com/item?id=50897197) - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
 * [2026-12-14, 20:59:53](https://news.ycombinator.com/item?id=50897024) - [PqSniff – find TLS and SSH connections on your network that are post-quantum](https://github.com/xydac/pqsniff)
 * [2026-12-14, 20:58:22](https://news.ycombinator.com/item?id=50897003) - [Anthropic releases intentionally obfuscated Lean proofs for claimed statements](https://math.mit.edu/~drew/alpoge-anon-claude/)
