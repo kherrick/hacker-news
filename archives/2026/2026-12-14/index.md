@@ -4,8 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 01:37:28](https://news.ycombinator.com/item?id=50883914) - [Young viewers are rapidly losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
+* [2026-12-14, 01:18:15](https://news.ycombinator.com/item?id=50883757) - [At 17, Hannah Cairo Solved a Major Math Mystery](https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/)
 * [2026-12-14, 00:45:48](https://news.ycombinator.com/item?id=50883499) - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 * [2026-12-14, 00:34:02](https://news.ycombinator.com/item?id=50883381) - [Blood: A memory-safe systems language](https://blood-lang.org/)
+* [2026-12-14, 00:33:06](https://news.ycombinator.com/item?id=50883376) - [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
 * [2026-12-14, 00:31:21](https://news.ycombinator.com/item?id=50883369) - [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
 * [2026-12-14, 00:25:12](https://news.ycombinator.com/item?id=50883325) - [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
 * [2026-12-14, 00:24:34](https://news.ycombinator.com/item?id=50883318) - [Ask HN: What IDE are you using?](https://news.ycombinator.com/item?id=50883318)
