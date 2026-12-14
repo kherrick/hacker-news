@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-14, 16:33:46](https://news.ycombinator.com/item?id=50892425) - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
 * [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
 * [2026-12-14, 15:32:14](https://news.ycombinator.com/item?id=50891433) - [Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps](https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/)
@@ -26,7 +27,6 @@
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-11, 15:56:12](https://news.ycombinator.com/item?id=50854813) - [Off-CPU latency profiling on Linux is an unsolved problem (by choice)](https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/)
 * [2026-12-11, 13:40:14](https://news.ycombinator.com/item?id=50852820) - [Soddy's Hexlet](https://www.futilitycloset.com/2026/11/23/soddys-hexlet/)
-* [2026-12-11, 04:56:28](https://news.ycombinator.com/item?id=50848756) - [New Written Message from Helen Keller Found in Montana](https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library)
 * [2026-12-10, 22:46:59](https://news.ycombinator.com/item?id=50845839) - [How do cryptographic algorithms get broken? – Lessons from MD4 and MD5](https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html)
 * [2026-12-09, 00:29:28](https://news.ycombinator.com/item?id=50816768) - [Live Imitation: Robot Learning in Minutes](https://aneeshers.github.io/live-imitation/)
 * [2026-12-08, 11:23:48](https://news.ycombinator.com/item?id=50806872) - [Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)
