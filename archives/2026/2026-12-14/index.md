@@ -22,6 +22,7 @@
 * [2026-12-14, 14:10:09](https://news.ycombinator.com/item?id=50890206) - [Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)
 * [2026-12-14, 14:08:57](https://news.ycombinator.com/item?id=50890188) - [Bash/POSIX-compatible shell implemented in Rust](https://brush.sh/)
 * [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
+* [2026-12-14, 14:02:47](https://news.ycombinator.com/item?id=50890109) - [OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max](https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md)
 * [2026-12-14, 14:00:42](https://news.ycombinator.com/item?id=50890071) - [Rails-formal: TLA+ models of concurrent designs in Ruby on Rails](https://github.com/rafaelfranca/rails-formal)
 * [2026-12-14, 13:59:18](https://news.ycombinator.com/item?id=50890044) - [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)
 * [2026-12-14, 13:47:14](https://news.ycombinator.com/item?id=50889875) - [Falsehoods programmers believe about fonts (2018)](https://github.com/RoelN/Font-Falsehoods)
