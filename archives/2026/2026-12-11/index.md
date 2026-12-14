@@ -60,6 +60,7 @@
 * [2026-12-11, 12:16:48](https://news.ycombinator.com/item?id=50851912) - [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
 * [2026-12-11, 12:11:22](https://news.ycombinator.com/item?id=50851871) - [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)
 * [2026-12-11, 11:08:44](https://news.ycombinator.com/item?id=50851402) - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
+* [2026-12-11, 11:01:21](https://news.ycombinator.com/item?id=50851329) - [German, Anyone?](https://www.science.org/content/blog-post/german-anyone)
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
 * [2026-12-11, 09:42:28](https://news.ycombinator.com/item?id=50850750) - [Don McLean has died](https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa)
 * [2026-12-11, 09:13:04](https://news.ycombinator.com/item?id=50850547) - [Anthropic claims that their internal model can improve itself](https://www.anthropic.com/news/risk-report-updates)
