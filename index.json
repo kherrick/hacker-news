@@ -1,22 +1,22 @@
 [
   [
     [
-      "2026-12-14, 06:06:12",
-      "https://news.ycombinator.com/item?id=50886001"
-    ],
-    [
-      "Instagram, WhatsApp, Muse, and other Meta products down",
-      "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 05:34:22",
       "https://news.ycombinator.com/item?id=50885734"
     ],
     [
       "High Disruption WhatsApp Business API",
-      "https://metastatus.com/whatsapp-business-api"
+      "https://metastatus.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 04:45:40",
+      "https://news.ycombinator.com/item?id=50885345"
+    ],
+    [
+      "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "https://github.com/JustDashboard/Just-Dashboard"
     ]
   ],
   [
@@ -121,12 +121,12 @@
   ],
   [
     [
-      "2026-12-13, 18:56:23",
-      "https://news.ycombinator.com/item?id=50879762"
+      "2026-12-13, 18:50:14",
+      "https://news.ycombinator.com/item?id=50879699"
     ],
     [
-      "Google Fi adds Verizon as a second 5G network",
-      "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+      "Consider the Lobster (2004) [pdf]",
+      "https://www.columbia.edu/~col8/lobsterarticle.pdf"
     ]
   ],
   [
@@ -231,16 +231,6 @@
   ],
   [
     [
-      "2026-12-11, 16:02:49",
-      "https://news.ycombinator.com/item?id=50854905"
-    ],
-    [
-      "An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks",
-      "https://github.com/Generated-Computers/GCPU"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 15:41:03",
       "https://news.ycombinator.com/item?id=50854572"
     ],
@@ -267,6 +257,16 @@
     [
       "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
       "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 19:32:50",
+      "https://news.ycombinator.com/item?id=50843049"
+    ],
+    [
+      "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
     ]
   ],
   [
