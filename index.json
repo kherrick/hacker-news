@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-14, 00:31:21",
+      "https://news.ycombinator.com/item?id=50883369"
+    ],
+    [
+      "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 00:25:12",
+      "https://news.ycombinator.com/item?id=50883325"
+    ],
+    [
+      "MIT CADR Lisp Machine Emulator in the Browser",
+      "https://stass.github.io/webcadr/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 00:24:34",
       "https://news.ycombinator.com/item?id=50883318"
     ],
@@ -221,16 +241,6 @@
   ],
   [
     [
-      "2026-12-12, 21:44:48",
-      "https://news.ycombinator.com/item?id=50870018"
-    ],
-    [
-      "I found re-used images in Alzheimer's papers",
-      "https://science.caseyhandmer.com/alzheimers/"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 21:18:38",
       "https://news.ycombinator.com/item?id=50869724"
     ],
@@ -287,16 +297,6 @@
     [
       "An FSK radio on a tiny open-source chip",
       "https://zerotoasiccourse.com/fsk-radio/"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 16:54:49",
-      "https://news.ycombinator.com/item?id=50810823"
-    ],
-    [
-      "TldrTLS: TLS in Plain English",
-      "https://tldrtls.com/"
     ]
   ]
 ]
