@@ -4,8 +4,13 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 14:59:43](https://news.ycombinator.com/item?id=50890870) - [Yup, it's DNS. Azure DNS experiencing issues](https://azure.status.microsoft/en-gb/status)
+* [2026-12-14, 14:54:06](https://news.ycombinator.com/item?id=50890802) - [Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
+* [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
+* [2026-12-14, 14:43:02](https://news.ycombinator.com/item?id=50890645) - [Show HN: I built a multiplayer RTS game using GPT-Astra 6.3](https://www.rtsonline.io/)
 * [2026-12-14, 13:47:14](https://news.ycombinator.com/item?id=50889875) - [Falsehoods programmers believe about fonts (2018)](https://github.com/RoelN/Font-Falsehoods)
+* [2026-12-14, 13:26:22](https://news.ycombinator.com/item?id=50889591) - [Has the tech industry just gone mad?](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/)
 * [2026-12-14, 13:06:50](https://news.ycombinator.com/item?id=50889337) - [Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)

@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
 * [2026-12-10, 23:32:35](https://news.ycombinator.com/item?id=50846306) - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
+* [2026-12-10, 22:46:59](https://news.ycombinator.com/item?id=50845839) - [How do cryptographic algorithms get broken? – Lessons from MD4 and MD5](https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html)
 * [2026-12-10, 22:45:21](https://news.ycombinator.com/item?id=50845823) - [The history–and pleasures–of traveling and reading](https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/)
 * [2026-12-10, 22:24:02](https://news.ycombinator.com/item?id=50845570) - [Foreign Hackers Reportedly Breached U.S. Cyber Command](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
 * [2026-12-10, 22:11:26](https://news.ycombinator.com/item?id=50845418) - [Netanyahu is ousted as prime minister of Israel](https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc)
