@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-14, 05:10:43",
-      "https://news.ycombinator.com/item?id=50885546"
-    ],
-    [
-      "TortillaGit: TortoiseGit for Everyone!",
-      "https://tortillagit.org"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 01:37:28",
       "https://news.ycombinator.com/item?id=50883914"
     ],
@@ -237,6 +227,16 @@
     [
       "Serial Diners Official Rules",
       "https://probability.ca/diners/rules.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 16:02:49",
+      "https://news.ycombinator.com/item?id=50854905"
+    ],
+    [
+      "An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks",
+      "https://github.com/Generated-Computers/GCPU"
     ]
   ],
   [
