@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
+* [2026-12-14, 15:44:38](https://news.ycombinator.com/item?id=50891618) - [Politeness Is a Security Risk: Every Reply Feeds the Profiling Machine](https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine)
 * [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
 * [2026-12-14, 15:22:01](https://news.ycombinator.com/item?id=50891230) - [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
