@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-14, 18:28:49",
+      "https://news.ycombinator.com/item?id=50894458"
+    ],
+    [
+      "Permission received from Arm to keep running this site",
+      "https://arm.jonpalmisc.com/?date=20261214"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 18:25:33",
+      "https://news.ycombinator.com/item?id=50894420"
+    ],
+    [
+      "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "https://twitter.com/paulg/status/2132515722815316160"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 18:15:13",
       "https://news.ycombinator.com/item?id=50894248"
     ],
@@ -37,6 +57,16 @@
     [
       "Show HN: Grad – open-source post-training stack for developers",
       "https://github.com/gradiated/grad"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 17:23:32",
+      "https://news.ycombinator.com/item?id=50893372"
+    ],
+    [
+      "3M open-weight models, and what's inside one",
+      "https://ngrok.com/blog/open-weight-models"
     ]
   ],
   [
@@ -171,16 +201,6 @@
   ],
   [
     [
-      "2026-12-14, 14:10:09",
-      "https://news.ycombinator.com/item?id=50890206"
-    ],
-    [
-      "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-      "https://github.com/gnawbit/tabretake"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 14:04:36",
       "https://news.ycombinator.com/item?id=50890140"
     ],
@@ -271,32 +291,12 @@
   ],
   [
     [
-      "2026-12-10, 22:46:59",
-      "https://news.ycombinator.com/item?id=50845839"
-    ],
-    [
-      "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
-      "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 23:06:52",
       "https://news.ycombinator.com/item?id=50830528"
     ],
     [
       "The Strange 18-Century Moral Panic over Reading Novels",
       "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 11:23:48",
-      "https://news.ycombinator.com/item?id=50806872"
-    ],
-    [
-      "Strudel Flow: a flow-based musical sequencer",
-      "https://xyflow.com/strudel-flow"
     ]
   ]
 ]
