@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
+* [2026-12-14, 15:39:14](https://news.ycombinator.com/item?id=50891531) - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
 * [2026-12-14, 15:22:01](https://news.ycombinator.com/item?id=50891230) - [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
 * [2026-12-14, 15:18:16](https://news.ycombinator.com/item?id=50891170) - [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)
@@ -11,9 +13,11 @@
 * [2026-12-14, 15:14:48](https://news.ycombinator.com/item?id=50891104) - [If Lisp and C made a super-baby](https://x2c-lang.dev/)
 * [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
 * [2026-12-14, 14:59:43](https://news.ycombinator.com/item?id=50890870) - [Yup, it's DNS. Azure DNS experiencing issues](https://azure.status.microsoft/en-gb/status)
+* [2026-12-14, 14:57:23](https://news.ycombinator.com/item?id=50890845) - [The Abdication](https://svgraves.com/essays/the-abdication/)
 * [2026-12-14, 14:54:06](https://news.ycombinator.com/item?id=50890802) - [Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
+* [2026-12-14, 14:44:31](https://news.ycombinator.com/item?id=50890670) - [Docker Stud?](https://dockerstud.io/)
 * [2026-12-14, 14:43:02](https://news.ycombinator.com/item?id=50890645) - [Show HN: I built a multiplayer RTS game using GPT-Astra 6.3](https://www.rtsonline.io/)
 * [2026-12-14, 14:10:09](https://news.ycombinator.com/item?id=50890206) - [Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)
 * [2026-12-14, 14:08:57](https://news.ycombinator.com/item?id=50890188) - [Bash/POSIX-compatible shell implemented in Rust](https://brush.sh/)
