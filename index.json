@@ -21,6 +21,16 @@
   ],
   [
     [
+      "2026-12-14, 17:23:32",
+      "https://news.ycombinator.com/item?id=50893372"
+    ],
+    [
+      "3M open-weight models, and what's inside one",
+      "https://ngrok.com/blog/open-weight-models"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 16:45:03",
       "https://news.ycombinator.com/item?id=50892628"
     ],
@@ -101,32 +111,12 @@
   ],
   [
     [
-      "2026-12-14, 15:18:16",
-      "https://news.ycombinator.com/item?id=50891170"
-    ],
-    [
-      "Show HN: Pomar – Small, fast compiling, system programming language",
-      "https://bbodi.github.io/pomarlang/"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 15:00:08",
       "https://news.ycombinator.com/item?id=50890881"
     ],
     [
       "Force People to Form Models",
       "https://bugsingrass.substack.com/p/some-things-i-noticed-taing"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 14:57:23",
-      "https://news.ycombinator.com/item?id=50890845"
-    ],
-    [
-      "The Abdication",
-      "https://svgraves.com/essays/the-abdication/"
     ]
   ],
   [
@@ -167,6 +157,16 @@
     [
       "GPUI Kit 1.0",
       "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 14:02:47",
+      "https://news.ycombinator.com/item?id=50890109"
+    ],
+    [
+      "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md"
     ]
   ],
   [
