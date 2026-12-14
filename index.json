@@ -121,6 +121,16 @@
   ],
   [
     [
+      "2026-12-14, 14:57:23",
+      "https://news.ycombinator.com/item?id=50890845"
+    ],
+    [
+      "The Abdication",
+      "https://svgraves.com/essays/the-abdication/"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 14:50:12",
       "https://news.ycombinator.com/item?id=50890747"
     ],
@@ -157,16 +167,6 @@
     [
       "GPUI Kit 1.0",
       "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 14:02:47",
-      "https://news.ycombinator.com/item?id=50890109"
-    ],
-    [
-      "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
-      "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md"
     ]
   ],
   [
