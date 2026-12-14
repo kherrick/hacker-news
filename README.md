@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-14, 16:57:57](https://news.ycombinator.com/item?id=50892901) - [Selected design of future euro banknotes](https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html)
+* [2026-12-14, 17:30:31](https://news.ycombinator.com/item?id=50893491) - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
+* [2026-12-14, 17:25:06](https://news.ycombinator.com/item?id=50893397) - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
 * [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:32:17](https://news.ycombinator.com/item?id=50892409) - [Tell Congress: No ID Checks for Open Models – OSAI Defense](https://osaidefense.org/campaigns/stop-the-trace-act/)
@@ -11,7 +12,6 @@
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
 * [2026-12-14, 15:18:16](https://news.ycombinator.com/item?id=50891170) - [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)
 * [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
-* [2026-12-14, 14:57:23](https://news.ycombinator.com/item?id=50890845) - [The Abdication](https://svgraves.com/essays/the-abdication/)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-12-14, 14:10:09](https://news.ycombinator.com/item?id=50890206) - [Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)
