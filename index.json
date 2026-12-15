@@ -61,6 +61,16 @@
   ],
   [
     [
+      "2026-12-15, 15:15:41",
+      "https://news.ycombinator.com/item?id=50905945"
+    ],
+    [
+      "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 15:13:59",
       "https://news.ycombinator.com/item?id=50905922"
     ],
@@ -227,16 +237,6 @@
     [
       "DeepSeek-v4.1-Flash-1214",
       "https://api-docs.deepseek.com/zh-cn/updates/"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 11:12:09",
-      "https://news.ycombinator.com/item?id=50888309"
-    ],
-    [
-      "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
-      "https://erdos.dev/polyhedra/#cuboctahedron"
     ]
   ],
   [
