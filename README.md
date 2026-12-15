@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 20:34:56](https://news.ycombinator.com/item?id=50910359) - [Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)
 * [2026-12-15, 20:18:04](https://news.ycombinator.com/item?id=50910147) - [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)
 * [2026-12-15, 19:52:27](https://news.ycombinator.com/item?id=50909809) - [Pwned Rewind](https://rewind.haveibeenpwned.com/)
-* [2026-12-15, 19:40:08](https://news.ycombinator.com/item?id=50909648) - [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
 * [2026-12-15, 18:36:08](https://news.ycombinator.com/item?id=50908817) - [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
 * [2026-12-15, 18:02:09](https://news.ycombinator.com/item?id=50908326) - [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
