@@ -1,8 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+* [2026-12-15, 15:46:38](https://news.ycombinator.com/item?id=50906352) - [Spanish court has ordered Proton to comply with LaLiga's request and block sites](https://twitter.com/ProtonVPN/status/2132843995231666445)
 * [2026-12-15, 15:26:14](https://news.ycombinator.com/item?id=50906074) - [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 * [2026-12-15, 15:13:59](https://news.ycombinator.com/item?id=50905922) - [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
-* [2026-12-15, 15:02:28](https://news.ycombinator.com/item?id=50905789) - [There's a difference between a programmer and vibecoder](https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [2026-12-15, 11:12:29](https://news.ycombinator.com/item?id=50903429) - [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
@@ -26,7 +27,6 @@
 * [2026-12-14, 09:21:01](https://news.ycombinator.com/item?id=50887502) - [Polish Diacritics: How To?](https://www.twardoch.com/download/polishhowto/index.html)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
 * [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
-* [2026-12-12, 16:49:21](https://news.ycombinator.com/item?id=50867084) - [Relativistic Ringworlds (2019)](https://oikofuge.com/relativistic-ringworlds/)
 * [2026-12-12, 16:13:28](https://news.ycombinator.com/item?id=50866753) - [\"Christmascene\": A Christmas tree illuminated by quantum physics](https://www.admin.ch/en/newnsb/zxLuwCDmpUy5)
 * [2026-12-12, 14:41:20](https://news.ycombinator.com/item?id=50865952) - [Mecari – Japanese pronunciation and pitch accent predictor](https://google.github.io/mecari/)
 * [2026-12-11, 15:14:40](https://news.ycombinator.com/item?id=50854178) - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
