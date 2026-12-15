@@ -111,6 +111,16 @@
   ],
   [
     [
+      "2026-12-15, 16:42:00",
+      "https://news.ycombinator.com/item?id=50907117"
+    ],
+    [
+      "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "https://kybersql.com/whitepaper"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 16:32:53",
       "https://news.ycombinator.com/item?id=50906969"
     ],
@@ -287,16 +297,6 @@
     [
       "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
       "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 19:00:05",
-      "https://news.ycombinator.com/item?id=50857466"
-    ],
-    [
-      "Why Devs Shouldn't Concatenate Translated Strings",
-      "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings"
     ]
   ]
 ]
