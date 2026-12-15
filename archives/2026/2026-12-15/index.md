@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 15:02:28](https://news.ycombinator.com/item?id=50905789) - [There's a difference between a programmer and vibecoder](https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/)
 * [2026-12-15, 13:15:48](https://news.ycombinator.com/item?id=50904434) - [REO reveals three different trucks under $29,000](https://reotrucks.com/#lineup)
 * [2026-12-15, 12:03:46](https://news.ycombinator.com/item?id=50903761) - [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
