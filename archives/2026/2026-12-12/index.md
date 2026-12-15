@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
 * [2026-12-12, 23:24:58](https://news.ycombinator.com/item?id=50870982) - [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
+* [2026-12-12, 23:22:19](https://news.ycombinator.com/item?id=50870960) - [Historic England's Vanishing Archive](https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html)
 * [2026-12-12, 22:48:46](https://news.ycombinator.com/item?id=50870672) - [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
 * [2026-12-12, 22:37:56](https://news.ycombinator.com/item?id=50870561) - [SoundSource 6.3 and New macOS Permissions](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/)
 * [2026-12-12, 22:26:36](https://news.ycombinator.com/item?id=50870425) - [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
