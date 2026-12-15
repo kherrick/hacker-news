@@ -6,6 +6,7 @@
 
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+* [2026-12-15, 01:24:02](https://news.ycombinator.com/item?id=50899739) - [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
 * [2026-12-15, 00:42:17](https://news.ycombinator.com/item?id=50899414) - [Vaught's Conjecture Is False](https://hexagonmath.org/2612.01919v1)
 * [2026-12-15, 00:41:50](https://news.ycombinator.com/item?id=50899404) - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 * [2026-12-15, 00:05:28](https://news.ycombinator.com/item?id=50899093) - [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
