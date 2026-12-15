@@ -11,6 +11,7 @@
 * [2026-12-15, 18:02:09](https://news.ycombinator.com/item?id=50908326) - [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
 * [2026-12-15, 17:26:23](https://news.ycombinator.com/item?id=50907779) - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
 * [2026-12-15, 17:11:48](https://news.ycombinator.com/item?id=50907564) - [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
+* [2026-12-15, 16:42:00](https://news.ycombinator.com/item?id=50907117) - [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
 * [2026-12-15, 16:32:53](https://news.ycombinator.com/item?id=50906969) - [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 * [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
@@ -29,7 +30,6 @@
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
 * [2026-12-12, 23:22:19](https://news.ycombinator.com/item?id=50870960) - [Historic England's Vanishing Archive](https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html)
 * [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
-* [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why Devs Shouldn't Concatenate Translated Strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
 ## [Archives](archives/index.md)
 
