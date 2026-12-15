@@ -26,7 +26,7 @@
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 * [2026-12-14, 11:12:09](https://news.ycombinator.com/item?id=50888309) - [Show HN: Polyhedron nets, rearrange and fold in SVG+JS](https://erdos.dev/polyhedra/#cuboctahedron)
 * [2026-12-13, 04:18:08](https://news.ycombinator.com/item?id=50872804) - [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)
-* [2026-12-12, 21:20:04](https://news.ycombinator.com/item?id=50869744) - [Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles](https://github.com/sblantipodi/firefly_luciferin)
+* [2026-12-13, 04:01:36](https://news.ycombinator.com/item?id=50872717) - [Puffin: A deterministic deflate re-compressor (for patching purposes)](https://chromium.googlesource.com/chromium/src/third_party/puffin/)
 * [2026-12-12, 16:49:21](https://news.ycombinator.com/item?id=50867084) - [Relativistic Ringworlds (2019)](https://oikofuge.com/relativistic-ringworlds/)
 * [2026-12-12, 14:41:20](https://news.ycombinator.com/item?id=50865952) - [Mecari – Japanese pronunciation and pitch accent predictor](https://google.github.io/mecari/)
 * [2026-12-11, 15:14:40](https://news.ycombinator.com/item?id=50854178) - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)

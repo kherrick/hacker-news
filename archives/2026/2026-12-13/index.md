@@ -50,6 +50,7 @@
 * [2026-12-13, 04:16:47](https://news.ycombinator.com/item?id=50872798) - [Ask HN: What Are You Optimistic About?](https://news.ycombinator.com/item?id=50872798)
 * [2026-12-13, 04:10:39](https://news.ycombinator.com/item?id=50872758) - [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
 * [2026-12-13, 04:08:35](https://news.ycombinator.com/item?id=50872748) - [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
+* [2026-12-13, 04:01:36](https://news.ycombinator.com/item?id=50872717) - [Puffin: A deterministic deflate re-compressor (for patching purposes)](https://chromium.googlesource.com/chromium/src/third_party/puffin/)
 * [2026-12-13, 03:53:26](https://news.ycombinator.com/item?id=50872677) - [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
 * [2026-12-13, 03:11:46](https://news.ycombinator.com/item?id=50872481) - [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
 * [2026-12-13, 03:09:09](https://news.ycombinator.com/item?id=50872467) - [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
