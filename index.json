@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-15, 00:42:17",
+      "https://news.ycombinator.com/item?id=50899414"
+    ],
+    [
+      "Vaught's Conjecture Is False",
+      "https://hexagonmath.org/2612.01919v1"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 00:41:50",
+      "https://news.ycombinator.com/item?id=50899404"
+    ],
+    [
+      "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 00:05:28",
       "https://news.ycombinator.com/item?id=50899093"
     ],
@@ -201,16 +221,6 @@
   ],
   [
     [
-      "2026-12-14, 15:22:01",
-      "https://news.ycombinator.com/item?id=50891230"
-    ],
-    [
-      "Algorithmic wage experiments destabilize nursing",
-      "https://ainowinstitute.org/publications/research/same-gig-different-pay"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 15:21:29",
       "https://news.ycombinator.com/item?id=50891222"
     ],
@@ -287,16 +297,6 @@
     [
       "Multiple Return Values, Without Boxing",
       "https://jnkr.tech/blog/unboxed-multiple-returns"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 16:39:56",
-      "https://news.ycombinator.com/item?id=50866993"
-    ],
-    [
-      "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
-      "https://ieeexplore.ieee.org/document/11839121"
     ]
   ]
 ]
