@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 17:26:23](https://news.ycombinator.com/item?id=50907779) - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
 * [2026-12-15, 16:32:53](https://news.ycombinator.com/item?id=50906969) - [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 * [2026-12-15, 16:30:49](https://news.ycombinator.com/item?id=50906936) - [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 * [2026-12-15, 16:28:08](https://news.ycombinator.com/item?id=50906896) - [Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
@@ -15,7 +16,6 @@
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [2026-12-15, 11:12:29](https://news.ycombinator.com/item?id=50903429) - [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
-* [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 00:41:50](https://news.ycombinator.com/item?id=50899404) - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 * [2026-12-14, 21:12:33](https://news.ycombinator.com/item?id=50897197) - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
 * [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
