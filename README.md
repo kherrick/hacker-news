@@ -4,7 +4,6 @@
 * [2026-12-15, 21:02:43](https://news.ycombinator.com/item?id=50910683) - [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 * [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
 * [2026-12-15, 20:34:56](https://news.ycombinator.com/item?id=50910359) - [Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)
-* [2026-12-15, 20:18:04](https://news.ycombinator.com/item?id=50910147) - [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)
 * [2026-12-15, 19:52:27](https://news.ycombinator.com/item?id=50909809) - [Pwned Rewind](https://rewind.haveibeenpwned.com/)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
 * [2026-12-15, 18:36:08](https://news.ycombinator.com/item?id=50908817) - [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
@@ -28,6 +27,7 @@
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
 * [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
+* [2026-12-12, 17:53:55](https://news.ycombinator.com/item?id=50867706) - [Show HN: QR Torture Lab – 112 simulated QR code stress tests](https://threedollarqrcode.com/qr-print-lab/)
 * [2026-12-12, 13:23:07](https://news.ycombinator.com/item?id=50865383) - [The Five Boxing Wizards Jump Quickly (open source AI writing detection)](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly)
 * [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why Devs Shouldn't Concatenate Translated Strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
