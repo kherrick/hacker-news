@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-15, 12:03:46](https://news.ycombinator.com/item?id=50903761) - [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [2026-12-15, 08:37:12](https://news.ycombinator.com/item?id=50902382) - [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
@@ -13,6 +12,7 @@
 * [2026-12-14, 19:25:33](https://news.ycombinator.com/item?id=50895419) - [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
 * [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [Skydive](https://openai.com/index/meet-skydive/)
+* [2026-12-14, 18:45:56](https://news.ycombinator.com/item?id=50894740) - [Simulating iOS and Android](https://peachsim.com/why)
 * [2026-12-14, 18:28:49](https://news.ycombinator.com/item?id=50894458) - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
 * [2026-12-14, 18:25:33](https://news.ycombinator.com/item?id=50894420) - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
 * [2026-12-14, 18:15:13](https://news.ycombinator.com/item?id=50894248) - [No home](https://ethanmarcotte.com/wrote/no-home/)
