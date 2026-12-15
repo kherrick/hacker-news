@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-15, 22:07:20](https://news.ycombinator.com/item?id=50911482) - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-* [2026-12-15, 21:57:34](https://news.ycombinator.com/item?id=50911359) - [AI Was Cheap Until We Couldn't Work Without It](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
 * [2026-12-15, 21:21:36](https://news.ycombinator.com/item?id=50910904) - [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
 * [2026-12-15, 21:02:43](https://news.ycombinator.com/item?id=50910683) - [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 * [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
@@ -18,6 +17,7 @@
 * [2026-12-15, 15:44:26](https://news.ycombinator.com/item?id=50906326) - [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)
 * [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
 * [2026-12-15, 15:26:14](https://news.ycombinator.com/item?id=50906074) - [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
+* [2026-12-15, 15:21:50](https://news.ycombinator.com/item?id=50906026) - [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)
 * [2026-12-15, 15:13:59](https://news.ycombinator.com/item?id=50905922) - [Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
 * [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
