@@ -18,7 +18,6 @@
 * [2026-12-14, 17:30:31](https://news.ycombinator.com/item?id=50893491) - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
 * [2026-12-14, 17:25:06](https://news.ycombinator.com/item?id=50893397) - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
 * [2026-12-14, 17:12:31](https://news.ycombinator.com/item?id=50893169) - [Gemini Agent](https://gemini.google/overview/agent/)
-* [2026-12-14, 16:45:03](https://news.ycombinator.com/item?id=50892628) - [Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:01:18](https://news.ycombinator.com/item?id=50891904) - [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
@@ -30,6 +29,7 @@
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 03:13:49](https://news.ycombinator.com/item?id=50884634) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
+* [2026-12-12, 13:20:44](https://news.ycombinator.com/item?id=50865370) - [A man who tastes 50 types of cheese a day](https://www.bbc.com/news/articles/ckvg2zlezq97o)
 
 ## [Archives](archives/index.md)
 

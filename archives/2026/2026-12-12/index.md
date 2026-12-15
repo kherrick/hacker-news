@@ -49,6 +49,7 @@
 * [2026-12-12, 14:46:13](https://news.ycombinator.com/item?id=50866006) - [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
 * [2026-12-12, 14:19:14](https://news.ycombinator.com/item?id=50865757) - [What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 * [2026-12-12, 14:06:24](https://news.ycombinator.com/item?id=50865651) - [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
+* [2026-12-12, 13:20:44](https://news.ycombinator.com/item?id=50865370) - [A man who tastes 50 types of cheese a day](https://www.bbc.com/news/articles/ckvg2zlezq97o)
 * [2026-12-12, 12:44:34](https://news.ycombinator.com/item?id=50865159) - [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
 * [2026-12-12, 12:34:40](https://news.ycombinator.com/item?id=50865101) - [Show HN: No Slop UI](https://no-slop-ui.dev/)
 * [2026-12-12, 11:29:24](https://news.ycombinator.com/item?id=50864711) - [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
