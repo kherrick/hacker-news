@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 20:18:04](https://news.ycombinator.com/item?id=50910147) - [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)
 * [2026-12-15, 19:52:27](https://news.ycombinator.com/item?id=50909809) - [Pwned Rewind](https://rewind.haveibeenpwned.com/)
 * [2026-12-15, 19:40:08](https://news.ycombinator.com/item?id=50909648) - [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
@@ -17,7 +18,6 @@
 * [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
 * [2026-12-15, 15:26:14](https://news.ycombinator.com/item?id=50906074) - [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 * [2026-12-15, 15:15:41](https://news.ycombinator.com/item?id=50905945) - [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
-* [2026-12-15, 15:13:59](https://news.ycombinator.com/item?id=50905922) - [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
 * [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
