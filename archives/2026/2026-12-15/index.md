@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
 * [2026-12-15, 18:44:36](https://news.ycombinator.com/item?id=50908952) - [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)
+* [2026-12-15, 18:36:08](https://news.ycombinator.com/item?id=50908817) - [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
 * [2026-12-15, 18:02:09](https://news.ycombinator.com/item?id=50908326) - [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
 * [2026-12-15, 17:26:23](https://news.ycombinator.com/item?id=50907779) - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
 * [2026-12-15, 17:23:50](https://news.ycombinator.com/item?id=50907738) - [Stellantis to Pause Production at Nine North American Plants](https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html)
