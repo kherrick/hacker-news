@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-15, 20:48:44",
+      "https://news.ycombinator.com/item?id=50910525"
+    ],
+    [
+      "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "https://www.health100.com/phr_privacy_policy"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 20:34:56",
       "https://news.ycombinator.com/item?id=50910359"
     ],
@@ -161,22 +171,22 @@
   ],
   [
     [
-      "2026-12-15, 15:21:50",
-      "https://news.ycombinator.com/item?id=50906026"
-    ],
-    [
-      "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "https://github.com/cleett/amda"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 15:15:41",
       "https://news.ycombinator.com/item?id=50905945"
     ],
     [
       "Beal's Conjecture has been solved by OpenAI [pdf]",
       "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 15:13:59",
+      "https://news.ycombinator.com/item?id=50905922"
+    ],
+    [
+      "Browser in the Agent API",
+      "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
     ]
   ],
   [
@@ -221,16 +231,6 @@
   ],
   [
     [
-      "2026-12-14, 09:21:01",
-      "https://news.ycombinator.com/item?id=50887502"
-    ],
-    [
-      "Polish Diacritics: How To?",
-      "https://www.twardoch.com/download/polishhowto/index.html"
-    ]
-  ],
-  [
-    [
       "2026-12-13, 14:57:56",
       "https://news.ycombinator.com/item?id=50877143"
     ],
@@ -245,7 +245,7 @@
       "https://news.ycombinator.com/item?id=50872035"
     ],
     [
-      "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "Owl attacks persist outside Boston, despite capture of top suspect",
       "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html"
     ]
   ],
@@ -281,22 +281,22 @@
   ],
   [
     [
-      "2026-12-12, 16:13:28",
-      "https://news.ycombinator.com/item?id=50866753"
-    ],
-    [
-      "\"Christmascene\": A Christmas tree illuminated by quantum physics",
-      "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 13:23:07",
       "https://news.ycombinator.com/item?id=50865383"
     ],
     [
       "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
       "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 19:00:05",
+      "https://news.ycombinator.com/item?id=50857466"
+    ],
+    [
+      "Why Devs Shouldn't Concatenate Translated Strings",
+      "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings"
     ]
   ]
 ]
