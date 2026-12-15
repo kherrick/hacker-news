@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 04:34:04](https://news.ycombinator.com/item?id=50900996) - [Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
 * [2026-12-15, 01:24:02](https://news.ycombinator.com/item?id=50899739) - [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
@@ -21,7 +22,6 @@
 * [2026-12-14, 17:12:31](https://news.ycombinator.com/item?id=50893169) - [Gemini Agent](https://gemini.google/overview/agent/)
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:01:18](https://news.ycombinator.com/item?id=50891904) - [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
-* [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
 * [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
