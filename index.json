@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-15, 21:57:34",
-      "https://news.ycombinator.com/item?id=50911359"
-    ],
-    [
-      "AI Was Cheap Until We Couldn't Work Without It",
-      "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 21:21:36",
       "https://news.ycombinator.com/item?id=50910904"
     ],
@@ -177,6 +167,16 @@
     [
       "Ask HN: How do I stop getting dumber",
       "https://news.ycombinator.com/item?id=50906074"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 15:21:50",
+      "https://news.ycombinator.com/item?id=50906026"
+    ],
+    [
+      "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "https://github.com/cleett/amda"
     ]
   ],
   [
