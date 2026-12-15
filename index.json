@@ -1,12 +1,32 @@
 [
   [
     [
+      "2026-12-15, 19:14:36",
+      "https://news.ycombinator.com/item?id=50909348"
+    ],
+    [
+      "OpenPilot 1.0",
+      "https://blog.comma.ai/openpilot1.0/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 18:44:36",
       "https://news.ycombinator.com/item?id=50908952"
     ],
     [
       "Meta is ripping books apart to scan them in bid to catch up with competitors",
       "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 18:36:08",
+      "https://news.ycombinator.com/item?id=50908817"
+    ],
+    [
+      "Lyria 4: Evolving music generation into co-production",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
     ]
   ],
   [
@@ -171,16 +191,6 @@
   ],
   [
     [
-      "2026-12-15, 14:53:59",
-      "https://news.ycombinator.com/item?id=50905670"
-    ],
-    [
-      "A Programmable Firewall for Linux",
-      "https://pfw.sh/"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 14:53:47",
       "https://news.ycombinator.com/item?id=50905666"
     ],
@@ -201,22 +211,12 @@
   ],
   [
     [
-      "2026-12-15, 00:41:50",
-      "https://news.ycombinator.com/item?id=50899404"
+      "2026-12-14, 19:25:33",
+      "https://news.ycombinator.com/item?id=50895419"
     ],
     [
-      "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 19:02:44",
-      "https://news.ycombinator.com/item?id=50895017"
-    ],
-    [
-      "Skydive",
-      "https://openai.com/index/meet-skydive/"
+      "Technical Review at Oxide",
+      "https://rfd.shared.oxide.computer/rfd/0801"
     ]
   ],
   [
