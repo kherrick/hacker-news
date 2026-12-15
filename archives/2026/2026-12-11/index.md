@@ -15,6 +15,7 @@
 * [2026-12-11, 21:12:51](https://news.ycombinator.com/item?id=50859326) - [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 * [2026-12-11, 20:17:24](https://news.ycombinator.com/item?id=50858627) - [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)
 * [2026-12-11, 19:56:12](https://news.ycombinator.com/item?id=50858350) - [Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)
+* [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why Devs Shouldn't Concatenate Translated Strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 * [2026-12-11, 18:57:48](https://news.ycombinator.com/item?id=50857431) - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 * [2026-12-11, 18:53:40](https://news.ycombinator.com/item?id=50857365) - [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 18:51:46](https://news.ycombinator.com/item?id=50857341) - [What insurance claims say about Waymo safety](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
