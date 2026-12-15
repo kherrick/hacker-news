@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 19:40:08](https://news.ycombinator.com/item?id=50909648) - [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
 * [2026-12-15, 18:44:36](https://news.ycombinator.com/item?id=50908952) - [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)
 * [2026-12-15, 18:36:08](https://news.ycombinator.com/item?id=50908817) - [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
@@ -21,7 +22,6 @@
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
-* [2026-12-14, 19:25:33](https://news.ycombinator.com/item?id=50895419) - [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 09:21:01](https://news.ycombinator.com/item?id=50887502) - [Polish Diacritics: How To?](https://www.twardoch.com/download/polishhowto/index.html)
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
