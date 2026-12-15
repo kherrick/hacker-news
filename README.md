@@ -2,11 +2,11 @@
 
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+* [2026-12-15, 00:42:17](https://news.ycombinator.com/item?id=50899414) - [Vaught's Conjecture Is False](https://hexagonmath.org/2612.01919v1)
 * [2026-12-15, 00:41:50](https://news.ycombinator.com/item?id=50899404) - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 * [2026-12-14, 22:02:43](https://news.ycombinator.com/item?id=50897868) - [360-JEPA: Latent Prediction Is All You Need (2026)](https://deepcybo-physai.github.io/360-JEPA/)
 * [2026-12-14, 21:12:33](https://news.ycombinator.com/item?id=50897197) - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
 * [2026-12-14, 20:43:21](https://news.ycombinator.com/item?id=50896804) - [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
-* [2026-12-14, 20:04:48](https://news.ycombinator.com/item?id=50896194) - [Ant Colony Simulation](https://antcolonysimulation.com/)
 * [2026-12-14, 19:25:33](https://news.ycombinator.com/item?id=50895419) - [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:14:50](https://news.ycombinator.com/item?id=50895210) - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
 * [2026-12-14, 19:02:44](https://news.ycombinator.com/item?id=50895017) - [Skydive](https://openai.com/index/meet-skydive/)
@@ -27,9 +27,9 @@
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
-* [2026-12-14, 03:13:49](https://news.ycombinator.com/item?id=50884634) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-13, 05:20:21](https://news.ycombinator.com/item?id=50873073) - [HIL through HID with sub 1ms latency](https://fpvsim.com/how-tos/betaflight-hil)
 * [2026-12-12, 13:20:44](https://news.ycombinator.com/item?id=50865370) - [A man who tastes 50 types of cheese a day](https://www.bbc.com/news/articles/ckvg2zlezq97o)
+* [2026-12-11, 15:14:40](https://news.ycombinator.com/item?id=50854178) - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 
 ## [Archives](archives/index.md)
 

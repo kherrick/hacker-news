@@ -42,6 +42,7 @@
 * [2026-12-11, 15:41:03](https://news.ycombinator.com/item?id=50854572) - [Show HN: A logic puzzle game where you guide lasers with mirrors and portals](https://lasergrid.app/?from=rd-hn2)
 * [2026-12-11, 15:26:35](https://news.ycombinator.com/item?id=50854365) - [Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)
 * [2026-12-11, 15:19:34](https://news.ycombinator.com/item?id=50854266) - [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)
+* [2026-12-11, 15:14:40](https://news.ycombinator.com/item?id=50854178) - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 * [2026-12-11, 15:08:53](https://news.ycombinator.com/item?id=50854081) - [Show HN: Factorio-Like with Unreliable Components](https://think-twice.me/public/rely/beta/)
 * [2026-12-11, 15:00:21](https://news.ycombinator.com/item?id=50853966) - [Anteater Lab – a variation on Langton's Ant that gobbles up the whole board](https://sites.google.com/view/anteater-lab/)
 * [2026-12-11, 14:57:28](https://news.ycombinator.com/item?id=50853931) - [Radius](https://earendil.com/posts/radius/)
