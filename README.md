@@ -10,7 +10,6 @@
 * [2026-12-15, 16:42:00](https://news.ycombinator.com/item?id=50907117) - [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
 * [2026-12-15, 16:32:53](https://news.ycombinator.com/item?id=50906969) - [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 * [2026-12-15, 16:30:49](https://news.ycombinator.com/item?id=50906936) - [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-* [2026-12-15, 16:28:08](https://news.ycombinator.com/item?id=50906896) - [Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
 * [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 * [2026-12-15, 15:46:38](https://news.ycombinator.com/item?id=50906352) - [Spanish court has ordered Proton to comply with LaLiga's request and block sites](https://twitter.com/ProtonVPN/status/2132843995231666445)
@@ -19,6 +18,7 @@
 * [2026-12-15, 15:26:14](https://news.ycombinator.com/item?id=50906074) - [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 * [2026-12-15, 15:15:41](https://news.ycombinator.com/item?id=50905945) - [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 * [2026-12-15, 15:13:59](https://news.ycombinator.com/item?id=50905922) - [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
+* [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
@@ -29,7 +29,7 @@
 * [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 * [2026-12-12, 17:53:55](https://news.ycombinator.com/item?id=50867706) - [Show HN: QR Torture Lab – 112 simulated QR code stress tests](https://threedollarqrcode.com/qr-print-lab/)
 * [2026-12-12, 16:13:28](https://news.ycombinator.com/item?id=50866753) - [\"Christmascene\": A Christmas tree illuminated by quantum physics](https://www.admin.ch/en/newnsb/zxLuwCDmpUy5)
-* [2026-12-11, 15:14:40](https://news.ycombinator.com/item?id=50854178) - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
+* [2026-12-12, 13:23:07](https://news.ycombinator.com/item?id=50865383) - [The Five Boxing Wizards Jump Quickly (open source AI writing detection)](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly)
 
 ## [Archives](archives/index.md)
 

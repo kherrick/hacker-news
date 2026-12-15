@@ -25,6 +25,7 @@
 * [2026-12-15, 15:26:14](https://news.ycombinator.com/item?id=50906074) - [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 * [2026-12-15, 15:15:41](https://news.ycombinator.com/item?id=50905945) - [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 * [2026-12-15, 15:13:59](https://news.ycombinator.com/item?id=50905922) - [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
+* [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 15:02:28](https://news.ycombinator.com/item?id=50905789) - [There's a difference between a programmer and vibecoder](https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:59](https://news.ycombinator.com/item?id=50905670) - [A Programmable Firewall for Linux](https://pfw.sh/)
