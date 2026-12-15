@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-15, 21:21:36](https://news.ycombinator.com/item?id=50910904) - [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
-* [2026-12-15, 21:20:18](https://news.ycombinator.com/item?id=50910889) - [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
 * [2026-12-15, 21:02:43](https://news.ycombinator.com/item?id=50910683) - [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 * [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
 * [2026-12-15, 20:34:56](https://news.ycombinator.com/item?id=50910359) - [Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)
@@ -15,6 +14,7 @@
 * [2026-12-15, 16:32:53](https://news.ycombinator.com/item?id=50906969) - [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 * [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+* [2026-12-15, 15:44:26](https://news.ycombinator.com/item?id=50906326) - [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)
 * [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
 * [2026-12-15, 15:26:14](https://news.ycombinator.com/item?id=50906074) - [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 * [2026-12-15, 15:15:41](https://news.ycombinator.com/item?id=50905945) - [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
