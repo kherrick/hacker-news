@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-15, 21:21:36",
+      "https://news.ycombinator.com/item?id=50910904"
+    ],
+    [
+      "Statement on Blacklight Findings",
+      "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 21:20:18",
       "https://news.ycombinator.com/item?id=50910889"
     ],
@@ -37,6 +47,16 @@
     [
       "Cornell-born detector that sees atoms now on the market",
       "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 20:18:04",
+      "https://news.ycombinator.com/item?id=50910147"
+    ],
+    [
+      "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+      "https://github.com/ocelotlang/ocelot"
     ]
   ],
   [
@@ -101,16 +121,6 @@
   ],
   [
     [
-      "2026-12-15, 16:42:00",
-      "https://news.ycombinator.com/item?id=50907117"
-    ],
-    [
-      "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
-      "https://kybersql.com/whitepaper"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 16:32:53",
       "https://news.ycombinator.com/item?id=50906969"
     ],
@@ -137,16 +147,6 @@
     [
       "Researcher releases iOS zero-day after no response from Apple",
       "https://github.com/lostfnm/hotd0g"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 15:44:26",
-      "https://news.ycombinator.com/item?id=50906326"
-    ],
-    [
-      "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "https://arxiv.org/abs/2612.19018"
     ]
   ],
   [
@@ -261,22 +261,22 @@
   ],
   [
     [
+      "2026-12-12, 23:22:19",
+      "https://news.ycombinator.com/item?id=50870960"
+    ],
+    [
+      "Historic England's Vanishing Archive",
+      "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 21:46:23",
       "https://news.ycombinator.com/item?id=50870037"
     ],
     [
       "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
       "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 17:53:55",
-      "https://news.ycombinator.com/item?id=50867706"
-    ],
-    [
-      "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
-      "https://threedollarqrcode.com/qr-print-lab/"
     ]
   ],
   [
