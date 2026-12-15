@@ -24,6 +24,7 @@
 * [2026-12-13, 17:06:04](https://news.ycombinator.com/item?id=50878719) - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
 * [2026-12-13, 16:38:05](https://news.ycombinator.com/item?id=50878383) - [A Language for Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 * [2026-12-13, 15:46:35](https://news.ycombinator.com/item?id=50877748) - [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)
+* [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 14:28:14](https://news.ycombinator.com/item?id=50876802) - [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 * [2026-12-13, 14:26:20](https://news.ycombinator.com/item?id=50876782) - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 * [2026-12-13, 14:22:07](https://news.ycombinator.com/item?id=50876719) - [Has anyone written a complex software system with Claude?](https://news.ycombinator.com/item?id=50876719)
