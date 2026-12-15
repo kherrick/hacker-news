@@ -6,6 +6,7 @@
 
 * [2026-12-15, 15:13:59](https://news.ycombinator.com/item?id=50905922) - [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
 * [2026-12-15, 15:02:28](https://news.ycombinator.com/item?id=50905789) - [There's a difference between a programmer and vibecoder](https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/)
+* [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 13:15:48](https://news.ycombinator.com/item?id=50904434) - [REO reveals three different trucks under $29,000](https://reotrucks.com/#lineup)
 * [2026-12-15, 12:03:46](https://news.ycombinator.com/item?id=50903761) - [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
