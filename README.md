@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-15, 07:16:05](https://news.ycombinator.com/item?id=50901877) - [Open 486](https://open486.com/)
+* [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
 * [2026-12-15, 04:34:04](https://news.ycombinator.com/item?id=50900996) - [Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
@@ -28,7 +29,6 @@
 * [2026-12-13, 04:18:08](https://news.ycombinator.com/item?id=50872804) - [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)
 * [2026-12-12, 17:18:07](https://news.ycombinator.com/item?id=50867333) - [Go talks catalog: Explore Go conference talks](https://talks.antonz.org/)
 * [2026-12-12, 14:41:20](https://news.ycombinator.com/item?id=50865952) - [Mecari – Japanese pronunciation and pitch accent predictor](https://google.github.io/mecari/)
-* [2026-12-12, 13:46:50](https://news.ycombinator.com/item?id=50865511) - [Higher-order truths about chmess (2006)](https://www.researchgate.net/publication/225950069_Higher-Order_Truths_About_Chmess)
 * [2026-12-11, 15:14:40](https://news.ycombinator.com/item?id=50854178) - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 
 ## [Archives](archives/index.md)
