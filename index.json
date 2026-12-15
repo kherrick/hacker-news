@@ -21,6 +21,16 @@
   ],
   [
     [
+      "2026-12-15, 00:42:17",
+      "https://news.ycombinator.com/item?id=50899414"
+    ],
+    [
+      "Vaught's Conjecture Is False",
+      "https://hexagonmath.org/2612.01919v1"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 00:41:50",
       "https://news.ycombinator.com/item?id=50899404"
     ],
@@ -211,16 +221,6 @@
   ],
   [
     [
-      "2026-12-14, 15:22:01",
-      "https://news.ycombinator.com/item?id=50891230"
-    ],
-    [
-      "Algorithmic wage experiments destabilize nursing",
-      "https://ainowinstitute.org/publications/research/same-gig-different-pay"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 15:21:29",
       "https://news.ycombinator.com/item?id=50891222"
     ],
@@ -237,16 +237,6 @@
     [
       "Ask HN: How do you deal with AI anxiety?",
       "https://news.ycombinator.com/item?id=50890747"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 14:04:36",
-      "https://news.ycombinator.com/item?id=50890140"
-    ],
-    [
-      "GPUI Kit 1.0",
-      "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
     ]
   ],
   [
@@ -287,6 +277,16 @@
     [
       "Multiple Return Values, Without Boxing",
       "https://jnkr.tech/blog/unboxed-multiple-returns"
+    ]
+  ],
+  [
+    [
+      "2026-12-13, 05:20:21",
+      "https://news.ycombinator.com/item?id=50873073"
+    ],
+    [
+      "HIL through HID with sub 1ms latency",
+      "https://fpvsim.com/how-tos/betaflight-hil"
     ]
   ],
   [
