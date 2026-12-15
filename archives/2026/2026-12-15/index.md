@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 22:07:20](https://news.ycombinator.com/item?id=50911482) - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+* [2026-12-15, 21:57:34](https://news.ycombinator.com/item?id=50911359) - [AI Was Cheap Until We Couldn't Work Without It](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
 * [2026-12-15, 21:21:36](https://news.ycombinator.com/item?id=50910904) - [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
 * [2026-12-15, 21:20:18](https://news.ycombinator.com/item?id=50910889) - [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
 * [2026-12-15, 21:02:43](https://news.ycombinator.com/item?id=50910683) - [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
