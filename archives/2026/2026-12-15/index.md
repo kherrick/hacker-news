@@ -5,6 +5,10 @@
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
 * [2026-12-15, 17:26:23](https://news.ycombinator.com/item?id=50907779) - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+* [2026-12-15, 17:23:50](https://news.ycombinator.com/item?id=50907738) - [Stellantis to Pause Production at Nine North American Plants](https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html)
+* [2026-12-15, 17:11:48](https://news.ycombinator.com/item?id=50907564) - [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
+* [2026-12-15, 16:42:00](https://news.ycombinator.com/item?id=50907117) - [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
+* [2026-12-15, 16:37:16](https://news.ycombinator.com/item?id=50907036) - [Winamp clone in a 55kb HTML file](https://github.com/webxos/webXOS/tree/main/mobileamp)
 * [2026-12-15, 16:32:53](https://news.ycombinator.com/item?id=50906969) - [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 * [2026-12-15, 16:30:49](https://news.ycombinator.com/item?id=50906936) - [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 * [2026-12-15, 16:28:08](https://news.ycombinator.com/item?id=50906896) - [Amazon is stealing your voice](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
