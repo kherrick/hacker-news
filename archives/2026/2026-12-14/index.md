@@ -78,6 +78,7 @@
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
 * [2026-12-14, 04:45:40](https://news.ycombinator.com/item?id=50885345) - [Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)
 * [2026-12-14, 03:58:33](https://news.ycombinator.com/item?id=50884989) - [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
+* [2026-12-14, 03:13:49](https://news.ycombinator.com/item?id=50884634) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-14, 01:54:29](https://news.ycombinator.com/item?id=50884028) - [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)
 * [2026-12-14, 01:37:28](https://news.ycombinator.com/item?id=50883914) - [Young viewers are rapidly losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
 * [2026-12-14, 01:18:15](https://news.ycombinator.com/item?id=50883757) - [At 17, Hannah Cairo Solved a Major Math Mystery](https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/)

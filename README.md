@@ -28,7 +28,7 @@
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 06:52:28](https://news.ycombinator.com/item?id=50886353) - [How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
-* [2026-12-12, 21:58:41](https://news.ycombinator.com/item?id=50870150) - [Using Metadata in RTF](https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/)
+* [2026-12-14, 03:13:49](https://news.ycombinator.com/item?id=50884634) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-12, 16:39:56](https://news.ycombinator.com/item?id=50866993) - [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)
 
 ## [Archives](archives/index.md)
