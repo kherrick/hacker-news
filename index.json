@@ -61,16 +61,6 @@
   ],
   [
     [
-      "2026-12-14, 22:02:43",
-      "https://news.ycombinator.com/item?id=50897868"
-    ],
-    [
-      "360-JEPA: Latent Prediction Is All You Need (2026)",
-      "https://deepcybo-physai.github.io/360-JEPA/"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 21:12:33",
       "https://news.ycombinator.com/item?id=50897197"
     ],
@@ -237,6 +227,16 @@
     [
       "Service Degradation on Microsoft 365",
       "https://status.cloud.microsoft/#2026-12-14"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 14:04:36",
+      "https://news.ycombinator.com/item?id=50890140"
+    ],
+    [
+      "GPUI Kit 1.0",
+      "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
     ]
   ],
   [
