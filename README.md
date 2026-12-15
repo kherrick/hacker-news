@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-15, 19:52:27](https://news.ycombinator.com/item?id=50909809) - [Pwned Rewind](https://rewind.haveibeenpwned.com/)
 * [2026-12-15, 19:40:08](https://news.ycombinator.com/item?id=50909648) - [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
-* [2026-12-15, 18:44:36](https://news.ycombinator.com/item?id=50908952) - [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)
 * [2026-12-15, 18:36:08](https://news.ycombinator.com/item?id=50908817) - [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
 * [2026-12-15, 18:02:09](https://news.ycombinator.com/item?id=50908326) - [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
 * [2026-12-15, 17:26:23](https://news.ycombinator.com/item?id=50907779) - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)

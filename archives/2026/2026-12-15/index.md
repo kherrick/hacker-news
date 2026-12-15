@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 19:52:27](https://news.ycombinator.com/item?id=50909809) - [Pwned Rewind](https://rewind.haveibeenpwned.com/)
 * [2026-12-15, 19:40:08](https://news.ycombinator.com/item?id=50909648) - [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
 * [2026-12-15, 18:44:36](https://news.ycombinator.com/item?id=50908952) - [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)
