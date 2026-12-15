@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-15, 08:37:12](https://news.ycombinator.com/item?id=50902382) - [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
-* [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
 * [2026-12-15, 01:24:02](https://news.ycombinator.com/item?id=50899739) - [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
@@ -21,6 +20,7 @@
 * [2026-12-14, 17:12:31](https://news.ycombinator.com/item?id=50893169) - [Gemini Agent](https://gemini.google/overview/agent/)
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:01:18](https://news.ycombinator.com/item?id=50891904) - [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
+* [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
