@@ -2,6 +2,7 @@
 
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+* [2026-12-15, 00:42:17](https://news.ycombinator.com/item?id=50899414) - [Vaught's Conjecture Is False](https://hexagonmath.org/2612.01919v1)
 * [2026-12-15, 00:41:50](https://news.ycombinator.com/item?id=50899404) - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 * [2026-12-14, 22:02:43](https://news.ycombinator.com/item?id=50897868) - [360-JEPA: Latent Prediction Is All You Need (2026)](https://deepcybo-physai.github.io/360-JEPA/)
 * [2026-12-14, 21:12:33](https://news.ycombinator.com/item?id=50897197) - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
@@ -21,14 +22,13 @@
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:01:18](https://news.ycombinator.com/item?id=50891904) - [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
-* [2026-12-14, 15:22:01](https://news.ycombinator.com/item?id=50891230) - [Algorithmic wage experiments destabilize nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)
 * [2026-12-14, 15:21:29](https://news.ycombinator.com/item?id=50891222) - [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
-* [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
 * [2026-12-14, 12:40:17](https://news.ycombinator.com/item?id=50889013) - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 * [2026-12-14, 03:13:49](https://news.ycombinator.com/item?id=50884634) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
+* [2026-12-13, 05:20:21](https://news.ycombinator.com/item?id=50873073) - [HIL through HID with sub 1ms latency](https://fpvsim.com/how-tos/betaflight-hil)
 * [2026-12-12, 13:20:44](https://news.ycombinator.com/item?id=50865370) - [A man who tastes 50 types of cheese a day](https://www.bbc.com/news/articles/ckvg2zlezq97o)
 
 ## [Archives](archives/index.md)
