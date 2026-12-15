@@ -31,6 +31,16 @@
   ],
   [
     [
+      "2026-12-15, 16:19:24",
+      "https://news.ycombinator.com/item?id=50906767"
+    ],
+    [
+      "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "https://jo3-l.dev/posts/chonky-sdk/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 16:03:32",
       "https://news.ycombinator.com/item?id=50906571"
     ],
@@ -111,6 +121,16 @@
   ],
   [
     [
+      "2026-12-15, 14:53:47",
+      "https://news.ycombinator.com/item?id=50905666"
+    ],
+    [
+      "Go Contributions in the LLM Era",
+      "https://go.dev/blog/llm-era"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 11:35:41",
       "https://news.ycombinator.com/item?id=50903585"
     ],
@@ -127,16 +147,6 @@
     [
       "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
       "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 01:44:10",
-      "https://news.ycombinator.com/item?id=50899866"
-    ],
-    [
-      "Kill Your Darlings: Your Network Edge Needs to Go",
-      "https://taggart-tech.com/edge/"
     ]
   ],
   [
@@ -177,16 +187,6 @@
     [
       "Technical Review at Oxide",
       "https://rfd.shared.oxide.computer/rfd/0801"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 19:14:50",
-      "https://news.ycombinator.com/item?id=50895210"
-    ],
-    [
-      "I got hacked and now treat local security with more care",
-      "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
     ]
   ],
   [
