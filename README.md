@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 21:17:40](https://news.ycombinator.com/item?id=50926329) - [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)
 * [2026-12-16, 20:58:30](https://news.ycombinator.com/item?id=50926021) - [OpenCode – Degraded Performance](https://opencode.ai/status/)
 * [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone Initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 19:55:58](https://news.ycombinator.com/item?id=50925118) - [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
 * [2026-12-16, 19:34:37](https://news.ycombinator.com/item?id=50924795) - [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426)
-* [2026-12-16, 19:22:42](https://news.ycombinator.com/item?id=50924605) - [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
 * [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 * [2026-12-16, 19:15:05](https://news.ycombinator.com/item?id=50924467) - [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
 * [2026-12-16, 19:01:09](https://news.ycombinator.com/item?id=50924255) - [Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)
