@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I don't want to brag but I solved cell phones in the classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
+* [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 * [2026-12-16, 04:43:43](https://news.ycombinator.com/item?id=50914988) - [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)
 * [2026-12-16, 04:35:52](https://news.ycombinator.com/item?id=50914919) - [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)
 * [2026-12-16, 03:48:24](https://news.ycombinator.com/item?id=50914594) - [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
