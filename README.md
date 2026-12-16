@@ -26,9 +26,9 @@
 * [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why scientists can't recreate the sound of Stradivarius violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
 * [2026-12-14, 13:32:02](https://news.ycombinator.com/item?id=50889673) - [Understanding the limits of Python function inspection](https://dhruvahuja.me/posts/python-function-inspection/)
 * [2026-12-14, 11:43:46](https://news.ycombinator.com/item?id=50888524) - [Trisecting an Angle with Origami](https://plus.maths.org/trisecting-angle-origami)
-* [2026-12-13, 16:16:28](https://news.ycombinator.com/item?id=50878118) - [The Delian-Hyperborean Mythos (2023)](https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5)
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
+* [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 * [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why devs shouldn't concatenate translated strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
 ## [Archives](archives/index.md)
