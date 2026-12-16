@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 01:02:34](https://news.ycombinator.com/item?id=50913292) - [Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
 * [2026-12-16, 00:36:57](https://news.ycombinator.com/item?id=50913048) - [Protect Open Models. Protect Free Speech. Protect American Innovation](https://openintelligence.foundation/protect-open-models/)
 * [2026-12-16, 00:26:59](https://news.ycombinator.com/item?id=50912948) - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-16, 00:22:37](https://news.ycombinator.com/item?id=50912915) - [Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
