@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 01:42:12](https://news.ycombinator.com/item?id=50913660) - [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
 * [2026-12-16, 01:02:34](https://news.ycombinator.com/item?id=50913292) - [Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
 * [2026-12-16, 00:36:57](https://news.ycombinator.com/item?id=50913048) - [An Open Letter and Public Petition to the United States Congress](https://openintelligence.foundation/protect-open-models/)
 * [2026-12-16, 00:26:59](https://news.ycombinator.com/item?id=50912948) - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
@@ -28,7 +29,6 @@
 * [2026-12-13, 16:16:28](https://news.ycombinator.com/item?id=50878118) - [The Delian-Hyperborean Mythos (2023)](https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5)
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
-* [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 * [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why devs shouldn't concatenate translated strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
 ## [Archives](archives/index.md)
