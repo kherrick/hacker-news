@@ -1,9 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 12:00:12](https://news.ycombinator.com/item?id=50918333) - [TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer](https://www.ycombinator.com/companies/truevault)
 * [2026-12-16, 11:02:32](https://news.ycombinator.com/item?id=50917761) - [10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
 * [2026-12-16, 10:19:51](https://news.ycombinator.com/item?id=50917420) - [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
 * [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-* [2026-12-16, 09:57:20](https://news.ycombinator.com/item?id=50917218) - [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore)
 * [2026-12-16, 09:15:56](https://news.ycombinator.com/item?id=50916885) - [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
 * [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)

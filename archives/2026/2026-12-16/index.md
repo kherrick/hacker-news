@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 12:00:12](https://news.ycombinator.com/item?id=50918333) - [TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer](https://www.ycombinator.com/companies/truevault)
 * [2026-12-16, 11:02:32](https://news.ycombinator.com/item?id=50917761) - [10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
 * [2026-12-16, 10:19:51](https://news.ycombinator.com/item?id=50917420) - [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
 * [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
