@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 19:22:42](https://news.ycombinator.com/item?id=50924605) - [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
+* [2026-12-16, 19:15:05](https://news.ycombinator.com/item?id=50924467) - [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The End of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 18:42:37](https://news.ycombinator.com/item?id=50923923) - [Claude's Constitution](https://www.anthropic.com/constitution)
