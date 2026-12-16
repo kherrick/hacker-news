@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 18:32:44](https://news.ycombinator.com/item?id=50923785) - [You won't find me on LinkedIn anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
 * [2026-12-16, 17:53:23](https://news.ycombinator.com/item?id=50923141) - [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/)
 * [2026-12-16, 17:40:07](https://news.ycombinator.com/item?id=50922922) - [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)
@@ -9,6 +10,7 @@
 * [2026-12-16, 16:24:50](https://news.ycombinator.com/item?id=50921838) - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 * [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+* [2026-12-16, 16:05:36](https://news.ycombinator.com/item?id=50921576) - [Some final thoughts for the students in my grad programming languages class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 * [2026-12-16, 15:54:59](https://news.ycombinator.com/item?id=50921426) - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
@@ -22,13 +24,11 @@
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 * [2026-12-16, 00:26:59](https://news.ycombinator.com/item?id=50912948) - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 22:07:20](https://news.ycombinator.com/item?id=50911482) - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-* [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 * [2026-12-14, 16:22:29](https://news.ycombinator.com/item?id=50892248) - [Napier's bones: The logarithmic genius who revolutionised calculations](https://www.nms.ac.uk/discover-catalogue/napiers-bones-the-logarithmic-genius-who-revolutionised-calculations)
 * [2026-12-14, 14:58:04](https://news.ycombinator.com/item?id=50890854) - [The visual culture of eating spaghetti](https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti)
 * [2026-12-14, 14:49:08](https://news.ycombinator.com/item?id=50890734) - [Wiki-numbers: Every number in English Wikipedia](https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative)
 * [2026-12-14, 10:22:52](https://news.ycombinator.com/item?id=50887950) - [WD TrackFlex switches between conventional and shingled capacity levels](https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256)
-* [2026-12-13, 10:48:16](https://news.ycombinator.com/item?id=50874877) - [Mapping my living room with a toy drone](https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html)
 * [2026-12-13, 07:04:43](https://news.ycombinator.com/item?id=50873515) - [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio)
 
 ## [Archives](archives/index.md)

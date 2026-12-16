@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 18:32:44](https://news.ycombinator.com/item?id=50923785) - [You won't find me on LinkedIn anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
 * [2026-12-16, 17:57:20](https://news.ycombinator.com/item?id=50923220) - [Hebrew Wikipedia's Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
 * [2026-12-16, 17:53:23](https://news.ycombinator.com/item?id=50923141) - [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/)
@@ -15,6 +16,7 @@
 * [2026-12-16, 16:24:50](https://news.ycombinator.com/item?id=50921838) - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 * [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI Undermines Decades of Research on Effective Problem Solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+* [2026-12-16, 16:05:36](https://news.ycombinator.com/item?id=50921576) - [Some final thoughts for the students in my grad programming languages class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 * [2026-12-16, 16:00:13](https://news.ycombinator.com/item?id=50921499) - [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
 * [2026-12-16, 15:54:59](https://news.ycombinator.com/item?id=50921426) - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
