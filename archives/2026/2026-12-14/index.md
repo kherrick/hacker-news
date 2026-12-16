@@ -32,6 +32,7 @@
 * [2026-12-14, 16:41:25](https://news.ycombinator.com/item?id=50892557) - [NIH director says \"Havana syndrome\" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
 * [2026-12-14, 16:33:46](https://news.ycombinator.com/item?id=50892425) - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
 * [2026-12-14, 16:32:17](https://news.ycombinator.com/item?id=50892409) - [Tell Congress: No ID Checks for Open Models – OSAI Defense](https://osaidefense.org/campaigns/stop-the-trace-act/)
+* [2026-12-14, 16:22:29](https://news.ycombinator.com/item?id=50892248) - [Napier's bones: The logarithmic genius who revolutionised calculations](https://www.nms.ac.uk/discover-catalogue/napiers-bones-the-logarithmic-genius-who-revolutionised-calculations)
 * [2026-12-14, 16:01:18](https://news.ycombinator.com/item?id=50891904) - [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739)
 * [2026-12-14, 15:50:47](https://news.ycombinator.com/item?id=50891739) - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)
