@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 * [2026-12-16, 04:43:43](https://news.ycombinator.com/item?id=50914988) - [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)
 * [2026-12-16, 04:35:52](https://news.ycombinator.com/item?id=50914919) - [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)
@@ -22,12 +23,11 @@
 * [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 * [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
-* [2026-12-15, 15:21:50](https://news.ycombinator.com/item?id=50906026) - [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)
 * [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 02:48:19](https://news.ycombinator.com/item?id=50900295) - [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/)
 * [2026-12-13, 19:37:06](https://news.ycombinator.com/item?id=50880194) - [New Number Theory Results](https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/)
-* [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
+* [2026-12-13, 07:04:43](https://news.ycombinator.com/item?id=50873515) - [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio)
 * [2026-12-12, 21:38:17](https://news.ycombinator.com/item?id=50869955) - [Al Leong, 'Most Killed Man in Hollywood,' Dies at 74](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
 * [2026-12-12, 18:54:38](https://news.ycombinator.com/item?id=50868316) - [A one-instruction set computer (OISC)](https://en.wikipedia.org/wiki/One-instruction_set_computer)
 

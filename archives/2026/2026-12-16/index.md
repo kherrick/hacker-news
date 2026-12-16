@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 06:18:59](https://news.ycombinator.com/item?id=50915655) - [ByteDance runs Seedance 2.6 video inference on $30 retired search chips](https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan)
 * [2026-12-16, 06:03:57](https://news.ycombinator.com/item?id=50915552) - [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I Don't Want to Brag but I Solved Cell Phones in the Classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
