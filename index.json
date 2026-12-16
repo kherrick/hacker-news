@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-16, 11:02:32",
+      "https://news.ycombinator.com/item?id=50917761"
+    ],
+    [
+      "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 10:19:51",
       "https://news.ycombinator.com/item?id=50917420"
     ],
@@ -47,6 +57,16 @@
     [
       "North Korea behind 83% of global crypto theft in 2026, report says",
       "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 08:57:42",
+      "https://news.ycombinator.com/item?id=50916764"
+    ],
+    [
+      "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+      "https://television.wiki/"
     ]
   ],
   [
@@ -107,16 +127,6 @@
     [
       "Way faster lossless compression with LLMs",
       "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 01:02:34",
-      "https://news.ycombinator.com/item?id=50913292"
-    ],
-    [
-      "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
     ]
   ],
   [
@@ -191,16 +201,6 @@
   ],
   [
     [
-      "2026-12-15, 18:02:09",
-      "https://news.ycombinator.com/item?id=50908326"
-    ],
-    [
-      "Ask HN: Are you using your co-workers vibecoded tools?",
-      "https://news.ycombinator.com/item?id=50908326"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 16:19:24",
       "https://news.ycombinator.com/item?id=50906767"
     ],
@@ -227,16 +227,6 @@
     [
       "ZRuby: A Ruby Implementation in Zig",
       "https://github.com/tenderlove/zruby"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 15:10:39",
-      "https://news.ycombinator.com/item?id=50905886"
-    ],
-    [
-      "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "https://news.ycombinator.com/item?id=50905886"
     ]
   ],
   [
@@ -297,6 +287,16 @@
     [
       "A one-instruction set computer (OISC)",
       "https://en.wikipedia.org/wiki/One-instruction_set_computer"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 23:19:44",
+      "https://news.ycombinator.com/item?id=50860679"
+    ],
+    [
+      "Want to avoid mosquito bites? Skip the beer and sleep alone",
+      "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/"
     ]
   ]
 ]
