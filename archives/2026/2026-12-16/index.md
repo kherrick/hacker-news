@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:39:17](https://news.ycombinator.com/item?id=50920299) - [OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test](https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)

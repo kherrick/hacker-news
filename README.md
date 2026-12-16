@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-16, 14:01:47](https://news.ycombinator.com/item?id=50919789) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
 * [2026-12-16, 13:05:07](https://news.ycombinator.com/item?id=50919046) - [OpenAI: Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)
@@ -29,7 +30,6 @@
 * [2026-12-13, 09:03:12](https://news.ycombinator.com/item?id=50874149) - [Why Do Animals Keep Evolving into Crabs? (2023)](https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/)
 * [2026-12-13, 07:04:43](https://news.ycombinator.com/item?id=50873515) - [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio)
 * [2026-12-12, 21:38:17](https://news.ycombinator.com/item?id=50869955) - [Al Leong, 'Most Killed Man in Hollywood,' Dies at 74](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
-* [2026-12-11, 23:19:44](https://news.ycombinator.com/item?id=50860679) - [Want to avoid mosquito bites? Skip the beer and sleep alone](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
 
 ## [Archives](archives/index.md)
 
