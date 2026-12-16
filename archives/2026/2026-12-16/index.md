@@ -5,7 +5,9 @@
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
 * [2026-12-16, 17:00:27](https://news.ycombinator.com/item?id=50922351) - [Statular (YC S23) Is Hiring a Founding Engineer](https://www.workatastartup.com/jobs/130698)
+* [2026-12-16, 16:53:55](https://news.ycombinator.com/item?id=50922254) - [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)
 * [2026-12-16, 16:24:50](https://news.ycombinator.com/item?id=50921838) - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+* [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI Undermines Decades of Research on Effective Problem Solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 * [2026-12-16, 15:54:59](https://news.ycombinator.com/item?id=50921426) - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
