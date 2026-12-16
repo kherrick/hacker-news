@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-16, 00:36:57",
-      "https://news.ycombinator.com/item?id=50913048"
-    ],
-    [
-      "An Open Letter and Public Petition to the United States Congress",
-      "https://openintelligence.foundation/protect-open-models/"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 00:26:59",
       "https://news.ycombinator.com/item?id=50912948"
     ],
@@ -187,6 +177,16 @@
     [
       "ZRuby: A Ruby Implementation in Zig",
       "https://github.com/tenderlove/zruby"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 15:21:50",
+      "https://news.ycombinator.com/item?id=50906026"
+    ],
+    [
+      "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "https://github.com/cleett/amda"
     ]
   ],
   [
