@@ -10,7 +10,6 @@
 * [2026-12-15, 21:21:36](https://news.ycombinator.com/item?id=50910904) - [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
 * [2026-12-15, 21:02:43](https://news.ycombinator.com/item?id=50910683) - [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 * [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
-* [2026-12-15, 20:34:56](https://news.ycombinator.com/item?id=50910359) - [Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
 * [2026-12-15, 18:36:08](https://news.ycombinator.com/item?id=50908817) - [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
 * [2026-12-15, 18:02:09](https://news.ycombinator.com/item?id=50908326) - [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
@@ -29,6 +28,7 @@
 * [2026-12-14, 11:43:46](https://news.ycombinator.com/item?id=50888524) - [Trisecting an Angle with Origami](https://plus.maths.org/trisecting-angle-origami)
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
+* [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 * [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why devs shouldn't concatenate translated strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
 ## [Archives](archives/index.md)
