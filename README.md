@@ -26,7 +26,7 @@
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why scientists can't recreate the sound of Stradivarius violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
 * [2026-12-15, 02:48:19](https://news.ycombinator.com/item?id=50900295) - [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/)
-* [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
+* [2026-12-13, 19:37:06](https://news.ycombinator.com/item?id=50880194) - [New Number Theory Results](https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/)
 * [2026-12-13, 07:09:40](https://news.ycombinator.com/item?id=50873534) - [Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
 * [2026-12-12, 21:38:17](https://news.ycombinator.com/item?id=50869955) - [Al Leong, 'Most Killed Man in Hollywood,' Dies at 74](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
