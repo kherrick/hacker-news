@@ -1,12 +1,42 @@
 [
   [
     [
+      "2026-12-16, 00:22:37",
+      "https://news.ycombinator.com/item?id=50912915"
+    ],
+    [
+      "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 00:03:43",
+      "https://news.ycombinator.com/item?id=50912733"
+    ],
+    [
+      "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "https://www.aeaweb.org/articles?id=10.1257/aer.20231366"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 22:07:20",
       "https://news.ycombinator.com/item?id=50911482"
     ],
     [
       "Gemini Decision 2",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 21:57:34",
+      "https://news.ycombinator.com/item?id=50911359"
+    ],
+    [
+      "AI was cheap until we couldn't work without it",
+      "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
     ]
   ],
   [
@@ -71,6 +101,16 @@
   ],
   [
     [
+      "2026-12-15, 18:36:08",
+      "https://news.ycombinator.com/item?id=50908817"
+    ],
+    [
+      "Lyria 4: Evolving music generation into co-production",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 18:02:09",
       "https://news.ycombinator.com/item?id=50908326"
     ],
@@ -91,42 +131,12 @@
   ],
   [
     [
-      "2026-12-15, 17:11:48",
-      "https://news.ycombinator.com/item?id=50907564"
-    ],
-    [
-      "Windows testing 2 new sub system NtBasic and TrustedApp",
-      "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 16:42:00",
-      "https://news.ycombinator.com/item?id=50907117"
-    ],
-    [
-      "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
-      "https://kybersql.com/whitepaper"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 16:32:53",
       "https://news.ycombinator.com/item?id=50906969"
     ],
     [
       "Sprites 2",
       "https://docs.fly.io/sprites/sprites-2/overview"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 16:30:49",
-      "https://news.ycombinator.com/item?id=50906936"
-    ],
-    [
-      "ChatGPT: Chat, Work and Codex now share usage limits",
-      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     ]
   ],
   [
@@ -151,16 +161,6 @@
   ],
   [
     [
-      "2026-12-15, 15:44:26",
-      "https://news.ycombinator.com/item?id=50906326"
-    ],
-    [
-      "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "https://arxiv.org/abs/2612.19018"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 15:31:05",
       "https://news.ycombinator.com/item?id=50906148"
     ],
@@ -171,32 +171,12 @@
   ],
   [
     [
-      "2026-12-15, 15:26:14",
-      "https://news.ycombinator.com/item?id=50906074"
-    ],
-    [
-      "Ask HN: How do I stop getting dumber",
-      "https://news.ycombinator.com/item?id=50906074"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 15:21:50",
       "https://news.ycombinator.com/item?id=50906026"
     ],
     [
       "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
       "https://github.com/cleett/amda"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 15:13:59",
-      "https://news.ycombinator.com/item?id=50905922"
-    ],
-    [
-      "Browser in the Agent API",
-      "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
     ]
   ],
   [
@@ -251,6 +231,16 @@
   ],
   [
     [
+      "2026-12-14, 17:04:12",
+      "https://news.ycombinator.com/item?id=50893021"
+    ],
+    [
+      "The case of the linear key: allkeysgenerator",
+      "https://dram.page/p/allkeysgenerator-weak/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 16:16:28",
       "https://news.ycombinator.com/item?id=50878118"
     ],
@@ -291,12 +281,22 @@
   ],
   [
     [
-      "2026-12-12, 21:46:23",
-      "https://news.ycombinator.com/item?id=50870037"
+      "2026-12-12, 13:23:07",
+      "https://news.ycombinator.com/item?id=50865383"
     ],
     [
-      "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4"
+      "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+      "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 19:00:05",
+      "https://news.ycombinator.com/item?id=50857466"
+    ],
+    [
+      "Why Devs Shouldn't Concatenate Translated Strings",
+      "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings"
     ]
   ]
 ]
