@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 20:58:30](https://news.ycombinator.com/item?id=50926021) - [OpenCode – Degraded Performance](https://opencode.ai/status/)
 * [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone Initiative](https://www.ownyourphone.org/)
@@ -28,7 +29,6 @@
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 * [2026-12-14, 21:31:35](https://news.ycombinator.com/item?id=50897442) - [Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier](https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/)
 * [2026-12-14, 14:58:04](https://news.ycombinator.com/item?id=50890854) - [The visual culture of eating spaghetti](https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti)
-* [2026-12-14, 14:49:08](https://news.ycombinator.com/item?id=50890734) - [Wiki-numbers: Every number in English Wikipedia](https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative)
 * [2026-12-12, 20:38:14](https://news.ycombinator.com/item?id=50869337) - [How Redis Stays Fast with a Single-Threaded Event Loop](https://sushantdhiman.dev/blog/redis-decode-2/)
 
 ## [Archives](archives/index.md)
