@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI Attack Tools Are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+* [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 * [2026-12-16, 01:42:12](https://news.ycombinator.com/item?id=50913660) - [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
 * [2026-12-16, 01:02:34](https://news.ycombinator.com/item?id=50913292) - [Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
 * [2026-12-16, 00:36:57](https://news.ycombinator.com/item?id=50913048) - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)
