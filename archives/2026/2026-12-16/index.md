@@ -8,6 +8,7 @@
 * [2026-12-16, 06:03:57](https://news.ycombinator.com/item?id=50915552) - [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I Don't Want to Brag but I Solved Cell Phones in the Classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 * [2026-12-16, 04:43:43](https://news.ycombinator.com/item?id=50914988) - [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)
+* [2026-12-16, 04:35:52](https://news.ycombinator.com/item?id=50914919) - [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)
 * [2026-12-16, 03:48:44](https://news.ycombinator.com/item?id=50914597) - [MacKenzie Scott donates $1B to Feeding America](https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756)
 * [2026-12-16, 03:48:24](https://news.ycombinator.com/item?id=50914594) - [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI Attack Tools Are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
