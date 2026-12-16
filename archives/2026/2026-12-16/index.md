@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone Initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 19:55:58](https://news.ycombinator.com/item?id=50925118) - [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
