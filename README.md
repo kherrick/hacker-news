@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 17:00:27](https://news.ycombinator.com/item?id=50922351) - [Statular (YC S23) Is Hiring a Founding Engineer](https://www.workatastartup.com/jobs/130698)
 * [2026-12-16, 16:24:50](https://news.ycombinator.com/item?id=50921838) - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 * [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
@@ -10,7 +11,6 @@
 * [2026-12-16, 13:05:07](https://news.ycombinator.com/item?id=50919046) - [OpenAI: Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)
 * [2026-12-16, 12:26:54](https://news.ycombinator.com/item?id=50918608) - [Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b)
 * [2026-12-16, 12:02:30](https://news.ycombinator.com/item?id=50918356) - [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
-* [2026-12-16, 12:00:12](https://news.ycombinator.com/item?id=50918333) - [TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer](https://www.ycombinator.com/companies/truevault)
 * [2026-12-16, 10:19:51](https://news.ycombinator.com/item?id=50917420) - [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
 * [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
 * [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
