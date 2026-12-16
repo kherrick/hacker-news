@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-16, 12:26:54",
+      "https://news.ycombinator.com/item?id=50918608"
+    ],
+    [
+      "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 12:02:30",
+      "https://news.ycombinator.com/item?id=50918356"
+    ],
+    [
+      "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "https://blog.ui.com/article/introducing-unifi-remote"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 12:00:12",
       "https://news.ycombinator.com/item?id=50918333"
     ],
@@ -191,32 +211,12 @@
   ],
   [
     [
-      "2026-12-15, 16:19:24",
-      "https://news.ycombinator.com/item?id=50906767"
-    ],
-    [
-      "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "https://jo3-l.dev/posts/chonky-sdk/"
-    ]
-  ],
-  [
-    [
       "2026-12-15, 16:03:32",
       "https://news.ycombinator.com/item?id=50906571"
     ],
     [
       "Researcher releases iOS zero-day after no response from Apple",
       "https://github.com/lostfnm/hotd0g"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 15:31:05",
-      "https://news.ycombinator.com/item?id=50906148"
-    ],
-    [
-      "ZRuby: A Ruby Implementation in Zig",
-      "https://github.com/tenderlove/zruby"
     ]
   ],
   [
