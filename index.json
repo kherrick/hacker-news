@@ -21,6 +21,16 @@
   ],
   [
     [
+      "2026-12-16, 19:55:58",
+      "https://news.ycombinator.com/item?id=50925118"
+    ],
+    [
+      "Xorg-Server 26.1.0",
+      "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 19:22:42",
       "https://news.ycombinator.com/item?id=50924605"
     ],
@@ -227,16 +237,6 @@
     [
       "Decoupling the Unix Dynamic Linker from the C Library",
       "https://arxiv.org/abs/2612.23815"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 13:05:07",
-      "https://news.ycombinator.com/item?id=50919046"
-    ],
-    [
-      "Dynamic Weird Machine Programming",
-      "https://openai.com/index/dynamic-weird-machine-programming/"
     ]
   ],
   [
