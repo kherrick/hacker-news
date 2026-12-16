@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 03:48:44](https://news.ycombinator.com/item?id=50914597) - [MacKenzie Scott donates $1B to Feeding America](https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756)
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 * [2026-12-16, 01:42:12](https://news.ycombinator.com/item?id=50913660) - [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
 * [2026-12-16, 00:36:57](https://news.ycombinator.com/item?id=50913048) - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)
@@ -23,7 +24,6 @@
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This weight does not spark joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why scientists can't recreate the sound of Stradivarius violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
-* [2026-12-14, 13:32:02](https://news.ycombinator.com/item?id=50889673) - [Understanding the limits of Python function inspection](https://dhruvahuja.me/posts/python-function-inspection/)
 * [2026-12-14, 11:43:46](https://news.ycombinator.com/item?id=50888524) - [Trisecting an Angle with Origami](https://plus.maths.org/trisecting-angle-origami)
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 07:09:40](https://news.ycombinator.com/item?id=50873534) - [Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/)
