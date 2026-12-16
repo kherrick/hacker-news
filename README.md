@@ -11,7 +11,6 @@
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 18:13:35](https://news.ycombinator.com/item?id=50923471) - [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
-* [2026-12-16, 17:53:23](https://news.ycombinator.com/item?id=50923141) - [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/)
 * [2026-12-16, 17:40:07](https://news.ycombinator.com/item?id=50922922) - [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)
 * [2026-12-16, 17:00:27](https://news.ycombinator.com/item?id=50922351) - [Statular (YC S23) Is Hiring a Founding Engineer](https://www.workatastartup.com/jobs/130698)
 * [2026-12-16, 16:53:55](https://news.ycombinator.com/item?id=50922254) - [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)
@@ -30,6 +29,7 @@
 * [2026-12-14, 21:31:35](https://news.ycombinator.com/item?id=50897442) - [Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier](https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/)
 * [2026-12-14, 14:58:04](https://news.ycombinator.com/item?id=50890854) - [The visual culture of eating spaghetti](https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti)
 * [2026-12-14, 14:49:08](https://news.ycombinator.com/item?id=50890734) - [Wiki-numbers: Every number in English Wikipedia](https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative)
+* [2026-12-12, 20:38:14](https://news.ycombinator.com/item?id=50869337) - [How Redis Stays Fast with a Single-Threaded Event Loop](https://sushantdhiman.dev/blog/redis-decode-2/)
 
 ## [Archives](archives/index.md)
 
