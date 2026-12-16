@@ -60,6 +60,7 @@
 * [2026-12-14, 13:59:18](https://news.ycombinator.com/item?id=50890044) - [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)
 * [2026-12-14, 13:47:14](https://news.ycombinator.com/item?id=50889875) - [Falsehoods programmers believe about fonts (2018)](https://github.com/RoelN/Font-Falsehoods)
 * [2026-12-14, 13:32:39](https://news.ycombinator.com/item?id=50889685) - [AI Wealth Is Transforming Philanthropy](https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy)
+* [2026-12-14, 13:32:02](https://news.ycombinator.com/item?id=50889673) - [Understanding the limits of Python function inspection](https://dhruvahuja.me/posts/python-function-inspection/)
 * [2026-12-14, 13:26:22](https://news.ycombinator.com/item?id=50889591) - [Has the tech industry just gone mad?](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/)
 * [2026-12-14, 13:06:50](https://news.ycombinator.com/item?id=50889337) - [Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)
 * [2026-12-14, 12:58:59](https://news.ycombinator.com/item?id=50889233) - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
