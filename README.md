@@ -29,7 +29,7 @@
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
 * [2026-12-12, 23:22:19](https://news.ycombinator.com/item?id=50870960) - [Historic England's Vanishing Archive](https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html)
-* [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why Devs Shouldn't Concatenate Translated Strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
+* [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why devs shouldn't concatenate translated strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
 ## [Archives](archives/index.md)
 
