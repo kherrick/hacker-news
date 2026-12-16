@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 12:26:54](https://news.ycombinator.com/item?id=50918608) - [Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b)
+* [2026-12-16, 12:02:30](https://news.ycombinator.com/item?id=50918356) - [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
 * [2026-12-16, 12:00:12](https://news.ycombinator.com/item?id=50918333) - [TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer](https://www.ycombinator.com/companies/truevault)
 * [2026-12-16, 11:02:32](https://news.ycombinator.com/item?id=50917761) - [10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
 * [2026-12-16, 10:19:51](https://news.ycombinator.com/item?id=50917420) - [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
@@ -19,9 +21,7 @@
 * [2026-12-15, 21:57:34](https://news.ycombinator.com/item?id=50911359) - [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
 * [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
 * [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
-* [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-* [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 02:48:19](https://news.ycombinator.com/item?id=50900295) - [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/)
 * [2026-12-13, 19:37:06](https://news.ycombinator.com/item?id=50880194) - [New Number Theory Results](https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/)
