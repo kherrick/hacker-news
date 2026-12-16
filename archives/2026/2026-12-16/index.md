@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 16:24:50](https://news.ycombinator.com/item?id=50921838) - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+* [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 * [2026-12-16, 15:54:59](https://news.ycombinator.com/item?id=50921426) - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)

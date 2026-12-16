@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 16:24:50](https://news.ycombinator.com/item?id=50921838) - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+* [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 * [2026-12-16, 15:54:59](https://news.ycombinator.com/item?id=50921426) - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
@@ -15,7 +17,6 @@
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 * [2026-12-16, 03:48:24](https://news.ycombinator.com/item?id=50914594) - [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-* [2026-12-16, 00:36:57](https://news.ycombinator.com/item?id=50913048) - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)
 * [2026-12-16, 00:26:59](https://news.ycombinator.com/item?id=50912948) - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-16, 00:03:43](https://news.ycombinator.com/item?id=50912733) - [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
 * [2026-12-15, 22:07:20](https://news.ycombinator.com/item?id=50911482) - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
@@ -29,7 +30,6 @@
 * [2026-12-13, 10:48:16](https://news.ycombinator.com/item?id=50874877) - [Mapping my living room with a toy drone](https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html)
 * [2026-12-13, 10:30:27](https://news.ycombinator.com/item?id=50874729) - [Path to Flying FPV Quads](https://spaq.in/blog/pov-fpv-path)
 * [2026-12-13, 07:04:43](https://news.ycombinator.com/item?id=50873515) - [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio)
-* [2026-12-12, 21:38:17](https://news.ycombinator.com/item?id=50869955) - [Al Leong, 'Most Killed Man in Hollywood,' Dies at 74](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
 
 ## [Archives](archives/index.md)
 
