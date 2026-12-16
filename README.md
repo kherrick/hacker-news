@@ -2,7 +2,6 @@
 
 * [2026-12-16, 01:42:12](https://news.ycombinator.com/item?id=50913660) - [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
 * [2026-12-16, 01:02:34](https://news.ycombinator.com/item?id=50913292) - [Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
-* [2026-12-16, 00:36:57](https://news.ycombinator.com/item?id=50913048) - [An Open Letter and Public Petition to the United States Congress](https://openintelligence.foundation/protect-open-models/)
 * [2026-12-16, 00:26:59](https://news.ycombinator.com/item?id=50912948) - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-16, 00:03:43](https://news.ycombinator.com/item?id=50912733) - [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
 * [2026-12-15, 22:07:20](https://news.ycombinator.com/item?id=50911482) - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
@@ -19,6 +18,7 @@
 * [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 * [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
+* [2026-12-15, 15:21:50](https://news.ycombinator.com/item?id=50906026) - [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)
 * [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This weight does not spark joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
