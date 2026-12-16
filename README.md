@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-16, 09:15:56](https://news.ycombinator.com/item?id=50916885) - [Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
+* [2026-12-16, 09:15:56](https://news.ycombinator.com/item?id=50916885) - [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
 * [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 * [2026-12-16, 04:43:43](https://news.ycombinator.com/item?id=50914988) - [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)
