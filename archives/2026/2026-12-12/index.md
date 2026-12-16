@@ -33,6 +33,7 @@
 * [2026-12-12, 19:23:53](https://news.ycombinator.com/item?id=50868625) - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)
 * [2026-12-12, 19:07:04](https://news.ycombinator.com/item?id=50868442) - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
 * [2026-12-12, 19:00:40](https://news.ycombinator.com/item?id=50868371) - [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)
+* [2026-12-12, 18:54:38](https://news.ycombinator.com/item?id=50868316) - [A one-instruction set computer (OISC)](https://en.wikipedia.org/wiki/One-instruction_set_computer)
 * [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Tesla Megapack: Large-Scale Energy Storage](https://www.tesla.com/megapack)
 * [2026-12-12, 18:53:49](https://news.ycombinator.com/item?id=50868312) - [Introducing Powercore | Tesla Megapack](https://www.youtube.com/watch?v=ttP8a-bwyMs)
 * [2026-12-12, 18:50:08](https://news.ycombinator.com/item?id=50868281) - [Using ESP32 and MicroPython for Low-Cost Industrial Sensor Prototyping](https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping)
