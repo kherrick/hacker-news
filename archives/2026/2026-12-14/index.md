@@ -49,6 +49,7 @@
 * [2026-12-14, 14:57:23](https://news.ycombinator.com/item?id=50890845) - [The Abdication](https://svgraves.com/essays/the-abdication/)
 * [2026-12-14, 14:54:06](https://news.ycombinator.com/item?id=50890802) - [Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
+* [2026-12-14, 14:49:08](https://news.ycombinator.com/item?id=50890734) - [Wiki-numbers: Every number in English Wikipedia](https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative)
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-12-14, 14:44:31](https://news.ycombinator.com/item?id=50890670) - [Docker Stud?](https://dockerstud.io/)
 * [2026-12-14, 14:43:02](https://news.ycombinator.com/item?id=50890645) - [Show HN: I built a multiplayer RTS game using GPT-Astra 6.3](https://www.rtsonline.io/)
