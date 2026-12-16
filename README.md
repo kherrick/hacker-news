@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-16, 23:28:40](https://news.ycombinator.com/item?id=50927814) - [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
 * [2026-12-16, 23:02:25](https://news.ycombinator.com/item?id=50927560) - [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 * [2026-12-16, 20:58:30](https://news.ycombinator.com/item?id=50926021) - [OpenCode – Degraded Performance](https://opencode.ai/status/)
 * [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
@@ -14,7 +15,6 @@
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
-* [2026-12-16, 17:40:07](https://news.ycombinator.com/item?id=50922922) - [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)
 * [2026-12-16, 17:00:27](https://news.ycombinator.com/item?id=50922351) - [Statular (YC S23) Is Hiring a Founding Engineer](https://www.workatastartup.com/jobs/130698)
 * [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
