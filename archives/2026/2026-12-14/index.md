@@ -46,6 +46,7 @@
 * [2026-12-14, 15:14:48](https://news.ycombinator.com/item?id=50891104) - [If Lisp and C made a super-baby](https://x2c-lang.dev/)
 * [2026-12-14, 15:00:08](https://news.ycombinator.com/item?id=50890881) - [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
 * [2026-12-14, 14:59:43](https://news.ycombinator.com/item?id=50890870) - [Yup, it's DNS. Azure DNS experiencing issues](https://azure.status.microsoft/en-gb/status)
+* [2026-12-14, 14:58:04](https://news.ycombinator.com/item?id=50890854) - [The visual culture of eating spaghetti](https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti)
 * [2026-12-14, 14:57:23](https://news.ycombinator.com/item?id=50890845) - [The Abdication](https://svgraves.com/essays/the-abdication/)
 * [2026-12-14, 14:54:06](https://news.ycombinator.com/item?id=50890802) - [Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)
 * [2026-12-14, 14:50:12](https://news.ycombinator.com/item?id=50890747) - [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
