@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 09:57:20](https://news.ycombinator.com/item?id=50917218) - [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore)
 * [2026-12-16, 09:15:56](https://news.ycombinator.com/item?id=50916885) - [Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
 * [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 06:18:59](https://news.ycombinator.com/item?id=50915655) - [ByteDance runs Seedance 2.6 video inference on $30 retired search chips](https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan)
