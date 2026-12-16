@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The End of Anna's Archive](https://annas-archive.gl/)
+* [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 18:42:37](https://news.ycombinator.com/item?id=50923923) - [Claude's Constitution](https://www.anthropic.com/constitution)
 * [2026-12-16, 18:32:44](https://news.ycombinator.com/item?id=50923785) - [You won't find me on LinkedIn anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
 * [2026-12-16, 18:13:35](https://news.ycombinator.com/item?id=50923471) - [Anthropic Economic Index Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
