@@ -51,6 +51,16 @@
   ],
   [
     [
+      "2026-12-16, 19:34:37",
+      "https://news.ycombinator.com/item?id=50924795"
+    ],
+    [
+      "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "https://github.com/ClickHouse/ClickHouse/pull/140426"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 19:22:42",
       "https://news.ycombinator.com/item?id=50924605"
     ],
@@ -147,16 +157,6 @@
     [
       "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
       "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 16:24:50",
-      "https://news.ycombinator.com/item?id=50921838"
-    ],
-    [
-      "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
     ]
   ],
   [
