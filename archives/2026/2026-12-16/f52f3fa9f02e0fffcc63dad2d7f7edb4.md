@@ -1,0 +1,3 @@
+# [Published on 2026-12-16](index.md)
+
+* [2026-12-16, 00:22:37](https://news.ycombinator.com/item?id=50912915) - [Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
