@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-16, 09:15:56",
-      "https://news.ycombinator.com/item?id=50916885"
-    ],
-    [
-      "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
-      "https://twitter.com/ArtificialAnlys/status/2133008110524805444"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 09:09:48",
       "https://news.ycombinator.com/item?id=50916849"
     ],
@@ -197,6 +187,16 @@
     [
       "Fibmalloc, the new fastest general-purpose memory allocator",
       "https://github.com/rfgplk/fibmalloc"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 16:32:53",
+      "https://news.ycombinator.com/item?id=50906969"
+    ],
+    [
+      "Sprites 2",
+      "https://docs.fly.io/sprites/sprites-2/overview"
     ]
   ],
   [
