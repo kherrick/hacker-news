@@ -29,7 +29,7 @@
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 07:09:40](https://news.ycombinator.com/item?id=50873534) - [Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
-* [2026-12-11, 15:40:11](https://news.ycombinator.com/item?id=50854560) - [Grow in the Dark](https://ambrook.com/offrange/environment/grow-in-the-dark)
+* [2026-12-12, 21:38:17](https://news.ycombinator.com/item?id=50869955) - [Al Leong, 'Most Killed Man in Hollywood,' Dies at 74](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
 
 ## [Archives](archives/index.md)
 

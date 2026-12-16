@@ -13,6 +13,7 @@
 * [2026-12-12, 21:58:41](https://news.ycombinator.com/item?id=50870150) - [Using Metadata in RTF](https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/)
 * [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 * [2026-12-12, 21:44:48](https://news.ycombinator.com/item?id=50870018) - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+* [2026-12-12, 21:38:17](https://news.ycombinator.com/item?id=50869955) - [Al Leong, 'Most Killed Man in Hollywood,' Dies at 74](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
 * [2026-12-12, 21:36:41](https://news.ycombinator.com/item?id=50869932) - [Ask HN: How unsafe are old devices?](https://news.ycombinator.com/item?id=50869932)
 * [2026-12-12, 21:35:37](https://news.ycombinator.com/item?id=50869920) - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
 * [2026-12-12, 21:20:04](https://news.ycombinator.com/item?id=50869744) - [Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles](https://github.com/sblantipodi/firefly_luciferin)
