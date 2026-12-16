@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-16, 18:42:37](https://news.ycombinator.com/item?id=50923923) - [Claude's Constitution](https://www.anthropic.com/constitution)
 * [2026-12-16, 18:32:44](https://news.ycombinator.com/item?id=50923785) - [You won't find me on LinkedIn anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
+* [2026-12-16, 17:57:20](https://news.ycombinator.com/item?id=50923220) - [Hebrew Wikipedia's Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
 * [2026-12-16, 17:53:23](https://news.ycombinator.com/item?id=50923141) - [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/)
 * [2026-12-16, 17:40:07](https://news.ycombinator.com/item?id=50922922) - [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)
