@@ -111,16 +111,6 @@
   ],
   [
     [
-      "2026-12-16, 17:53:23",
-      "https://news.ycombinator.com/item?id=50923141"
-    ],
-    [
-      "Toronto approves one-year data centre moratorium",
-      "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 17:40:07",
       "https://news.ycombinator.com/item?id=50922922"
     ],
@@ -297,6 +287,16 @@
     [
       "Wiki-numbers: Every number in English Wikipedia",
       "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative"
+    ]
+  ],
+  [
+    [
+      "2026-12-12, 20:38:14",
+      "https://news.ycombinator.com/item?id=50869337"
+    ],
+    [
+      "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "https://sushantdhiman.dev/blog/redis-decode-2/"
     ]
   ]
 ]
