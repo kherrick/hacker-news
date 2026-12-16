@@ -23,7 +23,7 @@
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 * [2026-12-16, 00:26:59](https://news.ycombinator.com/item?id=50912948) - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 22:07:20](https://news.ycombinator.com/item?id=50911482) - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-* [2026-12-15, 19:14:36](https://news.ycombinator.com/item?id=50909348) - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+* [2026-12-15, 20:48:44](https://news.ycombinator.com/item?id=50910525) - [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 * [2026-12-14, 14:58:04](https://news.ycombinator.com/item?id=50890854) - [The visual culture of eating spaghetti](https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti)
 * [2026-12-14, 14:49:08](https://news.ycombinator.com/item?id=50890734) - [Wiki-numbers: Every number in English Wikipedia](https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative)
