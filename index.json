@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-16, 06:18:59",
-      "https://news.ycombinator.com/item?id=50915655"
-    ],
-    [
-      "ByteDance runs Seedance 2.6 video inference on $30 retired search chips",
-      "https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 04:54:00",
       "https://news.ycombinator.com/item?id=50915069"
     ],
@@ -257,6 +247,16 @@
     [
       "The 'magical' Shell history: Atuin",
       "https://swissmakers.ch/en/shell-history-atuin/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 13:32:02",
+      "https://news.ycombinator.com/item?id=50889673"
+    ],
+    [
+      "Understanding the limits of Python function inspection",
+      "https://dhruvahuja.me/posts/python-function-inspection/"
     ]
   ],
   [
