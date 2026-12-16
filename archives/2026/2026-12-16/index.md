@@ -5,7 +5,9 @@
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
 * [2026-12-16, 17:57:20](https://news.ycombinator.com/item?id=50923220) - [Hebrew Wikipedia's Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
+* [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
 * [2026-12-16, 17:53:23](https://news.ycombinator.com/item?id=50923141) - [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/)
+* [2026-12-16, 17:40:07](https://news.ycombinator.com/item?id=50922922) - [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)
 * [2026-12-16, 17:29:10](https://news.ycombinator.com/item?id=50922761) - [I Believe Anthropic Is Not Trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy)
 * [2026-12-16, 17:10:35](https://news.ycombinator.com/item?id=50922488) - [Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)
 * [2026-12-16, 17:00:27](https://news.ycombinator.com/item?id=50922351) - [Statular (YC S23) Is Hiring a Founding Engineer](https://www.workatastartup.com/jobs/130698)
