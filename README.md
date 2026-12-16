@@ -2,6 +2,7 @@
 
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone Initiative](https://www.ownyourphone.org/)
+* [2026-12-16, 19:55:58](https://news.ycombinator.com/item?id=50925118) - [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
 * [2026-12-16, 19:22:42](https://news.ycombinator.com/item?id=50924605) - [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
 * [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 * [2026-12-16, 19:15:05](https://news.ycombinator.com/item?id=50924467) - [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
@@ -23,7 +24,6 @@
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-16, 14:01:47](https://news.ycombinator.com/item?id=50919789) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
-* [2026-12-16, 13:05:07](https://news.ycombinator.com/item?id=50919046) - [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)
 * [2026-12-16, 12:02:30](https://news.ycombinator.com/item?id=50918356) - [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
 * [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
