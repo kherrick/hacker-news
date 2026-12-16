@@ -74,6 +74,7 @@
 * [2026-12-14, 11:23:15](https://news.ycombinator.com/item?id=50888384) - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-14, 11:12:09](https://news.ycombinator.com/item?id=50888309) - [Show HN: Polyhedron nets, rearrange and fold in SVG+JS](https://erdos.dev/polyhedra/#cuboctahedron)
 * [2026-12-14, 10:40:24](https://news.ycombinator.com/item?id=50888073) - [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+* [2026-12-14, 10:22:52](https://news.ycombinator.com/item?id=50887950) - [WD TrackFlex switches between conventional and shingled capacity levels](https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256)
 * [2026-12-14, 09:21:01](https://news.ycombinator.com/item?id=50887502) - [Polish Diacritics: How To?](https://www.twardoch.com/download/polishhowto/index.html)
 * [2026-12-14, 08:18:11](https://news.ycombinator.com/item?id=50887013) - [An Update from Woolworths Group](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html)
 * [2026-12-14, 07:44:01](https://news.ycombinator.com/item?id=50886729) - [Leaving Their Markt: Hamburg's Old Markets](https://alsterrunde.com/leaving-their-markt-hamburgs-old-markets/)
