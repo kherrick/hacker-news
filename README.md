@@ -19,6 +19,7 @@
 * [2026-12-15, 16:19:24](https://news.ycombinator.com/item?id=50906767) - [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 * [2026-12-15, 16:03:32](https://news.ycombinator.com/item?id=50906571) - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 * [2026-12-15, 15:31:05](https://news.ycombinator.com/item?id=50906148) - [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
+* [2026-12-15, 15:21:50](https://news.ycombinator.com/item?id=50906026) - [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)
 * [2026-12-15, 15:10:39](https://news.ycombinator.com/item?id=50905886) - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This weight does not spark joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
@@ -28,7 +29,6 @@
 * [2026-12-14, 11:43:46](https://news.ycombinator.com/item?id=50888524) - [Trisecting an Angle with Origami](https://plus.maths.org/trisecting-angle-origami)
 * [2026-12-13, 14:57:56](https://news.ycombinator.com/item?id=50877143) - [I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 * [2026-12-13, 01:53:21](https://news.ycombinator.com/item?id=50872035) - [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
-* [2026-12-12, 21:46:23](https://news.ycombinator.com/item?id=50870037) - [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 * [2026-12-11, 19:00:05](https://news.ycombinator.com/item?id=50857466) - [Why devs shouldn't concatenate translated strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)
 
 ## [Archives](archives/index.md)
