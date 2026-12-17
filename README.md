@@ -1,9 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 19:32:04](https://news.ycombinator.com/item?id=50941241) - [macOS Binaries for FFmpeg](https://github.com/jauderho/ffmpeg4apple)
 * [2026-12-17, 19:02:31](https://news.ycombinator.com/item?id=50940786) - [Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/)
 * [2026-12-17, 18:33:57](https://news.ycombinator.com/item?id=50940325) - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 * [2026-12-17, 18:30:56](https://news.ycombinator.com/item?id=50940265) - [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high)
-* [2026-12-17, 17:45:38](https://news.ycombinator.com/item?id=50939470) - [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 * [2026-12-17, 17:40:40](https://news.ycombinator.com/item?id=50939388) - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
@@ -22,14 +22,14 @@
 * [2026-12-17, 07:21:02](https://news.ycombinator.com/item?id=50932152) - [Bumbition – An alternative route to success in life](https://www.noahpinion.blog/p/bumbition)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
-* [2026-12-16, 23:44:46](https://news.ycombinator.com/item?id=50927980) - [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
-* [2026-12-16, 22:05:48](https://news.ycombinator.com/item?id=50926931) - [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)
+* [2026-12-16, 23:36:45](https://news.ycombinator.com/item?id=50927911) - [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides)
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 20:09:00](https://news.ycombinator.com/item?id=50925327) - [Why is YouTube buffering on my 2 Gbps fiber?](https://cabrinha.engineering/writing/why-is-youtube-buffering/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 19:45:53](https://news.ycombinator.com/item?id=50924956) - [Real-time dreamy cloudscapes with volumetric raymarching (2023)](https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
 * [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
+* [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 
 ## [Archives](archives/index.md)
 
