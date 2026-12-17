@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-17, 19:02:31](https://news.ycombinator.com/item?id=50940786) - [Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/)
+* [2026-12-17, 19:02:31](https://news.ycombinator.com/item?id=50940786) - [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
 * [2026-12-17, 18:33:57](https://news.ycombinator.com/item?id=50940325) - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 * [2026-12-17, 17:58:11](https://news.ycombinator.com/item?id=50939678) - [Ask HN: How should I securely shred documents now?](https://news.ycombinator.com/item?id=50939678)
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
