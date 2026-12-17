@@ -49,6 +49,7 @@
 * [2026-12-12, 17:52:08](https://news.ycombinator.com/item?id=50867684) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
 * [2026-12-12, 17:42:47](https://news.ycombinator.com/item?id=50867581) - [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-12, 17:18:07](https://news.ycombinator.com/item?id=50867333) - [Go talks catalog: Explore Go conference talks](https://talks.antonz.org/)
+* [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the Largest Crab Aggregations Ever Recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
 * [2026-12-12, 17:04:55](https://news.ycombinator.com/item?id=50867211) - [A critical Home Assistant bug](https://lwn.net/Articles/1113166/)
 * [2026-12-12, 17:02:50](https://news.ycombinator.com/item?id=50867196) - [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)

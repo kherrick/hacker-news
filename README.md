@@ -24,12 +24,12 @@
 * [2026-12-16, 16:00:10](https://news.ycombinator.com/item?id=50921498) - [What's using all my System Data on iOS?](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-* [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 * [2026-12-16, 12:02:30](https://news.ycombinator.com/item?id=50918356) - [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
 * [2026-12-14, 21:31:35](https://news.ycombinator.com/item?id=50897442) - [Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier](https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/)
 * [2026-12-14, 14:33:09](https://news.ycombinator.com/item?id=50890523) - [A quant with their own book: a story of a trading team](https://bhft.com/blog/quant-with-their-own-book)
 * [2026-12-14, 04:59:19](https://news.ycombinator.com/item?id=50885457) - [Rilke in Spain and the Spirit World](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/)
 * [2026-12-13, 08:16:41](https://news.ycombinator.com/item?id=50873899) - [What Is Entropy? A Measure of Just How Little We Know](https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/)
+* [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the Largest Crab Aggregations Ever Recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 
 ## [Archives](archives/index.md)
 
