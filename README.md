@@ -25,7 +25,7 @@
 * [2026-12-16, 16:00:10](https://news.ycombinator.com/item?id=50921498) - [What's using all my System Data on iOS?](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-* [2026-12-15, 11:34:29](https://news.ycombinator.com/item?id=50903571) - [Your Postmortems Are Your Best Eval Set](https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/)
+* [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 * [2026-12-14, 04:59:19](https://news.ycombinator.com/item?id=50885457) - [Rilke in Spain and the Spirit World](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/)
 * [2026-12-13, 08:16:41](https://news.ycombinator.com/item?id=50873899) - [What Is Entropy? A Measure of Just How Little We Know](https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/)

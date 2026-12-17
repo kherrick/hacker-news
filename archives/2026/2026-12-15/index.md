@@ -49,6 +49,7 @@
 * [2026-12-15, 07:16:05](https://news.ycombinator.com/item?id=50901877) - [Open 486](https://open486.com/)
 * [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
 * [2026-12-15, 04:34:04](https://news.ycombinator.com/item?id=50900996) - [Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)
+* [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-15, 02:48:19](https://news.ycombinator.com/item?id=50900295) - [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/)
 * [2026-12-15, 01:44:10](https://news.ycombinator.com/item?id=50899866) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-15, 01:41:33](https://news.ycombinator.com/item?id=50899849) - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
