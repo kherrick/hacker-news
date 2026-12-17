@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
 * [2026-12-17, 17:56:25](https://news.ycombinator.com/item?id=50939643) - [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash)
+* [2026-12-17, 17:45:38](https://news.ycombinator.com/item?id=50939470) - [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password Autofill Leaked Name, Email and Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak)
 * [2026-12-17, 17:40:40](https://news.ycombinator.com/item?id=50939388) - [1Password incident fake interview to production in 21 minutes](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
@@ -16,6 +17,7 @@
 * [2026-12-17, 16:38:20](https://news.ycombinator.com/item?id=50938432) - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
 * [2026-12-17, 16:38:05](https://news.ycombinator.com/item?id=50938426) - [Cloudflare warrant cannary last updated 2024](https://www.cloudflare.com/transparency/rss.xml)
 * [2026-12-17, 16:29:24](https://news.ycombinator.com/item?id=50938286) - [US population sees sharp decline in growth as more leave country than enter](https://www.bbc.com/news/articles/cq4gnn299rddo)
+* [2026-12-17, 16:17:13](https://news.ycombinator.com/item?id=50938087) - [Is it time to build a new Vulkan runtime?](https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/)
 * [2026-12-17, 16:05:10](https://news.ycombinator.com/item?id=50937919) - [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
 * [2026-12-17, 15:52:14](https://news.ycombinator.com/item?id=50937717) - [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
 * [2026-12-17, 15:30:01](https://news.ycombinator.com/item?id=50937281) - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
