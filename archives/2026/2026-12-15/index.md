@@ -40,6 +40,7 @@
 * [2026-12-15, 14:54:02](https://news.ycombinator.com/item?id=50905672) - [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 * [2026-12-15, 14:53:59](https://news.ycombinator.com/item?id=50905670) - [A Programmable Firewall for Linux](https://pfw.sh/)
 * [2026-12-15, 14:53:47](https://news.ycombinator.com/item?id=50905666) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
+* [2026-12-15, 14:01:56](https://news.ycombinator.com/item?id=50904975) - [The Oldest Digital Signature (Hash-based signatures, part 1)](https://upcoder.com/23/the-oldest-digital-signature/)
 * [2026-12-15, 13:15:48](https://news.ycombinator.com/item?id=50904434) - [REO reveals three different trucks under $29,000](https://reotrucks.com/#lineup)
 * [2026-12-15, 12:03:46](https://news.ycombinator.com/item?id=50903761) - [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse)
 * [2026-12-15, 11:56:19](https://news.ycombinator.com/item?id=50903708) - [A place to find type samples from non-Latin scripts](https://www.w3.org/International/type-samples/)
