@@ -13,7 +13,6 @@
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 19:56:01](https://news.ycombinator.com/item?id=50925121) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php)
-* [2026-12-16, 19:55:58](https://news.ycombinator.com/item?id=50925118) - [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
 * [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
@@ -29,6 +28,7 @@
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 * [2026-12-13, 06:53:53](https://news.ycombinator.com/item?id=50873453) - [An Olive Harvest in England](https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9)
+* [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the largest crab aggregations ever recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 * [2026-12-12, 15:31:38](https://news.ycombinator.com/item?id=50866380) - [Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion)
 
 ## [Archives](archives/index.md)
