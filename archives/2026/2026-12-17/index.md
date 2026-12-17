@@ -4,5 +4,6 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 * [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
 * [2026-12-17, 00:04:32](https://news.ycombinator.com/item?id=50928210) - [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
