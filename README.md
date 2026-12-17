@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-17, 08:09:41](https://news.ycombinator.com/item?id=50932572) - [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
+* [2026-12-17, 08:01:56](https://news.ycombinator.com/item?id=50932503) - [Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 * [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
@@ -22,7 +23,6 @@
 * [2026-12-16, 16:00:10](https://news.ycombinator.com/item?id=50921498) - [What's using all my System Data on iOS?](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-* [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
 * [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
