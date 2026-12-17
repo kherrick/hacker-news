@@ -47,6 +47,7 @@
 * [2026-12-15, 11:12:29](https://news.ycombinator.com/item?id=50903429) - [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
 * [2026-12-15, 08:37:12](https://news.ycombinator.com/item?id=50902382) - [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 * [2026-12-15, 07:16:05](https://news.ycombinator.com/item?id=50901877) - [Open 486](https://open486.com/)
+* [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
 * [2026-12-15, 06:54:54](https://news.ycombinator.com/item?id=50901760) - [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
 * [2026-12-15, 04:34:04](https://news.ycombinator.com/item?id=50900996) - [Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/)
