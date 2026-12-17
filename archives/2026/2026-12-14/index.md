@@ -89,6 +89,7 @@
 * [2026-12-14, 05:34:22](https://news.ycombinator.com/item?id=50885734) - [High Disruption WhatsApp Business API](https://metastatus.com/)
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortoiseGit for Everyone](https://github.com/TurkeyMan/tortilla)
 * [2026-12-14, 05:10:43](https://news.ycombinator.com/item?id=50885546) - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
+* [2026-12-14, 04:59:19](https://news.ycombinator.com/item?id=50885457) - [Rilke in Spain and the Spirit World](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/)
 * [2026-12-14, 04:45:40](https://news.ycombinator.com/item?id=50885345) - [Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)
 * [2026-12-14, 03:58:33](https://news.ycombinator.com/item?id=50884989) - [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
 * [2026-12-14, 03:13:49](https://news.ycombinator.com/item?id=50884634) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
