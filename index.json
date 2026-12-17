@@ -1,12 +1,32 @@
 [
   [
     [
+      "2026-12-17, 14:24:52",
+      "https://news.ycombinator.com/item?id=50936183"
+    ],
+    [
+      "Bill C-22's passage is a generational mistake",
+      "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 14:22:02",
       "https://news.ycombinator.com/item?id=50936130"
     ],
     [
       "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 14:18:13",
+      "https://news.ycombinator.com/item?id=50936068"
+    ],
+    [
+      "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "https://news.ycombinator.com/item?id=50936068"
     ]
   ],
   [
@@ -131,16 +151,6 @@
   ],
   [
     [
-      "2026-12-16, 20:31:53",
-      "https://news.ycombinator.com/item?id=50925648"
-    ],
-    [
-      "Muse Ember 1.1",
-      "https://dev.meta.ai/models/muse-ember"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 20:07:25",
       "https://news.ycombinator.com/item?id=50925298"
     ],
@@ -217,16 +227,6 @@
     [
       "Allstate has been attacked almost continuously by AI tools",
       "https://www.allstate.com/serviceupdate"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 16:00:10",
-      "https://news.ycombinator.com/item?id=50921498"
-    ],
-    [
-      "What's using all my System Data on iOS?",
-      "https://sebastian.io/blog/tracking-ios-storage-system-data"
     ]
   ],
   [
