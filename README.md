@@ -19,6 +19,7 @@
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
+* [2026-12-16, 17:00:27](https://news.ycombinator.com/item?id=50922351) - [Statular (YC S23) Is Hiring a Founding Engineer](https://www.workatastartup.com/jobs/130698)
 * [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [2026-12-16, 16:22:03](https://news.ycombinator.com/item?id=50921788) - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 * [2026-12-16, 16:03:28](https://news.ycombinator.com/item?id=50921547) - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
@@ -28,7 +29,6 @@
 * [2026-12-15, 11:34:29](https://news.ycombinator.com/item?id=50903571) - [Your Postmortems Are Your Best Eval Set](https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/)
 * [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 * [2026-12-14, 04:59:19](https://news.ycombinator.com/item?id=50885457) - [Rilke in Spain and the Spirit World](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/)
-* [2026-12-13, 08:16:41](https://news.ycombinator.com/item?id=50873899) - [What Is Entropy? A Measure of Just How Little We Know](https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/)
 * [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the Largest Crab Aggregations Ever Recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 
 ## [Archives](archives/index.md)
