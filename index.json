@@ -71,16 +71,6 @@
   ],
   [
     [
-      "2026-12-16, 20:19:19",
-      "https://news.ycombinator.com/item?id=50925475"
-    ],
-    [
-      "Evaluating AI agents on open-ended computer architecture design",
-      "https://arxiv.org/abs/2612.21142"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 20:07:25",
       "https://news.ycombinator.com/item?id=50925298"
     ],
@@ -257,6 +247,16 @@
     [
       "Finding Shakespeare in a Haystack",
       "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 14:01:47",
+      "https://news.ycombinator.com/item?id=50919789"
+    ],
+    [
+      "Decoupling the Unix Dynamic Linker from the C Library",
+      "https://arxiv.org/abs/2612.23815"
     ]
   ],
   [
