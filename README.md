@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 * [2026-12-17, 16:38:20](https://news.ycombinator.com/item?id=50938432) - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
-* [2026-12-17, 16:38:05](https://news.ycombinator.com/item?id=50938426) - [Cloudflare warrant cannary last updated 2024](https://www.cloudflare.com/transparency/rss.xml)
+* [2026-12-17, 16:38:05](https://news.ycombinator.com/item?id=50938426) - [**INCORRECT** <s>Cloudflare warrant cannary last updated 2024</s>](https://www.cloudflare.com/transparency/rss.xml)
 * [2026-12-17, 16:05:10](https://news.ycombinator.com/item?id=50937919) - [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
 * [2026-12-17, 15:52:14](https://news.ycombinator.com/item?id=50937717) - [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
 * [2026-12-17, 15:30:01](https://news.ycombinator.com/item?id=50937281) - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
@@ -25,7 +26,6 @@
 * [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
-* [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
