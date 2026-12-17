@@ -22,6 +22,7 @@
 * [2026-12-17, 12:12:01](https://news.ycombinator.com/item?id=50934614) - [UK House of Lords to be replaced with elected Senate](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
+* [2026-12-17, 05:46:36](https://news.ycombinator.com/item?id=50931295) - [Crickets: Messages over Sound](https://crickets.256.fi/)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
 * [2026-12-17, 00:17:40](https://news.ycombinator.com/item?id=50928360) - [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
 * [2026-12-16, 23:36:45](https://news.ycombinator.com/item?id=50927911) - [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides)
@@ -29,7 +30,6 @@
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
-* [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 
 ## [Archives](archives/index.md)
 
