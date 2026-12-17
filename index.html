@@ -141,11 +141,11 @@
             <h4>
               <span>2026-12-17 @ 21:33:07</span
               ><span class="points-container"
-                >Points: <span class="points">35</span></span
+                >Points: <span class="points">44</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50943084"
                   >Comments</a
-                ><span class="descendants">: 23</span></span
+                ><span class="descendants">: 34</span></span
               >
             </h4>
           </section>
@@ -178,11 +178,11 @@
             <h4>
               <span>2026-12-17 @ 20:44:55</span
               ><span class="points-container"
-                >Points: <span class="points">112</span></span
+                >Points: <span class="points">126</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50942394"
                   >Comments</a
-                ><span class="descendants">: 22</span></span
+                ><span class="descendants">: 25</span></span
               >
             </h4>
           </section>
@@ -197,13 +197,147 @@
             <h4>
               <span>2026-12-17 @ 20:30:57</span
               ><span class="points-container"
-                >Points: <span class="points">33</span></span
+                >Points: <span class="points">37</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50942178"
                   >Comments</a
                 ><span class="descendants">: 3</span></span
               >
             </h4>
+          </section>
+        </section>
+        <section id="50941287">
+          <h3>
+            <a class="item" href="https://whiteboard.build/"
+              >Show HN: Whiteboard (YC W26) – code review for the 10k-line PR</a
+            >
+          </h3>
+          <section>
+            <h4>
+              <span>2026-12-17 @ 19:35:30</span
+              ><span class="points-container"
+                >Points: <span class="points">14</span></span
+              ><span class="descendants-container"
+                ><a href="https://news.ycombinator.com/item?id=50941287"
+                  >Comments</a
+                ><span class="descendants">: 2</span></span
+              >
+            </h4>
+            <div class="text">
+              <p>
+                Each Whiteboard starts with videos and diagrams focusing on
+                software architecture. You can click each diagram to zoom down
+                to the actual line-by-line diff, like you might do on a map.
+                Since it's quite a visual tool, our website has a bunch of
+                examples you can peruse:
+                <a href="https://whiteboard.build">https://whiteboard.build</a>.
+              </p>
+              <p>
+                We built Whiteboard for ourselves. Despite using AI coding and
+                code review tools, like CodeRabbit or Greptile, we still found
+                it difficult to pass Mitchell Hashimoto's "whiteboard test":
+                could you sit down, whiteboard out your system, and defend its
+                design decisions [2]?
+              </p>
+              <p>
+                To solve this problem, we previously built an open-source
+                desktop app [3] to help developers understand their AI-generated
+                code. We discovered that a lot of folks were using it to
+                understand their coworker's changes instead, including changes
+                from less technical teammates like FDEs and PMs. So we rebuilt
+                Whiteboard as a multiplayer tool in the cloud.
+              </p>
+              <p>
+                Instead of a vanilla 'git push', your agent uses the whiteboard
+                CLI or MCP to push up agent traces and verification evidence
+                alongside code. Then, you can watch your agent use our APIs to
+                sketch out an interactive walkthrough to describe its work, or
+                you can use our hosted agent to build the walkthrough for you.
+                There are a few rules that govern this process:
+              </p>
+              <p>
+                1. When agents create diagrams and animations in Whiteboard,
+                they must link it to the code underneath
+              </p>
+              <p>
+                2. when making claims about requirements or design decisions,
+                agents need to link sources of evidence, like the specific
+                instructions you gave them in a session
+              </p>
+              <p>
+                Developers at companies like Brilliant and Fieldguide are using
+                Whiteboard where traditional code review processes don't scale
+                (in our experience). Here are some examples:
+              </p>
+              <p>
+                1. <i>connecting user impact to code</i>: you can scrub through
+                a video of a user interacting with your app and follow the
+                corresponding codepaths through your codebase, from frontend to
+                backend [4]
+              </p>
+              <p>
+                2. <i>process contributions from non-technical teammates</i>: as
+                PMs, FDEs, and sales start shipping code, engineers use
+                Whiteboard to understand what changed and why.
+              </p>
+              <p>
+                3.
+                <i
+                  >stay on top of changes to your codebase as it evolves
+                  quickly</i
+                >: some folks use Whiteboards as living documentation. Others
+                periodically generate a Whiteboard “digest” covering everything
+                that's changed in their codebase since they last looked
+              </p>
+              <p>
+                Try it out! It's a work in progress, so any feedback is
+                appreciated. You can sign in to Whiteboard with Github and it
+                supports all of the usual flows you're used to (commenting,
+                approving, etc.). It supports auth via Github app or via
+                individual token, so you can still use Whiteboard even if your
+                team doesn't yet.
+              </p>
+              <p>
+                To get it working on your own repo, start at our website (<a
+                  href="https://whiteboard.build"
+                  >https://whiteboard.build</a
+                >) or quickstart (<a
+                  href="https://docs.whiteboard.build/quick-start"
+                  >https://docs.whiteboard.build/quick-start</a
+                >). Looking forward to your comments and thoughts!
+              </p>
+              <p>
+                [1]
+                <a
+                  href="https://www.anthropic.com/research/redesigning-source-control"
+                  >https://www.anthropic.com/research/redesigning-source-contro...</a
+                >
+                (specifically 'Antique')
+              </p>
+              <p>
+                [2]
+                <a
+                  href="https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20"
+                  >https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAg...</a
+                >
+              </p>
+              <p>
+                [3]
+                <a href="https://news.ycombinator.com/item?id=49833867"
+                  >https://news.ycombinator.com/item?id=49833867</a
+                >
+                +
+                <a href="https://github.com/devdotfast/whiteboard"
+                  >https://github.com/devdotfast/whiteboard</a
+                >
+              </p>
+              <p>
+                [4]
+                <a href="https://whiteboard.build/#features/verification"
+                  >https://whiteboard.build/#features/verification</a
+                >
+              </p>
+            </div>
           </section>
         </section>
         <section id="50940786">
@@ -216,7 +350,7 @@
             <h4>
               <span>2026-12-17 @ 19:02:31</span
               ><span class="points-container"
-                >Points: <span class="points">65</span></span
+                >Points: <span class="points">69</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50940786"
                   >Comments</a
@@ -235,11 +369,11 @@
             <h4>
               <span>2026-12-17 @ 18:33:57</span
               ><span class="points-container"
-                >Points: <span class="points">630</span></span
+                >Points: <span class="points">644</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50940325"
                   >Comments</a
-                ><span class="descendants">: 188</span></span
+                ><span class="descendants">: 189</span></span
               >
             </h4>
           </section>
@@ -256,11 +390,11 @@
             <h4>
               <span>2026-12-17 @ 17:43:42</span
               ><span class="points-container"
-                >Points: <span class="points">195</span></span
+                >Points: <span class="points">200</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50939439"
                   >Comments</a
-                ><span class="descendants">: 100</span></span
+                ><span class="descendants">: 104</span></span
               >
             </h4>
           </section>
@@ -275,11 +409,11 @@
             <h4>
               <span>2026-12-17 @ 17:08:18</span
               ><span class="points-container"
-                >Points: <span class="points">133</span></span
+                >Points: <span class="points">134</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50938897"
                   >Comments</a
-                ><span class="descendants">: 57</span></span
+                ><span class="descendants">: 58</span></span
               >
             </h4>
           </section>
@@ -294,11 +428,11 @@
             <h4>
               <span>2026-12-17 @ 17:05:34</span
               ><span class="points-container"
-                >Points: <span class="points">385</span></span
+                >Points: <span class="points">391</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50938868"
                   >Comments</a
-                ><span class="descendants">: 222</span></span
+                ><span class="descendants">: 228</span></span
               >
             </h4>
           </section>
@@ -319,7 +453,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50938459"
                   >Comments</a
-                ><span class="descendants">: 54</span></span
+                ><span class="descendants">: 55</span></span
               >
             </h4>
           </section>
@@ -334,7 +468,7 @@
             <h4>
               <span>2026-12-17 @ 15:17:25</span
               ><span class="points-container"
-                >Points: <span class="points">158</span></span
+                >Points: <span class="points">159</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50937027"
                   >Comments</a
@@ -353,11 +487,11 @@
             <h4>
               <span>2026-12-17 @ 15:01:06</span
               ><span class="points-container"
-                >Points: <span class="points">715</span></span
+                >Points: <span class="points">722</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50936753"
                   >Comments</a
-                ><span class="descendants">: 401</span></span
+                ><span class="descendants">: 405</span></span
               >
             </h4>
           </section>
@@ -373,7 +507,7 @@
             <h4>
               <span>2026-12-17 @ 14:31:16</span
               ><span class="points-container"
-                >Points: <span class="points">27</span></span
+                >Points: <span class="points">28</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50936289"
                   >Comments</a
@@ -429,11 +563,11 @@
             <h4>
               <span>2026-12-17 @ 14:24:52</span
               ><span class="points-container"
-                >Points: <span class="points">1085</span></span
+                >Points: <span class="points">1097</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50936183"
                   >Comments</a
-                ><span class="descendants">: 292</span></span
+                ><span class="descendants">: 297</span></span
               >
             </h4>
             <div class="text">
@@ -472,11 +606,11 @@
             <h4>
               <span>2026-12-17 @ 14:24:41</span
               ><span class="points-container"
-                >Points: <span class="points">561</span></span
+                >Points: <span class="points">564</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50936177"
                   >Comments</a
-                ><span class="descendants">: 217</span></span
+                ><span class="descendants">: 218</span></span
               >
             </h4>
             <div class="text">
@@ -538,7 +672,7 @@
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50936130"
                   >Comments</a
-                ><span class="descendants">: 76</span></span
+                ><span class="descendants">: 77</span></span
               >
             </h4>
           </section>
@@ -553,11 +687,11 @@
             <h4>
               <span>2026-12-17 @ 14:05:39</span
               ><span class="points-container"
-                >Points: <span class="points">56</span></span
+                >Points: <span class="points">58</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50935913"
                   >Comments</a
-                ><span class="descendants">: 5</span></span
+                ><span class="descendants">: 7</span></span
               >
             </h4>
             <div class="text">
@@ -577,11 +711,11 @@
             <h4>
               <span>2026-12-17 @ 12:12:01</span
               ><span class="points-container"
-                >Points: <span class="points">148</span></span
+                >Points: <span class="points">151</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50934614"
                   >Comments</a
-                ><span class="descendants">: 141</span></span
+                ><span class="descendants">: 145</span></span
               >
             </h4>
           </section>
@@ -598,11 +732,11 @@
             <h4>
               <span>2026-12-17 @ 09:30:01</span
               ><span class="points-container"
-                >Points: <span class="points">103</span></span
+                >Points: <span class="points">109</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50933214"
                   >Comments</a
-                ><span class="descendants">: 51</span></span
+                ><span class="descendants">: 57</span></span
               >
             </h4>
             <div class="text">
@@ -621,11 +755,11 @@
             <h4>
               <span>2026-12-17 @ 09:18:12</span
               ><span class="points-container"
-                >Points: <span class="points">658</span></span
+                >Points: <span class="points">659</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50933107"
                   >Comments</a
-                ><span class="descendants">: 309</span></span
+                ><span class="descendants">: 311</span></span
               >
             </h4>
             <div class="text">
@@ -643,11 +777,11 @@
             <h4>
               <span>2026-12-17 @ 07:21:02</span
               ><span class="points-container"
-                >Points: <span class="points">92</span></span
+                >Points: <span class="points">94</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50932152"
                   >Comments</a
-                ><span class="descendants">: 58</span></span
+                ><span class="descendants">: 60</span></span
               >
             </h4>
           </section>
@@ -664,11 +798,11 @@
             <h4>
               <span>2026-12-17 @ 05:55:27</span
               ><span class="points-container"
-                >Points: <span class="points">334</span></span
+                >Points: <span class="points">341</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50931374"
                   >Comments</a
-                ><span class="descendants">: 244</span></span
+                ><span class="descendants">: 249</span></span
               >
             </h4>
             <div class="text">
@@ -691,11 +825,11 @@
             <h4>
               <span>2026-12-17 @ 04:44:07</span
               ><span class="points-container"
-                >Points: <span class="points">249</span></span
+                >Points: <span class="points">252</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50930817"
                   >Comments</a
-                ><span class="descendants">: 63</span></span
+                ><span class="descendants">: 67</span></span
               >
             </h4>
             <div class="text">
@@ -717,11 +851,11 @@
             <h4>
               <span>2026-12-17 @ 00:17:40</span
               ><span class="points-container"
-                >Points: <span class="points">193</span></span
+                >Points: <span class="points">214</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50928360"
                   >Comments</a
-                ><span class="descendants">: 121</span></span
+                ><span class="descendants">: 131</span></span
               >
             </h4>
           </section>
@@ -739,7 +873,7 @@
             <h4>
               <span>2026-12-16 @ 23:36:45</span
               ><span class="points-container"
-                >Points: <span class="points">65</span></span
+                >Points: <span class="points">66</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50927911"
                   >Comments</a
@@ -804,25 +938,6 @@
             </h4>
           </section>
         </section>
-        <section id="50925154">
-          <h3>
-            <a class="item" href="https://www.ownyourphone.org/"
-              >Own Your Phone</a
-            >
-          </h3>
-          <section>
-            <h4>
-              <span>2026-12-16 @ 19:58:25</span
-              ><span class="points-container"
-                >Points: <span class="points">1702</span></span
-              ><span class="descendants-container"
-                ><a href="https://news.ycombinator.com/item?id=50925154"
-                  >Comments</a
-                ><span class="descendants">: 490</span></span
-              >
-            </h4>
-          </section>
-        </section>
         <section id="50924121">
           <h3>
             <a class="item" href="https://xkcd.com/3338/">Internet Friends</a>
@@ -831,11 +946,11 @@
             <h4>
               <span>2026-12-16 @ 18:53:47</span
               ><span class="points-container"
-                >Points: <span class="points">1280</span></span
+                >Points: <span class="points">1301</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50924121"
                   >Comments</a
-                ><span class="descendants">: 268</span></span
+                ><span class="descendants">: 274</span></span
               >
             </h4>
             <div class="text">
@@ -858,7 +973,7 @@
             <h4>
               <span>2026-12-14 @ 14:03:28</span
               ><span class="points-container"
-                >Points: <span class="points">177</span></span
+                >Points: <span class="points">178</span></span
               ><span class="descendants-container"
                 ><a href="https://news.ycombinator.com/item?id=50890124"
                   >Comments</a
