@@ -131,6 +131,16 @@
   ],
   [
     [
+      "2026-12-17, 14:31:16",
+      "https://news.ycombinator.com/item?id=50936289"
+    ],
+    [
+      "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "https://openii.gs/"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 14:24:52",
       "https://news.ycombinator.com/item?id=50936183"
     ],
@@ -157,6 +167,16 @@
     [
       "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 14:05:39",
+      "https://news.ycombinator.com/item?id=50935913"
+    ],
+    [
+      "BX3D Engine for NES",
+      "https://www.bxfoundry.com/bx3d/"
     ]
   ],
   [
@@ -251,32 +271,12 @@
   ],
   [
     [
-      "2026-12-16, 21:03:11",
-      "https://news.ycombinator.com/item?id=50926093"
-    ],
-    [
-      "Evolving a Coding Font for Astigmatism",
-      "https://healeycodes.com/evolving-a-coding-font-for-astigmatism"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 20:09:00",
       "https://news.ycombinator.com/item?id=50925327"
     ],
     [
       "Why is YouTube buffering on my 2 Gbps fiber?",
       "https://cabrinha.engineering/writing/why-is-youtube-buffering/"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 19:45:53",
-      "https://news.ycombinator.com/item?id=50924956"
-    ],
-    [
-      "Real-time dreamy cloudscapes with volumetric raymarching (2023)",
-      "https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/"
     ]
   ],
   [
