@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
 * [2026-12-17, 18:33:57](https://news.ycombinator.com/item?id=50940325) - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+* [2026-12-17, 18:30:56](https://news.ycombinator.com/item?id=50940265) - [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high)
 * [2026-12-17, 17:56:25](https://news.ycombinator.com/item?id=50939643) - [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash)
 * [2026-12-17, 17:45:38](https://news.ycombinator.com/item?id=50939470) - [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password Autofill Leaked Name, Email and Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak)
