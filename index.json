@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 16:40:27",
+      "https://news.ycombinator.com/item?id=50938459"
+    ],
+    [
+      "WebKit Features for Safari 27.3",
+      "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 16:38:20",
       "https://news.ycombinator.com/item?id=50938432"
     ],
@@ -15,7 +25,7 @@
       "https://news.ycombinator.com/item?id=50938426"
     ],
     [
-      "Cloudflare warrant cannary last updated 2024",
+      "**INCORRECT** <s>Cloudflare warrant cannary last updated 2024</s>",
       "https://www.cloudflare.com/transparency/rss.xml"
     ]
   ],
@@ -247,16 +257,6 @@
     [
       "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "https://redis.io/blog/security-incident-redis-development-systems-122026/"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 16:23:17",
-      "https://news.ycombinator.com/item?id=50921804"
-    ],
-    [
-      "AI undermines decades of research on effective problem solving",
-      "https://www.fast.ai/posts/2026-12-09-problem-finding/"
     ]
   ],
   [
