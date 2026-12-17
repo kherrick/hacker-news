@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-17, 17:56:25",
+      "https://news.ycombinator.com/item?id=50939643"
+    ],
+    [
+      "Mistral 5 Flash",
+      "https://docs.mistral.ai/models/mistral-5-flash"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 17:43:42",
+      "https://news.ycombinator.com/item?id=50939439"
+    ],
+    [
+      "1Password Autofill Leaked Name, Email and Card Digits",
+      "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 17:40:40",
       "https://news.ycombinator.com/item?id=50939388"
     ],
@@ -261,16 +281,6 @@
   ],
   [
     [
-      "2026-12-16, 19:19:40",
-      "https://news.ycombinator.com/item?id=50924548"
-    ],
-    [
-      "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 18:58:40",
       "https://news.ycombinator.com/item?id=50924202"
     ],
@@ -287,16 +297,6 @@
     [
       "2027 is prime year",
       "https://community.wolfram.com/t/2027-is-prime-year/28811"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 15:31:38",
-      "https://news.ycombinator.com/item?id=50866380"
-    ],
-    [
-      "Typography of Neon Genesis Evangelion (2019)",
-      "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
     ]
   ]
 ]
