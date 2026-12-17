@@ -6,6 +6,7 @@
 
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:45:10](https://news.ycombinator.com/item?id=50936494) - [Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/)
+* [2026-12-17, 14:26:09](https://news.ycombinator.com/item?id=50936201) - [JavaScript: Designing a Language in 10 Days](https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA)
 * [2026-12-17, 14:24:52](https://news.ycombinator.com/item?id=50936183) - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 * [2026-12-17, 14:24:41](https://news.ycombinator.com/item?id=50936177) - [Gmail is still locking accounts out of the blue](https://news.ycombinator.com/item?id=50936177)
 * [2026-12-17, 14:22:02](https://news.ycombinator.com/item?id=50936130) - [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
