@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 15:30:01](https://news.ycombinator.com/item?id=50937281) - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:45:10](https://news.ycombinator.com/item?id=50936494) - [Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/)
 * [2026-12-17, 14:26:09](https://news.ycombinator.com/item?id=50936201) - [JavaScript: Designing a Language in 10 Days](https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA)
