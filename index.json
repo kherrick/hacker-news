@@ -1,12 +1,12 @@
 [
   [
     [
-      "2026-12-17, 17:56:25",
-      "https://news.ycombinator.com/item?id=50939643"
+      "2026-12-17, 18:33:57",
+      "https://news.ycombinator.com/item?id=50940325"
     ],
     [
-      "Mistral 5 Flash",
-      "https://docs.mistral.ai/models/mistral-5-flash"
+      "Mistral 5 Nano and Flash",
+      "https://mistral.ai/news/mistral-5/"
     ]
   ],
   [
@@ -35,7 +35,7 @@
       "https://news.ycombinator.com/item?id=50939388"
     ],
     [
-      "1Password incident fake interview to production in 21 minutes",
+      "Technical analysis of the November 2026 security incident",
       "https://1password.com/blog/security-incident-technical-analysis-nov-2026"
     ]
   ],
@@ -101,32 +101,12 @@
   ],
   [
     [
-      "2026-12-17, 16:29:24",
-      "https://news.ycombinator.com/item?id=50938286"
-    ],
-    [
-      "US population sees sharp decline in growth as more leave country than enter",
-      "https://www.bbc.com/news/articles/cq4gnn299rddo"
-    ]
-  ],
-  [
-    [
       "2026-12-17, 16:17:13",
       "https://news.ycombinator.com/item?id=50938087"
     ],
     [
       "Is it time to build a new Vulkan runtime?",
       "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 16:05:10",
-      "https://news.ycombinator.com/item?id=50937919"
-    ],
-    [
-      "Mistral 5 Flash and Nano",
-      "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
     ]
   ],
   [
@@ -207,6 +187,26 @@
     [
       "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
       "https://news.ycombinator.com/item?id=50936068"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 14:06:34",
+      "https://news.ycombinator.com/item?id=50935927"
+    ],
+    [
+      "The campaign to push Northstar web browser into Linux distributions",
+      "https://lwn.net/Articles/1102738/"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 13:40:46",
+      "https://news.ycombinator.com/item?id=50935626"
+    ],
+    [
+      "If AI takes all the jobs, what will people do all day?",
+      "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
     ]
   ],
   [
