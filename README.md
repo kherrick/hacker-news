@@ -23,12 +23,12 @@
 * [2026-12-16, 16:00:10](https://news.ycombinator.com/item?id=50921498) - [What's using all my System Data on iOS?](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+* [2026-12-15, 11:56:19](https://news.ycombinator.com/item?id=50903708) - [A place to find type samples from non-Latin scripts](https://www.w3.org/International/type-samples/)
 * [2026-12-15, 08:42:16](https://news.ycombinator.com/item?id=50902412) - [Map a drifting tape tempo onto the REAPER grid](https://frogwizard.bearblog.dev/reaper-tape-tempo-map/)
 * [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 * [2026-12-13, 06:53:53](https://news.ycombinator.com/item?id=50873453) - [An Olive Harvest in England](https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9)
-* [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the largest crab aggregations ever recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 * [2026-12-12, 15:31:38](https://news.ycombinator.com/item?id=50866380) - [Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion)
 
 ## [Archives](archives/index.md)
