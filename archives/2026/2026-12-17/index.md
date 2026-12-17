@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 22:46:15](https://news.ycombinator.com/item?id=50944081) - [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
 * [2026-12-17, 22:46:08](https://news.ycombinator.com/item?id=50944080) - [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
+* [2026-12-17, 22:30:17](https://news.ycombinator.com/item?id=50943885) - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
 * [2026-12-17, 21:33:07](https://news.ycombinator.com/item?id=50943084) - [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
 * [2026-12-17, 21:00:10](https://news.ycombinator.com/item?id=50942629) - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
