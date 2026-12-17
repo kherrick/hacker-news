@@ -27,7 +27,7 @@
 * [2026-12-16, 23:36:45](https://news.ycombinator.com/item?id=50927911) - [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides)
 * [2026-12-16, 21:53:18](https://news.ycombinator.com/item?id=50926759) - [Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]](https://hexagonmath.org/2612.03048v1)
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
-* [2026-12-16, 20:09:00](https://news.ycombinator.com/item?id=50925327) - [Why is YouTube buffering on my 2 Gbps fiber?](https://cabrinha.engineering/writing/why-is-youtube-buffering/)
+* [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
 * [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 
