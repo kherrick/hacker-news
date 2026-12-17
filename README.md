@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-16, 23:47:06](https://news.ycombinator.com/item?id=50928004) - [Canada's Bill C-22 has received royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
 * [2026-12-16, 23:45:36](https://news.ycombinator.com/item?id=50927987) - [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
 * [2026-12-16, 23:44:46](https://news.ycombinator.com/item?id=50927980) - [Canada just passed privacy destroying Bill C-22, and companies are leaving](https://news.ycombinator.com/item?id=50927980)
 * [2026-12-16, 23:28:40](https://news.ycombinator.com/item?id=50927814) - [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
@@ -27,6 +26,7 @@
 * [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 * [2026-12-16, 14:01:47](https://news.ycombinator.com/item?id=50919789) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
 * [2026-12-16, 12:02:30](https://news.ycombinator.com/item?id=50918356) - [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
+* [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
 * [2026-12-14, 21:31:35](https://news.ycombinator.com/item?id=50897442) - [Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier](https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/)
 * [2026-12-14, 14:33:09](https://news.ycombinator.com/item?id=50890523) - [A quant with their own book: a story of a trading team](https://bhft.com/blog/quant-with-their-own-book)
 * [2026-12-13, 08:16:41](https://news.ycombinator.com/item?id=50873899) - [What Is Entropy? A Measure of Just How Little We Know](https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/)
