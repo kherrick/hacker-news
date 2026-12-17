@@ -27,7 +27,7 @@
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 * [2026-12-14, 04:59:19](https://news.ycombinator.com/item?id=50885457) - [Rilke in Spain and the Spirit World](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/)
-* [2026-12-13, 08:16:41](https://news.ycombinator.com/item?id=50873899) - [What Is Entropy? A Measure of Just How Little We Know](https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/)
+* [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 Is Prime Year – Wolfram Community](https://community.wolfram.com/t/2027-is-prime-year/28811)
 * [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the Largest Crab Aggregations Ever Recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 * [2026-12-12, 15:31:38](https://news.ycombinator.com/item?id=50866380) - [Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion)
 
