@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 13:44:38](https://news.ycombinator.com/item?id=50935665) - [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
 * [2026-12-17, 11:25:20](https://news.ycombinator.com/item?id=50934184) - [TikTok Fined a Record $2B in Europe over 'Addictive Design'](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html)
 * [2026-12-17, 10:19:50](https://news.ycombinator.com/item?id=50933620) - [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
@@ -28,7 +29,6 @@
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 * [2026-12-13, 06:53:53](https://news.ycombinator.com/item?id=50873453) - [An Olive Harvest in England](https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9)
-* [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the largest crab aggregations ever recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 * [2026-12-12, 15:31:38](https://news.ycombinator.com/item?id=50866380) - [Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion)
 
 ## [Archives](archives/index.md)
