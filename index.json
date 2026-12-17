@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 17:00:14",
+      "https://news.ycombinator.com/item?id=50938786"
+    ],
+    [
+      "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "https://tasklet.ai/careers/customer-success-engineer"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 16:40:27",
       "https://news.ycombinator.com/item?id=50938459"
     ],
@@ -17,16 +27,6 @@
     [
       "I Miss My Humans",
       "https://www.parand.com/i-miss-my-humans.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 16:38:05",
-      "https://news.ycombinator.com/item?id=50938426"
-    ],
-    [
-      "**INCORRECT** <s>Cloudflare warrant cannary last updated 2024</s>",
-      "https://www.cloudflare.com/transparency/rss.xml"
     ]
   ],
   [
@@ -251,12 +251,12 @@
   ],
   [
     [
-      "2026-12-16, 18:45:47",
-      "https://news.ycombinator.com/item?id=50923985"
+      "2026-12-16, 16:23:17",
+      "https://news.ycombinator.com/item?id=50921804"
     ],
     [
-      "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      "AI undermines decades of research on effective problem solving",
+      "https://www.fast.ai/posts/2026-12-09-problem-finding/"
     ]
   ],
   [
