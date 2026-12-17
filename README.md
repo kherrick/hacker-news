@@ -19,6 +19,7 @@
 * [2026-12-17, 14:22:02](https://news.ycombinator.com/item?id=50936130) - [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
 * [2026-12-17, 14:18:13](https://news.ycombinator.com/item?id=50936068) - [PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)](https://news.ycombinator.com/item?id=50936068)
 * [2026-12-17, 14:06:34](https://news.ycombinator.com/item?id=50935927) - [The campaign to push Northstar web browser into Linux distributions](https://lwn.net/Articles/1102738/)
+* [2026-12-17, 13:50:11](https://news.ycombinator.com/item?id=50935726) - [Christianity as an alignment technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology)
 * [2026-12-17, 13:40:46](https://news.ycombinator.com/item?id=50935626) - [If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
 * [2026-12-17, 07:21:02](https://news.ycombinator.com/item?id=50932152) - [Bumbition – An alternative route to success in life](https://www.noahpinion.blog/p/bumbition)
@@ -27,7 +28,6 @@
 * [2026-12-16, 22:05:48](https://news.ycombinator.com/item?id=50926931) - [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
-* [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 
