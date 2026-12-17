@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 01:12:08",
+      "https://news.ycombinator.com/item?id=50928992"
+    ],
+    [
+      "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 00:04:32",
       "https://news.ycombinator.com/item?id=50928210"
     ],
@@ -247,16 +257,6 @@
     [
       "Finding Shakespeare in a Haystack",
       "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 12:02:30",
-      "https://news.ycombinator.com/item?id=50918356"
-    ],
-    [
-      "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "https://blog.ui.com/article/introducing-unifi-remote"
     ]
   ],
   [
