@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on Xkcd's \"Internet Friends\"](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 04:20:49](https://news.ycombinator.com/item?id=50930674) - [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
 * [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 * [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
