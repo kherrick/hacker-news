@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 08:09:41](https://news.ycombinator.com/item?id=50932572) - [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 * [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
@@ -14,7 +15,6 @@
 * [2026-12-16, 19:56:01](https://news.ycombinator.com/item?id=50925121) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php)
 * [2026-12-16, 19:55:58](https://news.ycombinator.com/item?id=50925118) - [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
 * [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
-* [2026-12-16, 19:15:05](https://news.ycombinator.com/item?id=50924467) - [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
