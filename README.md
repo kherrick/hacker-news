@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 19:32:04](https://news.ycombinator.com/item?id=50941241) - [macOS Binaries for FFmpeg](https://github.com/jauderho/ffmpeg4apple)
 * [2026-12-17, 19:02:31](https://news.ycombinator.com/item?id=50940786) - [Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/)
 * [2026-12-17, 18:33:57](https://news.ycombinator.com/item?id=50940325) - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 * [2026-12-17, 18:30:56](https://news.ycombinator.com/item?id=50940265) - [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high)
@@ -14,7 +15,7 @@
 * [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 * [2026-12-17, 16:17:13](https://news.ycombinator.com/item?id=50938087) - [Is it time to build a new Vulkan runtime?](https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/)
 * [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-* [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
+* [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:24:52](https://news.ycombinator.com/item?id=50936183) - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 * [2026-12-17, 14:24:41](https://news.ycombinator.com/item?id=50936177) - [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
 * [2026-12-17, 14:22:02](https://news.ycombinator.com/item?id=50936130) - [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
@@ -22,7 +23,6 @@
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
 * [2026-12-17, 07:21:02](https://news.ycombinator.com/item?id=50932152) - [Bumbition – An alternative route to success in life](https://www.noahpinion.blog/p/bumbition)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
-* [2026-12-17, 00:04:32](https://news.ycombinator.com/item?id=50928210) - [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 23:44:46](https://news.ycombinator.com/item?id=50927980) - [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 * [2026-12-16, 22:05:48](https://news.ycombinator.com/item?id=50926931) - [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)

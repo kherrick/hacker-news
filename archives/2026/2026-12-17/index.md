@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 19:32:04](https://news.ycombinator.com/item?id=50941241) - [macOS Binaries for FFmpeg](https://github.com/jauderho/ffmpeg4apple)
 * [2026-12-17, 19:02:31](https://news.ycombinator.com/item?id=50940786) - [Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/)
 * [2026-12-17, 18:33:57](https://news.ycombinator.com/item?id=50940325) - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 * [2026-12-17, 18:30:56](https://news.ycombinator.com/item?id=50940265) - [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high)
