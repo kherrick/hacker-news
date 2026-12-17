@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-17, 00:04:32](https://news.ycombinator.com/item?id=50928210) - [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
-* [2026-12-16, 23:47:06](https://news.ycombinator.com/item?id=50928004) - [Canada's Bill C-22 has received royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
 * [2026-12-16, 23:45:36](https://news.ycombinator.com/item?id=50927987) - [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
 * [2026-12-16, 23:44:46](https://news.ycombinator.com/item?id=50927980) - [Canada just passed privacy destroying Bill C-22, and companies are leaving](https://news.ycombinator.com/item?id=50927980)
 * [2026-12-16, 23:28:40](https://news.ycombinator.com/item?id=50927814) - [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
 * [2026-12-16, 23:02:25](https://news.ycombinator.com/item?id=50927560) - [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 * [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
+* [2026-12-16, 20:19:19](https://news.ycombinator.com/item?id=50925475) - [Evaluating AI agents on open-ended computer architecture design](https://arxiv.org/abs/2612.21142)
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone Initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 19:56:01](https://news.ycombinator.com/item?id=50925121) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php)
