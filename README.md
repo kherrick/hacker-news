@@ -2,6 +2,7 @@
 
 * [2026-12-17, 10:19:50](https://news.ycombinator.com/item?id=50933620) - [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
+* [2026-12-17, 08:25:49](https://news.ycombinator.com/item?id=50932698) - [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/)
 * [2026-12-17, 08:09:41](https://news.ycombinator.com/item?id=50932572) - [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
 * [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 * [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
@@ -28,7 +29,6 @@
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 * [2026-12-13, 06:53:53](https://news.ycombinator.com/item?id=50873453) - [An Olive Harvest in England](https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9)
-* [2026-12-12, 17:07:58](https://news.ycombinator.com/item?id=50867238) - [One of the largest crab aggregations ever recorded [video]](https://www.youtube.com/watch?v=LrsSWNXLFyc)
 * [2026-12-12, 15:31:38](https://news.ycombinator.com/item?id=50866380) - [Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion)
 
 ## [Archives](archives/index.md)
