@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 11:44:23](https://news.ycombinator.com/item?id=50934336) - [Do you notice any change in the quality of software around you?](https://news.ycombinator.com/item?id=50934336)
 * [2026-12-17, 10:19:50](https://news.ycombinator.com/item?id=50933620) - [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
 * [2026-12-17, 08:25:49](https://news.ycombinator.com/item?id=50932698) - [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/)
