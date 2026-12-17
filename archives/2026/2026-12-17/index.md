@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 16:05:10](https://news.ycombinator.com/item?id=50937919) - [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
 * [2026-12-17, 15:30:01](https://news.ycombinator.com/item?id=50937281) - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
 * [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
