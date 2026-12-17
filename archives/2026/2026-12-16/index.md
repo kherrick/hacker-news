@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 23:47:06](https://news.ycombinator.com/item?id=50928004) - [Canada's Bill C-22 has received royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
 * [2026-12-16, 23:45:36](https://news.ycombinator.com/item?id=50927987) - [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
+* [2026-12-16, 23:44:46](https://news.ycombinator.com/item?id=50927980) - [Canada just passed privacy destroying Bill C-22, and companies are leaving](https://news.ycombinator.com/item?id=50927980)
 * [2026-12-16, 23:28:40](https://news.ycombinator.com/item?id=50927814) - [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
 * [2026-12-16, 23:02:25](https://news.ycombinator.com/item?id=50927560) - [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 * [2026-12-16, 21:17:40](https://news.ycombinator.com/item?id=50926329) - [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)

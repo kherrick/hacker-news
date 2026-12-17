@@ -56,6 +56,7 @@
 * [2026-12-14, 14:47:50](https://news.ycombinator.com/item?id=50890715) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-12-14, 14:44:31](https://news.ycombinator.com/item?id=50890670) - [Docker Stud?](https://dockerstud.io/)
 * [2026-12-14, 14:43:02](https://news.ycombinator.com/item?id=50890645) - [Show HN: I built a multiplayer RTS game using GPT-Astra 6.3](https://www.rtsonline.io/)
+* [2026-12-14, 14:33:09](https://news.ycombinator.com/item?id=50890523) - [A quant with their own book: a story of a trading team](https://bhft.com/blog/quant-with-their-own-book)
 * [2026-12-14, 14:10:09](https://news.ycombinator.com/item?id=50890206) - [Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)
 * [2026-12-14, 14:08:57](https://news.ycombinator.com/item?id=50890188) - [Bash/POSIX-compatible shell implemented in Rust](https://brush.sh/)
 * [2026-12-14, 14:04:36](https://news.ycombinator.com/item?id=50890140) - [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
