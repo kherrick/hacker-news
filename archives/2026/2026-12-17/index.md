@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 13:50:11](https://news.ycombinator.com/item?id=50935726) - [Christianity as an Alignment Technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology)
 * [2026-12-17, 13:44:38](https://news.ycombinator.com/item?id=50935665) - [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
 * [2026-12-17, 11:44:23](https://news.ycombinator.com/item?id=50934336) - [Do you notice any change in the quality of software around you?](https://news.ycombinator.com/item?id=50934336)
 * [2026-12-17, 11:25:20](https://news.ycombinator.com/item?id=50934184) - [TikTok Fined a Record $2B in Europe over 'Addictive Design'](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html)

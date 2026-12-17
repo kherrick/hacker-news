@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 13:50:11](https://news.ycombinator.com/item?id=50935726) - [Christianity as an Alignment Technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology)
 * [2026-12-17, 13:44:38](https://news.ycombinator.com/item?id=50935665) - [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
 * [2026-12-17, 11:25:20](https://news.ycombinator.com/item?id=50934184) - [TikTok Fined a Record $2B in Europe over 'Addictive Design'](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html)
 * [2026-12-17, 10:19:50](https://news.ycombinator.com/item?id=50933620) - [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
@@ -24,7 +25,6 @@
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-15, 14:01:56](https://news.ycombinator.com/item?id=50904975) - [The Oldest Digital Signature (Hash-based signatures, part 1)](https://upcoder.com/23/the-oldest-digital-signature/)
-* [2026-12-15, 11:56:19](https://news.ycombinator.com/item?id=50903708) - [A place to find type samples from non-Latin scripts](https://www.w3.org/International/type-samples/)
 * [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
