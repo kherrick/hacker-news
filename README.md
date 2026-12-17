@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-17, 22:46:08](https://news.ycombinator.com/item?id=50944080) - [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 * [2026-12-17, 21:33:07](https://news.ycombinator.com/item?id=50943084) - [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
 * [2026-12-17, 21:00:10](https://news.ycombinator.com/item?id=50942629) - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
@@ -10,7 +11,6 @@
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
 * [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
-* [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 * [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:31:16](https://news.ycombinator.com/item?id=50936289) - [Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM](https://openii.gs/)
