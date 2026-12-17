@@ -15,6 +15,7 @@
 * [2026-12-16, 20:58:30](https://news.ycombinator.com/item?id=50926021) - [OpenCode – Degraded Performance](https://opencode.ai/status/)
 * [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
 * [2026-12-16, 20:19:19](https://news.ycombinator.com/item?id=50925475) - [Evaluating AI agents on open-ended computer architecture design](https://arxiv.org/abs/2612.21142)
+* [2026-12-16, 20:09:00](https://news.ycombinator.com/item?id=50925327) - [Why is YouTube buffering on my 2 Gbps fiber?](https://cabrinha.engineering/writing/why-is-youtube-buffering/)
 * [2026-12-16, 20:07:25](https://news.ycombinator.com/item?id=50925298) - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone Initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 19:56:01](https://news.ycombinator.com/item?id=50925121) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php)
