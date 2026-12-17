@@ -45,6 +45,7 @@
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [2026-12-15, 11:34:29](https://news.ycombinator.com/item?id=50903571) - [Your Postmortems Are Your Best Eval Set](https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/)
 * [2026-12-15, 11:12:29](https://news.ycombinator.com/item?id=50903429) - [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
+* [2026-12-15, 08:42:16](https://news.ycombinator.com/item?id=50902412) - [Map a drifting tape tempo onto the REAPER grid](https://frogwizard.bearblog.dev/reaper-tape-tempo-map/)
 * [2026-12-15, 08:37:12](https://news.ycombinator.com/item?id=50902382) - [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 * [2026-12-15, 07:16:05](https://news.ycombinator.com/item?id=50901877) - [Open 486](https://open486.com/)
 * [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
