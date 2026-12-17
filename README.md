@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-17, 16:05:10](https://news.ycombinator.com/item?id=50937919) - [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
+* [2026-12-17, 15:52:14](https://news.ycombinator.com/item?id=50937717) - [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
 * [2026-12-17, 15:30:01](https://news.ycombinator.com/item?id=50937281) - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
 * [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
@@ -25,7 +26,6 @@
 * [2026-12-16, 18:58:40](https://news.ycombinator.com/item?id=50924202) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 16:23:17](https://news.ycombinator.com/item?id=50921804) - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-* [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-15, 07:01:50](https://news.ycombinator.com/item?id=50901811) - [Bach and the Musical Möbius Strip](https://plus.maths.org/topology-music-m-bius-strip)
 * [2026-12-15, 04:20:48](https://news.ycombinator.com/item?id=50900902) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-13, 15:43:51](https://news.ycombinator.com/item?id=50877720) - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
