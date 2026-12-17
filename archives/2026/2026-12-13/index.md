@@ -50,6 +50,7 @@
 * [2026-12-13, 07:09:40](https://news.ycombinator.com/item?id=50873534) - [Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/)
 * [2026-12-13, 07:04:43](https://news.ycombinator.com/item?id=50873515) - [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio)
 * [2026-12-13, 06:54:47](https://news.ycombinator.com/item?id=50873458) - [Oxford Handbooks – OUP](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
+* [2026-12-13, 06:53:53](https://news.ycombinator.com/item?id=50873453) - [An Olive Harvest in England](https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9)
 * [2026-12-13, 05:21:47](https://news.ycombinator.com/item?id=50873078) - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
 * [2026-12-13, 05:20:21](https://news.ycombinator.com/item?id=50873073) - [HIL through HID with sub 1ms latency](https://fpvsim.com/how-tos/betaflight-hil)
 * [2026-12-13, 05:05:25](https://news.ycombinator.com/item?id=50873021) - [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
