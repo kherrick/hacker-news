@@ -40,6 +40,7 @@
 * [2026-12-17, 08:25:49](https://news.ycombinator.com/item?id=50932698) - [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/)
 * [2026-12-17, 08:09:41](https://news.ycombinator.com/item?id=50932572) - [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
 * [2026-12-17, 08:01:56](https://news.ycombinator.com/item?id=50932503) - [Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)
+* [2026-12-17, 07:21:02](https://news.ycombinator.com/item?id=50932152) - [Bumbition – An alternative route to success in life](https://www.noahpinion.blog/p/bumbition)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on Xkcd's \"Internet Friends\"](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 04:20:49](https://news.ycombinator.com/item?id=50930674) - [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
 * [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
