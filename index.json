@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 19:32:04",
+      "https://news.ycombinator.com/item?id=50941241"
+    ],
+    [
+      "macOS Binaries for FFmpeg",
+      "https://github.com/jauderho/ffmpeg4apple"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 19:02:31",
       "https://news.ycombinator.com/item?id=50940786"
     ],
@@ -145,7 +155,7 @@
       "https://news.ycombinator.com/item?id=50936753"
     ],
     [
-      "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "Goodbye Electron: Native desktop and web on Rune",
       "https://opencode.ai/changelog/v2.6.0"
     ]
   ],
@@ -217,16 +227,6 @@
     [
       "Reflections on xkcd's “Internet Friends”",
       "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 00:04:32",
-      "https://news.ycombinator.com/item?id=50928210"
-    ],
-    [
-      "Linux privilege escalation on every kernel from v4.20",
-      "https://seclists.org/oss-sec/2026/q4/1214"
     ]
   ],
   [
