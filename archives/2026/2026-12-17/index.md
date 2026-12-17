@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
+* [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
 * [2026-12-17, 17:00:14](https://news.ycombinator.com/item?id=50938786) - [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer)
 * [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 * [2026-12-17, 16:38:20](https://news.ycombinator.com/item?id=50938432) - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)

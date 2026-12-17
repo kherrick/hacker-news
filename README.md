@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
+* [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
 * [2026-12-17, 17:00:14](https://news.ycombinator.com/item?id=50938786) - [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer)
 * [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 * [2026-12-17, 16:38:20](https://news.ycombinator.com/item?id=50938432) - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
@@ -18,7 +19,6 @@
 * [2026-12-17, 14:06:34](https://news.ycombinator.com/item?id=50935927) - [The campaign to push Northstar web browser into Linux distributions](https://lwn.net/Articles/1102738/)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
 * [2026-12-17, 08:25:49](https://news.ycombinator.com/item?id=50932698) - [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/)
-* [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
 * [2026-12-17, 00:04:32](https://news.ycombinator.com/item?id=50928210) - [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 23:44:46](https://news.ycombinator.com/item?id=50927980) - [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 * [2026-12-16, 23:02:25](https://news.ycombinator.com/item?id=50927560) - [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
