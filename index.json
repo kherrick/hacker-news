@@ -61,6 +61,16 @@
   ],
   [
     [
+      "2026-12-16, 22:05:48",
+      "https://news.ycombinator.com/item?id=50926931"
+    ],
+    [
+      "Windscribe Is Leaving Canada",
+      "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 20:31:53",
       "https://news.ycombinator.com/item?id=50925648"
     ],
@@ -107,16 +117,6 @@
     [
       "Xorg-Server 26.1.0",
       "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 19:34:37",
-      "https://news.ycombinator.com/item?id=50924795"
-    ],
-    [
-      "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "https://github.com/ClickHouse/ClickHouse/pull/140426"
     ]
   ],
   [
