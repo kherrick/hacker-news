@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-17, 18:30:56",
+      "https://news.ycombinator.com/item?id=50940265"
+    ],
+    [
+      "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 17:45:38",
       "https://news.ycombinator.com/item?id=50939470"
     ],
@@ -111,16 +121,6 @@
   ],
   [
     [
-      "2026-12-17, 15:52:14",
-      "https://news.ycombinator.com/item?id=50937717"
-    ],
-    [
-      "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists"
-    ]
-  ],
-  [
-    [
       "2026-12-17, 15:17:25",
       "https://news.ycombinator.com/item?id=50937027"
     ],
@@ -137,16 +137,6 @@
     [
       "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "https://opencode.ai/changelog/v2.6.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 14:45:10",
-      "https://news.ycombinator.com/item?id=50936494"
-    ],
-    [
-      "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/"
     ]
   ],
   [
@@ -277,6 +267,16 @@
     [
       "Own Your Phone",
       "https://www.ownyourphone.org/"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 19:19:40",
+      "https://news.ycombinator.com/item?id=50924548"
+    ],
+    [
+      "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
     ]
   ],
   [
