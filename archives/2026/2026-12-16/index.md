@@ -11,6 +11,7 @@
 * [2026-12-16, 23:02:25](https://news.ycombinator.com/item?id=50927560) - [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 * [2026-12-16, 22:05:48](https://news.ycombinator.com/item?id=50926931) - [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)
 * [2026-12-16, 21:17:40](https://news.ycombinator.com/item?id=50926329) - [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)
+* [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 20:58:30](https://news.ycombinator.com/item?id=50926021) - [OpenCode – Degraded Performance](https://opencode.ai/status/)
 * [2026-12-16, 20:31:53](https://news.ycombinator.com/item?id=50925648) - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
 * [2026-12-16, 20:19:19](https://news.ycombinator.com/item?id=50925475) - [Evaluating AI agents on open-ended computer architecture design](https://arxiv.org/abs/2612.21142)
