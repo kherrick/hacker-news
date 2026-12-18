@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 08:48:20](https://news.ycombinator.com/item?id=50948678) - [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
 * [2026-12-18, 07:55:04](https://news.ycombinator.com/item?id=50948271) - [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
 * [2026-12-18, 07:13:02](https://news.ycombinator.com/item?id=50947972) - [Pgvector in Production: What Nobody Tells You](https://xahidex.com/blog/pgvector-in-production)
 * [2026-12-18, 05:40:48](https://news.ycombinator.com/item?id=50947421) - [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
@@ -12,7 +13,6 @@
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
 * [2026-12-18, 00:32:18](https://news.ycombinator.com/item?id=50945268) - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
 * [2026-12-17, 22:46:08](https://news.ycombinator.com/item?id=50944080) - [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
-* [2026-12-17, 21:00:10](https://news.ycombinator.com/item?id=50942629) - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [2026-12-17, 20:30:57](https://news.ycombinator.com/item?id=50942178) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 19:02:31](https://news.ycombinator.com/item?id=50940786) - [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
