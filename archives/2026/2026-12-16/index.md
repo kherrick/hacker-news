@@ -51,6 +51,7 @@
 * [2026-12-16, 16:00:10](https://news.ycombinator.com/item?id=50921498) - [What's using all my System Data on iOS?](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-16, 15:54:59](https://news.ycombinator.com/item?id=50921426) - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 * [2026-12-16, 15:19:06](https://news.ycombinator.com/item?id=50920909) - [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+* [2026-12-16, 15:02:11](https://news.ycombinator.com/item?id=50920672) - [Faster Monte Carlo with Rust's Algebraic Floats](https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/)
 * [2026-12-16, 14:39:17](https://news.ycombinator.com/item?id=50920299) - [OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test](https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
