@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 13:33:32](https://news.ycombinator.com/item?id=50951237) - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
 * [2026-12-18, 13:14:51](https://news.ycombinator.com/item?id=50951007) - [Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)
 * [2026-12-18, 12:27:33](https://news.ycombinator.com/item?id=50950493) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 12:25:18](https://news.ycombinator.com/item?id=50950472) - [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
@@ -14,7 +15,6 @@
 * [2026-12-18, 04:32:10](https://news.ycombinator.com/item?id=50946994) - [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
 * [2026-12-18, 03:26:32](https://news.ycombinator.com/item?id=50946561) - [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
 * [2026-12-18, 02:53:49](https://news.ycombinator.com/item?id=50946331) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
-* [2026-12-18, 02:14:33](https://news.ycombinator.com/item?id=50946046) - [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
 * [2026-12-17, 22:46:08](https://news.ycombinator.com/item?id=50944080) - [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
