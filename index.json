@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-18, 02:14:33",
+      "https://news.ycombinator.com/item?id=50946046"
+    ],
+    [
+      "GCC, Clang and Rust string sorting is quadratically slow",
+      "https://github.com/tczajka/slow-sort"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 00:33:39",
       "https://news.ycombinator.com/item?id=50945279"
     ],
@@ -37,16 +47,6 @@
     [
       "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
       "https://github.com/FedNazar/KittenRed"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 22:30:17",
-      "https://news.ycombinator.com/item?id=50943885"
-    ],
-    [
-      "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "https://lukstei.com/dsh-plugins/"
     ]
   ],
   [
