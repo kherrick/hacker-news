@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-18, 02:53:49](https://news.ycombinator.com/item?id=50946331) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
+* [2026-12-18, 02:14:33](https://news.ycombinator.com/item?id=50946046) - [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
 * [2026-12-18, 00:32:18](https://news.ycombinator.com/item?id=50945268) - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
 * [2026-12-17, 22:46:15](https://news.ycombinator.com/item?id=50944081) - [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
-* [2026-12-17, 22:30:17](https://news.ycombinator.com/item?id=50943885) - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
 * [2026-12-17, 21:00:10](https://news.ycombinator.com/item?id=50942629) - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [2026-12-17, 20:30:57](https://news.ycombinator.com/item?id=50942178) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
