@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:36:10](https://news.ycombinator.com/item?id=50957659) - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 * [2026-12-18, 21:27:37](https://news.ycombinator.com/item?id=50957554) - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
 * [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 30B](https://dev.meta.ai/models/muse-glimmer)
