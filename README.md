@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+* [2026-12-18, 00:32:18](https://news.ycombinator.com/item?id=50945268) - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
 * [2026-12-18, 00:26:19](https://news.ycombinator.com/item?id=50945211) - [0prompt – Automated red-teaming, prompt injection, for LLM endpoints](https://github.com/12123124/0prompt)
 * [2026-12-17, 22:46:15](https://news.ycombinator.com/item?id=50944081) - [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
 * [2026-12-17, 22:46:08](https://news.ycombinator.com/item?id=50944080) - [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
@@ -13,7 +14,6 @@
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
 * [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
-* [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:24:52](https://news.ycombinator.com/item?id=50936183) - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 * [2026-12-17, 14:24:41](https://news.ycombinator.com/item?id=50936177) - [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
