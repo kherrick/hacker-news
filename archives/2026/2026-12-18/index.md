@@ -8,6 +8,7 @@
 * [2026-12-18, 05:30:04](https://news.ycombinator.com/item?id=50947359) - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
 * [2026-12-18, 04:55:30](https://news.ycombinator.com/item?id=50947153) - [The Hacker News community in your city](https://meet.hn)
 * [2026-12-18, 04:32:10](https://news.ycombinator.com/item?id=50946994) - [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+* [2026-12-18, 03:26:32](https://news.ycombinator.com/item?id=50946561) - [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
 * [2026-12-18, 02:53:49](https://news.ycombinator.com/item?id=50946331) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
 * [2026-12-18, 02:14:33](https://news.ycombinator.com/item?id=50946046) - [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
