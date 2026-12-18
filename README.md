@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [2026-12-18, 17:14:45](https://news.ycombinator.com/item?id=50954298) - [An attack with explosive drones in Colombia on Tuesday left more than 50 injured](https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/)
 * [2026-12-18, 16:59:32](https://news.ycombinator.com/item?id=50954030) - [Ask HN: What is the point of LICENCE in AI age?](https://news.ycombinator.com/item?id=50954030)
-* [2026-12-18, 16:48:29](https://news.ycombinator.com/item?id=50953837) - [Academic Conferences Are Overloaded. Peer Review Is Broken](https://rohan.padhye.org/posts/peer-review-is-broken.html)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 * [2026-12-18, 16:24:46](https://news.ycombinator.com/item?id=50953462) - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
