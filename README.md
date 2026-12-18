@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 13:14:51](https://news.ycombinator.com/item?id=50951007) - [Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)
 * [2026-12-18, 12:25:18](https://news.ycombinator.com/item?id=50950472) - [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
 * [2026-12-18, 12:24:05](https://news.ycombinator.com/item?id=50950460) - [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/)
 * [2026-12-18, 12:01:11](https://news.ycombinator.com/item?id=50950255) - [Glasskube (YC S24) Is Hiring a Founding GTM in Chicago](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm)
@@ -24,7 +25,6 @@
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:24:52](https://news.ycombinator.com/item?id=50936183) - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 * [2026-12-17, 14:24:41](https://news.ycombinator.com/item?id=50936177) - [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
-* [2026-12-17, 14:05:39](https://news.ycombinator.com/item?id=50935913) - [BX3D Engine for NES](https://www.bxfoundry.com/bx3d/)
 * [2026-12-17, 12:12:01](https://news.ycombinator.com/item?id=50934614) - [UK House of Lords to be scrapped in Burnham's 10-year plan](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
