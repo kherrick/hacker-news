@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 10:33:35](https://news.ycombinator.com/item?id=50949528) - [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)
 * [2026-12-18, 09:42:33](https://news.ycombinator.com/item?id=50949129) - [Show HN: Linear Algebra book (with Lean proofs)](https://math3.tamnd.com/read/a1/)
 * [2026-12-18, 08:48:20](https://news.ycombinator.com/item?id=50948678) - [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
 * [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
@@ -27,7 +28,6 @@
 * [2026-12-17, 12:12:01](https://news.ycombinator.com/item?id=50934614) - [UK House of Lords to be scrapped in Burnham's 10-year plan](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
-* [2026-12-17, 00:17:40](https://news.ycombinator.com/item?id=50928360) - [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
 
