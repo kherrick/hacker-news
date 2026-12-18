@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-18, 23:17:24](https://news.ycombinator.com/item?id=50958822) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+* [2026-12-18, 23:14:46](https://news.ycombinator.com/item?id=50958793) - [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
 * [2026-12-18, 21:51:46](https://news.ycombinator.com/item?id=50957839) - [Immich v4.0](https://immich.app/blog/v4.0.0-release)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:27:37](https://news.ycombinator.com/item?id=50957554) - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
@@ -22,7 +23,6 @@
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
 * [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
-* [2026-12-18, 14:10:45](https://news.ycombinator.com/item?id=50951711) - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
 * [2026-12-18, 13:33:32](https://news.ycombinator.com/item?id=50951237) - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
 * [2026-12-18, 12:25:18](https://news.ycombinator.com/item?id=50950472) - [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
 * [2026-12-18, 12:01:11](https://news.ycombinator.com/item?id=50950255) - [Glasskube (YC S24) Is Hiring a Founding GTM in Chicago](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm)
