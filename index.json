@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-18, 02:14:33",
+      "https://news.ycombinator.com/item?id=50946046"
+    ],
+    [
+      "GCC, Clang and Rust string sorting is quadratically slow",
+      "https://github.com/tczajka/slow-sort"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 00:33:39",
       "https://news.ycombinator.com/item?id=50945279"
     ],
@@ -127,16 +137,6 @@
     [
       "Claude Conjectures",
       "https://www.anthropic.com/conjectures"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 15:17:25",
-      "https://news.ycombinator.com/item?id=50937027"
-    ],
-    [
-      "USB Lidar",
-      "https://github.com/RemiFM/USB-LiDAR-VL53L9"
     ]
   ],
   [
