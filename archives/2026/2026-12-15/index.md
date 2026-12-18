@@ -43,6 +43,7 @@
 * [2026-12-15, 14:01:56](https://news.ycombinator.com/item?id=50904975) - [The Oldest Digital Signature (Hash-based signatures, part 1)](https://upcoder.com/23/the-oldest-digital-signature/)
 * [2026-12-15, 13:15:48](https://news.ycombinator.com/item?id=50904434) - [REO reveals three different trucks under $29,000](https://reotrucks.com/#lineup)
 * [2026-12-15, 12:03:46](https://news.ycombinator.com/item?id=50903761) - [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse)
+* [2026-12-15, 12:00:26](https://news.ycombinator.com/item?id=50903730) - [I Love APL and Tacit Programming [video]](https://www.youtube.com/watch?v=qE5JRyqj7Ck)
 * [2026-12-15, 11:56:19](https://news.ycombinator.com/item?id=50903708) - [A place to find type samples from non-Latin scripts](https://www.w3.org/International/type-samples/)
 * [2026-12-15, 11:35:41](https://news.ycombinator.com/item?id=50903585) - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [2026-12-15, 11:34:29](https://news.ycombinator.com/item?id=50903571) - [Your Postmortems Are Your Best Eval Set](https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/)
