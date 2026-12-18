@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
 * [2026-12-18, 14:10:45](https://news.ycombinator.com/item?id=50951711) - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
 * [2026-12-18, 13:52:56](https://news.ycombinator.com/item?id=50951473) - [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
 * [2026-12-18, 13:33:32](https://news.ycombinator.com/item?id=50951237) - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
