@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
 * [2026-12-18, 08:48:20](https://news.ycombinator.com/item?id=50948678) - [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
+* [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 * [2026-12-18, 07:55:04](https://news.ycombinator.com/item?id=50948271) - [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
 * [2026-12-18, 07:13:02](https://news.ycombinator.com/item?id=50947972) - [Pgvector in Production: What Nobody Tells You](https://xahidex.com/blog/pgvector-in-production)
 * [2026-12-18, 06:51:13](https://news.ycombinator.com/item?id=50947831) - [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)
