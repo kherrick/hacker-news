@@ -3,7 +3,6 @@
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
 * [2026-12-18, 00:32:18](https://news.ycombinator.com/item?id=50945268) - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
 * [2026-12-17, 22:46:15](https://news.ycombinator.com/item?id=50944081) - [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
-* [2026-12-17, 22:46:08](https://news.ycombinator.com/item?id=50944080) - [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 * [2026-12-17, 22:30:17](https://news.ycombinator.com/item?id=50943885) - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
 * [2026-12-17, 21:19:51](https://news.ycombinator.com/item?id=50942882) - [Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration](https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050)
 * [2026-12-17, 21:00:10](https://news.ycombinator.com/item?id=50942629) - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
@@ -30,6 +29,7 @@
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
+* [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 
 ## [Archives](archives/index.md)
 
