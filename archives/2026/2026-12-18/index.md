@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 21:51:46](https://news.ycombinator.com/item?id=50957839) - [Immich v4.0 Release](https://immich.app/blog/v4.0.0-release)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:36:10](https://news.ycombinator.com/item?id=50957659) - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 * [2026-12-18, 21:27:37](https://news.ycombinator.com/item?id=50957554) - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
@@ -13,6 +14,7 @@
 * [2026-12-18, 20:51:03](https://news.ycombinator.com/item?id=50957129) - [PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver](https://subjective.work/blog/piskuit/en.html)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
 * [2026-12-18, 20:30:37](https://news.ycombinator.com/item?id=50956920) - [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)
+* [2026-12-18, 20:06:49](https://news.ycombinator.com/item?id=50956647) - [Bongo Cat](https://bongo.cat/)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)
 * [2026-12-18, 19:22:34](https://news.ycombinator.com/item?id=50956133) - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
 * [2026-12-18, 18:48:12](https://news.ycombinator.com/item?id=50955630) - [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
