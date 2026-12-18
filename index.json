@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-18, 16:15:01",
+      "https://news.ycombinator.com/item?id=50953345"
+    ],
+    [
+      "Anthropic's Rattle Language",
+      "https://github.com/anthropics/rattle"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 16:04:39",
       "https://news.ycombinator.com/item?id=50953208"
     ],
@@ -27,6 +37,16 @@
     [
       "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
       "https://jessewaites.com/blog/post/robert-johnson"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 14:57:47",
+      "https://news.ycombinator.com/item?id=50952346"
+    ],
+    [
+      "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
     ]
   ],
   [
@@ -87,16 +107,6 @@
     [
       "Ask HN: Should HN have its own /meet page?",
       "https://news.ycombinator.com/item?id=50950472"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 12:24:05",
-      "https://news.ycombinator.com/item?id=50950460"
-    ],
-    [
-      "Everything Is Shit Now",
-      "https://enshittification.peng.ly/"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "Unshredding the Epstein Files",
       "https://thijs.net/posts/epstein-files-unshredded"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 19:58:25",
-      "https://news.ycombinator.com/item?id=50925154"
-    ],
-    [
-      "Own Your Phone",
-      "https://www.ownyourphone.org/"
     ]
   ]
 ]
