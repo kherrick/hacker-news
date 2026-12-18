@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 18:48:12](https://news.ycombinator.com/item?id=50955630) - [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
 * [2026-12-18, 18:20:59](https://news.ycombinator.com/item?id=50955223) - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
 * [2026-12-18, 18:16:57](https://news.ycombinator.com/item?id=50955160) - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
 * [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
