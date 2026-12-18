@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-18, 06:51:13",
-      "https://news.ycombinator.com/item?id=50947831"
-    ],
-    [
-      "The Hacker News Field Sabotage Manual",
-      "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 05:40:48",
       "https://news.ycombinator.com/item?id=50947421"
     ],
@@ -207,6 +197,16 @@
     [
       "Ask HN: Google disabled my company's billing mail out of the blue",
       "https://news.ycombinator.com/item?id=50936177"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 14:22:02",
+      "https://news.ycombinator.com/item?id=50936130"
+    ],
+    [
+      "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
     ]
   ],
   [
