@@ -261,16 +261,6 @@
   ],
   [
     [
-      "2026-12-18, 03:26:32",
-      "https://news.ycombinator.com/item?id=50946561"
-    ],
-    [
-      "My first hardware project in Shenzhen",
-      "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
-    ]
-  ],
-  [
-    [
       "2026-12-17, 21:25:56",
       "https://news.ycombinator.com/item?id=50942995"
     ],
@@ -287,6 +277,16 @@
     [
       "Gmail \"Send as\" for third-party accounts is staying",
       "https://support.google.com/mail/answer/17101213?hl=en"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 15:02:11",
+      "https://news.ycombinator.com/item?id=50920672"
+    ],
+    [
+      "Faster Monte Carlo with Rust's Algebraic Floats",
+      "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/"
     ]
   ],
   [
