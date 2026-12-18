@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 06:51:13](https://news.ycombinator.com/item?id=50947831) - [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)
 * [2026-12-18, 05:40:48](https://news.ycombinator.com/item?id=50947421) - [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
 * [2026-12-18, 05:30:04](https://news.ycombinator.com/item?id=50947359) - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
 * [2026-12-18, 04:55:30](https://news.ycombinator.com/item?id=50947153) - [The Hacker News community in your city](https://meet.hn)
