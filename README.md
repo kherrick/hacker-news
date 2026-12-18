@@ -2,7 +2,6 @@
 
 * [2026-12-18, 20:56:56](https://news.ycombinator.com/item?id=50957204) - [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
-* [2026-12-18, 20:30:37](https://news.ycombinator.com/item?id=50956920) - [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)
 * [2026-12-18, 18:48:12](https://news.ycombinator.com/item?id=50955630) - [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
 * [2026-12-18, 18:20:59](https://news.ycombinator.com/item?id=50955223) - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
@@ -27,6 +26,7 @@
 * [2026-12-18, 05:40:48](https://news.ycombinator.com/item?id=50947421) - [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
 * [2026-12-18, 05:30:04](https://news.ycombinator.com/item?id=50947359) - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
 * [2026-12-18, 04:55:30](https://news.ycombinator.com/item?id=50947153) - [The Hacker News community in your city](https://meet.hn)
+* [2026-12-18, 03:26:32](https://news.ycombinator.com/item?id=50946561) - [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
 * [2026-12-17, 21:25:56](https://news.ycombinator.com/item?id=50942995) - [Trees Before Trees: A Natural History of Billions of Years of Plant Evolution](https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/)
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 * [2026-12-15, 12:00:26](https://news.ycombinator.com/item?id=50903730) - [I Love APL and Tacit Programming [video]](https://www.youtube.com/watch?v=qE5JRyqj7Ck)
