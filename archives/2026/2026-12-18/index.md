@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 02:14:33](https://news.ycombinator.com/item?id=50946046) - [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
 * [2026-12-18, 00:32:18](https://news.ycombinator.com/item?id=50945268) - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
 * [2026-12-18, 00:26:19](https://news.ycombinator.com/item?id=50945211) - [0prompt – Automated red-teaming, prompt injection, for LLM endpoints](https://github.com/12123124/0prompt)
