@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 12:01:11](https://news.ycombinator.com/item?id=50950255) - [Glasskube (YC S24) Is Hiring a Founding GTM in Chicago](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm)
 * [2026-12-18, 11:30:32](https://news.ycombinator.com/item?id=50950000) - [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
 * [2026-12-18, 10:33:35](https://news.ycombinator.com/item?id=50949528) - [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)
 * [2026-12-18, 09:42:33](https://news.ycombinator.com/item?id=50949129) - [Show HN: Linear Algebra book (with Lean proofs)](https://math3.tamnd.com/read/a1/)
