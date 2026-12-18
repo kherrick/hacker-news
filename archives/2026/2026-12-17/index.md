@@ -9,6 +9,7 @@
 * [2026-12-17, 22:45:21](https://news.ycombinator.com/item?id=50944071) - [Show HN: Dotplane, SQL editor with built-in data analysis](https://dotplane.ai/app)
 * [2026-12-17, 22:30:17](https://news.ycombinator.com/item?id=50943885) - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
 * [2026-12-17, 21:33:07](https://news.ycombinator.com/item?id=50943084) - [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
+* [2026-12-17, 21:19:51](https://news.ycombinator.com/item?id=50942882) - [Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration](https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050)
 * [2026-12-17, 21:00:10](https://news.ycombinator.com/item?id=50942629) - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [2026-12-17, 20:30:57](https://news.ycombinator.com/item?id=50942178) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
