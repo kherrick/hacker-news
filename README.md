@@ -14,6 +14,7 @@
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
 * [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
+* [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:24:52](https://news.ycombinator.com/item?id=50936183) - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 * [2026-12-17, 14:24:41](https://news.ycombinator.com/item?id=50936177) - [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
@@ -29,7 +30,6 @@
 * [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
-* [2026-12-14, 14:03:28](https://news.ycombinator.com/item?id=50890124) - [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
 
 ## [Archives](archives/index.md)
 
