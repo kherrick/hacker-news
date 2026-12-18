@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 09:42:33](https://news.ycombinator.com/item?id=50949129) - [Show HN: Linear Algebra book (with Lean proofs)](https://math3.tamnd.com/read/a1/)
 * [2026-12-18, 08:48:20](https://news.ycombinator.com/item?id=50948678) - [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
 * [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 * [2026-12-18, 08:39:28](https://news.ycombinator.com/item?id=50948607) - [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/)

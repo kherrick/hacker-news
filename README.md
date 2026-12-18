@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 09:42:33](https://news.ycombinator.com/item?id=50949129) - [Show HN: Linear Algebra book (with Lean proofs)](https://math3.tamnd.com/read/a1/)
 * [2026-12-18, 08:48:20](https://news.ycombinator.com/item?id=50948678) - [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
 * [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 * [2026-12-18, 08:39:28](https://news.ycombinator.com/item?id=50948607) - [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/)
@@ -27,7 +28,6 @@
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
 * [2026-12-17, 00:17:40](https://news.ycombinator.com/item?id=50928360) - [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
-* [2026-12-16, 21:03:11](https://news.ycombinator.com/item?id=50926093) - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
 * [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
 
