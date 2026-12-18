@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+* [2026-12-18, 16:31:04](https://news.ycombinator.com/item?id=50953555) - [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
+* [2026-12-18, 16:24:46](https://news.ycombinator.com/item?id=50953462) - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 15:26:17](https://news.ycombinator.com/item?id=50952722) - [Nvidia's Smooth Profit Margins Deserve More Scrutiny](https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138)
