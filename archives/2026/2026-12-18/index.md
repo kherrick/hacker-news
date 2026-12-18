@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
 * [2026-12-18, 20:56:56](https://news.ycombinator.com/item?id=50957204) - [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
+* [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
 * [2026-12-18, 20:30:37](https://news.ycombinator.com/item?id=50956920) - [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)
 * [2026-12-18, 19:22:34](https://news.ycombinator.com/item?id=50956133) - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
