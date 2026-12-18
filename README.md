@@ -20,7 +20,7 @@
 * [2026-12-17, 14:24:41](https://news.ycombinator.com/item?id=50936177) - [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
 * [2026-12-17, 14:22:02](https://news.ycombinator.com/item?id=50936130) - [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
 * [2026-12-17, 14:05:39](https://news.ycombinator.com/item?id=50935913) - [BX3D Engine for NES](https://www.bxfoundry.com/bx3d/)
-* [2026-12-17, 12:12:01](https://news.ycombinator.com/item?id=50934614) - [UK House of Lords to be replaced with elected Senate](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
+* [2026-12-17, 12:12:01](https://news.ycombinator.com/item?id=50934614) - [UK House of Lords to be scrapped in Burnham's 10-year plan](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
 * [2026-12-17, 00:17:40](https://news.ycombinator.com/item?id=50928360) - [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
