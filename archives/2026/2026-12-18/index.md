@@ -4,9 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 15:26:17](https://news.ycombinator.com/item?id=50952722) - [Nvidia's Smooth Profit Margins Deserve More Scrutiny](https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138)
 * [2026-12-18, 15:15:43](https://news.ycombinator.com/item?id=50952582) - [Astra 6.3 solves the mystery of blues guitarist Robert Johnson](https://jessewaites.com/blog/post/robert-johnson)
+* [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
 * [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
 * [2026-12-18, 14:10:45](https://news.ycombinator.com/item?id=50951711) - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
 * [2026-12-18, 13:52:56](https://news.ycombinator.com/item?id=50951473) - [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
