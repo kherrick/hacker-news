@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 17:14:45](https://news.ycombinator.com/item?id=50954298) - [An attack with explosive drones in Colombia on Tuesday left more than 50 injured](https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/)
 * [2026-12-18, 16:59:32](https://news.ycombinator.com/item?id=50954030) - [Ask HN: What is the point of LICENCE in AI age?](https://news.ycombinator.com/item?id=50954030)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 * [2026-12-18, 16:24:46](https://news.ycombinator.com/item?id=50953462) - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
@@ -20,7 +21,6 @@
 * [2026-12-18, 05:30:04](https://news.ycombinator.com/item?id=50947359) - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
 * [2026-12-18, 04:55:30](https://news.ycombinator.com/item?id=50947153) - [The Hacker News community in your city](https://meet.hn)
 * [2026-12-18, 03:26:32](https://news.ycombinator.com/item?id=50946561) - [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
-* [2026-12-18, 02:53:49](https://news.ycombinator.com/item?id=50946331) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
 * [2026-12-17, 21:25:56](https://news.ycombinator.com/item?id=50942995) - [Trees Before Trees: A Natural History of Billions of Years of Plant Evolution](https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [2026-12-17, 20:30:57](https://news.ycombinator.com/item?id=50942178) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
