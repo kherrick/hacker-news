@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 21:36:10](https://news.ycombinator.com/item?id=50957659) - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 * [2026-12-18, 20:56:56](https://news.ycombinator.com/item?id=50957204) - [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
 * [2026-12-18, 20:30:37](https://news.ycombinator.com/item?id=50956920) - [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)

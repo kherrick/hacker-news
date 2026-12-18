@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 21:36:10](https://news.ycombinator.com/item?id=50957659) - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 * [2026-12-18, 20:56:56](https://news.ycombinator.com/item?id=50957204) - [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)
@@ -25,7 +26,6 @@
 * [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 * [2026-12-18, 05:40:48](https://news.ycombinator.com/item?id=50947421) - [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
 * [2026-12-18, 05:30:04](https://news.ycombinator.com/item?id=50947359) - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
-* [2026-12-18, 03:26:32](https://news.ycombinator.com/item?id=50946561) - [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
 * [2026-12-17, 21:25:56](https://news.ycombinator.com/item?id=50942995) - [Trees Before Trees: A Natural History of Billions of Years of Plant Evolution](https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/)
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 * [2026-12-16, 15:02:11](https://news.ycombinator.com/item?id=50920672) - [Faster Monte Carlo with Rust's Algebraic Floats](https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/)
