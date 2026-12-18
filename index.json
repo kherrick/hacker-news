@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-18, 13:33:32",
+      "https://news.ycombinator.com/item?id=50951237"
+    ],
+    [
+      "Long Live Anna's Archive",
+      "https://murugappan.com/long-live-annas-archive/"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 13:14:51",
       "https://news.ycombinator.com/item?id=50951007"
     ],
@@ -137,16 +147,6 @@
     [
       "Formally Verifying Signal's Security at the Machine-Code Level",
       "https://arxiv.org/abs/2612.26424"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 02:14:33",
-      "https://news.ycombinator.com/item?id=50946046"
-    ],
-    [
-      "GCC, Clang and Rust string sorting is quadratically slow",
-      "https://github.com/tczajka/slow-sort"
     ]
   ],
   [
