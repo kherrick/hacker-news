@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 02:53:49](https://news.ycombinator.com/item?id=50946331) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
 * [2026-12-18, 02:14:33](https://news.ycombinator.com/item?id=50946046) - [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
 * [2026-12-18, 00:33:39](https://news.ycombinator.com/item?id=50945279) - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
 * [2026-12-18, 00:32:18](https://news.ycombinator.com/item?id=50945268) - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
