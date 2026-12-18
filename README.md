@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 23:17:24](https://news.ycombinator.com/item?id=50958822) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 * [2026-12-18, 21:51:46](https://news.ycombinator.com/item?id=50957839) - [Immich v4.0](https://immich.app/blog/v4.0.0-release)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:27:37](https://news.ycombinator.com/item?id=50957554) - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
@@ -25,10 +26,9 @@
 * [2026-12-18, 13:33:32](https://news.ycombinator.com/item?id=50951237) - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
 * [2026-12-18, 12:25:18](https://news.ycombinator.com/item?id=50950472) - [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
 * [2026-12-18, 12:01:11](https://news.ycombinator.com/item?id=50950255) - [Glasskube (YC S24) Is Hiring a Founding GTM in Chicago](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm)
-* [2026-12-18, 11:30:32](https://news.ycombinator.com/item?id=50950000) - [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
 * [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
-* [2026-12-17, 21:25:56](https://news.ycombinator.com/item?id=50942995) - [Trees Before Trees: A Natural History of Billions of Years of Plant Evolution](https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/)
 * [2026-12-17, 07:04:24](https://news.ycombinator.com/item?id=50931992) - [Once a year, millions of marine worms rise from American Samoa's reefs](https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4)
+* [2026-12-16, 13:52:53](https://news.ycombinator.com/item?id=50919657) - [Solution for Noita's eye messages puzzle](https://github.com/Amon0x/noita-eyes)
 * [2026-12-15, 12:00:26](https://news.ycombinator.com/item?id=50903730) - [I Love APL and Tacit Programming [video]](https://www.youtube.com/watch?v=qE5JRyqj7Ck)
 
 ## [Archives](archives/index.md)
