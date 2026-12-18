@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-18, 19:22:34",
-      "https://news.ycombinator.com/item?id=50956133"
-    ],
-    [
-      "Personal data of 600k Belgians stolen in cyberattack on tax authority",
-      "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 18:48:12",
       "https://news.ycombinator.com/item?id=50955630"
     ],
@@ -227,6 +217,16 @@
     [
       "My first hardware project in Shenzhen",
       "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 02:53:49",
+      "https://news.ycombinator.com/item?id=50946331"
+    ],
+    [
+      "Formally Verifying Signal's Security at the Machine-Code Level",
+      "https://arxiv.org/abs/2612.26424"
     ]
   ],
   [
