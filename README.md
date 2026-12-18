@@ -2,14 +2,12 @@
 
 * [2026-12-18, 19:22:34](https://news.ycombinator.com/item?id=50956133) - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
 * [2026-12-18, 18:48:12](https://news.ycombinator.com/item?id=50955630) - [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
-* [2026-12-18, 18:23:29](https://news.ycombinator.com/item?id=50955266) - [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/)
 * [2026-12-18, 18:20:59](https://news.ycombinator.com/item?id=50955223) - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
 * [2026-12-18, 18:16:57](https://news.ycombinator.com/item?id=50955160) - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
 * [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [2026-12-18, 18:04:36](https://news.ycombinator.com/item?id=50954980) - [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler)
 * [2026-12-18, 16:48:29](https://news.ycombinator.com/item?id=50953837) - [Academic Conferences Are Overloaded. Peer Review Is Broken](https://rohan.padhye.org/posts/peer-review-is-broken.html)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
-* [2026-12-18, 16:24:46](https://news.ycombinator.com/item?id=50953462) - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
@@ -28,6 +26,8 @@
 * [2026-12-17, 21:25:56](https://news.ycombinator.com/item?id=50942995) - [Trees Before Trees: A Natural History of Billions of Years of Plant Evolution](https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/)
 * [2026-12-17, 20:44:55](https://news.ycombinator.com/item?id=50942394) - [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [2026-12-17, 20:30:57](https://news.ycombinator.com/item?id=50942178) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
+* [2026-12-17, 18:33:57](https://news.ycombinator.com/item?id=50940325) - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+* [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 * [2026-12-17, 14:52:32](https://news.ycombinator.com/item?id=50936608) - [Surprise find of pristine galaxy promises insights into first star formation](https://www.mpia.de/news/science/2026-12-pristine-galaxy)
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 
