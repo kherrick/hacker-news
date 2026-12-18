@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-18, 14:10:45](https://news.ycombinator.com/item?id=50951711) - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
 * [2026-12-18, 13:52:56](https://news.ycombinator.com/item?id=50951473) - [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
 * [2026-12-18, 13:33:32](https://news.ycombinator.com/item?id=50951237) - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
 * [2026-12-18, 12:27:33](https://news.ycombinator.com/item?id=50950493) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
@@ -29,7 +30,6 @@
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
 * [2026-12-16, 19:58:25](https://news.ycombinator.com/item?id=50925154) - [Own Your Phone](https://www.ownyourphone.org/)
-* [2026-12-16, 18:53:47](https://news.ycombinator.com/item?id=50924121) - [Internet Friends](https://xkcd.com/3338/)
 
 ## [Archives](archives/index.md)
 
