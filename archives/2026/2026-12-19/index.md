@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+* [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 * [2026-12-19, 21:29:21](https://news.ycombinator.com/item?id=50970379) - [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/)
 * [2026-12-19, 20:49:45](https://news.ycombinator.com/item?id=50969998) - [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)

@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+* [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 * [2026-12-19, 20:49:45](https://news.ycombinator.com/item?id=50969998) - [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
 * [2026-12-19, 19:26:41](https://news.ycombinator.com/item?id=50969015) - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
@@ -12,7 +13,6 @@
 * [2026-12-19, 17:15:26](https://news.ycombinator.com/item?id=50967415) - [Precision Clock XL](https://mitxela.com/projects/precision_clock_xl)
 * [2026-12-19, 16:16:56](https://news.ycombinator.com/item?id=50966622) - [Low Tech Webring Directory (2025)](https://emreed.net/LowTech_Directory)
 * [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
-* [2026-12-19, 16:08:32](https://news.ycombinator.com/item?id=50966500) - [Linux in the Land of LLMs [video]](https://www.youtube.com/watch?v=YGoV73qx12c)
 * [2026-12-19, 15:58:33](https://news.ycombinator.com/item?id=50966333) - [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 * [2026-12-19, 14:10:05](https://news.ycombinator.com/item?id=50965110) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
@@ -27,9 +27,9 @@
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
 * [2026-12-17, 14:43:31](https://news.ycombinator.com/item?id=50936463) - [HTC, the Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
+* [2026-12-17, 12:20:08](https://news.ycombinator.com/item?id=50934692) - [Tektronix TDS3000(B) Rotary Encoder Repair](https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 * [2026-12-15, 18:30:12](https://news.ycombinator.com/item?id=50908720) - [The law of leaky abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)
-* [2026-12-15, 15:00:07](https://news.ycombinator.com/item?id=50905771) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
 
 ## [Archives](archives/index.md)
 
