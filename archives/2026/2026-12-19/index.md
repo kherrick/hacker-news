@@ -8,6 +8,7 @@
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [42% of websites that accepted \"Reject all\" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
 * [2026-12-19, 03:07:18](https://news.ycombinator.com/item?id=50960937) - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+* [2026-12-19, 02:24:14](https://news.ycombinator.com/item?id=50960603) - [Pomona College, once a great academic institution, is now run by zombies](https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/)
 * [2026-12-19, 01:45:19](https://news.ycombinator.com/item?id=50960304) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
 * [2026-12-19, 01:23:13](https://news.ycombinator.com/item?id=50960160) - [Muse Video 2](https://dev.meta.ai/models/muse-video)
