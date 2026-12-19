@@ -2,7 +2,6 @@
 
 * [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
 * [2026-12-19, 07:25:36](https://news.ycombinator.com/item?id=50962553) - [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
-* [2026-12-19, 06:16:28](https://news.ycombinator.com/item?id=50962124) - [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
 * [2026-12-19, 03:07:18](https://news.ycombinator.com/item?id=50960937) - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
@@ -22,6 +21,7 @@
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
+* [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
 * [2026-12-17, 06:03:55](https://news.ycombinator.com/item?id=50931450) - [The Interactive Guide to Unicycling](https://vale.rocks/posts/unicycle-guide)
 * [2026-12-16, 19:22:23](https://news.ycombinator.com/item?id=50924597) - [Making Firecracker Deterministic](https://trigger.dev/blog/deterministic-firecracker-vms)
 * [2026-12-16, 18:57:19](https://news.ycombinator.com/item?id=50924182) - [The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck](https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/)
