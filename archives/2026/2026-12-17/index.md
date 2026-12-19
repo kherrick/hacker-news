@@ -65,6 +65,7 @@
 * [2026-12-17, 07:21:02](https://news.ycombinator.com/item?id=50932152) - [Bumbition – An alternative route to success in life](https://www.noahpinion.blog/p/bumbition)
 * [2026-12-17, 07:04:24](https://news.ycombinator.com/item?id=50931992) - [Once a year, millions of marine worms rise from American Samoa's reefs](https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4)
 * [2026-12-17, 06:42:36](https://news.ycombinator.com/item?id=50931799) - [Gmail \"Send as\" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
+* [2026-12-17, 06:03:55](https://news.ycombinator.com/item?id=50931450) - [The Interactive Guide to Unicycling](https://vale.rocks/posts/unicycle-guide)
 * [2026-12-17, 05:55:27](https://news.ycombinator.com/item?id=50931374) - [Reflections on Xkcd's \"Internet Friends\"](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 * [2026-12-17, 05:46:36](https://news.ycombinator.com/item?id=50931295) - [Crickets: Messages over Sound](https://crickets.256.fi/)
 * [2026-12-17, 05:46:36](https://news.ycombinator.com/item?id=50931295) - [Chitter: Messages over Sound](https://chitter.256.fi/)

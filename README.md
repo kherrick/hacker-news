@@ -22,7 +22,7 @@
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
-* [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
+* [2026-12-17, 06:03:55](https://news.ycombinator.com/item?id=50931450) - [The Interactive Guide to Unicycling](https://vale.rocks/posts/unicycle-guide)
 * [2026-12-16, 19:22:23](https://news.ycombinator.com/item?id=50924597) - [Making Firecracker Deterministic](https://trigger.dev/blog/deterministic-firecracker-vms)
 * [2026-12-16, 18:57:19](https://news.ycombinator.com/item?id=50924182) - [The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck](https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/)
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
