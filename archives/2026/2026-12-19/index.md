@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
 * [2026-12-19, 16:16:56](https://news.ycombinator.com/item?id=50966622) - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
+* [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
 * [2026-12-19, 15:58:33](https://news.ycombinator.com/item?id=50966333) - [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
 * [2026-12-19, 15:53:34](https://news.ycombinator.com/item?id=50966255) - [Semantic Versioning Is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730)
