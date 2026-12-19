@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-19, 18:19:24",
-      "https://news.ycombinator.com/item?id=50968231"
-    ],
-    [
-      "Capitalism and Inefficient Consumption",
-      "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 17:58:06",
       "https://news.ycombinator.com/item?id=50967977"
     ],
@@ -207,6 +197,16 @@
     [
       "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 19:57:18",
+      "https://news.ycombinator.com/item?id=50956530"
+    ],
+    [
+      "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "https://github.com/V3sr/chonk.cpp"
     ]
   ],
   [
