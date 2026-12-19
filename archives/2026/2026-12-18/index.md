@@ -9,6 +9,7 @@
 * [2026-12-18, 22:32:29](https://news.ycombinator.com/item?id=50958326) - [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
 * [2026-12-18, 22:19:41](https://news.ycombinator.com/item?id=50958165) - [Digital Watercolors Postcards](https://postcards.olup.me/windward-point)
 * [2026-12-18, 21:51:46](https://news.ycombinator.com/item?id=50957839) - [Immich v4.0 Release](https://immich.app/blog/v4.0.0-release)
+* [2026-12-18, 21:51:21](https://news.ycombinator.com/item?id=50957838) - [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:36:10](https://news.ycombinator.com/item?id=50957659) - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 * [2026-12-18, 21:27:37](https://news.ycombinator.com/item?id=50957554) - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
