@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 03:07:18](https://news.ycombinator.com/item?id=50960937) - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
 * [2026-12-19, 01:45:19](https://news.ycombinator.com/item?id=50960304) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
 * [2026-12-19, 01:23:13](https://news.ycombinator.com/item?id=50960160) - [Muse Video 2](https://dev.meta.ai/models/muse-video)
