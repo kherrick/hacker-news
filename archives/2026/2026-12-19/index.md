@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 19:26:41](https://news.ycombinator.com/item?id=50969015) - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
+* [2026-12-19, 18:51:14](https://news.ycombinator.com/item?id=50968602) - [It's Time to Declaude](https://twitter.com/ylecun/status/2134295429923676256)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code](https://news.ycombinator.com/item?id=50968353)
 * [2026-12-19, 18:24:37](https://news.ycombinator.com/item?id=50968297) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-19, 18:23:30](https://news.ycombinator.com/item?id=50968279) - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)

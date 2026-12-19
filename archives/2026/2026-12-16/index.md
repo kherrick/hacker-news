@@ -59,6 +59,7 @@
 * [2026-12-16, 14:39:17](https://news.ycombinator.com/item?id=50920299) - [OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test](https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/)
 * [2026-12-16, 14:29:14](https://news.ycombinator.com/item?id=50920167) - [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
+* [2026-12-16, 14:20:15](https://news.ycombinator.com/item?id=50920046) - [The Shoebox Mindset](https://brennan.day/the-shoebox-mindset/)
 * [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 * [2026-12-16, 14:06:04](https://news.ycombinator.com/item?id=50919853) - [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
 * [2026-12-16, 14:01:47](https://news.ycombinator.com/item?id=50919789) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
