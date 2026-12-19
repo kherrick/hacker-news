@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code](https://news.ycombinator.com/item?id=50968353)
-* [2026-12-19, 18:24:37](https://news.ycombinator.com/item?id=50968297) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-19, 18:23:30](https://news.ycombinator.com/item?id=50968279) - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
 * [2026-12-19, 18:19:24](https://news.ycombinator.com/item?id=50968231) - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)
 * [2026-12-19, 17:58:06](https://news.ycombinator.com/item?id=50967977) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
@@ -21,6 +20,7 @@
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+* [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-17, 01:11:05](https://news.ycombinator.com/item?id=50928980) - [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331)
 * [2026-12-17, 00:35:08](https://news.ycombinator.com/item?id=50928555) - [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
