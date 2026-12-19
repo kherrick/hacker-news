@@ -1,9 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 14:06:24](https://news.ycombinator.com/item?id=50965083) - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
 * [2026-12-19, 13:39:22](https://news.ycombinator.com/item?id=50964854) - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
 * [2026-12-19, 13:30:02](https://news.ycombinator.com/item?id=50964784) - [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
 * [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
-* [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
 * [2026-12-19, 03:07:18](https://news.ycombinator.com/item?id=50960937) - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
 * [2026-12-19, 01:45:19](https://news.ycombinator.com/item?id=50960304) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
