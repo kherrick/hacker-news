@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 21:29:21",
+      "https://news.ycombinator.com/item?id=50970379"
+    ],
+    [
+      "Cancel Claude and Keep AI Research Open",
+      "https://dumpclaude.com/"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 20:02:01",
       "https://news.ycombinator.com/item?id=50969462"
     ],
@@ -271,12 +281,12 @@
   ],
   [
     [
-      "2026-12-16, 14:20:15",
-      "https://news.ycombinator.com/item?id=50920046"
+      "2026-12-15, 18:34:52",
+      "https://news.ycombinator.com/item?id=50908800"
     ],
     [
-      "The Shoebox Mindset",
-      "https://brennan.day/the-shoebox-mindset/"
+      "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+      "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "The law of leaky abstractions (2002)",
       "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 15:00:07",
-      "https://news.ycombinator.com/item?id=50905771"
-    ],
-    [
-      "Linear scan register allocation in Datalog",
-      "https://bernsteinbear.com/blog/lsra-datalog/"
     ]
   ]
 ]
