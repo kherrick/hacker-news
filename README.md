@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-19, 19:26:41](https://news.ycombinator.com/item?id=50969015) - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
+* [2026-12-19, 19:18:21](https://news.ycombinator.com/item?id=50968901) - [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
 * [2026-12-19, 18:51:14](https://news.ycombinator.com/item?id=50968602) - [It's Time to Declaude](https://twitter.com/ylecun/status/2134295429923676256)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code](https://news.ycombinator.com/item?id=50968353)
 * [2026-12-19, 18:23:30](https://news.ycombinator.com/item?id=50968279) - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
@@ -18,7 +19,6 @@
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
 * [2026-12-19, 01:45:19](https://news.ycombinator.com/item?id=50960304) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-* [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer (2021)](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-17, 01:11:05](https://news.ycombinator.com/item?id=50928980) - [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331)
