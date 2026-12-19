@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code](https://news.ycombinator.com/item?id=50968353)
+* [2026-12-19, 18:24:37](https://news.ycombinator.com/item?id=50968297) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-19, 18:23:30](https://news.ycombinator.com/item?id=50968279) - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
 * [2026-12-19, 18:19:24](https://news.ycombinator.com/item?id=50968231) - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)
 * [2026-12-19, 17:58:06](https://news.ycombinator.com/item?id=50967977) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
@@ -19,7 +20,6 @@
 * [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-* [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-17, 01:11:05](https://news.ycombinator.com/item?id=50928980) - [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331)
@@ -28,7 +28,7 @@
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
 * [2026-12-16, 14:06:04](https://news.ycombinator.com/item?id=50919853) - [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
 * [2026-12-16, 09:33:29](https://news.ycombinator.com/item?id=50916991) - [Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)](https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak)
-* [2026-12-16, 05:21:34](https://news.ycombinator.com/item?id=50915267) - [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)
+* [2026-12-15, 18:30:12](https://news.ycombinator.com/item?id=50908720) - [The Law of Leaky Abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)
 * [2026-12-15, 15:00:07](https://news.ycombinator.com/item?id=50905771) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
 
 ## [Archives](archives/index.md)
