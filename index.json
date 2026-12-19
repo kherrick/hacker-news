@@ -111,6 +111,16 @@
   ],
   [
     [
+      "2026-12-19, 15:15:45",
+      "https://news.ycombinator.com/item?id=50965782"
+    ],
+    [
+      "1Password to stop using Linux devices after fake job interview led to breach",
+      "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 14:06:24",
       "https://news.ycombinator.com/item?id=50965083"
     ],
@@ -191,22 +201,12 @@
   ],
   [
     [
-      "2026-12-18, 16:33:12",
-      "https://news.ycombinator.com/item?id=50953587"
+      "2026-12-18, 20:56:56",
+      "https://news.ycombinator.com/item?id=50957204"
     ],
     [
-      "Gemini Helium",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 16:15:01",
-      "https://news.ycombinator.com/item?id=50953345"
-    ],
-    [
-      "Anthropic's Rattle Language",
-      "https://github.com/anthropics/rattle"
+      "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
     ]
   ],
   [
