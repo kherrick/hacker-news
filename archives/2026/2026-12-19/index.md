@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 13:39:22](https://news.ycombinator.com/item?id=50964854) - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
 * [2026-12-19, 13:30:02](https://news.ycombinator.com/item?id=50964784) - [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
 * [2026-12-19, 12:47:13](https://news.ycombinator.com/item?id=50964485) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
 * [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
