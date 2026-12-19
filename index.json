@@ -71,16 +71,6 @@
   ],
   [
     [
-      "2026-12-19, 01:23:13",
-      "https://news.ycombinator.com/item?id=50960160"
-    ],
-    [
-      "Muse Video 2",
-      "https://dev.meta.ai/models/muse-video"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 23:17:24",
       "https://news.ycombinator.com/item?id=50958822"
     ],
@@ -297,6 +287,16 @@
     [
       "Paper Simulation for Robotics",
       "https://github.com/leanmcp/papersolver"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 21:20:18",
+      "https://news.ycombinator.com/item?id=50910889"
+    ],
+    [
+      "Computing an inverse modulo a power of two",
+      "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/"
     ]
   ]
 ]
