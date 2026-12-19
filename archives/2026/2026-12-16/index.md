@@ -25,6 +25,7 @@
 * [2026-12-16, 19:45:53](https://news.ycombinator.com/item?id=50924956) - [Real-time dreamy Cloudscapes with Volumetric Raymarching](https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/)
 * [2026-12-16, 19:34:37](https://news.ycombinator.com/item?id=50924795) - [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426)
 * [2026-12-16, 19:22:42](https://news.ycombinator.com/item?id=50924605) - [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
+* [2026-12-16, 19:22:23](https://news.ycombinator.com/item?id=50924597) - [Making Firecracker Deterministic](https://trigger.dev/blog/deterministic-firecracker-vms)
 * [2026-12-16, 19:19:40](https://news.ycombinator.com/item?id=50924548) - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 * [2026-12-16, 19:15:05](https://news.ycombinator.com/item?id=50924467) - [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
 * [2026-12-16, 19:01:09](https://news.ycombinator.com/item?id=50924255) - [Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)
