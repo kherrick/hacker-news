@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-19, 06:11:26",
-      "https://news.ycombinator.com/item?id=50962090"
-    ],
-    [
-      "The internet didn't get worse, you just got old",
-      "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 05:17:10",
       "https://news.ycombinator.com/item?id=50961743"
     ],
@@ -97,6 +87,16 @@
     [
       "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "https://arxiv.org/abs/2612.28930"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 21:51:46",
+      "https://news.ycombinator.com/item?id=50957839"
+    ],
+    [
+      "Immich v4.0",
+      "https://immich.app/blog/v4.0.0-release"
     ]
   ],
   [
@@ -251,6 +251,16 @@
   ],
   [
     [
+      "2026-12-16, 13:52:53",
+      "https://news.ycombinator.com/item?id=50919657"
+    ],
+    [
+      "Solution for Noita's eye messages puzzle",
+      "https://github.com/Amon0x/noita-eyes"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 06:12:51",
       "https://news.ycombinator.com/item?id=50915620"
     ],
@@ -287,16 +297,6 @@
     [
       "Computing an inverse modulo a power of two",
       "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 19:10:38",
-      "https://news.ycombinator.com/item?id=50909299"
-    ],
-    [
-      "Make More Grayspaces",
-      "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces"
     ]
   ]
 ]
