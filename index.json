@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-19, 19:26:41",
+      "https://news.ycombinator.com/item?id=50969015"
+    ],
+    [
+      "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
+    ]
+  ],
+  [
+    [
+      "2026-12-19, 18:51:14",
+      "https://news.ycombinator.com/item?id=50968602"
+    ],
+    [
+      "It's Time to Declaude",
+      "https://twitter.com/ylecun/status/2134295429923676256"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 18:29:30",
       "https://news.ycombinator.com/item?id=50968353"
     ],
@@ -57,16 +77,6 @@
     [
       "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "https://www.manifold.security/blog/chicane-open-source-web-decoy"
-    ]
-  ],
-  [
-    [
-      "2026-12-19, 16:58:16",
-      "https://news.ycombinator.com/item?id=50967147"
-    ],
-    [
-      "Google releases an open-source tool that reduces coding agent token usage",
-      "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
     ]
   ],
   [
@@ -191,31 +201,11 @@
   ],
   [
     [
-      "2026-12-18, 20:56:56",
-      "https://news.ycombinator.com/item?id=50957204"
-    ],
-    [
-      "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 19:57:18",
-      "https://news.ycombinator.com/item?id=50956530"
-    ],
-    [
-      "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "https://github.com/V3sr/chonk.cpp"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 15:05:23",
       "https://news.ycombinator.com/item?id=50952429"
     ],
     [
-      "Lisperati 1000 DIY handheld computer",
+      "Lisperati 1000 DIY handheld computer (2021)",
       "https://github.com/drcode/lisperati-1000-diy"
     ]
   ],
@@ -257,6 +247,16 @@
     [
       "What Happened to 3dfx",
       "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 14:20:15",
+      "https://news.ycombinator.com/item?id=50920046"
+    ],
+    [
+      "The Shoebox Mindset",
+      "https://brennan.day/the-shoebox-mindset/"
     ]
   ],
   [
