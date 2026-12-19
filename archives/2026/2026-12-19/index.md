@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 17:58:06](https://news.ycombinator.com/item?id=50967977) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 * [2026-12-19, 17:41:49](https://news.ycombinator.com/item?id=50967791) - [New antibiotic found in Canadian soil targets bacteria that causes tuberculosis](https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/)
+* [2026-12-19, 17:41:33](https://news.ycombinator.com/item?id=50967788) - [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 * [2026-12-19, 16:58:16](https://news.ycombinator.com/item?id=50967147) - [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
 * [2026-12-19, 16:39:31](https://news.ycombinator.com/item?id=50966878) - [Why Anthropic is in panic now](https://twitter.com/AryehDubois/status/2134304218479788331)
 * [2026-12-19, 16:16:56](https://news.ycombinator.com/item?id=50966622) - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
