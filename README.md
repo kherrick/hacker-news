@@ -21,7 +21,7 @@
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
-* [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
+* [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-17, 06:03:55](https://news.ycombinator.com/item?id=50931450) - [The Interactive Guide to Unicycling](https://vale.rocks/posts/unicycle-guide)
 * [2026-12-16, 19:22:23](https://news.ycombinator.com/item?id=50924597) - [Making Firecracker Deterministic](https://trigger.dev/blog/deterministic-firecracker-vms)
 * [2026-12-16, 18:25:25](https://news.ycombinator.com/item?id=50923654) - [Is This a Pigeon? (×300)](https://johnlian.net/posts/wingdex/)
