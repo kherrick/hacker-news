@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
 * [2026-12-19, 07:25:36](https://news.ycombinator.com/item?id=50962553) - [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
 * [2026-12-19, 06:16:28](https://news.ycombinator.com/item?id=50962124) - [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
@@ -17,7 +18,6 @@
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
 * [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [2026-12-18, 18:04:36](https://news.ycombinator.com/item?id=50954980) - [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler)
-* [2026-12-18, 16:48:29](https://news.ycombinator.com/item?id=50953837) - [Academic Conferences Are Overloaded. Peer Review Is Broken](https://rohan.padhye.org/posts/peer-review-is-broken.html)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
