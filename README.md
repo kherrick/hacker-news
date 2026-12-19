@@ -18,7 +18,7 @@
 * [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
 * [2026-12-19, 03:48:35](https://news.ycombinator.com/item?id=50961166) - [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
 * [2026-12-19, 01:45:19](https://news.ycombinator.com/item?id=50960304) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-* [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+* [2026-12-18, 22:19:41](https://news.ycombinator.com/item?id=50958165) - [Digital Watercolors Postcards](https://postcards.olup.me/windward-point)
 * [2026-12-18, 18:47:10](https://news.ycombinator.com/item?id=50955613) - [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer (2021)](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)

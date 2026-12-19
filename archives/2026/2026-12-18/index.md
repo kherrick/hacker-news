@@ -7,6 +7,7 @@
 * [2026-12-18, 23:17:24](https://news.ycombinator.com/item?id=50958822) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 * [2026-12-18, 23:14:46](https://news.ycombinator.com/item?id=50958793) - [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
 * [2026-12-18, 22:32:29](https://news.ycombinator.com/item?id=50958326) - [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
+* [2026-12-18, 22:19:41](https://news.ycombinator.com/item?id=50958165) - [Digital Watercolors Postcards](https://postcards.olup.me/windward-point)
 * [2026-12-18, 21:51:46](https://news.ycombinator.com/item?id=50957839) - [Immich v4.0 Release](https://immich.app/blog/v4.0.0-release)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
 * [2026-12-18, 21:36:10](https://news.ycombinator.com/item?id=50957659) - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
