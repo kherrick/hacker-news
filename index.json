@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-19, 01:45:19",
+      "https://news.ycombinator.com/item?id=50960304"
+    ],
+    [
+      "Expanding our safeguards on AI research",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 01:31:44",
       "https://news.ycombinator.com/item?id=50960211"
     ],
@@ -97,16 +107,6 @@
     [
       "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 20:51:03",
-      "https://news.ycombinator.com/item?id=50957129"
-    ],
-    [
-      "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-      "https://subjective.work/blog/piskuit/en.html"
     ]
   ],
   [
@@ -235,7 +235,7 @@
       "https://news.ycombinator.com/item?id=50948647"
     ],
     [
-      "Lies, Damned Lies, and AI Benchmarks",
+      "Lies, damned lies, and AI benchmarks",
       "https://hamel.dev/blog/posts/benchmarks/"
     ]
   ],
