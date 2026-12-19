@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 20:49:45](https://news.ycombinator.com/item?id=50969998) - [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
 * [2026-12-19, 19:26:41](https://news.ycombinator.com/item?id=50969015) - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
 * [2026-12-19, 19:18:21](https://news.ycombinator.com/item?id=50968901) - [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
@@ -25,7 +26,6 @@
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
 * [2026-12-17, 14:43:31](https://news.ycombinator.com/item?id=50936463) - [HTC, the Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
-* [2026-12-17, 01:11:05](https://news.ycombinator.com/item?id=50928980) - [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331)
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 * [2026-12-15, 18:30:12](https://news.ycombinator.com/item?id=50908720) - [The law of leaky abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)
