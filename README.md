@@ -2,7 +2,6 @@
 
 * [2026-12-19, 13:39:22](https://news.ycombinator.com/item?id=50964854) - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
 * [2026-12-19, 13:30:02](https://news.ycombinator.com/item?id=50964784) - [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
-* [2026-12-19, 12:47:13](https://news.ycombinator.com/item?id=50964485) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
 * [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
@@ -23,6 +22,7 @@
 * [2026-12-18, 16:04:39](https://news.ycombinator.com/item?id=50953208) - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-17, 06:03:55](https://news.ycombinator.com/item?id=50931450) - [The Interactive Guide to Unicycling](https://vale.rocks/posts/unicycle-guide)
+* [2026-12-17, 00:35:08](https://news.ycombinator.com/item?id=50928555) - [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
 * [2026-12-16, 19:22:23](https://news.ycombinator.com/item?id=50924597) - [Making Firecracker Deterministic](https://trigger.dev/blog/deterministic-firecracker-vms)
 * [2026-12-16, 18:25:25](https://news.ycombinator.com/item?id=50923654) - [Is This a Pigeon? (×300)](https://johnlian.net/posts/wingdex/)
 * [2026-12-16, 14:28:00](https://news.ycombinator.com/item?id=50920154) - [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
