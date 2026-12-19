@@ -28,8 +28,8 @@
 * [2026-12-16, 16:23:24](https://news.ycombinator.com/item?id=50921806) - [DAWG – Generating transformer layers from scratch (interactive paper)](https://galatheus-labs.github.io/dawg/paper/tutorial.html)
 * [2026-12-16, 13:52:53](https://news.ycombinator.com/item?id=50919657) - [Solution for Noita's eye messages puzzle](https://github.com/Amon0x/noita-eyes)
 * [2026-12-16, 06:12:51](https://news.ycombinator.com/item?id=50915620) - [Ultrasonic Investigations in Shopping Centres (2024)](https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html)
+* [2026-12-16, 02:56:19](https://news.ycombinator.com/item?id=50914222) - [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)
 * [2026-12-15, 21:20:18](https://news.ycombinator.com/item?id=50910889) - [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
-* [2026-12-15, 12:00:26](https://news.ycombinator.com/item?id=50903730) - [I Love APL and Tacit Programming [video]](https://www.youtube.com/watch?v=qE5JRyqj7Ck)
 
 ## [Archives](archives/index.md)
 

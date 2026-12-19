@@ -79,6 +79,7 @@
 * [2026-12-16, 03:48:44](https://news.ycombinator.com/item?id=50914597) - [MacKenzie Scott donates $1B to Feeding America](https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756)
 * [2026-12-16, 03:48:24](https://news.ycombinator.com/item?id=50914594) - [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
 * [2026-12-16, 03:26:39](https://news.ycombinator.com/item?id=50914441) - [AI Attack Tools Are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+* [2026-12-16, 02:56:19](https://news.ycombinator.com/item?id=50914222) - [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)
 * [2026-12-16, 01:42:12](https://news.ycombinator.com/item?id=50913660) - [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
 * [2026-12-16, 01:04:42](https://news.ycombinator.com/item?id=50913309) - [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/)
 * [2026-12-16, 01:02:34](https://news.ycombinator.com/item?id=50913292) - [Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
