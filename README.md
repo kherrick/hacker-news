@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 16:39:31](https://news.ycombinator.com/item?id=50966878) - [Why Anthropic is in panic now](https://twitter.com/AryehDubois/status/2134304218479788331)
 * [2026-12-19, 16:16:56](https://news.ycombinator.com/item?id=50966622) - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
 * [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
 * [2026-12-19, 15:58:33](https://news.ycombinator.com/item?id=50966333) - [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
@@ -16,7 +17,6 @@
 * [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
 * [2026-12-18, 20:56:56](https://news.ycombinator.com/item?id=50957204) - [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
-* [2026-12-18, 20:06:49](https://news.ycombinator.com/item?id=50956647) - [Bongo Cat](https://bongo.cat/)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
 * [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
