@@ -42,6 +42,7 @@
 * [2026-12-17, 15:01:06](https://news.ycombinator.com/item?id=50936753) - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
 * [2026-12-17, 14:52:32](https://news.ycombinator.com/item?id=50936608) - [Surprise find of pristine galaxy promises insights into first star formation](https://www.mpia.de/news/science/2026-12-pristine-galaxy)
 * [2026-12-17, 14:45:10](https://news.ycombinator.com/item?id=50936494) - [Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/)
+* [2026-12-17, 14:43:31](https://news.ycombinator.com/item?id=50936463) - [HTC, the Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
 * [2026-12-17, 14:31:16](https://news.ycombinator.com/item?id=50936289) - [Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM](https://openii.gs/)
 * [2026-12-17, 14:26:09](https://news.ycombinator.com/item?id=50936201) - [JavaScript: Designing a Language in 10 Days](https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA)
 * [2026-12-17, 14:24:52](https://news.ycombinator.com/item?id=50936183) - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
