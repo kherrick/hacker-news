@@ -71,6 +71,7 @@
 * [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 08:57:42](https://news.ycombinator.com/item?id=50916764) - [Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show](https://television.wiki/)
 * [2026-12-16, 06:18:59](https://news.ycombinator.com/item?id=50915655) - [ByteDance runs Seedance 2.6 video inference on $30 retired search chips](https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan)
+* [2026-12-16, 06:12:51](https://news.ycombinator.com/item?id=50915620) - [Ultrasonic Investigations in Shopping Centres (2024)](https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html)
 * [2026-12-16, 06:03:57](https://news.ycombinator.com/item?id=50915552) - [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)
 * [2026-12-16, 04:54:00](https://news.ycombinator.com/item?id=50915069) - [I Don't Want to Brag but I Solved Cell Phones in the Classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 * [2026-12-16, 04:43:43](https://news.ycombinator.com/item?id=50914988) - [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)

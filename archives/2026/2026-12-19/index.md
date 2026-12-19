@@ -1,0 +1,8 @@
+# [Hacker News](../../../README.md)
+
+## [Archives](../../index.md) for [2026](../index.md)
+
+### [Archives](../../index.md) for [2026-12-19](index.md)
+
+* [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+* [2026-12-19, 01:23:13](https://news.ycombinator.com/item?id=50960160) - [Muse Video 2](https://dev.meta.ai/models/muse-video)
