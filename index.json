@@ -15,7 +15,7 @@
       "https://news.ycombinator.com/item?id=50961743"
     ],
     [
-      "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "“Reject all” didn’t stop tracking on popular websites where the click worked",
       "https://opendingo.com/research/2026-11-popular-websites"
     ]
   ],
@@ -91,12 +91,12 @@
   ],
   [
     [
-      "2026-12-18, 21:51:46",
-      "https://news.ycombinator.com/item?id=50957839"
+      "2026-12-18, 21:47:17",
+      "https://news.ycombinator.com/item?id=50957790"
     ],
     [
-      "Immich v4.0",
-      "https://immich.app/blog/v4.0.0-release"
+      "GTA VI Now Playable at 30 FPS on Linux",
+      "https://portwatch-vi.xyz/"
     ]
   ],
   [
@@ -151,16 +151,6 @@
   ],
   [
     [
-      "2026-12-18, 18:20:59",
-      "https://news.ycombinator.com/item?id=50955223"
-    ],
-    [
-      "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 18:06:01",
       "https://news.ycombinator.com/item?id=50955002"
     ],
@@ -177,6 +167,16 @@
     [
       "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "https://github.com/emberian/swarmholler"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 16:48:29",
+      "https://news.ycombinator.com/item?id=50953837"
+    ],
+    [
+      "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "https://rohan.padhye.org/posts/peer-review-is-broken.html"
     ]
   ],
   [
@@ -251,12 +251,12 @@
   ],
   [
     [
-      "2026-12-16, 16:23:24",
-      "https://news.ycombinator.com/item?id=50921806"
+      "2026-12-16, 14:06:04",
+      "https://news.ycombinator.com/item?id=50919853"
     ],
     [
-      "DAWG – Generating transformer layers from scratch (interactive paper)",
-      "https://galatheus-labs.github.io/dawg/paper/tutorial.html"
+      "The Missing IBM Slides",
+      "https://mylesmarino.com/posts/ibm"
     ]
   ],
   [
