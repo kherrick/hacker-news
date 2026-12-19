@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 16:16:56",
+      "https://news.ycombinator.com/item?id=50966622"
+    ],
+    [
+      "Low Tech Webring Directory",
+      "https://emreed.net/LowTech_Directory"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 15:58:33",
       "https://news.ycombinator.com/item?id=50966333"
     ],
@@ -11,12 +21,32 @@
   ],
   [
     [
+      "2026-12-19, 15:53:34",
+      "https://news.ycombinator.com/item?id=50966255"
+    ],
+    [
+      "Semantic Versioning Is Dead",
+      "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 15:15:45",
       "https://news.ycombinator.com/item?id=50965782"
     ],
     [
       "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
       "https://m.slashdot.org/story/459730"
+    ]
+  ],
+  [
+    [
+      "2026-12-19, 14:47:19",
+      "https://news.ycombinator.com/item?id=50965473"
+    ],
+    [
+      "FUTO",
+      "https://futo.tech"
     ]
   ],
   [
@@ -81,32 +111,12 @@
   ],
   [
     [
-      "2026-12-19, 01:45:19",
-      "https://news.ycombinator.com/item?id=50960304"
-    ],
-    [
-      "Expanding our safeguards on AI research",
-      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 01:31:44",
       "https://news.ycombinator.com/item?id=50960211"
     ],
     [
       "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "https://weirdware.io/aurora/cyberpunk-performance.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 23:17:24",
-      "https://news.ycombinator.com/item?id=50958822"
-    ],
-    [
-      "Three bugs in Anthropic's verified Rattle parser",
-      "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
     ]
   ],
   [
@@ -177,16 +187,6 @@
     [
       "Anna's Archive Torrent Swarm Triage",
       "https://project-elyx.github.io/ATor/"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 18:04:36",
-      "https://news.ycombinator.com/item?id=50954980"
-    ],
-    [
-      "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "https://github.com/emberian/swarmholler"
     ]
   ],
   [
