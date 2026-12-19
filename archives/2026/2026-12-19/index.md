@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 06:16:28](https://news.ycombinator.com/item?id=50962124) - [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
 * [2026-12-19, 06:11:26](https://news.ycombinator.com/item?id=50962090) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 06:02:31](https://news.ycombinator.com/item?id=50962027) - [Ask HN: Why doesn't HN have an option for Dark-Mode?](https://news.ycombinator.com/item?id=50962027)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [42% of websites that accepted \"Reject all\" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
