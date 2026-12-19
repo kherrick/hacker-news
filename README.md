@@ -5,7 +5,6 @@
 * [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
 * [2026-12-19, 01:23:13](https://news.ycombinator.com/item?id=50960160) - [Muse Video 2](https://dev.meta.ai/models/muse-video)
 * [2026-12-18, 23:17:24](https://news.ycombinator.com/item?id=50958822) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-* [2026-12-18, 23:14:46](https://news.ycombinator.com/item?id=50958793) - [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
 * [2026-12-18, 22:32:29](https://news.ycombinator.com/item?id=50958326) - [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
 * [2026-12-18, 21:51:46](https://news.ycombinator.com/item?id=50957839) - [Immich v4.0](https://immich.app/blog/v4.0.0-release)
 * [2026-12-18, 21:47:17](https://news.ycombinator.com/item?id=50957790) - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
@@ -29,6 +28,7 @@
 * [2026-12-16, 13:52:53](https://news.ycombinator.com/item?id=50919657) - [Solution for Noita's eye messages puzzle](https://github.com/Amon0x/noita-eyes)
 * [2026-12-16, 06:12:51](https://news.ycombinator.com/item?id=50915620) - [Ultrasonic Investigations in Shopping Centres (2024)](https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html)
 * [2026-12-16, 02:56:19](https://news.ycombinator.com/item?id=50914222) - [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)
+* [2026-12-16, 01:26:33](https://news.ycombinator.com/item?id=50913514) - [Paper Simulation for Robotics](https://github.com/leanmcp/papersolver)
 * [2026-12-15, 21:20:18](https://news.ycombinator.com/item?id=50910889) - [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
 
 ## [Archives](archives/index.md)
