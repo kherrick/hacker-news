@@ -35,6 +35,7 @@
 * [2026-12-16, 18:45:47](https://news.ycombinator.com/item?id=50923985) - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 * [2026-12-16, 18:42:37](https://news.ycombinator.com/item?id=50923923) - [Claude's Constitution](https://www.anthropic.com/constitution)
 * [2026-12-16, 18:32:44](https://news.ycombinator.com/item?id=50923785) - [You won't find me on LinkedIn anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
+* [2026-12-16, 18:25:25](https://news.ycombinator.com/item?id=50923654) - [Is This a Pigeon? (×300)](https://johnlian.net/posts/wingdex/)
 * [2026-12-16, 18:13:35](https://news.ycombinator.com/item?id=50923471) - [Anthropic Economic Index Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 * [2026-12-16, 17:57:20](https://news.ycombinator.com/item?id=50923220) - [Hebrew Wikipedia's Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
 * [2026-12-16, 17:54:12](https://news.ycombinator.com/item?id=50923155) - [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)

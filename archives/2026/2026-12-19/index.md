@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 13:30:02](https://news.ycombinator.com/item?id=50964784) - [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+* [2026-12-19, 12:47:13](https://news.ycombinator.com/item?id=50964485) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
 * [2026-12-19, 08:04:59](https://news.ycombinator.com/item?id=50962809) - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
 * [2026-12-19, 07:25:36](https://news.ycombinator.com/item?id=50962553) - [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
 * [2026-12-19, 06:16:28](https://news.ycombinator.com/item?id=50962124) - [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
