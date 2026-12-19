@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 15:15:45",
+      "https://news.ycombinator.com/item?id=50965782"
+    ],
+    [
+      "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "https://m.slashdot.org/story/459730"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 14:06:24",
       "https://news.ycombinator.com/item?id=50965083"
     ],
@@ -191,16 +201,6 @@
   ],
   [
     [
-      "2026-12-18, 16:04:39",
-      "https://news.ycombinator.com/item?id=50953208"
-    ],
-    [
-      "GPT‑Live‑1.2 with full-duplex video",
-      "https://openai.com/index/introducing-gpt-live-1-2/"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 15:05:23",
       "https://news.ycombinator.com/item?id=50952429"
     ],
@@ -231,16 +231,6 @@
   ],
   [
     [
-      "2026-12-16, 19:22:23",
-      "https://news.ycombinator.com/item?id=50924597"
-    ],
-    [
-      "Making Firecracker Deterministic",
-      "https://trigger.dev/blog/deterministic-firecracker-vms"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 18:25:25",
       "https://news.ycombinator.com/item?id=50923654"
     ],
@@ -267,6 +257,16 @@
     [
       "The Missing IBM Slides",
       "https://mylesmarino.com/posts/ibm"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 09:33:29",
+      "https://news.ycombinator.com/item?id=50916991"
+    ],
+    [
+      "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+      "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak"
     ]
   ],
   [
