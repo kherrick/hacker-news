@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 07:25:36](https://news.ycombinator.com/item?id=50962553) - [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
 * [2026-12-19, 06:16:28](https://news.ycombinator.com/item?id=50962124) - [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
@@ -29,7 +30,6 @@
 * [2026-12-16, 06:12:51](https://news.ycombinator.com/item?id=50915620) - [Ultrasonic Investigations in Shopping Centres (2024)](https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html)
 * [2026-12-16, 02:56:19](https://news.ycombinator.com/item?id=50914222) - [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)
 * [2026-12-16, 01:26:33](https://news.ycombinator.com/item?id=50913514) - [Paper Simulation for Robotics](https://github.com/leanmcp/papersolver)
-* [2026-12-15, 21:20:18](https://news.ycombinator.com/item?id=50910889) - [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
 
 ## [Archives](archives/index.md)
 
