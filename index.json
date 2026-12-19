@@ -51,16 +51,6 @@
   ],
   [
     [
-      "2026-12-18, 23:14:46",
-      "https://news.ycombinator.com/item?id=50958793"
-    ],
-    [
-      "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "https://arxiv.org/abs/2612.14168"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 22:32:29",
       "https://news.ycombinator.com/item?id=50958326"
     ],
@@ -287,6 +277,16 @@
     [
       "1970s Houseplants",
       "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 01:26:33",
+      "https://news.ycombinator.com/item?id=50913514"
+    ],
+    [
+      "Paper Simulation for Robotics",
+      "https://github.com/leanmcp/papersolver"
     ]
   ],
   [
