@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 22:57:02](https://news.ycombinator.com/item?id=50971192) - [Fuck Dario Amodei](https://fuckdarioamodei.com)
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 * [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 * [2026-12-19, 21:29:21](https://news.ycombinator.com/item?id=50970379) - [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/)
