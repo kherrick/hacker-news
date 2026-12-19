@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 15:58:33](https://news.ycombinator.com/item?id=50966333) - [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730)
 * [2026-12-19, 14:06:24](https://news.ycombinator.com/item?id=50965083) - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
 * [2026-12-19, 13:39:22](https://news.ycombinator.com/item?id=50964854) - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
@@ -28,7 +29,6 @@
 * [2026-12-16, 14:06:04](https://news.ycombinator.com/item?id=50919853) - [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
 * [2026-12-16, 09:33:29](https://news.ycombinator.com/item?id=50916991) - [Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)](https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak)
 * [2026-12-16, 05:21:34](https://news.ycombinator.com/item?id=50915267) - [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)
-* [2026-12-16, 02:56:19](https://news.ycombinator.com/item?id=50914222) - [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)
 * [2026-12-15, 23:11:29](https://news.ycombinator.com/item?id=50912203) - [Big Boy's eReader on an ESP32](https://calmpilot.ink/)
 
 ## [Archives](archives/index.md)
