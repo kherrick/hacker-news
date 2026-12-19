@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 21:29:21](https://news.ycombinator.com/item?id=50970379) - [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
 * [2026-12-19, 19:26:41](https://news.ycombinator.com/item?id=50969015) - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
 * [2026-12-19, 19:18:21](https://news.ycombinator.com/item?id=50968901) - [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
