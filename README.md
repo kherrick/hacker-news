@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 17:41:49](https://news.ycombinator.com/item?id=50967791) - [New antibiotic found in Canadian soil targets bacteria that causes tuberculosis](https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/)
 * [2026-12-19, 16:58:16](https://news.ycombinator.com/item?id=50967147) - [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
 * [2026-12-19, 16:16:56](https://news.ycombinator.com/item?id=50966622) - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
 * [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
@@ -15,13 +16,11 @@
 * [2026-12-18, 21:24:54](https://news.ycombinator.com/item?id=50957517) - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
 * [2026-12-18, 20:56:56](https://news.ycombinator.com/item?id=50957204) - [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
-* [2026-12-18, 20:06:49](https://news.ycombinator.com/item?id=50956647) - [Bongo Cat](https://bongo.cat/)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
 * [2026-12-18, 18:06:01](https://news.ycombinator.com/item?id=50955002) - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [2026-12-18, 16:33:12](https://news.ycombinator.com/item?id=50953587) - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 * [2026-12-18, 16:15:01](https://news.ycombinator.com/item?id=50953345) - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy)
-* [2026-12-17, 06:03:55](https://news.ycombinator.com/item?id=50931450) - [The Interactive Guide to Unicycling](https://vale.rocks/posts/unicycle-guide)
 * [2026-12-17, 01:11:05](https://news.ycombinator.com/item?id=50928980) - [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331)
 * [2026-12-17, 00:35:08](https://news.ycombinator.com/item?id=50928555) - [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
 * [2026-12-16, 18:25:25](https://news.ycombinator.com/item?id=50923654) - [Is This a Pigeon? (×300)](https://johnlian.net/posts/wingdex/)
@@ -30,6 +29,7 @@
 * [2026-12-16, 09:33:29](https://news.ycombinator.com/item?id=50916991) - [Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)](https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak)
 * [2026-12-16, 05:21:34](https://news.ycombinator.com/item?id=50915267) - [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)
 * [2026-12-15, 23:11:29](https://news.ycombinator.com/item?id=50912203) - [Big Boy's eReader on an ESP32](https://calmpilot.ink/)
+* [2026-12-15, 15:00:07](https://news.ycombinator.com/item?id=50905771) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
 
 ## [Archives](archives/index.md)
 
