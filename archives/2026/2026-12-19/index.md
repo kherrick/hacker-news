@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 06:11:26](https://news.ycombinator.com/item?id=50962090) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 06:02:31](https://news.ycombinator.com/item?id=50962027) - [Ask HN: Why doesn't HN have an option for Dark-Mode?](https://news.ycombinator.com/item?id=50962027)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [42% of websites that accepted \"Reject all\" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)

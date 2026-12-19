@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-19, 06:11:26](https://news.ycombinator.com/item?id=50962090) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 05:17:10](https://news.ycombinator.com/item?id=50961743) - [42% of websites that accepted \"Reject all\" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
 * [2026-12-19, 03:32:27](https://news.ycombinator.com/item?id=50961089) - [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
 * [2026-12-19, 03:07:18](https://news.ycombinator.com/item?id=50960937) - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
@@ -24,7 +25,6 @@
 * [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
 * [2026-12-16, 18:57:19](https://news.ycombinator.com/item?id=50924182) - [The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck](https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/)
 * [2026-12-16, 16:23:24](https://news.ycombinator.com/item?id=50921806) - [DAWG – Generating transformer layers from scratch (interactive paper)](https://galatheus-labs.github.io/dawg/paper/tutorial.html)
-* [2026-12-16, 13:52:53](https://news.ycombinator.com/item?id=50919657) - [Solution for Noita's eye messages puzzle](https://github.com/Amon0x/noita-eyes)
 * [2026-12-16, 06:12:51](https://news.ycombinator.com/item?id=50915620) - [Ultrasonic Investigations in Shopping Centres (2024)](https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html)
 * [2026-12-16, 02:56:19](https://news.ycombinator.com/item?id=50914222) - [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)
 * [2026-12-16, 01:26:33](https://news.ycombinator.com/item?id=50913514) - [Paper Simulation for Robotics](https://github.com/leanmcp/papersolver)
