@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-19, 17:52:01",
+      "https://news.ycombinator.com/item?id=50967898"
+    ],
+    [
+      "Are we over Electron yet?",
+      "https://areweoverelectronyet.com/"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 17:41:49",
       "https://news.ycombinator.com/item?id=50967791"
     ],
@@ -157,16 +167,6 @@
     [
       "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 19:57:18",
-      "https://news.ycombinator.com/item?id=50956530"
-    ],
-    [
-      "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "https://github.com/V3sr/chonk.cpp"
     ]
   ],
   [
