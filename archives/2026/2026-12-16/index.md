@@ -71,6 +71,7 @@
 * [2026-12-16, 10:19:51](https://news.ycombinator.com/item?id=50917420) - [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
 * [2026-12-16, 10:14:21](https://news.ycombinator.com/item?id=50917360) - [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
 * [2026-12-16, 09:57:20](https://news.ycombinator.com/item?id=50917218) - [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore)
+* [2026-12-16, 09:33:29](https://news.ycombinator.com/item?id=50916991) - [Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)](https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak)
 * [2026-12-16, 09:15:56](https://news.ycombinator.com/item?id=50916885) - [Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
 * [2026-12-16, 09:09:48](https://news.ycombinator.com/item?id=50916849) - [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
 * [2026-12-16, 08:57:42](https://news.ycombinator.com/item?id=50916764) - [Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show](https://television.wiki/)
