@@ -77,6 +77,7 @@
 * [2026-12-17, 05:46:36](https://news.ycombinator.com/item?id=50931295) - [Chitter: Messages over Sound](https://chitter.256.fi/)
 * [2026-12-17, 04:44:07](https://news.ycombinator.com/item?id=50930817) - [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
 * [2026-12-17, 04:20:49](https://news.ycombinator.com/item?id=50930674) - [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
+* [2026-12-17, 02:15:52](https://news.ycombinator.com/item?id=50929628) - [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 * [2026-12-17, 01:49:38](https://news.ycombinator.com/item?id=50929378) - [A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 * [2026-12-17, 01:12:08](https://news.ycombinator.com/item?id=50928992) - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
 * [2026-12-17, 01:11:05](https://news.ycombinator.com/item?id=50928980) - [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331)
