@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+* [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
+* [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 * [2026-12-20, 17:35:58](https://news.ycombinator.com/item?id=50979301) - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
 * [2026-12-20, 17:13:32](https://news.ycombinator.com/item?id=50979008) - [Moral Deskilling: How AI Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide)
 * [2026-12-20, 16:57:50](https://news.ycombinator.com/item?id=50978800) - [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
