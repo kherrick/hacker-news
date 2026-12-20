@@ -22,7 +22,7 @@
 * [2026-12-19, 14:06:24](https://news.ycombinator.com/item?id=50965083) - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
 * [2026-12-19, 03:48:35](https://news.ycombinator.com/item?id=50961166) - [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
 * [2026-12-18, 18:47:10](https://news.ycombinator.com/item?id=50955613) - [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
-* [2026-12-18, 18:23:16](https://news.ycombinator.com/item?id=50955262) - [Replicas halved p99 for my vector search; shards didn't](https://philipychen.com/writing/replicate-vs-shard/)
+* [2026-12-18, 17:47:47](https://news.ycombinator.com/item?id=50954783) - [Announcing: Login with Bridgy](https://blog.anew.social/announcing-login-with-bridgy/)
 * [2026-12-18, 13:13:40](https://news.ycombinator.com/item?id=50950997) - [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)
 * [2026-12-18, 11:46:35](https://news.ycombinator.com/item?id=50950128) - [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
