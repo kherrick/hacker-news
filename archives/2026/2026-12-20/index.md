@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 22:38:49](https://news.ycombinator.com/item?id=50982662) - [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
 * [2026-12-20, 20:12:35](https://news.ycombinator.com/item?id=50981108) - [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)
