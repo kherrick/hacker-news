@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 14:44:40](https://news.ycombinator.com/item?id=50977413) - [You Can Tell](https://asciipr0n.com/bonnie/art.html)
 * [2026-12-20, 14:40:15](https://news.ycombinator.com/item?id=50977377) - [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
 * [2026-12-20, 14:12:38](https://news.ycombinator.com/item?id=50977135) - [Future of AI](https://news.ycombinator.com/item?id=50977135)
 * [2026-12-20, 14:07:16](https://news.ycombinator.com/item?id=50977090) - [Datasette-Enrichments-Re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
