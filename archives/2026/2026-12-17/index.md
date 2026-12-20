@@ -55,6 +55,7 @@
 * [2026-12-17, 14:18:13](https://news.ycombinator.com/item?id=50936068) - [PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)](https://news.ycombinator.com/item?id=50936068)
 * [2026-12-17, 14:06:34](https://news.ycombinator.com/item?id=50935927) - [The campaign to push Northstar web browser into Linux distributions](https://lwn.net/Articles/1102738/)
 * [2026-12-17, 14:05:39](https://news.ycombinator.com/item?id=50935913) - [BX3D Engine for NES](https://www.bxfoundry.com/bx3d/)
+* [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
 * [2026-12-17, 13:50:11](https://news.ycombinator.com/item?id=50935726) - [Christianity as an Alignment Technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology)
 * [2026-12-17, 13:44:38](https://news.ycombinator.com/item?id=50935665) - [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
 * [2026-12-17, 13:40:46](https://news.ycombinator.com/item?id=50935626) - [If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)

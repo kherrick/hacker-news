@@ -2,7 +2,6 @@
 
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
-* [2026-12-20, 18:17:05](https://news.ycombinator.com/item?id=50979814) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 * [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
@@ -27,6 +26,7 @@
 * [2026-12-17, 18:56:02](https://news.ycombinator.com/item?id=50940676) - [What if the genie helped us experience beauty in code?](https://newsletter.kentbeck.com/p/human-need-beauty)
 * [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
+* [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
 * [2026-12-17, 12:43:59](https://news.ycombinator.com/item?id=50934922) - [Battle of Kadesh](https://en.wikipedia.org/wiki/Battle_of_Kadesh)
 * [2026-12-17, 11:34:49](https://news.ycombinator.com/item?id=50934262) - [Valk Lang 0.11 Release](https://valk-lang.dev/blog/valk-0-11)
 * [2026-12-17, 02:15:52](https://news.ycombinator.com/item?id=50929628) - [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
