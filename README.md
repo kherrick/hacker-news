@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-20, 16:41:00](https://news.ycombinator.com/item?id=50978627) - [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
+* [2026-12-20, 16:41:00](https://news.ycombinator.com/item?id=50978627) - [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 * [2026-12-20, 15:23:44](https://news.ycombinator.com/item?id=50977830) - [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
 * [2026-12-20, 14:40:15](https://news.ycombinator.com/item?id=50977377) - [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
 * [2026-12-20, 13:27:42](https://news.ycombinator.com/item?id=50976694) - [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
