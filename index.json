@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-20, 20:53:11",
+      "https://news.ycombinator.com/item?id=50981562"
+    ],
+    [
+      "Iskierka – programming language for synthetic data generation",
+      "https://github.com/wojfil/iskierka"
+    ]
+  ],
+  [
+    [
       "2026-12-20, 19:52:05",
       "https://news.ycombinator.com/item?id=50980867"
     ],
@@ -147,16 +157,6 @@
     [
       "TypeScript's new Content Mapper API is a big deal",
       "https://colinhacks.com/essays/typescript-content-mappers"
-    ]
-  ],
-  [
-    [
-      "2026-12-20, 00:59:15",
-      "https://news.ycombinator.com/item?id=50972208"
-    ],
-    [
-      "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
     ]
   ],
   [
