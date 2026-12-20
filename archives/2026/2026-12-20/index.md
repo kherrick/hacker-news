@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 14:40:15](https://news.ycombinator.com/item?id=50977377) - [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
 * [2026-12-20, 14:12:38](https://news.ycombinator.com/item?id=50977135) - [Future of AI](https://news.ycombinator.com/item?id=50977135)
+* [2026-12-20, 14:07:16](https://news.ycombinator.com/item?id=50977090) - [Datasette-Enrichments-Re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
 * [2026-12-20, 13:27:42](https://news.ycombinator.com/item?id=50976694) - [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
 * [2026-12-20, 13:21:32](https://news.ycombinator.com/item?id=50976636) - [A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened](https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html)
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
