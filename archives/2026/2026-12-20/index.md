@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 16:41:00](https://news.ycombinator.com/item?id=50978627) - [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 * [2026-12-20, 15:23:44](https://news.ycombinator.com/item?id=50977830) - [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
 * [2026-12-20, 15:06:01](https://news.ycombinator.com/item?id=50977627) - [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
 * [2026-12-20, 14:44:40](https://news.ycombinator.com/item?id=50977413) - [You Can Tell](https://asciipr0n.com/bonnie/art.html)
