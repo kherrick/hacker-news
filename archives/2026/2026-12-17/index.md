@@ -63,6 +63,7 @@
 * [2026-12-17, 12:20:08](https://news.ycombinator.com/item?id=50934692) - [Tektronix TDS3000(B) Rotary Encoder Repair](https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html)
 * [2026-12-17, 12:12:01](https://news.ycombinator.com/item?id=50934614) - [UK House of Lords to be replaced with elected Senate](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
 * [2026-12-17, 11:44:23](https://news.ycombinator.com/item?id=50934336) - [Do you notice any change in the quality of software around you?](https://news.ycombinator.com/item?id=50934336)
+* [2026-12-17, 11:34:49](https://news.ycombinator.com/item?id=50934262) - [Valk Lang 0.11 Release](https://valk-lang.dev/blog/valk-0-11)
 * [2026-12-17, 11:25:20](https://news.ycombinator.com/item?id=50934184) - [TikTok Fined a Record $2B in Europe over 'Addictive Design'](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html)
 * [2026-12-17, 10:19:50](https://news.ycombinator.com/item?id=50933620) - [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
 * [2026-12-17, 09:30:01](https://news.ycombinator.com/item?id=50933214) - [Sergey Brin's remaking of Google](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0)

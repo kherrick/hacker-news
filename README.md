@@ -12,7 +12,6 @@
 * [2026-12-20, 14:12:38](https://news.ycombinator.com/item?id=50977135) - [Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 * [2026-12-20, 11:13:15](https://news.ycombinator.com/item?id=50975635) - [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
-* [2026-12-20, 10:44:11](https://news.ycombinator.com/item?id=50975457) - [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
 * [2026-12-20, 10:20:00](https://news.ycombinator.com/item?id=50975293) - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 * [2026-12-20, 09:50:06](https://news.ycombinator.com/item?id=50975131) - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 * [2026-12-20, 07:48:49](https://news.ycombinator.com/item?id=50974454) - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
@@ -29,6 +28,7 @@
 * [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 12:43:59](https://news.ycombinator.com/item?id=50934922) - [Battle of Kadesh](https://en.wikipedia.org/wiki/Battle_of_Kadesh)
+* [2026-12-17, 11:34:49](https://news.ycombinator.com/item?id=50934262) - [Valk Lang 0.11 Release](https://valk-lang.dev/blog/valk-0-11)
 * [2026-12-17, 02:15:52](https://news.ycombinator.com/item?id=50929628) - [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 
 ## [Archives](archives/index.md)
