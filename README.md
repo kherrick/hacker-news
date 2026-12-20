@@ -2,6 +2,7 @@
 
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+* [2026-12-20, 18:17:05](https://news.ycombinator.com/item?id=50979814) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 * [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
@@ -16,7 +17,6 @@
 * [2026-12-20, 10:20:00](https://news.ycombinator.com/item?id=50975293) - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 * [2026-12-20, 09:50:06](https://news.ycombinator.com/item?id=50975131) - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 * [2026-12-20, 07:48:49](https://news.ycombinator.com/item?id=50974454) - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
-* [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
 * [2026-12-19, 14:15:53](https://news.ycombinator.com/item?id=50965179) - [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 * [2026-12-19, 02:13:35](https://news.ycombinator.com/item?id=50960527) - [The next version of Bluetooth will stream video](https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/)
