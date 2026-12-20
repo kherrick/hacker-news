@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-20, 07:48:49](https://news.ycombinator.com/item?id=50974454) - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
 * [2026-12-20, 03:36:13](https://news.ycombinator.com/item?id=50973175) - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 * [2026-12-20, 02:44:21](https://news.ycombinator.com/item?id=50972876) - [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
 * [2026-12-20, 02:43:03](https://news.ycombinator.com/item?id=50972864) - [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
@@ -16,7 +17,6 @@
 * [2026-12-19, 14:10:05](https://news.ycombinator.com/item?id=50965110) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-19, 14:06:24](https://news.ycombinator.com/item?id=50965083) - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
 * [2026-12-19, 03:48:35](https://news.ycombinator.com/item?id=50961166) - [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
-* [2026-12-18, 22:19:41](https://news.ycombinator.com/item?id=50958165) - [Digital Watercolors Postcards](https://postcards.olup.me/windward-point)
 * [2026-12-18, 22:15:24](https://news.ycombinator.com/item?id=50958100) - [Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs](https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133)
 * [2026-12-18, 18:47:10](https://news.ycombinator.com/item?id=50955613) - [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
 * [2026-12-18, 18:23:16](https://news.ycombinator.com/item?id=50955262) - [Replicas halved p99 for my vector search; shards didn't](https://philipychen.com/writing/replicate-vs-shard/)
