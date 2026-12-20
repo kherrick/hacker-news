@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-20, 17:35:58](https://news.ycombinator.com/item?id=50979301) - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
+* [2026-12-20, 17:13:32](https://news.ycombinator.com/item?id=50979008) - [Moral Deskilling: How AI Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide)
 * [2026-12-20, 16:57:50](https://news.ycombinator.com/item?id=50978800) - [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
 * [2026-12-20, 16:41:00](https://news.ycombinator.com/item?id=50978627) - [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 * [2026-12-20, 15:23:44](https://news.ycombinator.com/item?id=50977830) - [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
@@ -20,7 +21,6 @@
 * [2026-12-19, 14:10:05](https://news.ycombinator.com/item?id=50965110) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-19, 03:48:35](https://news.ycombinator.com/item?id=50961166) - [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
 * [2026-12-19, 02:13:35](https://news.ycombinator.com/item?id=50960527) - [The next version of Bluetooth will stream video](https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/)
-* [2026-12-18, 18:47:10](https://news.ycombinator.com/item?id=50955613) - [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
 * [2026-12-18, 17:47:47](https://news.ycombinator.com/item?id=50954783) - [Announcing: Login with Bridgy](https://blog.anew.social/announcing-login-with-bridgy/)
 * [2026-12-18, 13:13:40](https://news.ycombinator.com/item?id=50950997) - [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)
 * [2026-12-18, 11:46:35](https://news.ycombinator.com/item?id=50950128) - [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
