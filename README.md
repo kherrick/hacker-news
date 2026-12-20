@@ -13,7 +13,6 @@
 * [2026-12-19, 19:18:21](https://news.ycombinator.com/item?id=50968901) - [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
 * [2026-12-19, 17:58:06](https://news.ycombinator.com/item?id=50967977) - [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
-* [2026-12-19, 17:41:33](https://news.ycombinator.com/item?id=50967788) - [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 * [2026-12-19, 17:15:26](https://news.ycombinator.com/item?id=50967415) - [Precision Clock XL](https://mitxela.com/projects/precision_clock_xl)
 * [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
@@ -29,6 +28,7 @@
 * [2026-12-17, 13:20:14](https://news.ycombinator.com/item?id=50935372) - [The idea was so cool I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 * [2026-12-17, 08:42:05](https://news.ycombinator.com/item?id=50932803) - [I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp](https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/)
 * [2026-12-16, 17:46:31](https://news.ycombinator.com/item?id=50923027) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
+* [2026-12-16, 12:40:13](https://news.ycombinator.com/item?id=50918742) - [Evan Czaplicki: Dragging SQL into the '90s [video]](https://www.youtube.com/watch?v=O9XRIgwDbMw)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 
 ## [Archives](archives/index.md)
