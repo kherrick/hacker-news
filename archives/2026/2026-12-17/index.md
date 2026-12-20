@@ -30,6 +30,7 @@
 * [2026-12-17, 17:00:14](https://news.ycombinator.com/item?id=50938786) - [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer)
 * [2026-12-17, 16:45:43](https://news.ycombinator.com/item?id=50938539) - [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project)
 * [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
+* [2026-12-17, 16:40:17](https://news.ycombinator.com/item?id=50938455) - [The Icing Problem](https://icinganalysis.github.io/the-icing-problem.html)
 * [2026-12-17, 16:38:20](https://news.ycombinator.com/item?id=50938432) - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
 * [2026-12-17, 16:38:05](https://news.ycombinator.com/item?id=50938426) - [Cloudflare warrant cannary last updated 2024](https://www.cloudflare.com/transparency/rss.xml)
 * [2026-12-17, 16:29:24](https://news.ycombinator.com/item?id=50938286) - [US population sees sharp decline in growth as more leave country than enter](https://www.bbc.com/news/articles/cq4gnn299rddo)
