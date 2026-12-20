@@ -33,6 +33,8 @@
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730)
 * [2026-12-19, 14:47:19](https://news.ycombinator.com/item?id=50965473) - [FUTO](https://futo.tech)
+* [2026-12-19, 14:32:01](https://news.ycombinator.com/item?id=50965336) - [Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery](https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html)
+* [2026-12-19, 14:15:53](https://news.ycombinator.com/item?id=50965179) - [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 * [2026-12-19, 14:10:05](https://news.ycombinator.com/item?id=50965110) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-19, 14:06:24](https://news.ycombinator.com/item?id=50965083) - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
 * [2026-12-19, 13:39:22](https://news.ycombinator.com/item?id=50964854) - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
