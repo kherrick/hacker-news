@@ -61,6 +61,7 @@
 * [2026-12-17, 10:19:50](https://news.ycombinator.com/item?id=50933620) - [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
 * [2026-12-17, 09:30:01](https://news.ycombinator.com/item?id=50933214) - [Sergey Brin's remaking of Google](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0)
 * [2026-12-17, 09:18:12](https://news.ycombinator.com/item?id=50933107) - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
+* [2026-12-17, 08:42:05](https://news.ycombinator.com/item?id=50932803) - [I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp](https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/)
 * [2026-12-17, 08:25:49](https://news.ycombinator.com/item?id=50932698) - [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/)
 * [2026-12-17, 08:09:41](https://news.ycombinator.com/item?id=50932572) - [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
 * [2026-12-17, 08:01:56](https://news.ycombinator.com/item?id=50932503) - [Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)
