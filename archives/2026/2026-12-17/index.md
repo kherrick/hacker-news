@@ -23,6 +23,7 @@
 * [2026-12-17, 17:56:25](https://news.ycombinator.com/item?id=50939643) - [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash)
 * [2026-12-17, 17:45:38](https://news.ycombinator.com/item?id=50939470) - [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)
 * [2026-12-17, 17:43:42](https://news.ycombinator.com/item?id=50939439) - [1Password Autofill Leaked Name, Email and Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak)
+* [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
 * [2026-12-17, 17:40:40](https://news.ycombinator.com/item?id=50939388) - [1Password incident fake interview to production in 21 minutes](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:08:18](https://news.ycombinator.com/item?id=50938897) - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
 * [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
