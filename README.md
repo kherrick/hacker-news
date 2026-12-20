@@ -7,7 +7,6 @@
 * [2026-12-20, 02:16:33](https://news.ycombinator.com/item?id=50972693) - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-* [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
 * [2026-12-19, 19:18:21](https://news.ycombinator.com/item?id=50968901) - [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
@@ -28,6 +27,7 @@
 * [2026-12-17, 12:43:59](https://news.ycombinator.com/item?id=50934922) - [5k chariots: the largest chariot battle ever fought](https://en.wikipedia.org/wiki/Battle_of_Kadesh)
 * [2026-12-17, 08:42:05](https://news.ycombinator.com/item?id=50932803) - [I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp](https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/)
 * [2026-12-17, 02:15:52](https://news.ycombinator.com/item?id=50929628) - [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
+* [2026-12-16, 17:46:31](https://news.ycombinator.com/item?id=50923027) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-16, 12:40:13](https://news.ycombinator.com/item?id=50918742) - [Evan Czaplicki: Dragging SQL into the '90s [video]](https://www.youtube.com/watch?v=O9XRIgwDbMw)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 
