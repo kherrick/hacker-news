@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-20, 01:22:26",
+      "https://news.ycombinator.com/item?id=50972351"
+    ],
+    [
+      "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+    ]
+  ],
+  [
+    [
+      "2026-12-20, 00:59:15",
+      "https://news.ycombinator.com/item?id=50972208"
+    ],
+    [
+      "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 23:40:53",
       "https://news.ycombinator.com/item?id=50971585"
     ],
@@ -161,16 +181,6 @@
   ],
   [
     [
-      "2026-12-19, 08:04:59",
-      "https://news.ycombinator.com/item?id=50962809"
-    ],
-    [
-      "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "https://news.ycombinator.com/item?id=50962809"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 03:48:35",
       "https://news.ycombinator.com/item?id=50961166"
     ],
@@ -237,16 +247,6 @@
     [
       "HTC, the Haskell Typechecker",
       "https://artingh.com/posts/introducing-htc/index.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 12:20:08",
-      "https://news.ycombinator.com/item?id=50934692"
-    ],
-    [
-      "Tektronix TDS3000(B) Rotary Encoder Repair",
-      "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html"
     ]
   ],
   [
