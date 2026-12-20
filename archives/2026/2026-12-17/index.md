@@ -38,6 +38,7 @@
 * [2026-12-17, 16:17:13](https://news.ycombinator.com/item?id=50938087) - [Is it time to build a new Vulkan runtime?](https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/)
 * [2026-12-17, 16:05:10](https://news.ycombinator.com/item?id=50937919) - [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
 * [2026-12-17, 15:52:14](https://news.ycombinator.com/item?id=50937717) - [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
+* [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 15:30:01](https://news.ycombinator.com/item?id=50937281) - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
 * [2026-12-17, 15:17:25](https://news.ycombinator.com/item?id=50937027) - [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
 * [2026-12-17, 15:08:05](https://news.ycombinator.com/item?id=50936869) - [Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)
