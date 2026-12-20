@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 11:13:15](https://news.ycombinator.com/item?id=50975635) - [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
 * [2026-12-20, 10:19:42](https://news.ycombinator.com/item?id=50975289) - [Google confirms sign-in requirement for extensive search results](https://www.androidauthority.com/google-search-account-comment-3747661/)
 * [2026-12-20, 09:50:06](https://news.ycombinator.com/item?id=50975131) - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 * [2026-12-20, 07:51:46](https://news.ycombinator.com/item?id=50974465) - [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
