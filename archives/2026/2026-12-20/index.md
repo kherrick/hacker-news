@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 14:12:38](https://news.ycombinator.com/item?id=50977135) - [Future of AI](https://news.ycombinator.com/item?id=50977135)
 * [2026-12-20, 13:27:42](https://news.ycombinator.com/item?id=50976694) - [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
 * [2026-12-20, 13:21:32](https://news.ycombinator.com/item?id=50976636) - [A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened](https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html)
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)

@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-20, 14:12:38](https://news.ycombinator.com/item?id=50977135) - [Future of AI](https://news.ycombinator.com/item?id=50977135)
 * [2026-12-20, 13:27:42](https://news.ycombinator.com/item?id=50976694) - [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 * [2026-12-20, 11:13:15](https://news.ycombinator.com/item?id=50975635) - [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
@@ -13,7 +14,6 @@
 * [2026-12-20, 02:43:03](https://news.ycombinator.com/item?id=50972864) - [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
 * [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-* [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 * [2026-12-19, 14:32:01](https://news.ycombinator.com/item?id=50965336) - [Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery](https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html)
