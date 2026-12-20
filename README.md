@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-20, 05:22:42](https://news.ycombinator.com/item?id=50973739) - [What If Friday Night Was Anthropic's Move 37?](https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy)
 * [2026-12-20, 03:36:13](https://news.ycombinator.com/item?id=50973175) - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 * [2026-12-20, 02:44:21](https://news.ycombinator.com/item?id=50972876) - [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
 * [2026-12-20, 02:43:03](https://news.ycombinator.com/item?id=50972864) - [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
@@ -19,7 +20,6 @@
 * [2026-12-19, 03:48:35](https://news.ycombinator.com/item?id=50961166) - [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
 * [2026-12-18, 22:19:41](https://news.ycombinator.com/item?id=50958165) - [Digital Watercolors Postcards](https://postcards.olup.me/windward-point)
 * [2026-12-18, 22:15:24](https://news.ycombinator.com/item?id=50958100) - [Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs](https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133)
-* [2026-12-18, 18:52:37](https://news.ycombinator.com/item?id=50955693) - [What Were the Squinkies?](https://bckomix.substack.com/p/what-were-the-squinkies)
 * [2026-12-18, 18:47:10](https://news.ycombinator.com/item?id=50955613) - [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
