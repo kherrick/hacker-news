@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-19, 23:40:53](https://news.ycombinator.com/item?id=50971585) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
-* [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+* [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 * [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 * [2026-12-19, 20:49:45](https://news.ycombinator.com/item?id=50969998) - [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
@@ -14,7 +14,6 @@
 * [2026-12-19, 16:16:56](https://news.ycombinator.com/item?id=50966622) - [Low Tech Webring Directory (2025)](https://emreed.net/LowTech_Directory)
 * [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
 * [2026-12-19, 16:08:32](https://news.ycombinator.com/item?id=50966500) - [Linux in the Land of LLMs [video]](https://www.youtube.com/watch?v=YGoV73qx12c)
-* [2026-12-19, 15:58:33](https://news.ycombinator.com/item?id=50966333) - [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 * [2026-12-19, 14:10:05](https://news.ycombinator.com/item?id=50965110) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-19, 14:06:24](https://news.ycombinator.com/item?id=50965083) - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
@@ -29,6 +28,7 @@
 * [2026-12-17, 12:20:08](https://news.ycombinator.com/item?id=50934692) - [Tektronix TDS3000(B) Rotary Encoder Repair](https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html)
 * [2026-12-16, 17:46:31](https://news.ycombinator.com/item?id=50923027) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
+* [2026-12-15, 18:34:52](https://news.ycombinator.com/item?id=50908800) - [The Core Math Behind Transformers Was Invented in Soviet Georgia](https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01)
 * [2026-12-15, 18:30:12](https://news.ycombinator.com/item?id=50908720) - [The law of leaky abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)
 
 ## [Archives](archives/index.md)
