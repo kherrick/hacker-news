@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
@@ -20,7 +21,6 @@
 * [2026-12-19, 14:15:53](https://news.ycombinator.com/item?id=50965179) - [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 * [2026-12-19, 02:13:35](https://news.ycombinator.com/item?id=50960527) - [The next version of Bluetooth will stream video](https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
-* [2026-12-18, 13:13:40](https://news.ycombinator.com/item?id=50950997) - [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)
 * [2026-12-18, 11:46:35](https://news.ycombinator.com/item?id=50950128) - [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
 * [2026-12-18, 02:05:30](https://news.ycombinator.com/item?id=50945998) - [Was It Picasso's Work? Is It Yours?](https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours)
 * [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
