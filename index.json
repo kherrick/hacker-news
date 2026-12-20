@@ -1,22 +1,42 @@
 [
   [
     [
+      "2026-12-20, 18:22:56",
+      "https://news.ycombinator.com/item?id=50979897"
+    ],
+    [
+      "3FS: High Performance Distributed Filesystem",
+      "https://github.com/deepseek-ai/3fs"
+    ]
+  ],
+  [
+    [
+      "2026-12-20, 17:54:24",
+      "https://news.ycombinator.com/item?id=50979538"
+    ],
+    [
+      "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "https://luxir.org/"
+    ]
+  ],
+  [
+    [
+      "2026-12-20, 17:41:43",
+      "https://news.ycombinator.com/item?id=50979374"
+    ],
+    [
+      "Lode Runner 2099 (now with online vs/coop play)",
+      "https://loderunner2099.techpique.com"
+    ]
+  ],
+  [
+    [
       "2026-12-20, 17:35:58",
       "https://news.ycombinator.com/item?id=50979301"
     ],
     [
       "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
       "https://twitter.com/IndieGameJoe/status/2134655237818294442"
-    ]
-  ],
-  [
-    [
-      "2026-12-20, 17:13:32",
-      "https://news.ycombinator.com/item?id=50979008"
-    ],
-    [
-      "Moral Deskilling: How AI Weakens the People Who Decide",
-      "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide"
     ]
   ],
   [
@@ -111,16 +131,6 @@
   ],
   [
     [
-      "2026-12-20, 07:51:46",
-      "https://news.ycombinator.com/item?id=50974465"
-    ],
-    [
-      "Can Archives Remain Open in the Age of AI?",
-      "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
-    ]
-  ],
-  [
-    [
       "2026-12-20, 07:48:49",
       "https://news.ycombinator.com/item?id=50974454"
     ],
@@ -171,16 +181,6 @@
   ],
   [
     [
-      "2026-12-19, 14:10:05",
-      "https://news.ycombinator.com/item?id=50965110"
-    ],
-    [
-      "What code looks like when you're blind",
-      "https://quin.fyi/posts/what-code-looks-like.html"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 03:48:35",
       "https://news.ycombinator.com/item?id=50961166"
     ],
@@ -201,22 +201,22 @@
   ],
   [
     [
-      "2026-12-18, 18:47:10",
-      "https://news.ycombinator.com/item?id=50955613"
-    ],
-    [
-      "City Wikis could make the internet kinda fun again",
-      "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 17:47:47",
       "https://news.ycombinator.com/item?id=50954783"
     ],
     [
       "Announcing: Login with Bridgy",
       "https://blog.anew.social/announcing-login-with-bridgy/"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 14:51:24",
+      "https://news.ycombinator.com/item?id=50952276"
+    ],
+    [
+      "Mistral 5 Architecture Notes",
+      "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     ]
   ],
   [
