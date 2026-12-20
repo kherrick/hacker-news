@@ -5,6 +5,7 @@
 * [2026-12-20, 02:43:03](https://news.ycombinator.com/item?id=50972864) - [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
 * [2026-12-20, 02:16:33](https://news.ycombinator.com/item?id=50972693) - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+* [2026-12-19, 23:40:53](https://news.ycombinator.com/item?id=50971585) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 * [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 * [2026-12-19, 20:49:45](https://news.ycombinator.com/item?id=50969998) - [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
@@ -12,6 +13,7 @@
 * [2026-12-19, 19:18:21](https://news.ycombinator.com/item?id=50968901) - [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
 * [2026-12-19, 18:29:30](https://news.ycombinator.com/item?id=50968353) - [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
 * [2026-12-19, 17:58:06](https://news.ycombinator.com/item?id=50967977) - [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+* [2026-12-19, 17:41:33](https://news.ycombinator.com/item?id=50967788) - [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 * [2026-12-19, 17:15:26](https://news.ycombinator.com/item?id=50967415) - [Precision Clock XL](https://mitxela.com/projects/precision_clock_xl)
 * [2026-12-19, 16:14:51](https://news.ycombinator.com/item?id=50966598) - [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
 * [2026-12-19, 15:15:45](https://news.ycombinator.com/item?id=50965782) - [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
@@ -28,8 +30,6 @@
 * [2026-12-17, 08:42:05](https://news.ycombinator.com/item?id=50932803) - [I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp](https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/)
 * [2026-12-16, 17:46:31](https://news.ycombinator.com/item?id=50923027) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
-* [2026-12-15, 18:34:52](https://news.ycombinator.com/item?id=50908800) - [The Core Math Behind Transformers Was Invented in Soviet Georgia](https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01)
-* [2026-12-15, 18:30:12](https://news.ycombinator.com/item?id=50908720) - [The law of leaky abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)
 
 ## [Archives](archives/index.md)
 
