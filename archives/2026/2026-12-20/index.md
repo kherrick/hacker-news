@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:17:05](https://news.ycombinator.com/item?id=50979814) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
