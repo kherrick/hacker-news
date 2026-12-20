@@ -10,6 +10,7 @@
 * [2026-12-20, 07:48:49](https://news.ycombinator.com/item?id=50974454) - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
 * [2026-12-20, 03:36:13](https://news.ycombinator.com/item?id=50973175) - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 * [2026-12-20, 02:43:03](https://news.ycombinator.com/item?id=50972864) - [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
+* [2026-12-20, 02:16:33](https://news.ycombinator.com/item?id=50972693) - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 * [2026-12-19, 20:02:01](https://news.ycombinator.com/item?id=50969462) - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
@@ -27,7 +28,6 @@
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
 * [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 * [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
-* [2026-12-17, 12:43:59](https://news.ycombinator.com/item?id=50934922) - [5k chariots: the largest chariot battle ever fought](https://en.wikipedia.org/wiki/Battle_of_Kadesh)
 * [2026-12-17, 02:15:52](https://news.ycombinator.com/item?id=50929628) - [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 * [2026-12-16, 12:40:13](https://news.ycombinator.com/item?id=50918742) - [Evan Czaplicki: Dragging SQL into the '90s [video]](https://www.youtube.com/watch?v=O9XRIgwDbMw)
 
