@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-20, 02:16:33](https://news.ycombinator.com/item?id=50972693) - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [2026-12-20, 01:22:26](https://news.ycombinator.com/item?id=50972351) - [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
 * [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 * [2026-12-19, 23:40:53](https://news.ycombinator.com/item?id=50971585) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
@@ -24,7 +25,6 @@
 * [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer (2021)](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
-* [2026-12-17, 12:20:08](https://news.ycombinator.com/item?id=50934692) - [Tektronix TDS3000(B) Rotary Encoder Repair](https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html)
 * [2026-12-17, 08:42:05](https://news.ycombinator.com/item?id=50932803) - [I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp](https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/)
 * [2026-12-16, 17:46:31](https://news.ycombinator.com/item?id=50923027) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-16, 11:46:09](https://news.ycombinator.com/item?id=50918178) - [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
