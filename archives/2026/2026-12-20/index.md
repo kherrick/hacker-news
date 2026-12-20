@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 10:19:42](https://news.ycombinator.com/item?id=50975289) - [Google confirms sign-in requirement for extensive search results](https://www.androidauthority.com/google-search-account-comment-3747661/)
+* [2026-12-20, 09:50:06](https://news.ycombinator.com/item?id=50975131) - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 * [2026-12-20, 07:51:46](https://news.ycombinator.com/item?id=50974465) - [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
 * [2026-12-20, 07:48:49](https://news.ycombinator.com/item?id=50974454) - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
 * [2026-12-20, 05:22:42](https://news.ycombinator.com/item?id=50973739) - [What If Friday Night Was Anthropic's Move 37?](https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy)
