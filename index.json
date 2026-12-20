@@ -51,6 +51,16 @@
   ],
   [
     [
+      "2026-12-19, 23:40:53",
+      "https://news.ycombinator.com/item?id=50971585"
+    ],
+    [
+      "Finding a zero-day RCE in Zoom's custom video codec",
+      "https://mrbruh.com/zoom/#exploitation"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 22:47:07",
       "https://news.ycombinator.com/item?id=50971112"
     ],
@@ -117,6 +127,16 @@
     [
       "Brilliant computer chip Diné weaving",
       "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-19, 17:41:33",
+      "https://news.ycombinator.com/item?id=50967788"
+    ],
+    [
+      "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "https://www.manifold.security/blog/chicane-open-source-web-decoy"
     ]
   ],
   [
@@ -277,26 +297,6 @@
     [
       "ADHD Simulator",
       "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 18:34:52",
-      "https://news.ycombinator.com/item?id=50908800"
-    ],
-    [
-      "The Core Math Behind Transformers Was Invented in Soviet Georgia",
-      "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 18:30:12",
-      "https://news.ycombinator.com/item?id=50908720"
-    ],
-    [
-      "The law of leaky abstractions (2002)",
-      "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
     ]
   ]
 ]
