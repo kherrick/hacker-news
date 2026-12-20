@@ -1,9 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-20, 22:38:49](https://news.ycombinator.com/item?id=50982662) - [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
-* [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
+* [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 18:09:31](https://news.ycombinator.com/item?id=50979732) - [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/)
@@ -24,6 +23,7 @@
 * [2026-12-18, 13:48:10](https://news.ycombinator.com/item?id=50951409) - [What Cosmic Ray Damage Does to Cameras in Space](https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/)
 * [2026-12-18, 11:46:35](https://news.ycombinator.com/item?id=50950128) - [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
 * [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
+* [2026-12-17, 18:56:02](https://news.ycombinator.com/item?id=50940676) - [What if the genie helped us experience beauty in code?](https://newsletter.kentbeck.com/p/human-need-beauty)
 * [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
