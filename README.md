@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-20, 02:44:21](https://news.ycombinator.com/item?id=50972876) - [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
 * [2026-12-20, 02:16:33](https://news.ycombinator.com/item?id=50972693) - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [2026-12-20, 01:22:26](https://news.ycombinator.com/item?id=50972351) - [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
 * [2026-12-20, 00:59:15](https://news.ycombinator.com/item?id=50972208) - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
@@ -21,7 +22,6 @@
 * [2026-12-18, 22:19:41](https://news.ycombinator.com/item?id=50958165) - [Digital Watercolors Postcards](https://postcards.olup.me/windward-point)
 * [2026-12-18, 22:15:24](https://news.ycombinator.com/item?id=50958100) - [Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs](https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133)
 * [2026-12-18, 18:47:10](https://news.ycombinator.com/item?id=50955613) - [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
-* [2026-12-18, 15:05:23](https://news.ycombinator.com/item?id=50952429) - [Lisperati 1000 DIY handheld computer (2021)](https://github.com/drcode/lisperati-1000-diy)
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
 * [2026-12-18, 01:47:45](https://news.ycombinator.com/item?id=50945868) - [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
 * [2026-12-17, 13:20:14](https://news.ycombinator.com/item?id=50935372) - [The idea was so cool I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
