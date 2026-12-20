@@ -4,11 +4,13 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:17:05](https://news.ycombinator.com/item?id=50979814) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+* [2026-12-20, 18:09:31](https://news.ycombinator.com/item?id=50979732) - [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/)
 * [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 * [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 * [2026-12-20, 17:35:58](https://news.ycombinator.com/item?id=50979301) - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
