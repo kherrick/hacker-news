@@ -2,7 +2,6 @@
 
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
-* [2026-12-20, 20:12:35](https://news.ycombinator.com/item?id=50981108) - [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
@@ -21,6 +20,7 @@
 * [2026-12-19, 14:15:53](https://news.ycombinator.com/item?id=50965179) - [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 * [2026-12-19, 02:13:35](https://news.ycombinator.com/item?id=50960527) - [The next version of Bluetooth will stream video](https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+* [2026-12-18, 13:48:10](https://news.ycombinator.com/item?id=50951409) - [What Cosmic Ray Damage Does to Cameras in Space](https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/)
 * [2026-12-18, 11:46:35](https://news.ycombinator.com/item?id=50950128) - [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
 * [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 * [2026-12-17, 18:56:02](https://news.ycombinator.com/item?id=50940676) - [What if the genie helped us experience beauty in code?](https://newsletter.kentbeck.com/p/human-need-beauty)
