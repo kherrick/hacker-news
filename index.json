@@ -115,8 +115,8 @@
       "https://news.ycombinator.com/item?id=50994523"
     ],
     [
-      "Git 2.98.0 Released",
-      "https://lwn.net/Articles/1115628/"
+      "Git 2.98",
+      "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
     ]
   ],
   [
@@ -127,16 +127,6 @@
     [
       "Lost John le Carré novella featuring George Smiley discovered in Oxford",
       "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 18:04:34",
-      "https://news.ycombinator.com/item?id=50994244"
-    ],
-    [
-      "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
     ]
   ],
   [
@@ -157,6 +147,16 @@
     [
       "Pi Roam",
       "https://pi.dev/roam"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 16:49:21",
+      "https://news.ycombinator.com/item?id=50993159"
+    ],
+    [
+      "Japan favoured by AI models when tested on open-ended cultural questions",
+      "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds"
     ]
   ],
   [
@@ -185,7 +185,7 @@
       "https://news.ycombinator.com/item?id=50991112"
     ],
     [
-      "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "A protein-folding expert would like a word with mathematicians",
       "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
     ]
   ],
@@ -195,8 +195,18 @@
       "https://news.ycombinator.com/item?id=50991037"
     ],
     [
-      "Darktable 5.8.0",
+      "Darktable 5.8",
       "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 13:58:01",
+      "https://news.ycombinator.com/item?id=50990681"
+    ],
+    [
+      "OpenAI Voyager",
+      "https://openai.com/index/voyager/"
     ]
   ],
   [
@@ -271,16 +281,6 @@
   ],
   [
     [
-      "2026-12-19, 06:11:28",
-      "https://news.ycombinator.com/item?id=50962091"
-    ],
-    [
-      "The Secret Pipe Saving Europe's Most Fairytale Lake",
-      "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 02:07:57",
       "https://news.ycombinator.com/item?id=50960488"
     ],
@@ -291,12 +291,12 @@
   ],
   [
     [
-      "2026-12-19, 00:45:48",
-      "https://news.ycombinator.com/item?id=50959836"
+      "2026-12-16, 13:05:58",
+      "https://news.ycombinator.com/item?id=50919057"
     ],
     [
-      "A shallow dive into formal verification",
-      "https://vitalik.eth.link/general/2026/05/18/fv.html"
+      "A cheating scandal at the world stone skimming championship",
+      "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal"
     ]
   ]
 ]
