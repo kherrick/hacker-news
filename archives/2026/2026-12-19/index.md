@@ -56,4 +56,5 @@
 * [2026-12-19, 01:45:19](https://news.ycombinator.com/item?id=50960304) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 01:31:44](https://news.ycombinator.com/item?id=50960211) - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
 * [2026-12-19, 01:23:13](https://news.ycombinator.com/item?id=50960160) - [Muse Video 2](https://dev.meta.ai/models/muse-video)
+* [2026-12-19, 00:45:48](https://news.ycombinator.com/item?id=50959836) - [A shallow dive into formal verification – Vitalik Buterin](https://vitalik.eth.link/general/2026/05/18/fv.html)
 * [2026-12-19, 00:03:29](https://news.ycombinator.com/item?id=50959387) - [Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)
