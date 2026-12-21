@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-21, 21:10:34",
+      "https://news.ycombinator.com/item?id=50997451"
+    ],
+    [
+      "Starship Flight 16",
+      "https://www.spacex.com/launches/starship-flight-16"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 20:56:46",
+      "https://news.ycombinator.com/item?id=50997263"
+    ],
+    [
+      "macOS Golden Gate 27.3.1 Released",
+      "https://support.apple.com/en-us/150285"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 20:45:25",
       "https://news.ycombinator.com/item?id=50997088"
     ],
@@ -37,16 +57,6 @@
     [
       "Opus 5.6 and Sonnet 5.6",
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 19:20:53",
-      "https://news.ycombinator.com/item?id=50995436"
-    ],
-    [
-      "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
     ]
   ],
   [
@@ -267,16 +277,6 @@
     [
       "A shallow dive into formal verification",
       "https://vitalik.eth.link/general/2026/05/18/fv.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-19, 00:03:29",
-      "https://news.ycombinator.com/item?id=50959387"
-    ],
-    [
-      "Good Rag: Typography details and meticulous typesetting",
-      "https://goodrag.design/"
     ]
   ],
   [
