@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 20:43:35](https://news.ycombinator.com/item?id=50997045) - [Dario wants to ban consumer GPUs with more than 16GB of VRAM](https://twitter.com/sudoingX/status/2134835761371607123)
 * [2026-12-21, 19:59:25](https://news.ycombinator.com/item?id=50996185) - [Claude Opus 5.6 Becomes the Highest-Scoring Model on Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-21, 19:20:53](https://news.ycombinator.com/item?id=50995436) - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
