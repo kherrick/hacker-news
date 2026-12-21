@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-21, 03:50:09](https://news.ycombinator.com/item?id=50985313) - [The downfall of Anna's Archive is fishy [video]](https://www.youtube.com/watch?v=UyCY_q9NUEo)
 * [2026-12-21, 03:14:44](https://news.ycombinator.com/item?id=50984976) - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 * [2026-12-21, 03:09:08](https://news.ycombinator.com/item?id=50984921) - [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
 * [2026-12-21, 02:36:01](https://news.ycombinator.com/item?id=50984568) - [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
@@ -27,6 +26,7 @@
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
 * [2026-12-18, 14:00:38](https://news.ycombinator.com/item?id=50951571) - [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/)
 * [2026-12-18, 13:09:41](https://news.ycombinator.com/item?id=50950956) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
+* [2026-12-18, 08:48:03](https://news.ycombinator.com/item?id=50948672) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
 * [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
