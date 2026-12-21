@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
+* [2026-12-21, 20:56:46](https://news.ycombinator.com/item?id=50997263) - [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
 * [2026-12-21, 20:45:25](https://news.ycombinator.com/item?id=50997088) - [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
 * [2026-12-21, 20:43:35](https://news.ycombinator.com/item?id=50997045) - [Dario wants to ban consumer GPUs with more than 16GB of VRAM](https://twitter.com/sudoingX/status/2134835761371607123)
 * [2026-12-21, 20:35:49](https://news.ycombinator.com/item?id=50996897) - [Anthropic Just Exposed the Whole AI Shitshow [video]](https://www.youtube.com/watch?v=-x8V1sE9WLc)
