@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager announced](https://openai.com/index/voyager/)
+* [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
 * [2026-12-21, 12:25:03](https://news.ycombinator.com/item?id=50989626) - [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)
 * [2026-12-21, 12:23:01](https://news.ycombinator.com/item?id=50989599) - [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
-* [2026-12-21, 12:17:31](https://news.ycombinator.com/item?id=50989538) - [ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs](https://zerossl.com/p/plans-2027)
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [To Anthropic: \"Not a great way for paying back what you learned from others\"](https://twitter.com/arthurmensch/status/2134902728568774739)
