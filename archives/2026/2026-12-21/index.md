@@ -11,6 +11,7 @@
 * [2026-12-21, 09:38:13](https://news.ycombinator.com/item?id=50988148) - [Epic Games Prohibits AI Models to Train on Their Content](https://legal.epicgames.com/epicgames/tos/preview)
 * [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [To Anthropic: \"Not a great way for paying back what you learned from others\"](https://twitter.com/arthurmensch/status/2134902728568774739)
 * [2026-12-21, 09:02:41](https://news.ycombinator.com/item?id=50987861) - [We Investigated Modern Slavery for 4 Years. It's Worse [video]](https://www.youtube.com/watch?v=A2WoI4e50XU)
+* [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
 * [2026-12-21, 05:59:45](https://news.ycombinator.com/item?id=50986383) - [7,500 GitHub repos adopted MITNC in 48 hours](https://mitncpulse.dev/)
 * [2026-12-21, 03:50:09](https://news.ycombinator.com/item?id=50985313) - [The downfall of Anna's Archive is fishy [video]](https://www.youtube.com/watch?v=UyCY_q9NUEo)
 * [2026-12-21, 03:14:44](https://news.ycombinator.com/item?id=50984976) - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
