@@ -8,6 +8,7 @@
 * [2026-12-21, 03:14:44](https://news.ycombinator.com/item?id=50984976) - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 * [2026-12-21, 03:09:08](https://news.ycombinator.com/item?id=50984921) - [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
 * [2026-12-21, 02:36:01](https://news.ycombinator.com/item?id=50984568) - [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
+* [2026-12-21, 01:59:29](https://news.ycombinator.com/item?id=50984249) - [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 * [2026-12-21, 01:58:31](https://news.ycombinator.com/item?id=50984235) - [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
 * [2026-12-21, 01:45:19](https://news.ycombinator.com/item?id=50984133) - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
