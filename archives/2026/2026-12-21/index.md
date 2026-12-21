@@ -6,6 +6,7 @@
 
 * [2026-12-21, 01:45:19](https://news.ycombinator.com/item?id=50984133) - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+* [2026-12-21, 00:57:43](https://news.ycombinator.com/item?id=50983794) - [I Quit My Job](https://www.lowimpactfruit.com/p/i-quit-my-job)
 * [2026-12-21, 00:50:08](https://news.ycombinator.com/item?id=50983734) - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
 * [2026-12-21, 00:41:17](https://news.ycombinator.com/item?id=50983657) - [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 * [2026-12-21, 00:30:04](https://news.ycombinator.com/item?id=50983558) - [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)
