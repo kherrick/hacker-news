@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 14:47:45](https://news.ycombinator.com/item?id=50991352) - [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/)
 * [2026-12-21, 14:31:34](https://news.ycombinator.com/item?id=50991112) - [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
 * [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8.0 Released](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager announced](https://openai.com/index/voyager/)
@@ -18,7 +19,6 @@
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-20, 22:37:03](https://news.ycombinator.com/item?id=50982646) - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
 * [2026-12-20, 19:33:52](https://news.ycombinator.com/item?id=50980673) - [Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)](https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be)
-* [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 15:06:01](https://news.ycombinator.com/item?id=50977627) - [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
 * [2026-12-19, 14:32:01](https://news.ycombinator.com/item?id=50965336) - [Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery](https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html)
 * [2026-12-19, 00:03:29](https://news.ycombinator.com/item?id=50959387) - [Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)
