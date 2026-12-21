@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 01:58:31](https://news.ycombinator.com/item?id=50984235) - [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
 * [2026-12-21, 01:45:19](https://news.ycombinator.com/item?id=50984133) - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 * [2026-12-21, 00:57:43](https://news.ycombinator.com/item?id=50983794) - [I Quit My Job](https://www.lowimpactfruit.com/p/i-quit-my-job)
