@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-21, 17:48:14",
+      "https://news.ycombinator.com/item?id=50994007"
+    ],
+    [
+      "Google Antigravity on Android and iOS",
+      "https://antigravity.google/blog/antigravity-mobile/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 17:27:26",
       "https://news.ycombinator.com/item?id=50993690"
     ],
@@ -181,16 +191,6 @@
   ],
   [
     [
-      "2026-12-21, 00:29:23",
-      "https://news.ycombinator.com/item?id=50983544"
-    ],
-    [
-      "The digital library of inscriptions and calligraphies",
-      "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 00:22:16",
       "https://news.ycombinator.com/item?id=50983461"
     ],
@@ -241,16 +241,6 @@
   ],
   [
     [
-      "2026-12-19, 07:15:19",
-      "https://news.ycombinator.com/item?id=50962482"
-    ],
-    [
-      "Basic Beep Theory",
-      "https://blog.coredump.cx/p/basic-beep-theory"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 00:45:48",
       "https://news.ycombinator.com/item?id=50959836"
     ],
@@ -297,6 +287,16 @@
     [
       "Mistral 5 Architecture Notes",
       "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 13:09:41",
+      "https://news.ycombinator.com/item?id=50950956"
+    ],
+    [
+      "It took me 13 years to build a successor to Excel VBA",
+      "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
     ]
   ]
 ]
