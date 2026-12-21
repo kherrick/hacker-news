@@ -20,6 +20,7 @@
 * [2026-12-18, 20:51:27](https://news.ycombinator.com/item?id=50957136) - [Where does one find a surviving compact X terminal?](https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen)
 * [2026-12-18, 20:51:03](https://news.ycombinator.com/item?id=50957129) - [PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver](https://subjective.work/blog/piskuit/en.html)
 * [2026-12-18, 20:50:26](https://news.ycombinator.com/item?id=50957123) - [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
+* [2026-12-18, 20:36:57](https://news.ycombinator.com/item?id=50956987) - [Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM](https://forkscript.com/)
 * [2026-12-18, 20:30:37](https://news.ycombinator.com/item?id=50956920) - [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)
 * [2026-12-18, 20:06:49](https://news.ycombinator.com/item?id=50956647) - [Bongo Cat](https://bongo.cat/)
 * [2026-12-18, 19:57:18](https://news.ycombinator.com/item?id=50956530) - [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)
