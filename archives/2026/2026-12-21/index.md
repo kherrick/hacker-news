@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 22:14:26](https://news.ycombinator.com/item?id=50998337) - [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/)
 * [2026-12-21, 22:00:36](https://news.ycombinator.com/item?id=50998128) - [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
 * [2026-12-21, 21:46:34](https://news.ycombinator.com/item?id=50997945) - [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)

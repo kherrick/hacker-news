@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 22:14:26](https://news.ycombinator.com/item?id=50998337) - [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/)
 * [2026-12-21, 22:00:36](https://news.ycombinator.com/item?id=50998128) - [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
 * [2026-12-21, 21:46:34](https://news.ycombinator.com/item?id=50997945) - [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
@@ -29,7 +30,6 @@
 * [2026-12-19, 06:11:28](https://news.ycombinator.com/item?id=50962091) - [The Secret Pipe Saving Europe's Most Fairytale Lake](https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
 * [2026-12-19, 00:45:48](https://news.ycombinator.com/item?id=50959836) - [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html)
-* [2026-12-18, 14:58:17](https://news.ycombinator.com/item?id=50952351) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 
 ## [Archives](archives/index.md)
 
