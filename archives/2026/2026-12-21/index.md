@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 20:45:25](https://news.ycombinator.com/item?id=50997088) - [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
 * [2026-12-21, 20:43:35](https://news.ycombinator.com/item?id=50997045) - [Dario wants to ban consumer GPUs with more than 16GB of VRAM](https://twitter.com/sudoingX/status/2134835761371607123)
 * [2026-12-21, 19:59:25](https://news.ycombinator.com/item?id=50996185) - [Claude Opus 5.6 Becomes the Highest-Scoring Model on Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
@@ -51,6 +52,7 @@
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 * [2026-12-21, 00:57:43](https://news.ycombinator.com/item?id=50983794) - [I Quit My Job](https://www.lowimpactfruit.com/p/i-quit-my-job)
 * [2026-12-21, 00:50:08](https://news.ycombinator.com/item?id=50983734) - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
+* [2026-12-21, 00:43:56](https://news.ycombinator.com/item?id=50983680) - [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)
 * [2026-12-21, 00:41:17](https://news.ycombinator.com/item?id=50983657) - [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 * [2026-12-21, 00:30:04](https://news.ycombinator.com/item?id=50983558) - [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)
 * [2026-12-21, 00:29:23](https://news.ycombinator.com/item?id=50983544) - [The digital library of inscriptions and calligraphies](https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en)

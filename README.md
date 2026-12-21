@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-21, 20:43:35](https://news.ycombinator.com/item?id=50997045) - [Dario wants to ban consumer GPUs with more than 16GB of VRAM](https://twitter.com/sudoingX/status/2134835761371607123)
+* [2026-12-21, 20:45:25](https://news.ycombinator.com/item?id=50997088) - [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-21, 19:20:53](https://news.ycombinator.com/item?id=50995436) - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
 * [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
@@ -11,7 +11,6 @@
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 * [2026-12-21, 14:56:45](https://news.ycombinator.com/item?id=50991498) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
-* [2026-12-21, 14:47:45](https://news.ycombinator.com/item?id=50991352) - [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
 * [2026-12-21, 14:31:34](https://news.ycombinator.com/item?id=50991112) - [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
 * [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
@@ -22,6 +21,7 @@
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
+* [2026-12-21, 00:43:56](https://news.ycombinator.com/item?id=50983680) - [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-19, 06:11:28](https://news.ycombinator.com/item?id=50962091) - [The Secret Pipe Saving Europe's Most Fairytale Lake](https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
