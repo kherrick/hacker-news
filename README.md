@@ -1,11 +1,11 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-21, 18:40:23](https://news.ycombinator.com/item?id=50994725) - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
+* [2026-12-21, 18:23:27](https://news.ycombinator.com/item?id=50994499) - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
 * [2026-12-21, 18:04:34](https://news.ycombinator.com/item?id=50994244) - [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)
 * [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 * [2026-12-21, 17:27:26](https://news.ycombinator.com/item?id=50993690) - [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
-* [2026-12-21, 16:49:21](https://news.ycombinator.com/item?id=50993159) - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 * [2026-12-21, 14:56:45](https://news.ycombinator.com/item?id=50991498) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 * [2026-12-21, 14:47:45](https://news.ycombinator.com/item?id=50991352) - [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
