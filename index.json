@@ -61,6 +61,16 @@
   ],
   [
     [
+      "2026-12-21, 14:21:10",
+      "https://news.ycombinator.com/item?id=50990964"
+    ],
+    [
+      "The next generation of game development",
+      "https://openai.com/index/next-generation-game-development/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 13:58:01",
       "https://news.ycombinator.com/item?id=50990681"
     ],
@@ -187,16 +197,6 @@
     [
       "Unexpected goal drift during use of an internal model",
       "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-    ]
-  ],
-  [
-    [
-      "2026-12-20, 22:37:03",
-      "https://news.ycombinator.com/item?id=50982646"
-    ],
-    [
-      "Mixture-of-Loops Transformer",
-      "https://arxiv.org/abs/2611.34923"
     ]
   ],
   [
