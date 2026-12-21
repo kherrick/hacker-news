@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
 * [2026-12-20, 23:18:37](https://news.ycombinator.com/item?id=50982994) - [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
 * [2026-12-20, 22:37:03](https://news.ycombinator.com/item?id=50982646) - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
@@ -7,7 +8,6 @@
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-* [2026-12-20, 18:09:31](https://news.ycombinator.com/item?id=50979732) - [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/)
 * [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 * [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 * [2026-12-20, 16:57:50](https://news.ycombinator.com/item?id=50978800) - [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
