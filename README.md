@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 12:41:57](https://news.ycombinator.com/item?id=50989800) - [The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)
+* [2026-12-21, 12:23:01](https://news.ycombinator.com/item?id=50989599) - [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
 * [2026-12-21, 11:17:19](https://news.ycombinator.com/item?id=50988996) - [Sao Paulo gym offers workouts and dignity for homeless and recovering addicts](https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
@@ -27,8 +29,6 @@
 * [2026-12-18, 13:09:41](https://news.ycombinator.com/item?id=50950956) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 * [2026-12-18, 12:08:22](https://news.ycombinator.com/item?id=50950316) - [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/)
 * [2026-12-18, 09:37:49](https://news.ycombinator.com/item?id=50949073) - [Speculative Design in Unreasonable Times](https://maggieappleton.com/unreasonable-times)
-* [2026-12-18, 03:06:32](https://news.ycombinator.com/item?id=50946417) - [Behind the Scenes with the World's Top Feather Detector](https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective)
-* [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
 
 ## [Archives](archives/index.md)

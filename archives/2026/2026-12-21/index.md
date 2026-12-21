@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 12:41:57](https://news.ycombinator.com/item?id=50989800) - [The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)
+* [2026-12-21, 12:23:01](https://news.ycombinator.com/item?id=50989599) - [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
 * [2026-12-21, 11:44:03](https://news.ycombinator.com/item?id=50989239) - [Ask HN: Can we filter out newer accounts?](https://news.ycombinator.com/item?id=50989239)
 * [2026-12-21, 11:17:19](https://news.ycombinator.com/item?id=50988996) - [Sao Paulo gym offers workouts and dignity for homeless and recovering addicts](https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2)
