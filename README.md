@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-21, 19:59:25](https://news.ycombinator.com/item?id=50996185) - [Claude Opus 5.6 Becomes the Highest-Scoring Model on Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-21, 19:20:53](https://news.ycombinator.com/item?id=50995436) - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
 * [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
@@ -24,11 +23,12 @@
 * [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739)
 * [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
 * [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
+* [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-19, 06:11:28](https://news.ycombinator.com/item?id=50962091) - [The Secret Pipe Saving Europe's Most Fairytale Lake](https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake)
+* [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
 * [2026-12-19, 00:45:48](https://news.ycombinator.com/item?id=50959836) - [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html)
 * [2026-12-19, 00:03:29](https://news.ycombinator.com/item?id=50959387) - [Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)
 * [2026-12-18, 21:51:21](https://news.ycombinator.com/item?id=50957838) - [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)
-* [2026-12-18, 21:41:34](https://news.ycombinator.com/item?id=50957728) - [Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets)
 * [2026-12-18, 14:58:17](https://news.ycombinator.com/item?id=50952351) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 
 ## [Archives](archives/index.md)
