@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
+* [2026-12-21, 11:17:19](https://news.ycombinator.com/item?id=50988996) - [Sao Paulo gym offers workouts and dignity for homeless and recovering addicts](https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [To Anthropic: \"Not a great way for paying back what you learned from others\"](https://twitter.com/arthurmensch/status/2134902728568774739)
 * [2026-12-21, 09:02:41](https://news.ycombinator.com/item?id=50987861) - [We Investigated Modern Slavery for 4 Years. It's Worse [video]](https://www.youtube.com/watch?v=A2WoI4e50XU)
@@ -10,7 +11,6 @@
 * [2026-12-21, 01:59:29](https://news.ycombinator.com/item?id=50984249) - [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 * [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
 * [2026-12-20, 23:50:36](https://news.ycombinator.com/item?id=50983207) - [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)
-* [2026-12-20, 23:18:37](https://news.ycombinator.com/item?id=50982994) - [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-20, 22:37:03](https://news.ycombinator.com/item?id=50982646) - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
