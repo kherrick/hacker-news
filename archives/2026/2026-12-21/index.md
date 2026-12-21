@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 * [2026-12-21, 14:56:45](https://news.ycombinator.com/item?id=50991498) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 * [2026-12-21, 14:47:59](https://news.ycombinator.com/item?id=50991354) - [The Psychological Operation of Sentient Artificial Intelligence](https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/)
 * [2026-12-21, 14:47:45](https://news.ycombinator.com/item?id=50991352) - [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/)
