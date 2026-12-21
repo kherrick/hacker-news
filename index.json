@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-21, 13:58:01",
+      "https://news.ycombinator.com/item?id=50990681"
+    ],
+    [
+      "OpenAI Voyager announced",
+      "https://openai.com/index/voyager/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 12:54:46",
       "https://news.ycombinator.com/item?id=50989948"
     ],
@@ -11,12 +21,32 @@
   ],
   [
     [
+      "2026-12-21, 12:25:03",
+      "https://news.ycombinator.com/item?id=50989626"
+    ],
+    [
+      "I am not afraid for the future of mathematics",
+      "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 12:23:01",
       "https://news.ycombinator.com/item?id=50989599"
     ],
     [
       "Meta Spies on Muse Conversations",
       "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 12:17:31",
+      "https://news.ycombinator.com/item?id=50989538"
+    ],
+    [
+      "ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs",
+      "https://zerossl.com/p/plans-2027"
     ]
   ],
   [
@@ -71,16 +101,6 @@
   ],
   [
     [
-      "2026-12-21, 03:14:44",
-      "https://news.ycombinator.com/item?id=50984976"
-    ],
-    [
-      "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 02:36:01",
       "https://news.ycombinator.com/item?id=50984568"
     ],
@@ -121,16 +141,6 @@
   ],
   [
     [
-      "2026-12-20, 23:50:36",
-      "https://news.ycombinator.com/item?id=50983207"
-    ],
-    [
-      "Goodbye, Anthropic",
-      "https://verne.sh/goodbye-anthropic/"
-    ]
-  ],
-  [
-    [
       "2026-12-20, 23:00:07",
       "https://news.ycombinator.com/item?id=50982847"
     ],
@@ -147,16 +157,6 @@
     [
       "Mixture-of-Loops Transformer",
       "https://arxiv.org/abs/2611.34923"
-    ]
-  ],
-  [
-    [
-      "2026-12-20, 20:53:11",
-      "https://news.ycombinator.com/item?id=50981562"
-    ],
-    [
-      "Iskierka – programming language for synthetic data generation",
-      "https://github.com/wojfil/iskierka"
     ]
   ],
   [
