@@ -2,6 +2,7 @@
 
 * [2026-12-21, 03:14:44](https://news.ycombinator.com/item?id=50984976) - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 * [2026-12-21, 03:09:08](https://news.ycombinator.com/item?id=50984921) - [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
+* [2026-12-21, 02:36:01](https://news.ycombinator.com/item?id=50984568) - [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
 * [2026-12-21, 01:58:31](https://news.ycombinator.com/item?id=50984235) - [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
 * [2026-12-21, 01:45:19](https://news.ycombinator.com/item?id=50984133) - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
@@ -16,7 +17,6 @@
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:22:56](https://news.ycombinator.com/item?id=50979897) - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-* [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 * [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 * [2026-12-20, 15:06:01](https://news.ycombinator.com/item?id=50977627) - [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
