@@ -20,6 +20,7 @@
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 * [2026-12-20, 10:20:00](https://news.ycombinator.com/item?id=50975293) - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 * [2026-12-20, 09:50:06](https://news.ycombinator.com/item?id=50975131) - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+* [2026-12-19, 14:15:53](https://news.ycombinator.com/item?id=50965179) - [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
 * [2026-12-18, 14:41:45](https://news.ycombinator.com/item?id=50952125) - [Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)
 * [2026-12-18, 13:48:10](https://news.ycombinator.com/item?id=50951409) - [What Cosmic Ray Damage Does to Cameras in Space](https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/)
@@ -29,7 +30,6 @@
 * [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
-* [2026-12-15, 21:37:43](https://news.ycombinator.com/item?id=50911125) - [Leo I and Univac I: The Race to Build the First Business Computer](https://ieeexplore.ieee.org/document/11835877)
 
 ## [Archives](archives/index.md)
 
