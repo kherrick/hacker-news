@@ -66,6 +66,7 @@
 * [2026-12-18, 11:30:32](https://news.ycombinator.com/item?id=50950000) - [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
 * [2026-12-18, 10:33:35](https://news.ycombinator.com/item?id=50949528) - [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)
 * [2026-12-18, 09:42:33](https://news.ycombinator.com/item?id=50949129) - [Show HN: Linear Algebra book (with Lean proofs)](https://math3.tamnd.com/read/a1/)
+* [2026-12-18, 09:37:49](https://news.ycombinator.com/item?id=50949073) - [Speculative Design in Unreasonable Times](https://maggieappleton.com/unreasonable-times)
 * [2026-12-18, 08:48:20](https://news.ycombinator.com/item?id=50948678) - [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
 * [2026-12-18, 08:48:03](https://news.ycombinator.com/item?id=50948672) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
 * [2026-12-18, 08:44:07](https://news.ycombinator.com/item?id=50948647) - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
