@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
+* [2026-12-21, 21:03:46](https://news.ycombinator.com/item?id=50997356) - [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
 * [2026-12-21, 20:57:27](https://news.ycombinator.com/item?id=50997270) - [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
 * [2026-12-21, 20:56:46](https://news.ycombinator.com/item?id=50997263) - [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
 * [2026-12-21, 20:45:25](https://news.ycombinator.com/item?id=50997088) - [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
@@ -23,7 +24,6 @@
 * [2026-12-21, 12:25:03](https://news.ycombinator.com/item?id=50989626) - [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
-* [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
 * [2026-12-21, 00:43:56](https://news.ycombinator.com/item?id=50983680) - [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)
 * [2026-12-19, 06:11:28](https://news.ycombinator.com/item?id=50962091) - [The Secret Pipe Saving Europe's Most Fairytale Lake](https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)

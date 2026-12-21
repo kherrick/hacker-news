@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
+* [2026-12-21, 21:03:46](https://news.ycombinator.com/item?id=50997356) - [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
 * [2026-12-21, 20:57:27](https://news.ycombinator.com/item?id=50997270) - [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
 * [2026-12-21, 20:56:46](https://news.ycombinator.com/item?id=50997263) - [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
 * [2026-12-21, 20:45:25](https://news.ycombinator.com/item?id=50997088) - [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
