@@ -16,6 +16,7 @@
 * [2026-12-21, 19:52:37](https://news.ycombinator.com/item?id=50996047) - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-21, 19:20:53](https://news.ycombinator.com/item?id=50995436) - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
+* [2026-12-21, 19:11:53](https://news.ycombinator.com/item?id=50995262) - [Libgit2 v2.0.0 Released](https://github.com/libgit2/libgit2/releases/tag/v2.0.0)
 * [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
 * [2026-12-21, 18:40:23](https://news.ycombinator.com/item?id=50994725) - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
 * [2026-12-21, 18:38:17](https://news.ycombinator.com/item?id=50994683) - [CBC/Radio-Canada to drop online gambling ads, citing 'public trust'](https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473)
