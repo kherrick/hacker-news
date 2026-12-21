@@ -47,6 +47,7 @@
 * [2026-12-18, 14:57:47](https://news.ycombinator.com/item?id=50952346) - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
 * [2026-12-18, 14:41:45](https://news.ycombinator.com/item?id=50952125) - [Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)
+* [2026-12-18, 14:31:35](https://news.ycombinator.com/item?id=50951981) - [Old Man River's City Project](https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project)
 * [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
 * [2026-12-18, 14:10:45](https://news.ycombinator.com/item?id=50951711) - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
 * [2026-12-18, 14:00:38](https://news.ycombinator.com/item?id=50951571) - [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/)

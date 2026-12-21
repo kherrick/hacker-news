@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 05:59:45](https://news.ycombinator.com/item?id=50986383) - [7,500 GitHub repos adopted MITNC in 48 hours](https://mitncpulse.dev/)
 * [2026-12-21, 03:14:44](https://news.ycombinator.com/item?id=50984976) - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 * [2026-12-21, 03:09:08](https://news.ycombinator.com/item?id=50984921) - [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
 * [2026-12-21, 02:36:01](https://news.ycombinator.com/item?id=50984568) - [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
@@ -23,12 +24,11 @@
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 * [2026-12-20, 10:20:00](https://news.ycombinator.com/item?id=50975293) - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
-* [2026-12-18, 14:41:45](https://news.ycombinator.com/item?id=50952125) - [Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)
+* [2026-12-18, 14:31:35](https://news.ycombinator.com/item?id=50951981) - [Old Man River's City Project](https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project)
 * [2026-12-18, 14:00:38](https://news.ycombinator.com/item?id=50951571) - [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/)
 * [2026-12-18, 13:09:41](https://news.ycombinator.com/item?id=50950956) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 * [2026-12-18, 12:08:22](https://news.ycombinator.com/item?id=50950316) - [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/)
 * [2026-12-18, 09:37:49](https://news.ycombinator.com/item?id=50949073) - [Speculative Design in Unreasonable Times](https://maggieappleton.com/unreasonable-times)
-* [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
 
 ## [Archives](archives/index.md)
