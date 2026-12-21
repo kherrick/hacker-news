@@ -23,6 +23,7 @@
 * [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
 * [2026-12-21, 18:40:23](https://news.ycombinator.com/item?id=50994725) - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
 * [2026-12-21, 18:38:17](https://news.ycombinator.com/item?id=50994683) - [CBC/Radio-Canada to drop online gambling ads, citing 'public trust'](https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473)
+* [2026-12-21, 18:24:44](https://news.ycombinator.com/item?id=50994523) - [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
 * [2026-12-21, 18:24:44](https://news.ycombinator.com/item?id=50994523) - [Git 2.98.0 Released](https://lwn.net/Articles/1115628/)
 * [2026-12-21, 18:23:27](https://news.ycombinator.com/item?id=50994499) - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
 * [2026-12-21, 18:04:34](https://news.ycombinator.com/item?id=50994244) - [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)
