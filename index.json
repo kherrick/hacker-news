@@ -1,12 +1,12 @@
 [
   [
     [
-      "2026-12-21, 20:43:35",
-      "https://news.ycombinator.com/item?id=50997045"
+      "2026-12-21, 20:45:25",
+      "https://news.ycombinator.com/item?id=50997088"
     ],
     [
-      "Dario wants to ban consumer GPUs with more than 16GB of VRAM",
-      "https://twitter.com/sudoingX/status/2134835761371607123"
+      "Don't cancel your subscriptions, open-source your traces",
+      "https://www.jonat.li/writing/share-your-traces"
     ]
   ],
   [
@@ -111,16 +111,6 @@
   ],
   [
     [
-      "2026-12-21, 14:47:45",
-      "https://news.ycombinator.com/item?id=50991352"
-    ],
-    [
-      "I hope Anthropic don’t bring an end to our luck",
-      "https://simmsreeve.com/blog/lucky/"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 14:31:34",
       "https://news.ycombinator.com/item?id=50991112"
     ],
@@ -217,6 +207,16 @@
     [
       "Free the Firmware",
       "https://freethefirmware.org/"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 00:43:56",
+      "https://news.ycombinator.com/item?id=50983680"
+    ],
+    [
+      "Show HN: I built an HTML tool that decodes HN comment history",
+      "https://abixb.github.io/hindsight/"
     ]
   ],
   [
