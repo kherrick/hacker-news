@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 17:27:26](https://news.ycombinator.com/item?id=50993690) - [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 16:49:21](https://news.ycombinator.com/item?id=50993159) - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
@@ -29,7 +30,6 @@
 * [2026-12-18, 21:41:34](https://news.ycombinator.com/item?id=50957728) - [Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets)
 * [2026-12-18, 14:58:17](https://news.ycombinator.com/item?id=50952351) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
-* [2026-12-18, 13:09:41](https://news.ycombinator.com/item?id=50950956) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 
 ## [Archives](archives/index.md)
 

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 17:27:26](https://news.ycombinator.com/item?id=50993690) - [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 16:49:21](https://news.ycombinator.com/item?id=50993159) - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
