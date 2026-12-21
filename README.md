@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-20, 23:18:37](https://news.ycombinator.com/item?id=50982994) - [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
-* [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+* [2026-12-20, 22:37:03](https://news.ycombinator.com/item?id=50982646) - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
@@ -25,9 +25,9 @@
 * [2026-12-18, 13:48:10](https://news.ycombinator.com/item?id=50951409) - [What Cosmic Ray Damage Does to Cameras in Space](https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/)
 * [2026-12-18, 00:31:00](https://news.ycombinator.com/item?id=50945257) - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 * [2026-12-17, 17:41:40](https://news.ycombinator.com/item?id=50939404) - [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
+* [2026-12-17, 16:59:19](https://news.ycombinator.com/item?id=50938774) - [Skin-breathing in naked mole-rats](https://royalsocietypublishing.org/rspb/article-media/484565/pdfviewer/6183380)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
-* [2026-12-17, 11:34:49](https://news.ycombinator.com/item?id=50934262) - [Valk Lang 0.11 Release](https://valk-lang.dev/blog/valk-0-11)
 * [2026-12-17, 02:15:52](https://news.ycombinator.com/item?id=50929628) - [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 * [2026-12-15, 21:37:43](https://news.ycombinator.com/item?id=50911125) - [Leo I and Univac I: The Race to Build the First Business Computer](https://ieeexplore.ieee.org/document/11835877)
 

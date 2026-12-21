@@ -30,6 +30,7 @@
 * [2026-12-17, 17:05:34](https://news.ycombinator.com/item?id=50938868) - [Claude Conjectures](https://www.anthropic.com/conjectures)
 * [2026-12-17, 17:02:18](https://news.ycombinator.com/item?id=50938821) - [The Shrinking Half-Life of an Inference Advantage](https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage)
 * [2026-12-17, 17:00:14](https://news.ycombinator.com/item?id=50938786) - [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer)
+* [2026-12-17, 16:59:19](https://news.ycombinator.com/item?id=50938774) - [Skin-breathing in naked mole-rats](https://royalsocietypublishing.org/rspb/article-media/484565/pdfviewer/6183380)
 * [2026-12-17, 16:45:43](https://news.ycombinator.com/item?id=50938539) - [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project)
 * [2026-12-17, 16:40:27](https://news.ycombinator.com/item?id=50938459) - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 * [2026-12-17, 16:40:17](https://news.ycombinator.com/item?id=50938455) - [The Icing Problem](https://icinganalysis.github.io/the-icing-problem.html)
