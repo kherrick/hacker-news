@@ -15,7 +15,6 @@
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-* [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 * [2026-12-20, 16:41:00](https://news.ycombinator.com/item?id=50978627) - [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 * [2026-12-20, 15:06:01](https://news.ycombinator.com/item?id=50977627) - [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
 * [2026-12-20, 12:37:23](https://news.ycombinator.com/item?id=50976255) - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
@@ -28,6 +27,7 @@
 * [2026-12-18, 12:08:22](https://news.ycombinator.com/item?id=50950316) - [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/)
 * [2026-12-18, 09:37:49](https://news.ycombinator.com/item?id=50949073) - [Speculative Design in Unreasonable Times](https://maggieappleton.com/unreasonable-times)
 * [2026-12-18, 08:48:03](https://news.ycombinator.com/item?id=50948672) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
+* [2026-12-18, 03:06:32](https://news.ycombinator.com/item?id=50946417) - [Behind the Scenes with the World's Top Feather Detector](https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
 
