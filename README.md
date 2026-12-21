@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 21:46:34](https://news.ycombinator.com/item?id=50997945) - [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
 * [2026-12-21, 21:03:46](https://news.ycombinator.com/item?id=50997356) - [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
 * [2026-12-21, 20:57:27](https://news.ycombinator.com/item?id=50997270) - [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
@@ -19,7 +20,6 @@
 * [2026-12-21, 14:56:45](https://news.ycombinator.com/item?id=50991498) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 * [2026-12-21, 14:31:34](https://news.ycombinator.com/item?id=50991112) - [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
 * [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
-* [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
 * [2026-12-21, 12:25:03](https://news.ycombinator.com/item?id=50989626) - [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)

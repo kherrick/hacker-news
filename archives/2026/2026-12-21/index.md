@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 21:46:34](https://news.ycombinator.com/item?id=50997945) - [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
 * [2026-12-21, 21:03:46](https://news.ycombinator.com/item?id=50997356) - [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
 * [2026-12-21, 20:57:27](https://news.ycombinator.com/item?id=50997270) - [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
