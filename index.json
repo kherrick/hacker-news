@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-21, 18:40:23",
+      "https://news.ycombinator.com/item?id=50994725"
+    ],
+    [
+      "Claude sabotaged latest Strata 0.2.35 release",
+      "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 18:04:34",
+      "https://news.ycombinator.com/item?id=50994244"
+    ],
+    [
+      "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 17:48:14",
       "https://news.ycombinator.com/item?id=50994007"
     ],
@@ -181,16 +201,6 @@
   ],
   [
     [
-      "2026-12-21, 01:59:29",
-      "https://news.ycombinator.com/item?id=50984249"
-    ],
-    [
-      "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "https://words.filippo.io/yubikey-agent-pqc/"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 00:22:16",
       "https://news.ycombinator.com/item?id=50983461"
     ],
@@ -231,16 +241,6 @@
   ],
   [
     [
-      "2026-12-19, 14:32:01",
-      "https://news.ycombinator.com/item?id=50965336"
-    ],
-    [
-      "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html"
-    ]
-  ],
-  [
-    [
       "2026-12-19, 00:45:48",
       "https://news.ycombinator.com/item?id=50959836"
     ],
@@ -257,6 +257,16 @@
     [
       "Good Rag: Typography details and meticulous typesetting",
       "https://goodrag.design/"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 21:51:21",
+      "https://news.ycombinator.com/item?id=50957838"
+    ],
+    [
+      "Show HN: Assert – A new way to review software",
+      "https://news.ycombinator.com/item?id=50957838"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "Mistral 5 Architecture Notes",
       "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 13:09:41",
-      "https://news.ycombinator.com/item?id=50950956"
-    ],
-    [
-      "It took me 13 years to build a successor to Excel VBA",
-      "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
     ]
   ]
 ]
