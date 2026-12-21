@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 14:56:45](https://news.ycombinator.com/item?id=50991498) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
+* [2026-12-21, 14:47:59](https://news.ycombinator.com/item?id=50991354) - [The Psychological Operation of Sentient Artificial Intelligence](https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/)
 * [2026-12-21, 14:47:45](https://news.ycombinator.com/item?id=50991352) - [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/)
 * [2026-12-21, 14:31:34](https://news.ycombinator.com/item?id=50991112) - [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
 * [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8.0 Released](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
