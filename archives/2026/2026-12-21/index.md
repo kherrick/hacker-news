@@ -28,4 +28,5 @@
 * [2026-12-21, 00:50:08](https://news.ycombinator.com/item?id=50983734) - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
 * [2026-12-21, 00:41:17](https://news.ycombinator.com/item?id=50983657) - [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 * [2026-12-21, 00:30:04](https://news.ycombinator.com/item?id=50983558) - [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)
+* [2026-12-21, 00:29:23](https://news.ycombinator.com/item?id=50983544) - [The digital library of inscriptions and calligraphies](https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en)
 * [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
