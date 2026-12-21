@@ -61,6 +61,7 @@
 * [2026-12-18, 12:27:33](https://news.ycombinator.com/item?id=50950493) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 12:25:18](https://news.ycombinator.com/item?id=50950472) - [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
 * [2026-12-18, 12:24:05](https://news.ycombinator.com/item?id=50950460) - [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/)
+* [2026-12-18, 12:08:22](https://news.ycombinator.com/item?id=50950316) - [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/)
 * [2026-12-18, 12:01:11](https://news.ycombinator.com/item?id=50950255) - [Glasskube (YC S24) Is Hiring a Founding GTM in Chicago](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm)
 * [2026-12-18, 11:46:35](https://news.ycombinator.com/item?id=50950128) - [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
 * [2026-12-18, 11:30:32](https://news.ycombinator.com/item?id=50950000) - [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
