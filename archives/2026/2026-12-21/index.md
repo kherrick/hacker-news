@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 14:31:34](https://news.ycombinator.com/item?id=50991112) - [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager announced](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
