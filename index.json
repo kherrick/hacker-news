@@ -161,16 +161,6 @@
   ],
   [
     [
-      "2026-12-20, 18:22:56",
-      "https://news.ycombinator.com/item?id=50979897"
-    ],
-    [
-      "3FS: High Performance Distributed Filesystem",
-      "https://github.com/deepseek-ai/3fs"
-    ]
-  ],
-  [
-    [
       "2026-12-20, 18:11:16",
       "https://news.ycombinator.com/item?id=50979750"
     ],
@@ -247,6 +237,16 @@
     [
       "It took me 13 years to build a successor to Excel VBA",
       "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 12:08:22",
+      "https://news.ycombinator.com/item?id=50950316"
+    ],
+    [
+      "Rocq4All: A certified kernel for Lean and Rocq",
+      "https://galilei.com/research/who-specs-the-provers/"
     ]
   ],
   [
