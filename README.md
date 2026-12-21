@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-21, 19:20:53](https://news.ycombinator.com/item?id=50995436) - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
 * [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
 * [2026-12-21, 18:40:23](https://news.ycombinator.com/item?id=50994725) - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
@@ -24,7 +25,6 @@
 * [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
 * [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
-* [2026-12-20, 19:33:52](https://news.ycombinator.com/item?id=50980673) - [Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)](https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be)
 * [2026-12-19, 00:45:48](https://news.ycombinator.com/item?id=50959836) - [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html)
 * [2026-12-19, 00:03:29](https://news.ycombinator.com/item?id=50959387) - [Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)
 * [2026-12-18, 21:51:21](https://news.ycombinator.com/item?id=50957838) - [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)
