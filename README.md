@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+* [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [To Anthropic: \"Not a great way for paying back what you learned from others\"](https://twitter.com/arthurmensch/status/2134902728568774739)
 * [2026-12-21, 03:14:44](https://news.ycombinator.com/item?id=50984976) - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 * [2026-12-21, 02:36:01](https://news.ycombinator.com/item?id=50984568) - [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
 * [2026-12-21, 01:59:29](https://news.ycombinator.com/item?id=50984249) - [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
@@ -21,13 +23,11 @@
 * [2026-12-18, 20:51:27](https://news.ycombinator.com/item?id=50957136) - [Where does one find a surviving compact X terminal?](https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen)
 * [2026-12-18, 14:58:17](https://news.ycombinator.com/item?id=50952351) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 * [2026-12-18, 14:51:24](https://news.ycombinator.com/item?id=50952276) - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
-* [2026-12-18, 14:31:35](https://news.ycombinator.com/item?id=50951981) - [Old Man River's City Project](https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project)
 * [2026-12-18, 14:00:38](https://news.ycombinator.com/item?id=50951571) - [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/)
 * [2026-12-18, 13:09:41](https://news.ycombinator.com/item?id=50950956) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 * [2026-12-18, 12:08:22](https://news.ycombinator.com/item?id=50950316) - [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/)
 * [2026-12-18, 09:37:49](https://news.ycombinator.com/item?id=50949073) - [Speculative Design in Unreasonable Times](https://maggieappleton.com/unreasonable-times)
 * [2026-12-18, 08:48:03](https://news.ycombinator.com/item?id=50948672) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
-* [2026-12-18, 03:06:32](https://news.ycombinator.com/item?id=50946417) - [Behind the Scenes with the World's Top Feather Detector](https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective)
 * [2026-12-17, 15:51:17](https://news.ycombinator.com/item?id=50937697) - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 * [2026-12-17, 14:00:17](https://news.ycombinator.com/item?id=50935846) - [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
 
