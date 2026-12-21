@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
+* [2026-12-21, 12:41:57](https://news.ycombinator.com/item?id=50989800) - [The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)
 * [2026-12-21, 12:23:01](https://news.ycombinator.com/item?id=50989599) - [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
 * [2026-12-21, 11:17:19](https://news.ycombinator.com/item?id=50988996) - [Sao Paulo gym offers workouts and dignity for homeless and recovering addicts](https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2)
@@ -19,7 +20,6 @@
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 15:06:01](https://news.ycombinator.com/item?id=50977627) - [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
-* [2026-12-20, 10:20:00](https://news.ycombinator.com/item?id=50975293) - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 * [2026-12-19, 00:03:29](https://news.ycombinator.com/item?id=50959387) - [Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)
 * [2026-12-18, 20:51:27](https://news.ycombinator.com/item?id=50957136) - [Where does one find a surviving compact X terminal?](https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen)
 * [2026-12-18, 20:36:57](https://news.ycombinator.com/item?id=50956987) - [Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM](https://forkscript.com/)
