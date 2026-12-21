@@ -11,6 +11,7 @@
 * [2026-12-20, 22:37:03](https://news.ycombinator.com/item?id=50982646) - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
 * [2026-12-20, 20:53:11](https://news.ycombinator.com/item?id=50981562) - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
+* [2026-12-20, 20:28:47](https://news.ycombinator.com/item?id=50981290) - [How the carrier snail carefully dresses itself](https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/)
 * [2026-12-20, 20:12:35](https://news.ycombinator.com/item?id=50981108) - [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)
 * [2026-12-20, 19:52:05](https://news.ycombinator.com/item?id=50980867) - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 * [2026-12-20, 19:33:52](https://news.ycombinator.com/item?id=50980673) - [Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)](https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be)
