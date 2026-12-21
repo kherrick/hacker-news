@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 19:20:53](https://news.ycombinator.com/item?id=50995436) - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
+* [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
 * [2026-12-21, 18:40:23](https://news.ycombinator.com/item?id=50994725) - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
 * [2026-12-21, 18:23:27](https://news.ycombinator.com/item?id=50994499) - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
 * [2026-12-21, 18:04:34](https://news.ycombinator.com/item?id=50994244) - [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)
@@ -20,7 +22,6 @@
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739)
 * [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
-* [2026-12-21, 01:59:29](https://news.ycombinator.com/item?id=50984249) - [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 * [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-20, 19:33:52](https://news.ycombinator.com/item?id=50980673) - [Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)](https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be)
@@ -29,7 +30,6 @@
 * [2026-12-18, 21:51:21](https://news.ycombinator.com/item?id=50957838) - [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)
 * [2026-12-18, 21:41:34](https://news.ycombinator.com/item?id=50957728) - [Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets)
 * [2026-12-18, 14:58:17](https://news.ycombinator.com/item?id=50952351) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
-* [2026-12-18, 13:09:41](https://news.ycombinator.com/item?id=50950956) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 
 ## [Archives](archives/index.md)
 
