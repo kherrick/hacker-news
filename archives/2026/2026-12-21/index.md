@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
 * [2026-12-21, 18:40:23](https://news.ycombinator.com/item?id=50994725) - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
+* [2026-12-21, 18:38:17](https://news.ycombinator.com/item?id=50994683) - [CBC/Radio-Canada to drop online gambling ads, citing 'public trust'](https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473)
 * [2026-12-21, 18:23:27](https://news.ycombinator.com/item?id=50994499) - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
 * [2026-12-21, 18:04:34](https://news.ycombinator.com/item?id=50994244) - [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)
 * [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
