@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 22:00:36](https://news.ycombinator.com/item?id=50998128) - [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
 * [2026-12-21, 21:46:34](https://news.ycombinator.com/item?id=50997945) - [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
 * [2026-12-21, 21:10:34](https://news.ycombinator.com/item?id=50997451) - [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
 * [2026-12-21, 21:03:46](https://news.ycombinator.com/item?id=50997356) - [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
@@ -9,7 +10,6 @@
 * [2026-12-21, 20:41:55](https://news.ycombinator.com/item?id=50997015) - [GNM – Google's new open-source 3D digital human head engine](https://google.github.io/GNM/)
 * [2026-12-21, 19:52:37](https://news.ycombinator.com/item?id=50996047) - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-* [2026-12-21, 19:11:53](https://news.ycombinator.com/item?id=50995262) - [Libgit2 v2.0.0 Released](https://github.com/libgit2/libgit2/releases/tag/v2.0.0)
 * [2026-12-21, 19:10:16](https://news.ycombinator.com/item?id=50995231) - [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
 * [2026-12-21, 18:24:44](https://news.ycombinator.com/item?id=50994523) - [Git 2.98.0 Released](https://lwn.net/Articles/1115628/)
 * [2026-12-21, 18:23:27](https://news.ycombinator.com/item?id=50994499) - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
