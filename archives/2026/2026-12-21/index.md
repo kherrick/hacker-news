@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
 * [2026-12-21, 12:41:57](https://news.ycombinator.com/item?id=50989800) - [The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)
 * [2026-12-21, 12:23:01](https://news.ycombinator.com/item?id=50989599) - [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
 * [2026-12-21, 12:01:44](https://news.ycombinator.com/item?id=50989370) - [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
