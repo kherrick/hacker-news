@@ -49,6 +49,7 @@
 * [2026-12-18, 14:41:45](https://news.ycombinator.com/item?id=50952125) - [Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)
 * [2026-12-18, 14:18:32](https://news.ycombinator.com/item?id=50951802) - [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
 * [2026-12-18, 14:10:45](https://news.ycombinator.com/item?id=50951711) - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+* [2026-12-18, 14:00:38](https://news.ycombinator.com/item?id=50951571) - [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/)
 * [2026-12-18, 13:52:56](https://news.ycombinator.com/item?id=50951473) - [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
 * [2026-12-18, 13:52:39](https://news.ycombinator.com/item?id=50951469) - [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
 * [2026-12-18, 13:48:10](https://news.ycombinator.com/item?id=50951409) - [What Cosmic Ray Damage Does to Cameras in Space](https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/)
