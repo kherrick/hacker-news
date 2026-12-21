@@ -25,10 +25,10 @@
 * [2026-12-21, 07:45:21](https://news.ycombinator.com/item?id=50987260) - [Free the Firmware](https://freethefirmware.org/)
 * [2026-12-21, 00:22:16](https://news.ycombinator.com/item?id=50983461) - [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+* [2026-12-19, 06:11:28](https://news.ycombinator.com/item?id=50962091) - [The Secret Pipe Saving Europe's Most Fairytale Lake](https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake)
 * [2026-12-19, 00:45:48](https://news.ycombinator.com/item?id=50959836) - [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html)
 * [2026-12-19, 00:03:29](https://news.ycombinator.com/item?id=50959387) - [Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)
 * [2026-12-18, 21:51:21](https://news.ycombinator.com/item?id=50957838) - [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)
-* [2026-12-18, 21:41:34](https://news.ycombinator.com/item?id=50957728) - [Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets)
 * [2026-12-18, 14:58:17](https://news.ycombinator.com/item?id=50952351) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 
 ## [Archives](archives/index.md)
