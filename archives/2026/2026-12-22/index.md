@@ -57,6 +57,7 @@
 * [2026-12-22, 07:32:58](https://news.ycombinator.com/item?id=51002970) - [Zotero 11](https://www.zotero.org/blog/zotero-11/)
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without \"Defense Access\"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+* [2026-12-22, 06:00:29](https://news.ycombinator.com/item?id=51002402) - [Melbourne, One Tram Stop at a Time](https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/)
 * [2026-12-22, 05:48:35](https://news.ycombinator.com/item?id=51002321) - [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
 * [2026-12-22, 04:53:09](https://news.ycombinator.com/item?id=51001954) - [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
 * [2026-12-22, 04:08:40](https://news.ycombinator.com/item?id=51001678) - [Astra can hear your handwriting](https://strangemodels.com/handwriting/)
