@@ -1,6 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 22:56:37](https://news.ycombinator.com/item?id=51015292) - [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)
+* [2026-12-22, 22:52:02](https://news.ycombinator.com/item?id=51015244) - [Shell](https://shell.app/)
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
+* [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
+* [2026-12-22, 22:20:45](https://news.ycombinator.com/item?id=51014753) - [Mental frameworks I've given up](https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
 * [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
 * [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
@@ -15,8 +19,6 @@
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 19:28:08](https://news.ycombinator.com/item?id=51011848) - [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
 * [2026-12-22, 18:00:00](https://news.ycombinator.com/item?id=51010557) - [Anthropic is speedrunning the \"trust\" problem](https://news.ycombinator.com/item?id=51010557)
-* [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
-* [2026-12-22, 16:53:20](https://news.ycombinator.com/item?id=51009503) - [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
@@ -28,8 +30,6 @@
 * [2026-12-22, 03:17:04](https://news.ycombinator.com/item?id=51001305) - [Can an indoor antenna hear shooting stars?](https://eirvane.com/meteores/en/)
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
-* [2026-12-21, 01:00:39](https://news.ycombinator.com/item?id=50983819) - [Chicago's last manual public elevators retire](https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/)
-* [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 
 ## [Archives](archives/index.md)
 

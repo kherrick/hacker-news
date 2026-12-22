@@ -4,7 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 22:56:37](https://news.ycombinator.com/item?id=51015292) - [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)
+* [2026-12-22, 22:52:02](https://news.ycombinator.com/item?id=51015244) - [Shell](https://shell.app/)
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
+* [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
+* [2026-12-22, 22:20:45](https://news.ycombinator.com/item?id=51014753) - [Mental frameworks I've given up](https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/)
 * [2026-12-22, 22:11:17](https://news.ycombinator.com/item?id=51014616) - [Anthropic Crypto-Notes](https://github.com/anthropics/crypto-notes/tree/main)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
 * [2026-12-22, 22:02:13](https://news.ycombinator.com/item?id=51014469) - [Claude says this is the Ultimate Question (whose answer is 42)](https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d)
