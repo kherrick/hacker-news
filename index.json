@@ -251,16 +251,6 @@
   ],
   [
     [
-      "2026-12-21, 12:00:13",
-      "https://news.ycombinator.com/item?id=50989360"
-    ],
-    [
-      "I'm in Love with the Logo",
-      "https://hitogata.neocities.org/Logo"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 10:33:00",
       "https://news.ycombinator.com/item?id=50988579"
     ],
@@ -287,6 +277,16 @@
     [
       "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
       "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+    ]
+  ],
+  [
+    [
+      "2026-12-19, 23:25:53",
+      "https://news.ycombinator.com/item?id=50971442"
+    ],
+    [
+      "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+      "https://github.com/daniel64/lspf"
     ]
   ],
   [
