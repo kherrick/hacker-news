@@ -6,7 +6,6 @@
 * [2026-12-22, 10:00:52](https://news.ycombinator.com/item?id=51004292) - [Does Software Architecture Still Matter When AI Writes All the Code](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)
 * [2026-12-22, 09:46:26](https://news.ycombinator.com/item?id=51004152) - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
 * [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-* [2026-12-22, 07:36:41](https://news.ycombinator.com/item?id=51002999) - [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 * [2026-12-22, 07:34:38](https://news.ycombinator.com/item?id=51002983) - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
 * [2026-12-22, 07:32:58](https://news.ycombinator.com/item?id=51002970) - [Zotero 11](https://www.zotero.org/blog/zotero-11/)
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
@@ -30,6 +29,7 @@
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 06:01:38](https://news.ycombinator.com/item?id=50973891) - [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
 * [2026-12-19, 20:58:31](https://news.ycombinator.com/item?id=50970088) - [The Sword Polisher Who Chooses Not to Finish](https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish)
+* [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
 
 ## [Archives](archives/index.md)
 
