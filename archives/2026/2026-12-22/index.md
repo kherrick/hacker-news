@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an alternative, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
 * [2026-12-22, 07:36:41](https://news.ycombinator.com/item?id=51002999) - [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 * [2026-12-22, 07:34:38](https://news.ycombinator.com/item?id=51002983) - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
