@@ -20,6 +20,7 @@
 * [2026-12-20, 18:11:16](https://news.ycombinator.com/item?id=50979750) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 18:09:31](https://news.ycombinator.com/item?id=50979732) - [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/)
 * [2026-12-20, 17:54:24](https://news.ycombinator.com/item?id=50979538) - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
+* [2026-12-20, 17:49:53](https://news.ycombinator.com/item?id=50979487) - [Reference and emulation material about Bull GAMMA 60 second generation computer](https://github.com/NAMIP-Computer-Museum/gamma60)
 * [2026-12-20, 17:41:43](https://news.ycombinator.com/item?id=50979374) - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 * [2026-12-20, 17:35:58](https://news.ycombinator.com/item?id=50979301) - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
 * [2026-12-20, 17:13:32](https://news.ycombinator.com/item?id=50979008) - [Moral Deskilling: How AI Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide)
