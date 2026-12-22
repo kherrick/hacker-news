@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-22, 23:19:13](https://news.ycombinator.com/item?id=51015578) - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
-* [2026-12-22, 22:58:55](https://news.ycombinator.com/item?id=51015316) - [Web images leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information)
+* [2026-12-22, 23:10:58](https://news.ycombinator.com/item?id=51015455) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 * [2026-12-22, 22:48:24](https://news.ycombinator.com/item?id=51015197) - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
 * [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
