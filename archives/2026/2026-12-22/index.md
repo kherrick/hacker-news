@@ -6,6 +6,7 @@
 
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 * [2026-12-22, 02:10:43](https://news.ycombinator.com/item?id=51000756) - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+* [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-22, 01:20:32](https://news.ycombinator.com/item?id=51000311) - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
 * [2026-12-22, 00:48:53](https://news.ycombinator.com/item?id=51000025) - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
