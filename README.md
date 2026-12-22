@@ -25,10 +25,10 @@
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [\"I can't give you that tokenizer\"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 19:52:37](https://news.ycombinator.com/item?id=50996047) - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
 * [2026-12-21, 14:58:50](https://news.ycombinator.com/item?id=50991524) - [Quantifier Elimination](https://www.strandmark.net/noquant.html)
-* [2026-12-21, 12:00:13](https://news.ycombinator.com/item?id=50989360) - [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
 * [2026-12-21, 10:33:00](https://news.ycombinator.com/item?id=50988579) - [Simulated Violin](https://www.virtu.is/p/simulated-violin)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
+* [2026-12-19, 23:25:53](https://news.ycombinator.com/item?id=50971442) - [Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager](https://github.com/daniel64/lspf)
 * [2026-12-19, 20:58:31](https://news.ycombinator.com/item?id=50970088) - [The Sword Polisher Who Chooses Not to Finish](https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish)
 
 ## [Archives](archives/index.md)

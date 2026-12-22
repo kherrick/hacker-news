@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
 * [2026-12-19, 23:40:53](https://news.ycombinator.com/item?id=50971585) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
+* [2026-12-19, 23:25:53](https://news.ycombinator.com/item?id=50971442) - [Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager](https://github.com/daniel64/lspf)
 * [2026-12-19, 22:57:02](https://news.ycombinator.com/item?id=50971192) - [Fuck Dario Amodei](https://fuckdarioamodei.com)
 * [2026-12-19, 22:47:07](https://news.ycombinator.com/item?id=50971112) - [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 * [2026-12-19, 22:27:57](https://news.ycombinator.com/item?id=50970919) - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
