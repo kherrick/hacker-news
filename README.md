@@ -2,6 +2,7 @@
 
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
+* [2026-12-22, 13:37:05](https://news.ycombinator.com/item?id=51006467) - [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/)
 * [2026-12-22, 11:50:33](https://news.ycombinator.com/item?id=51005287) - [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
@@ -12,7 +13,6 @@
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 * [2026-12-22, 05:48:35](https://news.ycombinator.com/item?id=51002321) - [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
-* [2026-12-22, 03:39:25](https://news.ycombinator.com/item?id=51001491) - [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
 * [2026-12-22, 02:39:45](https://news.ycombinator.com/item?id=51001011) - [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)
 * [2026-12-22, 02:25:42](https://news.ycombinator.com/item?id=51000903) - [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
