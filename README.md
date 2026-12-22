@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-22, 22:52:02](https://news.ycombinator.com/item?id=51015244) - [Shell](https://shell.app/)
 * [2026-12-22, 22:48:24](https://news.ycombinator.com/item?id=51015197) - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
+* [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
 * [2026-12-22, 22:20:45](https://news.ycombinator.com/item?id=51014753) - [Mental frameworks I've given up](https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
 * [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
@@ -25,11 +25,11 @@
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
-* [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:00:29](https://news.ycombinator.com/item?id=51002402) - [Melbourne, One Tram Stop at a Time](https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/)
 * [2026-12-22, 03:17:04](https://news.ycombinator.com/item?id=51001305) - [Can an indoor antenna hear shooting stars?](https://eirvane.com/meteores/en/)
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
+* [2026-12-21, 19:21:41](https://news.ycombinator.com/item?id=50995450) - [Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno](https://github.com/Prestical/BreadPilot)
 
 ## [Archives](archives/index.md)
 
