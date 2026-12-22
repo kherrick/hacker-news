@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 02:25:42](https://news.ycombinator.com/item?id=51000903) - [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 * [2026-12-22, 02:10:43](https://news.ycombinator.com/item?id=51000756) - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
 * [2026-12-22, 00:48:53](https://news.ycombinator.com/item?id=51000025) - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
@@ -24,7 +25,6 @@
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
-* [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 22:13:35](https://news.ycombinator.com/item?id=50982424) - [slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)
 * [2026-12-20, 13:31:56](https://news.ycombinator.com/item?id=50976743) - [How it works: time-based garbage collection triggering](https://developer.android.com/blog/posts/time-based-garbage-collection-triggering)
