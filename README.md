@@ -24,7 +24,7 @@
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 * [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
-* [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+* [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 22:13:35](https://news.ycombinator.com/item?id=50982424) - [slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
