@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 23:19:13](https://news.ycombinator.com/item?id=51015578) - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
 * [2026-12-22, 23:10:58](https://news.ycombinator.com/item?id=51015455) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 * [2026-12-22, 22:56:37](https://news.ycombinator.com/item?id=51015292) - [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)
 * [2026-12-22, 22:52:02](https://news.ycombinator.com/item?id=51015244) - [Shell](https://shell.app/)
