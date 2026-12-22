@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 15:33:22](https://news.ycombinator.com/item?id=51008187) - [US hospitals are pushing AI. Nurses say it makes everything worse](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns)
 * [2026-12-22, 14:13:17](https://news.ycombinator.com/item?id=51006986) - [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/)
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 14:07:34](https://news.ycombinator.com/item?id=51006898) - [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)
