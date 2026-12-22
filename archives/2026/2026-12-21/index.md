@@ -71,6 +71,7 @@
 * [2026-12-21, 01:58:31](https://news.ycombinator.com/item?id=50984235) - [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
 * [2026-12-21, 01:45:19](https://news.ycombinator.com/item?id=50984133) - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+* [2026-12-21, 01:00:39](https://news.ycombinator.com/item?id=50983819) - [Chicago's last manual public elevators retire after more than a century](https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/)
 * [2026-12-21, 00:57:43](https://news.ycombinator.com/item?id=50983794) - [I Quit My Job](https://www.lowimpactfruit.com/p/i-quit-my-job)
 * [2026-12-21, 00:50:08](https://news.ycombinator.com/item?id=50983734) - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
 * [2026-12-21, 00:48:09](https://news.ycombinator.com/item?id=50983711) - [A Plan 9-Style OS on a Teensy, and My Plan to Make It a Phone [video]](https://www.youtube.com/watch?v=4_C30Rx6row)
