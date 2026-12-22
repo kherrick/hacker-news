@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 23:59:00](https://news.ycombinator.com/item?id=50999499) - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
 * [2026-12-21, 23:42:42](https://news.ycombinator.com/item?id=50999318) - [Apple Container](https://github.com/apple/container)
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 23:26:51](https://news.ycombinator.com/item?id=50999149) - [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
