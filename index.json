@@ -1,12 +1,52 @@
 [
   [
     [
+      "2026-12-22, 22:56:37",
+      "https://news.ycombinator.com/item?id=51015292"
+    ],
+    [
+      "Reinstated My Guestbook After 20 Years",
+      "https://susam.net/reinstated-guestbook.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 22:52:02",
+      "https://news.ycombinator.com/item?id=51015244"
+    ],
+    [
+      "Shell",
+      "https://shell.app/"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 22:40:46",
       "https://news.ycombinator.com/item?id=51015090"
     ],
     [
       "An update on OpenAI's approach to safety cases",
       "https://openai.com/index/openai-safety-cases-update/"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 22:36:08",
+      "https://news.ycombinator.com/item?id=51015022"
+    ],
+    [
+      "Forgejo source repository compromised by disgruntled contributor",
+      "https://social.anoxinon.de/@Codeberg/117831508891479730"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 22:20:45",
+      "https://news.ycombinator.com/item?id=51014753"
+    ],
+    [
+      "Mental frameworks I've given up",
+      "https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/"
     ]
   ],
   [
@@ -151,26 +191,6 @@
   ],
   [
     [
-      "2026-12-22, 17:21:32",
-      "https://news.ycombinator.com/item?id=51009951"
-    ],
-    [
-      "Claude Opus 5.6 requires data retention by default",
-      "https://claude.com/changelog/claude-opus-5-6-data-retention"
-    ]
-  ],
-  [
-    [
-      "2026-12-22, 16:53:20",
-      "https://news.ycombinator.com/item?id=51009503"
-    ],
-    [
-      "You probably want to train your own decision model",
-      "https://www.gradiated.com/library/train-your-own-decision-model/"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 16:16:01",
       "https://news.ycombinator.com/item?id=51008888"
     ],
@@ -277,26 +297,6 @@
     [
       "New York governor vetoes threat to the open web",
       "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 01:00:39",
-      "https://news.ycombinator.com/item?id=50983819"
-    ],
-    [
-      "Chicago's last manual public elevators retire",
-      "https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/"
-    ]
-  ],
-  [
-    [
-      "2026-12-20, 10:44:30",
-      "https://news.ycombinator.com/item?id=50975459"
-    ],
-    [
-      "Ruby 4.1 is the most memory efficient version of Ruby",
-      "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
     ]
   ]
 ]
