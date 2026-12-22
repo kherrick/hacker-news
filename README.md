@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-22, 11:50:33](https://news.ycombinator.com/item?id=51005287) - [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)
+* [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
 * [2026-12-22, 10:00:52](https://news.ycombinator.com/item?id=51004292) - [Does Software Architecture Still Matter When AI Writes All the Code](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)
 * [2026-12-22, 09:46:26](https://news.ycombinator.com/item?id=51004152) - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
@@ -18,7 +19,6 @@
 * [2026-12-22, 02:10:43](https://news.ycombinator.com/item?id=51000756) - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
 * [2026-12-22, 00:48:53](https://news.ycombinator.com/item?id=51000025) - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
 * [2026-12-22, 00:09:39](https://news.ycombinator.com/item?id=50999634) - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
-* [2026-12-21, 23:59:00](https://news.ycombinator.com/item?id=50999499) - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
 * [2026-12-21, 23:42:42](https://news.ycombinator.com/item?id=50999318) - [Apple Container (2025)](https://github.com/apple/container)
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [\"I can't give you that tokenizer\"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 19:52:37](https://news.ycombinator.com/item?id=50996047) - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
