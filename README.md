@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 02:10:43](https://news.ycombinator.com/item?id=51000756) - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
 * [2026-12-22, 00:48:53](https://news.ycombinator.com/item?id=51000025) - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
 * [2026-12-22, 00:09:39](https://news.ycombinator.com/item?id=50999634) - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 * [2026-12-21, 23:59:00](https://news.ycombinator.com/item?id=50999499) - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
@@ -20,7 +21,6 @@
 * [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-* [2026-12-21, 14:31:34](https://news.ycombinator.com/item?id=50991112) - [A protein-folding expert would like a word with mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
 * [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
