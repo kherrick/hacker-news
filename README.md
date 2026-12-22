@@ -9,7 +9,7 @@
 * [2026-12-22, 00:09:39](https://news.ycombinator.com/item?id=50999634) - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 * [2026-12-21, 23:59:00](https://news.ycombinator.com/item?id=50999499) - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
 * [2026-12-21, 23:42:42](https://news.ycombinator.com/item?id=50999318) - [Apple Container (2025)](https://github.com/apple/container)
-* [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+* [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [\"I can't give you that tokenizer\"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 22:56:11](https://news.ycombinator.com/item?id=50998800) - [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html)
 * [2026-12-21, 20:56:46](https://news.ycombinator.com/item?id=50997263) - [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
 * [2026-12-21, 20:45:25](https://news.ycombinator.com/item?id=50997088) - [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
