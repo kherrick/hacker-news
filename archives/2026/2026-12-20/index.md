@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
 * [2026-12-20, 23:50:36](https://news.ycombinator.com/item?id=50983207) - [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)
+* [2026-12-20, 23:48:41](https://news.ycombinator.com/item?id=50983190) - [From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]](https://bucket.colo.to/mcc.pdf)
 * [2026-12-20, 23:18:37](https://news.ycombinator.com/item?id=50982994) - [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-20, 22:38:49](https://news.ycombinator.com/item?id=50982662) - [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)
