@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 19:56:29](https://news.ycombinator.com/item?id=51012335) - [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 19:19:08](https://news.ycombinator.com/item?id=51011715) - [Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%](https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results)
 * [2026-12-22, 18:58:47](https://news.ycombinator.com/item?id=51011417) - [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)
