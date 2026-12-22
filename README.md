@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 04:53:09](https://news.ycombinator.com/item?id=51001954) - [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
 * [2026-12-22, 03:39:25](https://news.ycombinator.com/item?id=51001491) - [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
 * [2026-12-22, 03:33:41](https://news.ycombinator.com/item?id=51001448) - [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/)
 * [2026-12-22, 02:25:42](https://news.ycombinator.com/item?id=51000903) - [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
@@ -25,7 +26,6 @@
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
-* [2026-12-21, 00:48:09](https://news.ycombinator.com/item?id=50983711) - [A Plan 9-Style OS on a Teensy, and My Plan to Make It a Phone [video]](https://www.youtube.com/watch?v=4_C30Rx6row)
 * [2026-12-20, 22:13:35](https://news.ycombinator.com/item?id=50982424) - [slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)
 * [2026-12-20, 07:02:06](https://news.ycombinator.com/item?id=50974172) - [Quanta: Interactive platform for exploring quantum physics, math and science](https://quanta.moonlabs.one/)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
