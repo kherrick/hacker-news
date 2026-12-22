@@ -6,6 +6,7 @@
 
 * [2026-12-22, 17:56:45](https://news.ycombinator.com/item?id=51010508) - [I Audited Rattle, Anthropic's New Language: 70% Open Source, 6% New Code](https://www.garygitton.com/notes/rattle-lineage-audit)
 * [2026-12-22, 17:35:41](https://news.ycombinator.com/item?id=51010164) - [Creepy AI in a Doctor's Visit](https://news.ycombinator.com/item?id=51010164)
+* [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 * [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 16:12:04](https://news.ycombinator.com/item?id=51008815) - [ICE is building a surveillance system to track US drivers in real time](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
