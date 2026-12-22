@@ -6,6 +6,8 @@
 
 * [2026-12-22, 10:27:54](https://news.ycombinator.com/item?id=51004513) - [Use this string to be not trainable](https://news.ycombinator.com/item?id=51004513)
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
+* [2026-12-22, 10:00:21](https://news.ycombinator.com/item?id=51004284) - [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
+* [2026-12-22, 09:46:26](https://news.ycombinator.com/item?id=51004152) - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
 * [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an alternative, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
 * [2026-12-22, 07:36:41](https://news.ycombinator.com/item?id=51002999) - [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 * [2026-12-22, 07:34:38](https://news.ycombinator.com/item?id=51002983) - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
