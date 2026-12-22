@@ -7,6 +7,7 @@
 * [2026-12-22, 05:48:35](https://news.ycombinator.com/item?id=51002321) - [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
 * [2026-12-22, 04:53:09](https://news.ycombinator.com/item?id=51001954) - [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
 * [2026-12-22, 03:39:25](https://news.ycombinator.com/item?id=51001491) - [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
+* [2026-12-22, 02:39:45](https://news.ycombinator.com/item?id=51001011) - [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)
 * [2026-12-22, 02:25:42](https://news.ycombinator.com/item?id=51000903) - [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 * [2026-12-22, 02:10:43](https://news.ycombinator.com/item?id=51000756) - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
@@ -29,7 +30,6 @@
 * [2026-12-19, 18:09:17](https://news.ycombinator.com/item?id=50968126) - [I recorded 28 seconds in 138,583 bytes](https://watchdog.io/blog/replay)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
 * [2026-12-18, 12:51:37](https://news.ycombinator.com/item?id=50950740) - [The Resurrection of StaLIn](http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt)
-* [2026-12-16, 13:05:58](https://news.ycombinator.com/item?id=50919057) - [A cheating scandal at the world stone skimming championship](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal)
 
 ## [Archives](archives/index.md)
 
