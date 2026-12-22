@@ -51,6 +51,7 @@
 * [2026-12-20, 07:02:06](https://news.ycombinator.com/item?id=50974172) - [Quanta: Interactive platform for exploring quantum physics, math and science](https://quanta.moonlabs.one/)
 * [2026-12-20, 06:01:38](https://news.ycombinator.com/item?id=50973891) - [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
 * [2026-12-20, 05:22:42](https://news.ycombinator.com/item?id=50973739) - [What If Friday Night Was Anthropic's Move 37?](https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy)
+* [2026-12-20, 04:25:00](https://news.ycombinator.com/item?id=50973435) - [Room Enough at Last](https://www.thedeletedscenes.com/p/room-enough-at-last)
 * [2026-12-20, 03:36:13](https://news.ycombinator.com/item?id=50973175) - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 * [2026-12-20, 02:48:30](https://news.ycombinator.com/item?id=50972899) - [Computing matmul with exponent 9/4](https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/)
 * [2026-12-20, 02:44:21](https://news.ycombinator.com/item?id=50972876) - [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)

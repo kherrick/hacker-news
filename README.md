@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+* [2026-12-22, 19:19:08](https://news.ycombinator.com/item?id=51011715) - [Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%](https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results)
 * [2026-12-22, 18:58:47](https://news.ycombinator.com/item?id=51011417) - [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)
 * [2026-12-22, 18:36:05](https://news.ycombinator.com/item?id=51011081) - [Forgejo repo on Codeberg potentially compromised](https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047)
 * [2026-12-22, 18:13:58](https://news.ycombinator.com/item?id=51010756) - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
@@ -14,15 +16,12 @@
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:53:08](https://news.ycombinator.com/item?id=51008514) - [Show HN: Native macOS Immich App](https://semblense.ricobeck.de)
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)
-* [2026-12-22, 14:07:34](https://news.ycombinator.com/item?id=51006898) - [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
 * [2026-12-22, 13:37:05](https://news.ycombinator.com/item?id=51006467) - [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/)
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
-* [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 * [2026-12-22, 05:48:35](https://news.ycombinator.com/item?id=51002321) - [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
-* [2026-12-22, 02:39:45](https://news.ycombinator.com/item?id=51001011) - [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 14:58:50](https://news.ycombinator.com/item?id=50991524) - [Quantifier Elimination](https://www.strandmark.net/noquant.html)
@@ -30,6 +29,7 @@
 * [2026-12-21, 01:00:39](https://news.ycombinator.com/item?id=50983819) - [Chicago's last manual public elevators retire after more than a century](https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/)
 * [2026-12-20, 16:13:00](https://news.ycombinator.com/item?id=50978369) - [Typeface choice affects how quickly, accurately drivers read in-car screens](https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/)
 * [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
+* [2026-12-20, 04:25:00](https://news.ycombinator.com/item?id=50973435) - [Room Enough at Last](https://www.thedeletedscenes.com/p/room-enough-at-last)
 
 ## [Archives](archives/index.md)
 
