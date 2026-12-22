@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 01:20:32](https://news.ycombinator.com/item?id=51000311) - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
+* [2026-12-22, 00:48:53](https://news.ycombinator.com/item?id=51000025) - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
 * [2026-12-22, 00:09:39](https://news.ycombinator.com/item?id=50999634) - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 * [2026-12-21, 23:59:00](https://news.ycombinator.com/item?id=50999499) - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
 * [2026-12-21, 23:42:42](https://news.ycombinator.com/item?id=50999318) - [Apple Container](https://github.com/apple/container)
@@ -24,8 +26,6 @@
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
-* [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
-* [2026-12-21, 00:43:56](https://news.ycombinator.com/item?id=50983680) - [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)
 * [2026-12-20, 20:28:47](https://news.ycombinator.com/item?id=50981290) - [How the carrier snail carefully dresses itself](https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/)
 * [2026-12-20, 17:49:53](https://news.ycombinator.com/item?id=50979487) - [Reference and emulation material about Bull GAMMA 60 second generation computer](https://github.com/NAMIP-Computer-Museum/gamma60)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
