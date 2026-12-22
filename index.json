@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-22, 18:36:05",
+      "https://news.ycombinator.com/item?id=51011081"
+    ],
+    [
+      "Forgejo repo on Codeberg potentially compromised",
+      "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 18:13:58",
       "https://news.ycombinator.com/item?id=51010756"
     ],
@@ -287,16 +297,6 @@
     [
       "Ruby 4.1 is the most memory efficient version of Ruby",
       "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
-    ]
-  ],
-  [
-    [
-      "2026-12-19, 20:58:31",
-      "https://news.ycombinator.com/item?id=50970088"
-    ],
-    [
-      "The Sword Polisher Who Chooses Not to Finish",
-      "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish"
     ]
   ]
 ]
