@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
-* [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 21:34:35](https://news.ycombinator.com/item?id=51014014) - [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
 * [2026-12-22, 21:20:14](https://news.ycombinator.com/item?id=51013783) - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
 * [2026-12-22, 21:10:59](https://news.ycombinator.com/item?id=51013634) - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
@@ -29,6 +28,7 @@
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 01:00:39](https://news.ycombinator.com/item?id=50983819) - [Chicago's last manual public elevators retire](https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/)
+* [2026-12-20, 15:32:38](https://news.ycombinator.com/item?id=50977947) - [Finders Keepers](https://magazine.atavist.com/2026/finders-keepers-steamboat-arabia)
 * [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 
 ## [Archives](archives/index.md)
