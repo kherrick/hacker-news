@@ -26,10 +26,10 @@
 * [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 12:00:13](https://news.ycombinator.com/item?id=50989360) - [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
+* [2026-12-21, 10:33:00](https://news.ycombinator.com/item?id=50988579) - [Simulated Violin](https://www.virtu.is/p/simulated-violin)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 23:48:41](https://news.ycombinator.com/item?id=50983190) - [From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]](https://bucket.colo.to/mcc.pdf)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
-* [2026-12-18, 12:51:37](https://news.ycombinator.com/item?id=50950740) - [The Resurrection of StaLIn](http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt)
 
 ## [Archives](archives/index.md)
 

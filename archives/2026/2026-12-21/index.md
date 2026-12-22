@@ -54,6 +54,7 @@
 * [2026-12-21, 12:00:13](https://news.ycombinator.com/item?id=50989360) - [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
 * [2026-12-21, 11:44:03](https://news.ycombinator.com/item?id=50989239) - [Ask HN: Can we filter out newer accounts?](https://news.ycombinator.com/item?id=50989239)
 * [2026-12-21, 11:17:19](https://news.ycombinator.com/item?id=50988996) - [Sao Paulo gym offers workouts and dignity for homeless and recovering addicts](https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2)
+* [2026-12-21, 10:33:00](https://news.ycombinator.com/item?id=50988579) - [Simulated Violin](https://www.virtu.is/p/simulated-violin)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 09:38:13](https://news.ycombinator.com/item?id=50988148) - [Epic Games Prohibits AI Models to Train on Their Content](https://legal.epicgames.com/epicgames/tos/preview)
 * [2026-12-21, 09:32:34](https://news.ycombinator.com/item?id=50988103) - [To Anthropic: \"Not a great way for paying back what you learned from others\"](https://twitter.com/arthurmensch/status/2134902728568774739)
