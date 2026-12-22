@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 18:13:58](https://news.ycombinator.com/item?id=51010756) - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
 * [2026-12-22, 18:13:00](https://news.ycombinator.com/item?id=51010736) - [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
 * [2026-12-22, 17:56:45](https://news.ycombinator.com/item?id=51010508) - [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)
 * [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
@@ -25,7 +26,6 @@
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 14:58:50](https://news.ycombinator.com/item?id=50991524) - [Quantifier Elimination](https://www.strandmark.net/noquant.html)
 * [2026-12-21, 10:33:00](https://news.ycombinator.com/item?id=50988579) - [Simulated Violin](https://www.virtu.is/p/simulated-violin)
-* [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 16:13:00](https://news.ycombinator.com/item?id=50978369) - [Typeface choice affects how quickly, accurately drivers read in-car screens](https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/)
 * [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 * [2026-12-19, 23:25:53](https://news.ycombinator.com/item?id=50971442) - [Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager](https://github.com/daniel64/lspf)
