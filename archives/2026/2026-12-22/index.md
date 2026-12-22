@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 21:10:59](https://news.ycombinator.com/item?id=51013634) - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
 * [2026-12-22, 21:03:34](https://news.ycombinator.com/item?id=51013492) - [Write 0 to 9. The Al guesses which country or region you are from](https://numbers.hitorikoubou.com/)
 * [2026-12-22, 21:02:33](https://news.ycombinator.com/item?id=51013474) - [AI is worse for the climate than previously known, studies find](https://skepticalscience.com/ai-worse-for-climate.html)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [Blood – Programming Language](https://github.com/anomalyco/blood)

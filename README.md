@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 21:10:59](https://news.ycombinator.com/item?id=51013634) - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
 * [2026-12-22, 21:03:34](https://news.ycombinator.com/item?id=51013492) - [Write 0 to 9. The Al guesses which country or region you are from](https://numbers.hitorikoubou.com/)
 * [2026-12-22, 21:02:33](https://news.ycombinator.com/item?id=51013474) - [AI is worse for the climate than previously known, studies find](https://skepticalscience.com/ai-worse-for-climate.html)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [Blood – Programming Language](https://github.com/anomalyco/blood)
@@ -14,7 +15,6 @@
 * [2026-12-22, 17:47:17](https://news.ycombinator.com/item?id=51010356) - [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 * [2026-12-22, 16:53:20](https://news.ycombinator.com/item?id=51009503) - [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)
-* [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
