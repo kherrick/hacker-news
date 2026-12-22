@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 * [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:53:08](https://news.ycombinator.com/item?id=51008514) - [Show HN: Native macOS Immich App](https://semblense.ricobeck.de)
@@ -13,7 +14,6 @@
 * [2026-12-22, 09:46:26](https://news.ycombinator.com/item?id=51004152) - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
 * [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
 * [2026-12-22, 07:34:38](https://news.ycombinator.com/item?id=51002983) - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
-* [2026-12-22, 07:32:58](https://news.ycombinator.com/item?id=51002970) - [Zotero 11](https://www.zotero.org/blog/zotero-11/)
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 * [2026-12-22, 05:48:35](https://news.ycombinator.com/item?id=51002321) - [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
