@@ -70,6 +70,7 @@
 * [2026-12-21, 01:30:52](https://news.ycombinator.com/item?id=50984048) - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 * [2026-12-21, 00:57:43](https://news.ycombinator.com/item?id=50983794) - [I Quit My Job](https://www.lowimpactfruit.com/p/i-quit-my-job)
 * [2026-12-21, 00:50:08](https://news.ycombinator.com/item?id=50983734) - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
+* [2026-12-21, 00:48:09](https://news.ycombinator.com/item?id=50983711) - [A Plan 9-Style OS on a Teensy, and My Plan to Make It a Phone [video]](https://www.youtube.com/watch?v=4_C30Rx6row)
 * [2026-12-21, 00:43:56](https://news.ycombinator.com/item?id=50983680) - [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)
 * [2026-12-21, 00:41:17](https://news.ycombinator.com/item?id=50983657) - [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 * [2026-12-21, 00:30:04](https://news.ycombinator.com/item?id=50983558) - [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)
