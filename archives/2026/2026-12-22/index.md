@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 18:36:05](https://news.ycombinator.com/item?id=51011081) - [Forgejo repo on Codeberg potentially compromised](https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047)
 * [2026-12-22, 18:13:58](https://news.ycombinator.com/item?id=51010756) - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
 * [2026-12-22, 18:13:00](https://news.ycombinator.com/item?id=51010736) - [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
 * [2026-12-22, 17:56:45](https://news.ycombinator.com/item?id=51010508) - [I Audited Rattle, Anthropic's New Language: 70% Open Source, 6% New Code](https://www.garygitton.com/notes/rattle-lineage-audit)
