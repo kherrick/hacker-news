@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 21:03:34](https://news.ycombinator.com/item?id=51013492) - [Write 0 to 9. The Al guesses which country or region you are from](https://numbers.hitorikoubou.com/)
+* [2026-12-22, 21:02:33](https://news.ycombinator.com/item?id=51013474) - [AI is worse for the climate than previously known, studies find](https://skepticalscience.com/ai-worse-for-climate.html)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [Blood – Programming Language](https://github.com/anomalyco/blood)
 * [2026-12-22, 20:33:31](https://news.ycombinator.com/item?id=51012951) - [OpenRouter Introduces \"Verified ZDR\"](https://openrouter.ai/blog/announcements/verified-zdr/)
 * [2026-12-22, 20:30:35](https://news.ycombinator.com/item?id=51012902) - [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/)
@@ -10,7 +12,6 @@
 * [2026-12-22, 18:13:58](https://news.ycombinator.com/item?id=51010756) - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
 * [2026-12-22, 18:00:00](https://news.ycombinator.com/item?id=51010557) - [Anthropic is speedrunning the \"trust\" problem](https://news.ycombinator.com/item?id=51010557)
 * [2026-12-22, 17:47:17](https://news.ycombinator.com/item?id=51010356) - [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)
-* [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 * [2026-12-22, 16:53:20](https://news.ycombinator.com/item?id=51009503) - [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)
 * [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
@@ -26,9 +27,8 @@
 * [2026-12-22, 03:17:04](https://news.ycombinator.com/item?id=51001305) - [Can an indoor antenna hear shooting stars?](https://eirvane.com/meteores/en/)
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
-* [2026-12-21, 12:39:59](https://news.ycombinator.com/item?id=50989780) - [Expanding proc macros without executing them](https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/)
 * [2026-12-21, 01:00:39](https://news.ycombinator.com/item?id=50983819) - [Chicago's last manual public elevators retire](https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/)
-* [2026-12-20, 19:33:52](https://news.ycombinator.com/item?id=50980673) - [Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)](https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be)
+* [2026-12-20, 15:32:38](https://news.ycombinator.com/item?id=50977947) - [Finders Keepers](https://magazine.atavist.com/2026/finders-keepers-steamboat-arabia)
 * [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 
 ## [Archives](archives/index.md)
