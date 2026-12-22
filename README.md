@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-22, 16:12:04](https://news.ycombinator.com/item?id=51008815) - [ICE is building a surveillance system to track US drivers in real time](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
+* [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+* [2026-12-22, 15:53:08](https://news.ycombinator.com/item?id=51008514) - [Show HN: Native macOS Immich App](https://semblense.ricobeck.de)
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 14:07:34](https://news.ycombinator.com/item?id=51006898) - [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
@@ -27,7 +28,6 @@
 * [2026-12-21, 12:00:13](https://news.ycombinator.com/item?id=50989360) - [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
 * [2026-12-21, 10:33:00](https://news.ycombinator.com/item?id=50988579) - [Simulated Violin](https://www.virtu.is/p/simulated-violin)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
-* [2026-12-20, 22:49:13](https://news.ycombinator.com/item?id=50982754) - [26,435 numbers: how small a neural TTS can get](https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/)
 * [2026-12-20, 10:44:30](https://news.ycombinator.com/item?id=50975459) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 * [2026-12-19, 20:58:31](https://news.ycombinator.com/item?id=50970088) - [The Sword Polisher Who Chooses Not to Finish](https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish)
 

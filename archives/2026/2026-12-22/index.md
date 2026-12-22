@@ -4,8 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 16:12:04](https://news.ycombinator.com/item?id=51008815) - [ICE is building a surveillance system to track US drivers in real time](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+* [2026-12-22, 15:53:08](https://news.ycombinator.com/item?id=51008514) - [Show HN: Native macOS Immich App](https://semblense.ricobeck.de)
 * [2026-12-22, 15:33:22](https://news.ycombinator.com/item?id=51008187) - [US hospitals are pushing AI. Nurses say it makes everything worse](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns)
 * [2026-12-22, 14:13:17](https://news.ycombinator.com/item?id=51006986) - [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/)
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
