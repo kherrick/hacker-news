@@ -8,6 +8,7 @@
 * [2026-12-22, 20:33:31](https://news.ycombinator.com/item?id=51012951) - [OpenRouter Introduces \"Verified ZDR\"](https://openrouter.ai/blog/announcements/verified-zdr/)
 * [2026-12-22, 20:30:35](https://news.ycombinator.com/item?id=51012902) - [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/)
 * [2026-12-22, 19:56:29](https://news.ycombinator.com/item?id=51012335) - [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes)
+* [2026-12-22, 19:47:35](https://news.ycombinator.com/item?id=51012173) - [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 19:19:08](https://news.ycombinator.com/item?id=51011715) - [Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%](https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results)
 * [2026-12-22, 18:58:47](https://news.ycombinator.com/item?id=51011417) - [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)
