@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
-* [2026-12-22, 10:00:52](https://news.ycombinator.com/item?id=51004292) - [Does Software Architecture Still Matter When AI Writes All the Code](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)
 * [2026-12-22, 10:00:21](https://news.ycombinator.com/item?id=51004284) - [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
 * [2026-12-22, 09:46:26](https://news.ycombinator.com/item?id=51004152) - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
 * [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
@@ -23,6 +22,7 @@
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [\"I can't give you that tokenizer\"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 19:52:37](https://news.ycombinator.com/item?id=50996047) - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+* [2026-12-21, 18:24:44](https://news.ycombinator.com/item?id=50994523) - [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
 * [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 12:00:13](https://news.ycombinator.com/item?id=50989360) - [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
