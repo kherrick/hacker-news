@@ -8,6 +8,7 @@
 * [2026-12-20, 23:48:41](https://news.ycombinator.com/item?id=50983190) - [From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]](https://bucket.colo.to/mcc.pdf)
 * [2026-12-20, 23:18:37](https://news.ycombinator.com/item?id=50982994) - [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
 * [2026-12-20, 23:00:07](https://news.ycombinator.com/item?id=50982847) - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+* [2026-12-20, 22:49:13](https://news.ycombinator.com/item?id=50982754) - [26,435 numbers: how small a neural TTS can get](https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/)
 * [2026-12-20, 22:38:49](https://news.ycombinator.com/item?id=50982662) - [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)
 * [2026-12-20, 22:37:03](https://news.ycombinator.com/item?id=50982646) - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
 * [2026-12-20, 22:13:35](https://news.ycombinator.com/item?id=50982424) - [slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)
