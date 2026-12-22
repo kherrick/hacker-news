@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
+* [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 21:34:35](https://news.ycombinator.com/item?id=51014014) - [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
 * [2026-12-22, 21:20:14](https://news.ycombinator.com/item?id=51013783) - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
 * [2026-12-22, 21:10:59](https://news.ycombinator.com/item?id=51013634) - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
