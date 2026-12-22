@@ -7,6 +7,7 @@
 * [2026-12-22, 21:34:35](https://news.ycombinator.com/item?id=51014014) - [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
 * [2026-12-22, 21:20:14](https://news.ycombinator.com/item?id=51013783) - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
 * [2026-12-22, 21:10:59](https://news.ycombinator.com/item?id=51013634) - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
+* [2026-12-22, 21:10:54](https://news.ycombinator.com/item?id=51013633) - [Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)
 * [2026-12-22, 21:03:34](https://news.ycombinator.com/item?id=51013492) - [Write 0 to 9. The Al guesses which country or region you are from](https://numbers.hitorikoubou.com/)
 * [2026-12-22, 21:02:33](https://news.ycombinator.com/item?id=51013474) - [AI is worse for the climate than previously known, studies find](https://skepticalscience.com/ai-worse-for-climate.html)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [Blood – Programming Language](https://github.com/anomalyco/blood)
