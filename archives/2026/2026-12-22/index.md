@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without \"Defense Access\"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 * [2026-12-22, 04:53:09](https://news.ycombinator.com/item?id=51001954) - [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
 * [2026-12-22, 04:08:40](https://news.ycombinator.com/item?id=51001678) - [Astra can hear your handwriting](https://strangemodels.com/handwriting/)
