@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-22, 18:13:00](https://news.ycombinator.com/item?id=51010736) - [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
 * [2026-12-22, 17:56:45](https://news.ycombinator.com/item?id=51010508) - [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)
 * [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
@@ -15,7 +16,6 @@
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
 * [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-* [2026-12-22, 07:32:58](https://news.ycombinator.com/item?id=51002970) - [Zotero 11](https://www.zotero.org/blog/zotero-11/)
 * [2026-12-22, 07:21:28](https://news.ycombinator.com/item?id=51002896) - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 * [2026-12-22, 05:48:35](https://news.ycombinator.com/item?id=51002321) - [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
