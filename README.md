@@ -23,7 +23,7 @@
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [\"I can't give you that tokenizer\"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 19:52:37](https://news.ycombinator.com/item?id=50996047) - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
 * [2026-12-21, 19:36:02](https://news.ycombinator.com/item?id=50995718) - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-* [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
+* [2026-12-21, 14:58:50](https://news.ycombinator.com/item?id=50991524) - [Quantifier Elimination](https://www.strandmark.net/noquant.html)
 * [2026-12-21, 12:00:13](https://news.ycombinator.com/item?id=50989360) - [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
 * [2026-12-21, 10:33:00](https://news.ycombinator.com/item?id=50988579) - [Simulated Violin](https://www.virtu.is/p/simulated-violin)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
