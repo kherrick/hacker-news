@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-21, 23:42:42](https://news.ycombinator.com/item?id=50999318) - [Apple Container](https://github.com/apple/container)
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 23:26:51](https://news.ycombinator.com/item?id=50999149) - [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
 * [2026-12-21, 22:56:11](https://news.ycombinator.com/item?id=50998800) - [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html)
@@ -26,7 +27,6 @@
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
 * [2026-12-21, 00:43:56](https://news.ycombinator.com/item?id=50983680) - [Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)
 * [2026-12-20, 20:28:47](https://news.ycombinator.com/item?id=50981290) - [How the carrier snail carefully dresses itself](https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/)
-* [2026-12-20, 02:48:30](https://news.ycombinator.com/item?id=50972899) - [Computing matmul with exponent 9/4](https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/)
 * [2026-12-19, 20:42:17](https://news.ycombinator.com/item?id=50969929) - [Old Intel Datasheets Are a Mess](https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
 * [2026-12-16, 13:05:58](https://news.ycombinator.com/item?id=50919057) - [A cheating scandal at the world stone skimming championship](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal)
