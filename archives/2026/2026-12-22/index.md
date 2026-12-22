@@ -6,6 +6,7 @@
 
 * [2026-12-22, 22:56:37](https://news.ycombinator.com/item?id=51015292) - [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)
 * [2026-12-22, 22:52:02](https://news.ycombinator.com/item?id=51015244) - [Shell](https://shell.app/)
+* [2026-12-22, 22:48:24](https://news.ycombinator.com/item?id=51015197) - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
 * [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
 * [2026-12-22, 22:20:45](https://news.ycombinator.com/item?id=51014753) - [Mental frameworks I've given up](https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/)
