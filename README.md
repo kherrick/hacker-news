@@ -2,6 +2,7 @@
 
 * [2026-12-22, 06:05:14](https://news.ycombinator.com/item?id=51002442) - [Claude won't finish an XSS audit on my own website without \"Defense Access\"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 * [2026-12-22, 04:53:09](https://news.ycombinator.com/item?id=51001954) - [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
+* [2026-12-22, 04:08:40](https://news.ycombinator.com/item?id=51001678) - [Astra can hear your handwriting](https://strangemodels.com/handwriting/)
 * [2026-12-22, 03:39:25](https://news.ycombinator.com/item?id=51001491) - [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
 * [2026-12-22, 02:25:42](https://news.ycombinator.com/item?id=51000903) - [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
@@ -22,12 +23,11 @@
 * [2026-12-21, 17:48:14](https://news.ycombinator.com/item?id=50994007) - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-* [2026-12-21, 14:25:54](https://news.ycombinator.com/item?id=50991037) - [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
-* [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager](https://openai.com/index/voyager/)
 * [2026-12-21, 09:47:28](https://news.ycombinator.com/item?id=50988234) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 08:55:01](https://news.ycombinator.com/item?id=50987780) - [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 * [2026-12-20, 22:13:35](https://news.ycombinator.com/item?id=50982424) - [slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)
 * [2026-12-20, 21:04:16](https://news.ycombinator.com/item?id=50981693) - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
+* [2026-12-19, 18:09:17](https://news.ycombinator.com/item?id=50968126) - [I recorded 28 seconds in 138,583 bytes](https://watchdog.io/blog/replay)
 * [2026-12-19, 02:07:57](https://news.ycombinator.com/item?id=50960488) - [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
 * [2026-12-16, 13:05:58](https://news.ycombinator.com/item?id=50919057) - [A cheating scandal at the world stone skimming championship](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal)
 

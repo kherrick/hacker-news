@@ -19,6 +19,7 @@
 * [2026-12-19, 18:24:37](https://news.ycombinator.com/item?id=50968297) - [No Thanks](https://github.com/anthropics/rattle/pull/27)
 * [2026-12-19, 18:23:30](https://news.ycombinator.com/item?id=50968279) - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
 * [2026-12-19, 18:19:24](https://news.ycombinator.com/item?id=50968231) - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)
+* [2026-12-19, 18:09:17](https://news.ycombinator.com/item?id=50968126) - [I recorded 28 seconds in 138,583 bytes](https://watchdog.io/blog/replay)
 * [2026-12-19, 17:58:06](https://news.ycombinator.com/item?id=50967977) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 * [2026-12-19, 17:52:01](https://news.ycombinator.com/item?id=50967898) - [Are we over Electron yet?](https://areweoverelectronyet.com/)
 * [2026-12-19, 17:41:49](https://news.ycombinator.com/item?id=50967791) - [New antibiotic found in Canadian soil targets bacteria that causes tuberculosis](https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/)
