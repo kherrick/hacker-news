@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
-* [2026-12-23, 13:25:58](https://news.ycombinator.com/item?id=51022771) - [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)
 * [2026-12-23, 13:24:42](https://news.ycombinator.com/item?id=51022760) - [The Great AI Freakout Is Coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
 * [2026-12-23, 13:19:20](https://news.ycombinator.com/item?id=51022703) - [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
 * [2026-12-23, 13:18:34](https://news.ycombinator.com/item?id=51022690) - [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
@@ -29,6 +28,7 @@
 * [2026-12-22, 14:25:01](https://news.ycombinator.com/item?id=51007158) - [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)
 * [2026-12-22, 10:58:09](https://news.ycombinator.com/item?id=51004801) - [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
 * [2026-12-22, 09:53:39](https://news.ycombinator.com/item?id=51004233) - [Show HN: Recovering your data from an undocumented file format using only vizbin](https://github.com/scottvr/vizbin)
+* [2026-12-22, 05:10:47](https://news.ycombinator.com/item?id=51002059) - [Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)
 * [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
 
 ## [Archives](archives/index.md)
