@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 21:53:41](https://news.ycombinator.com/item?id=51029408) - [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
 * [2026-12-23, 21:04:41](https://news.ycombinator.com/item?id=51028871) - [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
 * [2026-12-23, 20:58:30](https://news.ycombinator.com/item?id=51028795) - [Anthropic's \"shadow company\" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
 * [2026-12-23, 20:57:30](https://news.ycombinator.com/item?id=51028780) - [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
