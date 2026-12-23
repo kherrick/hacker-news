@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-23, 07:44:01](https://news.ycombinator.com/item?id=51019777) - [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
-* [2026-12-23, 07:13:13](https://news.ycombinator.com/item?id=51019509) - [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
 * [2026-12-23, 07:10:24](https://news.ycombinator.com/item?id=51019482) - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
 * [2026-12-23, 07:02:00](https://news.ycombinator.com/item?id=51019417) - [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
 * [2026-12-23, 06:40:37](https://news.ycombinator.com/item?id=51019266) - [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
@@ -26,6 +25,7 @@
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
+* [2026-12-22, 11:33:43](https://news.ycombinator.com/item?id=51005138) - [Osaka Castle spent 266 years without a keep](https://jivx.com/castles)
 * [2026-12-21, 22:51:17](https://news.ycombinator.com/item?id=50998749) - [New samples for Microsoft Palladium 23 years too late](https://strangequery.com/jasonw/palladium/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 03:05:02](https://news.ycombinator.com/item?id=50984879) - [We're probably looking at the end of running “stable versions”](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore)
