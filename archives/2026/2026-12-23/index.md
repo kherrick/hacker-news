@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 14:52:28](https://news.ycombinator.com/item?id=51023871) - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
+* [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
+* [2026-12-23, 14:40:50](https://news.ycombinator.com/item?id=51023688) - [Mark Cuban's $150-a-month primary care proposal](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G)
 * [2026-12-23, 14:08:29](https://news.ycombinator.com/item?id=51023248) - [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 * [2026-12-23, 13:25:58](https://news.ycombinator.com/item?id=51022771) - [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)
