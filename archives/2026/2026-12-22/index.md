@@ -58,6 +58,7 @@
 * [2026-12-22, 14:13:17](https://news.ycombinator.com/item?id=51006986) - [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/)
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 14:07:34](https://news.ycombinator.com/item?id=51006898) - [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)
+* [2026-12-22, 13:59:05](https://news.ycombinator.com/item?id=51006769) - [Why Tonga Is Betting on Underwater Volcano Power](https://spectrum.ieee.org/tonga-offshore-geothermal)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
 * [2026-12-22, 13:37:05](https://news.ycombinator.com/item?id=51006467) - [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/)
 * [2026-12-22, 11:50:33](https://news.ycombinator.com/item?id=51005287) - [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)
