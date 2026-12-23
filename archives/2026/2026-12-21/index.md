@@ -9,6 +9,7 @@
 * [2026-12-21, 23:34:20](https://news.ycombinator.com/item?id=50999227) - [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 * [2026-12-21, 23:26:51](https://news.ycombinator.com/item?id=50999149) - [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
 * [2026-12-21, 22:56:11](https://news.ycombinator.com/item?id=50998800) - [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html)
+* [2026-12-21, 22:51:17](https://news.ycombinator.com/item?id=50998749) - [New samples for Microsoft Palladium 23 years too late](https://strangequery.com/jasonw/palladium/)
 * [2026-12-21, 22:14:26](https://news.ycombinator.com/item?id=50998337) - [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 22:00:36](https://news.ycombinator.com/item?id=50998128) - [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
