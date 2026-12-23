@@ -251,6 +251,16 @@
   ],
   [
     [
+      "2026-12-22, 11:09:18",
+      "https://news.ycombinator.com/item?id=51004897"
+    ],
+    [
+      "We have Antithesis at home: testing a Raft implementation in Haskell",
+      "https://laurentrdc.xyz/posts/antithesis-at-home.html"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 06:00:29",
       "https://news.ycombinator.com/item?id=51002402"
     ],
@@ -287,16 +297,6 @@
     [
       "Curved-space VR rendering using flat-space game engines",
       "https://jcgt.org/published/0015/02/05/"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 15:01:32",
-      "https://news.ycombinator.com/item?id=50991571"
-    ],
-    [
-      "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
-      "https://github.com/Eginn-33/DuoInput"
     ]
   ]
 ]
