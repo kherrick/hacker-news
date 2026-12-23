@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 06:40:37](https://news.ycombinator.com/item?id=51019266) - [METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 * [2026-12-23, 06:14:19](https://news.ycombinator.com/item?id=51019090) - [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
 * [2026-12-23, 06:05:09](https://news.ycombinator.com/item?id=51019021) - [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)

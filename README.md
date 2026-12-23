@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 06:40:37](https://news.ycombinator.com/item?id=51019266) - [METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 * [2026-12-23, 06:14:19](https://news.ycombinator.com/item?id=51019090) - [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
 * [2026-12-23, 06:05:09](https://news.ycombinator.com/item?id=51019021) - [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
@@ -19,7 +20,6 @@
 * [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [The Blood programming language](https://github.com/anomalyco/blood)
 * [2026-12-22, 20:33:31](https://news.ycombinator.com/item?id=51012951) - [OpenRouter Introduces \"Verified ZDR\"](https://openrouter.ai/blog/announcements/verified-zdr/)
-* [2026-12-22, 19:56:29](https://news.ycombinator.com/item?id=51012335) - [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes)
 * [2026-12-22, 19:47:35](https://news.ycombinator.com/item?id=51012173) - [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
