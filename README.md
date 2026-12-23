@@ -2,8 +2,8 @@
 
 * [2026-12-23, 20:02:11](https://news.ycombinator.com/item?id=51028154) - [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
 * [2026-12-23, 19:56:25](https://news.ycombinator.com/item?id=51028083) - [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
+* [2026-12-23, 19:26:21](https://news.ycombinator.com/item?id=51027707) - [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
 * [2026-12-23, 19:21:30](https://news.ycombinator.com/item?id=51027650) - [The Technobenedictine Way](https://longnow.org/ideas/digital-monasticism-benedict-john-last/)
-* [2026-12-23, 19:02:35](https://news.ycombinator.com/item?id=51027369) - [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)
 * [2026-12-23, 17:58:39](https://news.ycombinator.com/item?id=51026488) - [What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
