@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-23, 14:52:28",
-      "https://news.ycombinator.com/item?id=51023871"
-    ],
-    [
-      "Is Technological Stagnation Behind Construction's Poor Productivity?",
-      "https://www.construction-physics.com/p/is-technological-stagnation-behind"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 14:42:01",
       "https://news.ycombinator.com/item?id=51023701"
     ],
@@ -117,16 +107,6 @@
     [
       "The UK Web Archive: continuing our work behind the scenes",
       "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 12:14:13",
-      "https://news.ycombinator.com/item?id=51021960"
-    ],
-    [
-      "Building a Flying Whale",
-      "https://uzupan.com/projects/flying-whale/"
     ]
   ],
   [
@@ -267,6 +247,26 @@
     [
       "Starship Caught",
       "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 16:16:01",
+      "https://news.ycombinator.com/item?id=51008888"
+    ],
+    [
+      "Tell HN: Upvote interesting stories on /newest",
+      "https://news.ycombinator.com/item?id=51008888"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 10:58:09",
+      "https://news.ycombinator.com/item?id=51004801"
+    ],
+    [
+      "WebAssembly components define a canonical ABI for cross-language values",
+      "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md"
     ]
   ],
   [
