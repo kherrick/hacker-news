@@ -15,7 +15,7 @@
       "https://news.ycombinator.com/item?id=51019266"
     ],
     [
-      "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     ]
   ],
@@ -57,6 +57,16 @@
     [
       "JP Morgan AI Tracker report [pdf]",
       "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 04:46:16",
+      "https://news.ycombinator.com/item?id=51018481"
+    ],
+    [
+      "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
     ]
   ],
   [
@@ -171,16 +181,6 @@
   ],
   [
     [
-      "2026-12-22, 21:37:04",
-      "https://news.ycombinator.com/item?id=51014069"
-    ],
-    [
-      "BOOX Picco",
-      "https://shop.boox.com/products/picco"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 20:37:35",
       "https://news.ycombinator.com/item?id=51013015"
     ],
@@ -195,7 +195,7 @@
       "https://news.ycombinator.com/item?id=51012951"
     ],
     [
-      "OpenRouter Introduces \"Verified ZDR\"",
+      "Verified ZDR",
       "https://openrouter.ai/blog/announcements/verified-zdr/"
     ]
   ],
@@ -261,6 +261,16 @@
   ],
   [
     [
+      "2026-12-21, 22:51:17",
+      "https://news.ycombinator.com/item?id=50998749"
+    ],
+    [
+      "New samples for Microsoft Palladium 23 years too late",
+      "https://strangequery.com/jasonw/palladium/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 22:11:36",
       "https://news.ycombinator.com/item?id=50998293"
     ],
@@ -271,21 +281,11 @@
   ],
   [
     [
-      "2026-12-21, 15:26:51",
-      "https://news.ycombinator.com/item?id=50991945"
-    ],
-    [
-      "Next.js now supports Go route handlers",
-      "https://nextjs.org/docs/app/api-reference/file-conventions/route-go"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 03:05:02",
       "https://news.ycombinator.com/item?id=50984879"
     ],
     [
-      "We're probably looking at the end of running \"stable versions\"",
+      "We're probably looking at the end of running “stable versions”",
       "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
     ]
   ],
