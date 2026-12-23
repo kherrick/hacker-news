@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 17:58:39](https://news.ycombinator.com/item?id=51026488) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:41:44](https://news.ycombinator.com/item?id=51025439) - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 16:13:27](https://news.ycombinator.com/item?id=51025030) - [Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)
-* [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 * [2026-12-23, 14:32:22](https://news.ycombinator.com/item?id=51023585) - [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
 * [2026-12-23, 14:00:19](https://news.ycombinator.com/item?id=51023153) - [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
