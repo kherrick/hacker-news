@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 04:20:28](https://news.ycombinator.com/item?id=51018319) - [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
 * [2026-12-23, 04:04:57](https://news.ycombinator.com/item?id=51018215) - [Can decoding dog DNA explain how genes influence personality?](https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality)
 * [2026-12-23, 03:39:38](https://news.ycombinator.com/item?id=51018034) - [What one person can operate](https://blog.leonbecker.de/what-one-person-can-actually-operate/)
 * [2026-12-23, 02:59:09](https://news.ycombinator.com/item?id=51017768) - [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
