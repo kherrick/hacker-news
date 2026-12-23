@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-23, 20:41:53",
+      "https://news.ycombinator.com/item?id=51028620"
+    ],
+    [
+      "Perplexity for Engineering",
+      "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 20:02:11",
       "https://news.ycombinator.com/item?id=51028154"
     ],
@@ -17,6 +27,16 @@
     [
       "Firecracker vs. GVisor for AI Agent Sandboxes",
       "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 19:34:22",
+      "https://news.ycombinator.com/item?id=51027798"
+    ],
+    [
+      "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "https://gpumart.com/listings"
     ]
   ],
   [
@@ -81,16 +101,6 @@
   ],
   [
     [
-      "2026-12-23, 16:41:44",
-      "https://news.ycombinator.com/item?id=51025439"
-    ],
-    [
-      "OSS Scanner: Early results and updates",
-      "https://www.anthropic.com/research/oss-scanner-dec-2026"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 16:29:20",
       "https://news.ycombinator.com/item?id=51025260"
     ],
@@ -137,16 +147,6 @@
     [
       "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "https://github.com/erfanzar/inferrex"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 13:25:58",
-      "https://news.ycombinator.com/item?id=51022771"
-    ],
-    [
-      "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-      "https://sunfield.dev/alexandria"
     ]
   ],
   [
