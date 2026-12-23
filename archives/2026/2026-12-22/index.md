@@ -83,6 +83,7 @@
 * [2026-12-22, 03:39:25](https://news.ycombinator.com/item?id=51001491) - [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
 * [2026-12-22, 03:33:41](https://news.ycombinator.com/item?id=51001448) - [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/)
 * [2026-12-22, 03:17:04](https://news.ycombinator.com/item?id=51001305) - [Can an indoor antenna hear shooting stars?](https://eirvane.com/meteores/en/)
+* [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
 * [2026-12-22, 02:39:45](https://news.ycombinator.com/item?id=51001011) - [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)
 * [2026-12-22, 02:25:42](https://news.ycombinator.com/item?id=51000903) - [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
 * [2026-12-22, 02:18:16](https://news.ycombinator.com/item?id=51000839) - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
