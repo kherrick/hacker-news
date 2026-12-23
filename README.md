@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-23, 19:02:35](https://news.ycombinator.com/item?id=51027369) - [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)
-* [2026-12-23, 18:20:05](https://news.ycombinator.com/item?id=51026753) - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
+* [2026-12-23, 18:20:05](https://news.ycombinator.com/item?id=51026753) - [No human or AI has collected our security bounty yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
 * [2026-12-23, 17:58:39](https://news.ycombinator.com/item?id=51026488) - [What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
@@ -25,7 +25,7 @@
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 18:44:32](https://news.ycombinator.com/item?id=51011192) - [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
 * [2026-12-22, 16:57:38](https://news.ycombinator.com/item?id=51009572) - [Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/)
-* [2026-12-22, 08:37:11](https://news.ycombinator.com/item?id=51003493) - [The vet who bought a field near Mantua and turned it into a haven for waterbirds](https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/)
+* [2026-12-22, 08:37:11](https://news.ycombinator.com/item?id=51003493) - [A vet who bought a field near Mantua and turned it into a haven for waterbirds](https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/)
 * [2026-12-22, 05:37:13](https://news.ycombinator.com/item?id=51002242) - [Rust Tokio Mutex vs. Std Mutex](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-22, 05:10:47](https://news.ycombinator.com/item?id=51002059) - [Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
