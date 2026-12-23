@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 23:06:06](https://news.ycombinator.com/item?id=51030392) - [Ono-Sendai Model 7](https://runbeyondreality.com/)
 * [2026-12-23, 22:12:22](https://news.ycombinator.com/item?id=51029680) - [The Tragedy of WebRTC](https://pion.ly/blog/the-tragedy-of-webrtc/)
 * [2026-12-23, 21:53:41](https://news.ycombinator.com/item?id=51029408) - [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
 * [2026-12-23, 21:18:15](https://news.ycombinator.com/item?id=51029028) - [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 * [2026-12-23, 21:04:41](https://news.ycombinator.com/item?id=51028871) - [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
-* [2026-12-23, 20:58:30](https://news.ycombinator.com/item?id=51028795) - [Anthropic's \"shadow company\" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
 * [2026-12-23, 20:57:30](https://news.ycombinator.com/item?id=51028780) - [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
 * [2026-12-23, 20:49:18](https://news.ycombinator.com/item?id=51028704) - [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704)
 * [2026-12-23, 20:45:35](https://news.ycombinator.com/item?id=51028661) - [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1)
