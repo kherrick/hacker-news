@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 12:14:13](https://news.ycombinator.com/item?id=51021960) - [Building a Flying Whale](https://uzupan.com/projects/flying-whale/)
+* [2026-12-23, 11:58:33](https://news.ycombinator.com/item?id=51021826) - [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
 * [2026-12-23, 11:41:05](https://news.ycombinator.com/item?id=51021662) - [We found two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
 * [2026-12-23, 10:46:08](https://news.ycombinator.com/item?id=51021197) - [Are We Starting to Talk Like Chatbots?](https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html)
