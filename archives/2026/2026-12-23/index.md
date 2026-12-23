@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 19:34:22](https://news.ycombinator.com/item?id=51027798) - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
 * [2026-12-23, 19:02:35](https://news.ycombinator.com/item?id=51027369) - [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)
 * [2026-12-23, 18:20:05](https://news.ycombinator.com/item?id=51026753) - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
 * [2026-12-23, 18:04:00](https://news.ycombinator.com/item?id=51026544) - [Jobs That AI Will Take over First (Is Yours on the List?)](https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/)
