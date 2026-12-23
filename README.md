@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 01:46:35](https://news.ycombinator.com/item?id=51017119) - [Who Will Command the Robot Armies? (2016)](https://idlewords.com/talks/robot_armies.htm)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 * [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-23, 00:16:32](https://news.ycombinator.com/item?id=51016262) - [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
 * [2026-12-23, 00:08:06](https://news.ycombinator.com/item?id=51016173) - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
 * [2026-12-23, 00:06:52](https://news.ycombinator.com/item?id=51016158) - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
-* [2026-12-22, 23:19:13](https://news.ycombinator.com/item?id=51015578) - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
 * [2026-12-22, 22:58:55](https://news.ycombinator.com/item?id=51015316) - [Web images leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information)
 * [2026-12-22, 22:48:24](https://news.ycombinator.com/item?id=51015197) - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
