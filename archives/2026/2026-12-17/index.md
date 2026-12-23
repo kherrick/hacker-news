@@ -61,6 +61,7 @@
 * [2026-12-17, 13:50:11](https://news.ycombinator.com/item?id=50935726) - [Christianity as an Alignment Technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology)
 * [2026-12-17, 13:44:38](https://news.ycombinator.com/item?id=50935665) - [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
 * [2026-12-17, 13:40:46](https://news.ycombinator.com/item?id=50935626) - [If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+* [2026-12-17, 13:23:09](https://news.ycombinator.com/item?id=50935411) - [Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera](https://github.com/walterjansma/umi-101)
 * [2026-12-17, 13:20:14](https://news.ycombinator.com/item?id=50935372) - [The idea was so cool I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 * [2026-12-17, 12:43:59](https://news.ycombinator.com/item?id=50934922) - [5k chariots: the largest chariot battle ever fought](https://en.wikipedia.org/wiki/Battle_of_Kadesh)
 * [2026-12-17, 12:20:08](https://news.ycombinator.com/item?id=50934692) - [Tektronix TDS3000(B) Rotary Encoder Repair](https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html)
