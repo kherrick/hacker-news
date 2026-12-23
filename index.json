@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-23, 00:08:06",
+      "https://news.ycombinator.com/item?id=51016173"
+    ],
+    [
+      "A woman who mapped the moon",
+      "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 00:06:52",
+      "https://news.ycombinator.com/item?id=51016158"
+    ],
+    [
+      "I love you, William Morris",
+      "https://www.deadlanguagesociety.com/p/i-love-you-william-morris"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 23:19:13",
       "https://news.ycombinator.com/item?id=51015578"
     ],
@@ -11,12 +31,12 @@
   ],
   [
     [
-      "2026-12-22, 23:10:58",
-      "https://news.ycombinator.com/item?id=51015455"
+      "2026-12-22, 22:58:55",
+      "https://news.ycombinator.com/item?id=51015316"
     ],
     [
-      "Revisiting Windows NT circa April 1991",
-      "https://www.pcjs.org/blog/2026/12/21/"
+      "Web images leak private information",
+      "https://johnaugust.com/2026/web-images-quietly-leak-private-information"
     ]
   ],
   [
@@ -87,16 +107,6 @@
     [
       "Making AI represent knowledge more accurately using less space",
       "https://arxiv.org/abs/2612.32595"
-    ]
-  ],
-  [
-    [
-      "2026-12-22, 21:10:59",
-      "https://news.ycombinator.com/item?id=51013634"
-    ],
-    [
-      "BookedOS: Community Driven Android E-Ink Experience",
-      "https://bookedos.dev/"
     ]
   ],
   [
@@ -181,16 +191,6 @@
   ],
   [
     [
-      "2026-12-22, 16:53:20",
-      "https://news.ycombinator.com/item?id=51009503"
-    ],
-    [
-      "You probably want to train your own decision model",
-      "https://www.gradiated.com/library/train-your-own-decision-model/"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 16:16:01",
       "https://news.ycombinator.com/item?id=51008888"
     ],
@@ -261,16 +261,6 @@
   ],
   [
     [
-      "2026-12-22, 03:17:04",
-      "https://news.ycombinator.com/item?id=51001305"
-    ],
-    [
-      "Can an indoor antenna hear shooting stars?",
-      "https://eirvane.com/meteores/en/"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 01:48:30",
       "https://news.ycombinator.com/item?id=51000559"
     ],
@@ -297,6 +287,16 @@
     [
       "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
       "https://github.com/Prestical/BreadPilot"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 18:48:22",
+      "https://news.ycombinator.com/item?id=50994869"
+    ],
+    [
+      "Curved-space VR rendering using flat-space game engines",
+      "https://jcgt.org/published/0015/02/05/"
     ]
   ]
 ]
