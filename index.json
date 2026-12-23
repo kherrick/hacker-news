@@ -1,22 +1,32 @@
 [
   [
     [
-      "2026-12-23, 16:29:20",
-      "https://news.ycombinator.com/item?id=51025260"
+      "2026-12-23, 16:58:23",
+      "https://news.ycombinator.com/item?id=51025680"
     ],
     [
-      "Beating optimized CUDA by 18% with ordinary Rust",
-      "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+      "Why Nobody Can Find a New Job",
+      "https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new"
     ]
   ],
   [
     [
-      "2026-12-23, 16:17:24",
-      "https://news.ycombinator.com/item?id=51025085"
+      "2026-12-23, 16:41:44",
+      "https://news.ycombinator.com/item?id=51025439"
     ],
     [
-      "OpenAI also becomes unusable – what next?",
-      "https://news.ycombinator.com/item?id=51025085"
+      "OSS Scanner: Early results and updates",
+      "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 16:29:20",
+      "https://news.ycombinator.com/item?id=51025260"
+    ],
+    [
+      "Beating optimized CUDA with ordinary Rust",
+      "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     ]
   ],
   [
@@ -151,16 +161,6 @@
   ],
   [
     [
-      "2026-12-23, 10:34:21",
-      "https://news.ycombinator.com/item?id=51021098"
-    ],
-    [
-      "How the Clipboard Works (2022)",
-      "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 09:36:47",
       "https://news.ycombinator.com/item?id=51020661"
     ],
@@ -251,16 +251,6 @@
   ],
   [
     [
-      "2026-12-22, 19:46:26",
-      "https://news.ycombinator.com/item?id=51012156"
-    ],
-    [
-      "Starship Caught",
-      "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 05:37:13",
       "https://news.ycombinator.com/item?id=51002242"
     ],
@@ -297,6 +287,16 @@
     [
       "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
       "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 14:11:47",
+      "https://news.ycombinator.com/item?id=50919927"
+    ],
+    [
+      "Finding Shakespeare in a Haystack",
+      "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
     ]
   ]
 ]
