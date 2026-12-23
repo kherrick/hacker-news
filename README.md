@@ -2,6 +2,7 @@
 
 * [2026-12-23, 02:26:06](https://news.ycombinator.com/item?id=51017485) - [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
+* [2026-12-23, 01:28:56](https://news.ycombinator.com/item?id=51016989) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-23, 00:16:32](https://news.ycombinator.com/item?id=51016262) - [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
@@ -28,7 +29,6 @@
 * [2026-12-22, 06:00:29](https://news.ycombinator.com/item?id=51002402) - [Melbourne, One Tram Stop at a Time](https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/)
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
-* [2026-12-21, 18:48:22](https://news.ycombinator.com/item?id=50994869) - [Curved-space VR rendering using flat-space game engines](https://jcgt.org/published/0015/02/05/)
 * [2026-12-21, 15:17:50](https://news.ycombinator.com/item?id=50991783) - [A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA](https://github.com/rdaum/rekursiv)
 
 ## [Archives](archives/index.md)
