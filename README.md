@@ -8,7 +8,6 @@
 * [2026-12-23, 20:49:18](https://news.ycombinator.com/item?id=51028704) - [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704)
 * [2026-12-23, 20:45:35](https://news.ycombinator.com/item?id=51028661) - [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1)
 * [2026-12-23, 20:41:53](https://news.ycombinator.com/item?id=51028620) - [Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering)
-* [2026-12-23, 20:32:09](https://news.ycombinator.com/item?id=51028508) - [UK Judiciary Shares AI Prompts for Litigants in Person](https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/)
 * [2026-12-23, 20:02:11](https://news.ycombinator.com/item?id=51028154) - [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
 * [2026-12-23, 19:56:25](https://news.ycombinator.com/item?id=51028083) - [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 * [2026-12-23, 19:26:21](https://news.ycombinator.com/item?id=51027707) - [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
@@ -28,6 +27,7 @@
 * [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 * [2026-12-22, 18:44:32](https://news.ycombinator.com/item?id=51011192) - [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
 * [2026-12-22, 13:59:05](https://news.ycombinator.com/item?id=51006769) - [Why Tonga Is Betting on Underwater Volcano Power](https://spectrum.ieee.org/tonga-offshore-geothermal)
+* [2026-12-22, 08:37:11](https://news.ycombinator.com/item?id=51003493) - [A vet who bought a field near Mantua and turned it into a haven for waterbirds](https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
