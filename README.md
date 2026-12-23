@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 08:57:45](https://news.ycombinator.com/item?id=51020354) - [Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
+* [2026-12-23, 08:07:08](https://news.ycombinator.com/item?id=51019938) - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
 * [2026-12-23, 07:44:01](https://news.ycombinator.com/item?id=51019777) - [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
 * [2026-12-23, 07:13:13](https://news.ycombinator.com/item?id=51019509) - [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
 * [2026-12-23, 07:10:24](https://news.ycombinator.com/item?id=51019482) - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
@@ -17,19 +19,17 @@
 * [2026-12-23, 00:06:52](https://news.ycombinator.com/item?id=51016158) - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
 * [2026-12-22, 22:48:24](https://news.ycombinator.com/item?id=51015197) - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
-* [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [The Blood programming language](https://github.com/anomalyco/blood)
 * [2026-12-22, 20:33:31](https://news.ycombinator.com/item?id=51012951) - [Verified ZDR](https://openrouter.ai/blog/announcements/verified-zdr/)
 * [2026-12-22, 19:47:35](https://news.ycombinator.com/item?id=51012173) - [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+* [2026-12-22, 15:53:07](https://news.ycombinator.com/item?id=51008513) - [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
-* [2026-12-21, 22:51:17](https://news.ycombinator.com/item?id=50998749) - [New samples for Microsoft Palladium 23 years too late](https://strangequery.com/jasonw/palladium/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 03:05:02](https://news.ycombinator.com/item?id=50984879) - [We're probably looking at the end of running “stable versions”](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore)
 * [2026-12-17, 13:23:09](https://news.ycombinator.com/item?id=50935411) - [Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera](https://github.com/walterjansma/umi-101)
-* [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 
 ## [Archives](archives/index.md)
 
