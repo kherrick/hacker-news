@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 04:04:57](https://news.ycombinator.com/item?id=51018215) - [Can decoding dog DNA explain how genes influence personality?](https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality)
+* [2026-12-23, 02:59:09](https://news.ycombinator.com/item?id=51017768) - [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
 * [2026-12-23, 02:26:06](https://news.ycombinator.com/item?id=51017485) - [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485)
 * [2026-12-23, 01:46:35](https://news.ycombinator.com/item?id=51017119) - [Who Will Command the Robot Armies? (2016)](https://idlewords.com/talks/robot_armies.htm)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
