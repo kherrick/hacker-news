@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 16:17:24](https://news.ycombinator.com/item?id=51025085) - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
 * [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 * [2026-12-23, 14:32:22](https://news.ycombinator.com/item?id=51023585) - [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
 * [2026-12-23, 14:08:29](https://news.ycombinator.com/item?id=51023248) - [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
@@ -25,7 +26,6 @@
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
-* [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 05:37:13](https://news.ycombinator.com/item?id=51002242) - [Rust Tokio Mutex vs. Std Mutex](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-22, 05:10:47](https://news.ycombinator.com/item?id=51002059) - [Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
