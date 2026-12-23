@@ -11,32 +11,12 @@
   ],
   [
     [
-      "2026-12-23, 01:46:35",
-      "https://news.ycombinator.com/item?id=51017119"
-    ],
-    [
-      "Who Will Command the Robot Armies? (2016)",
-      "https://idlewords.com/talks/robot_armies.htm"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 01:42:43",
       "https://news.ycombinator.com/item?id=51017091"
     ],
     [
       "Clint Eastwood Dead at 96",
       "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 01:28:56",
-      "https://news.ycombinator.com/item?id=51016989"
-    ],
-    [
-      "2027 will be a pivotal year for Rust",
-      "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"
     ]
   ],
   [
@@ -281,6 +261,16 @@
   ],
   [
     [
+      "2026-12-22, 01:48:30",
+      "https://news.ycombinator.com/item?id=51000559"
+    ],
+    [
+      "Bike Around NYC",
+      "https://bikenyc.netlify.app/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 22:11:36",
       "https://news.ycombinator.com/item?id=50998293"
     ],
@@ -297,6 +287,16 @@
     [
       "Curved-space VR rendering using flat-space game engines",
       "https://jcgt.org/published/0015/02/05/"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 15:17:50",
+      "https://news.ycombinator.com/item?id=50991783"
+    ],
+    [
+      "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+      "https://github.com/rdaum/rekursiv"
     ]
   ]
 ]
