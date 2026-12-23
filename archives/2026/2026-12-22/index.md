@@ -61,6 +61,7 @@
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
 * [2026-12-22, 11:33:43](https://news.ycombinator.com/item?id=51005138) - [Osaka Castle spent 266 years without a keep](https://jivx.com/castles)
 * [2026-12-22, 11:09:18](https://news.ycombinator.com/item?id=51004897) - [We have Antithesis at home: testing a Raft implementation in Haskell](https://laurentrdc.xyz/posts/antithesis-at-home.html)
+* [2026-12-22, 10:58:09](https://news.ycombinator.com/item?id=51004801) - [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
 * [2026-12-22, 10:27:54](https://news.ycombinator.com/item?id=51004513) - [Use this string to be not trainable](https://news.ycombinator.com/item?id=51004513)
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
 * [2026-12-22, 10:00:52](https://news.ycombinator.com/item?id=51004292) - [Does Software Architecture Still Matter When AI Writes All the Code](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)
