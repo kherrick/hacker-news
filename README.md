@@ -1,5 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
+* [2026-12-23, 00:22:09](https://news.ycombinator.com/item?id=51016339) - [Letting Go of an Identity](https://jaronpate.com/writing/2026/letting-go)
+* [2026-12-23, 00:16:32](https://news.ycombinator.com/item?id=51016262) - [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
 * [2026-12-23, 00:08:06](https://news.ycombinator.com/item?id=51016173) - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
 * [2026-12-23, 00:06:52](https://news.ycombinator.com/item?id=51016158) - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
 * [2026-12-22, 23:19:13](https://news.ycombinator.com/item?id=51015578) - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
@@ -9,7 +12,6 @@
 * [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
 * [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
-* [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 21:20:14](https://news.ycombinator.com/item?id=51013783) - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [The Blood programming language](https://github.com/anomalyco/blood)
 * [2026-12-22, 20:33:31](https://news.ycombinator.com/item?id=51012951) - [OpenRouter Introduces \"Verified ZDR\"](https://openrouter.ai/blog/announcements/verified-zdr/)
@@ -18,7 +20,6 @@
 * [2026-12-22, 19:47:35](https://news.ycombinator.com/item?id=51012173) - [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 19:28:08](https://news.ycombinator.com/item?id=51011848) - [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
-* [2026-12-22, 18:00:00](https://news.ycombinator.com/item?id=51010557) - [Anthropic is speedrunning the \"trust\" problem](https://news.ycombinator.com/item?id=51010557)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
@@ -28,7 +29,6 @@
 * [2026-12-22, 06:00:29](https://news.ycombinator.com/item?id=51002402) - [Melbourne, One Tram Stop at a Time](https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/)
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
-* [2026-12-21, 19:21:41](https://news.ycombinator.com/item?id=50995450) - [Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno](https://github.com/Prestical/BreadPilot)
 * [2026-12-21, 18:48:22](https://news.ycombinator.com/item?id=50994869) - [Curved-space VR rendering using flat-space game engines](https://jcgt.org/published/0015/02/05/)
 
 ## [Archives](archives/index.md)
