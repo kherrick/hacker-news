@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
+* [2026-12-23, 05:03:17](https://news.ycombinator.com/item?id=51018567) - [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
 * [2026-12-23, 04:46:16](https://news.ycombinator.com/item?id=51018481) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 * [2026-12-23, 04:20:28](https://news.ycombinator.com/item?id=51018319) - [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
@@ -25,7 +26,6 @@
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
-* [2026-12-22, 11:09:18](https://news.ycombinator.com/item?id=51004897) - [We have Antithesis at home: testing a Raft implementation in Haskell](https://laurentrdc.xyz/posts/antithesis-at-home.html)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 15:26:51](https://news.ycombinator.com/item?id=50991945) - [Next.js now supports Go route handlers](https://nextjs.org/docs/app/api-reference/file-conventions/route-go)
 * [2026-12-21, 15:17:50](https://news.ycombinator.com/item?id=50991783) - [A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA](https://github.com/rdaum/rekursiv)

@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
+* [2026-12-23, 05:03:17](https://news.ycombinator.com/item?id=51018567) - [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
 * [2026-12-23, 04:46:16](https://news.ycombinator.com/item?id=51018481) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 * [2026-12-23, 04:42:19](https://news.ycombinator.com/item?id=51018462) - [Claude's constitution – Our vision for Claude's character](https://www.anthropic.com/constitution)
