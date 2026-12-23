@@ -42,6 +42,7 @@
 * [2026-12-22, 17:35:41](https://news.ycombinator.com/item?id=51010164) - [Creepy AI in a Doctor's Visit](https://news.ycombinator.com/item?id=51010164)
 * [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
+* [2026-12-22, 16:57:38](https://news.ycombinator.com/item?id=51009572) - [Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/)
 * [2026-12-22, 16:53:20](https://news.ycombinator.com/item?id=51009503) - [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)
 * [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
