@@ -2,7 +2,6 @@
 
 * [2026-12-23, 11:41:05](https://news.ycombinator.com/item?id=51021662) - [We found two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
-* [2026-12-23, 10:46:08](https://news.ycombinator.com/item?id=51021197) - [Are We Starting to Talk Like Chatbots?](https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html)
 * [2026-12-23, 10:34:21](https://news.ycombinator.com/item?id=51021098) - [How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)
 * [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 08:57:45](https://news.ycombinator.com/item?id=51020354) - [Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
@@ -28,6 +27,7 @@
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:53:07](https://news.ycombinator.com/item?id=51008513) - [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
+* [2026-12-22, 14:25:01](https://news.ycombinator.com/item?id=51007158) - [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)
 * [2026-12-22, 10:58:09](https://news.ycombinator.com/item?id=51004801) - [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
 * [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
 
