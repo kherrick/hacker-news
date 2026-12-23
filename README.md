@@ -26,7 +26,7 @@
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
-* [2026-12-22, 14:25:01](https://news.ycombinator.com/item?id=51007158) - [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)
+* [2026-12-22, 15:53:07](https://news.ycombinator.com/item?id=51008513) - [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
 * [2026-12-22, 10:58:09](https://news.ycombinator.com/item?id=51004801) - [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
 * [2026-12-22, 05:10:47](https://news.ycombinator.com/item?id=51002059) - [Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)
 * [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
