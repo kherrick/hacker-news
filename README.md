@@ -11,7 +11,7 @@
 * [2026-12-22, 22:40:46](https://news.ycombinator.com/item?id=51015090) - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
 * [2026-12-22, 22:36:08](https://news.ycombinator.com/item?id=51015022) - [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
-* [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
+* [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 21:20:14](https://news.ycombinator.com/item?id=51013783) - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
 * [2026-12-22, 20:37:35](https://news.ycombinator.com/item?id=51013015) - [The Blood programming language](https://github.com/anomalyco/blood)
 * [2026-12-22, 20:33:31](https://news.ycombinator.com/item?id=51012951) - [OpenRouter Introduces \"Verified ZDR\"](https://openrouter.ai/blog/announcements/verified-zdr/)
