@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-23, 11:29:39",
+      "https://news.ycombinator.com/item?id=51021542"
+    ],
+    [
+      "Ask HN: What is your experience with DeepSeek harness?",
+      "https://news.ycombinator.com/item?id=51021542"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 10:46:08",
       "https://news.ycombinator.com/item?id=51021197"
     ],
@@ -257,16 +267,6 @@
     [
       "WebAssembly components define a canonical ABI for cross-language values",
       "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 23:23:01",
-      "https://news.ycombinator.com/item?id=50999095"
-    ],
-    [
-      "Curling Particles – Procedural GPU Patterns",
-      "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/"
     ]
   ],
   [
