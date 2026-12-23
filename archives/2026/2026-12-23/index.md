@@ -6,6 +6,7 @@
 
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 * [2026-12-23, 01:30:46](https://news.ycombinator.com/item?id=51016998) - [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)
+* [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-23, 00:22:09](https://news.ycombinator.com/item?id=51016339) - [Letting Go of an Identity](https://jaronpate.com/writing/2026/letting-go)
 * [2026-12-23, 00:16:32](https://news.ycombinator.com/item?id=51016262) - [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
