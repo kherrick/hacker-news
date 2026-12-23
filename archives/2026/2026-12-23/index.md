@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 02:26:06](https://news.ycombinator.com/item?id=51017485) - [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485)
 * [2026-12-23, 01:46:35](https://news.ycombinator.com/item?id=51017119) - [Who Will Command the Robot Armies? (2016)](https://idlewords.com/talks/robot_armies.htm)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 * [2026-12-23, 01:30:46](https://news.ycombinator.com/item?id=51016998) - [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)
