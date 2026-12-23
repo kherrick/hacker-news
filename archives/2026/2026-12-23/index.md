@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 06:14:19](https://news.ycombinator.com/item?id=51019090) - [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
+* [2026-12-23, 06:05:09](https://news.ycombinator.com/item?id=51019021) - [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
 * [2026-12-23, 05:03:17](https://news.ycombinator.com/item?id=51018567) - [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
 * [2026-12-23, 04:46:16](https://news.ycombinator.com/item?id=51018481) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)

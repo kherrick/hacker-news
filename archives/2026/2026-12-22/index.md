@@ -58,6 +58,7 @@
 * [2026-12-22, 13:37:05](https://news.ycombinator.com/item?id=51006467) - [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/)
 * [2026-12-22, 11:50:33](https://news.ycombinator.com/item?id=51005287) - [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
+* [2026-12-22, 11:33:43](https://news.ycombinator.com/item?id=51005138) - [Osaka Castle spent 266 years without a keep](https://jivx.com/castles)
 * [2026-12-22, 11:09:18](https://news.ycombinator.com/item?id=51004897) - [We have Antithesis at home: testing a Raft implementation in Haskell](https://laurentrdc.xyz/posts/antithesis-at-home.html)
 * [2026-12-22, 10:27:54](https://news.ycombinator.com/item?id=51004513) - [Use this string to be not trainable](https://news.ycombinator.com/item?id=51004513)
 * [2026-12-22, 10:27:33](https://news.ycombinator.com/item?id=51004507) - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
