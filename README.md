@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA by 18% with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
-* [2026-12-23, 16:17:24](https://news.ycombinator.com/item?id=51025085) - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
+* [2026-12-23, 16:58:23](https://news.ycombinator.com/item?id=51025680) - [Why Nobody Can Find a New Job](https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new)
+* [2026-12-23, 16:41:44](https://news.ycombinator.com/item?id=51025439) - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
+* [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 15:42:18](https://news.ycombinator.com/item?id=51024575) - [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
 * [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 * [2026-12-23, 14:32:22](https://news.ycombinator.com/item?id=51023585) - [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
@@ -15,7 +16,6 @@
 * [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 * [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
-* [2026-12-23, 10:34:21](https://news.ycombinator.com/item?id=51021098) - [How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)
 * [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 08:57:45](https://news.ycombinator.com/item?id=51020354) - [Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
 * [2026-12-23, 08:07:08](https://news.ycombinator.com/item?id=51019938) - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
@@ -25,11 +25,11 @@
 * [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
-* [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 05:37:13](https://news.ycombinator.com/item?id=51002242) - [Rust Tokio Mutex vs. Std Mutex](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-22, 05:10:47](https://news.ycombinator.com/item?id=51002059) - [Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
 * [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
+* [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 
 ## [Archives](archives/index.md)
 
