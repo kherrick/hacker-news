@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-23, 19:02:35",
+      "https://news.ycombinator.com/item?id=51027369"
+    ],
+    [
+      "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 18:20:05",
       "https://news.ycombinator.com/item?id=51026753"
     ],
@@ -15,7 +25,7 @@
       "https://news.ycombinator.com/item?id=51026488"
     ],
     [
-      "What the hell happened to SkyMall's IP addresses?",
+      "What happened to SkyMall's IP addresses?",
       "https://quin.fyi/posts/skymall.html"
     ]
   ],
@@ -71,16 +81,6 @@
   ],
   [
     [
-      "2026-12-23, 16:13:27",
-      "https://news.ycombinator.com/item?id=51025030"
-    ],
-    [
-      "Tell HN: Anthropic doesn't need you forever",
-      "https://news.ycombinator.com/item?id=51025030"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 14:52:28",
       "https://news.ycombinator.com/item?id=51023871"
     ],
@@ -131,16 +131,6 @@
   ],
   [
     [
-      "2026-12-23, 13:19:20",
-      "https://news.ycombinator.com/item?id=51022703"
-    ],
-    [
-      "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 13:18:34",
       "https://news.ycombinator.com/item?id=51022690"
     ],
@@ -181,22 +171,12 @@
   ],
   [
     [
-      "2026-12-23, 08:57:45",
-      "https://news.ycombinator.com/item?id=51020354"
+      "2026-12-23, 09:36:47",
+      "https://news.ycombinator.com/item?id=51020661"
     ],
     [
-      "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "https://news.ycombinator.com/item?id=51020354"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 08:07:08",
-      "https://news.ycombinator.com/item?id=51019938"
-    ],
-    [
-      "Tell HN: Claude Is Stopping My Everything",
-      "https://news.ycombinator.com/item?id=51019938"
+      "The Langlands Lab",
+      "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
     ]
   ],
   [
@@ -237,6 +217,26 @@
     [
       "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 19:46:26",
+      "https://news.ycombinator.com/item?id=51012156"
+    ],
+    [
+      "Starship Caught",
+      "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 18:44:32",
+      "https://news.ycombinator.com/item?id=51011192"
+    ],
+    [
+      "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "https://github.com/manurueda/dardo"
     ]
   ],
   [
