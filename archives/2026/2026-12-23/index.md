@@ -8,6 +8,7 @@
 * [2026-12-23, 01:46:35](https://news.ycombinator.com/item?id=51017119) - [Who Will Command the Robot Armies? (2016)](https://idlewords.com/talks/robot_armies.htm)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 * [2026-12-23, 01:30:46](https://news.ycombinator.com/item?id=51016998) - [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)
+* [2026-12-23, 01:28:56](https://news.ycombinator.com/item?id=51016989) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-23, 00:22:09](https://news.ycombinator.com/item?id=51016339) - [Letting Go of an Identity](https://jaronpate.com/writing/2026/letting-go)
