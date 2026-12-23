@@ -25,11 +25,11 @@
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
 * [2026-12-22, 11:36:06](https://news.ycombinator.com/item?id=51005157) - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
+* [2026-12-22, 11:09:18](https://news.ycombinator.com/item?id=51004897) - [We have Antithesis at home: testing a Raft implementation in Haskell](https://laurentrdc.xyz/posts/antithesis-at-home.html)
 * [2026-12-22, 06:00:29](https://news.ycombinator.com/item?id=51002402) - [Melbourne, One Tram Stop at a Time](https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/)
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 18:48:22](https://news.ycombinator.com/item?id=50994869) - [Curved-space VR rendering using flat-space game engines](https://jcgt.org/published/0015/02/05/)
-* [2026-12-21, 15:01:32](https://news.ycombinator.com/item?id=50991571) - [Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)
 
 ## [Archives](archives/index.md)
 
