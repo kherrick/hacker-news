@@ -19,7 +19,6 @@
 * [2026-12-22, 19:56:29](https://news.ycombinator.com/item?id=51012335) - [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes)
 * [2026-12-22, 19:47:35](https://news.ycombinator.com/item?id=51012173) - [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
-* [2026-12-22, 19:28:08](https://news.ycombinator.com/item?id=51011848) - [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 15:58:09](https://news.ycombinator.com/item?id=51008586) - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
@@ -30,6 +29,7 @@
 * [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 18:48:22](https://news.ycombinator.com/item?id=50994869) - [Curved-space VR rendering using flat-space game engines](https://jcgt.org/published/0015/02/05/)
+* [2026-12-21, 15:01:32](https://news.ycombinator.com/item?id=50991571) - [Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)
 
 ## [Archives](archives/index.md)
 
