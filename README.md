@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-23, 18:20:05](https://news.ycombinator.com/item?id=51026753) - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
-* [2026-12-23, 18:04:00](https://news.ycombinator.com/item?id=51026544) - [Jobs That AI Will Take over First (Is Yours on the List?)](https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/)
 * [2026-12-23, 17:58:39](https://news.ycombinator.com/item?id=51026488) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
@@ -17,6 +16,7 @@
 * [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 * [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
+* [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 08:57:45](https://news.ycombinator.com/item?id=51020354) - [Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
 * [2026-12-23, 08:07:08](https://news.ycombinator.com/item?id=51019938) - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
 * [2026-12-23, 07:44:01](https://news.ycombinator.com/item?id=51019777) - [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
