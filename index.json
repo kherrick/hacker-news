@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-23, 18:20:05",
+      "https://news.ycombinator.com/item?id=51026753"
+    ],
+    [
+      "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "https://blog.okturtles.org/2026/12/chelonia-bounty/"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 18:04:00",
+      "https://news.ycombinator.com/item?id=51026544"
+    ],
+    [
+      "Jobs That AI Will Take over First (Is Yours on the List?)",
+      "https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 17:58:39",
       "https://news.ycombinator.com/item?id=51026488"
     ],
@@ -101,16 +121,6 @@
   ],
   [
     [
-      "2026-12-23, 13:25:58",
-      "https://news.ycombinator.com/item?id=51022771"
-    ],
-    [
-      "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-      "https://sunfield.dev/alexandria"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 13:19:20",
       "https://news.ycombinator.com/item?id=51022703"
     ],
@@ -161,16 +171,6 @@
   ],
   [
     [
-      "2026-12-23, 09:36:47",
-      "https://news.ycombinator.com/item?id=51020661"
-    ],
-    [
-      "The Langlands Lab",
-      "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 08:57:45",
       "https://news.ycombinator.com/item?id=51020354"
     ],
@@ -211,16 +211,6 @@
   ],
   [
     [
-      "2026-12-23, 07:02:00",
-      "https://news.ycombinator.com/item?id=51019417"
-    ],
-    [
-      "Using GitHub from IPv6-only hosts",
-      "https://bitblueten.de/posts/2026-01-24-github-ipv6/"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 06:27:34",
       "https://news.ycombinator.com/item?id=51019176"
     ],
@@ -247,6 +237,16 @@
     [
       "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "https://news.ycombinator.com/item?id=51016411"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 16:57:38",
+      "https://news.ycombinator.com/item?id=51009572"
+    ],
+    [
+      "Show HN: Counting tree rotations without rotating the tree",
+      "https://enesunal.github.io/19states/"
     ]
   ],
   [
