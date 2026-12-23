@@ -71,16 +71,6 @@
   ],
   [
     [
-      "2026-12-23, 08:34:17",
-      "https://news.ycombinator.com/item?id=51020168"
-    ],
-    [
-      "Show HN: Rarewords – How rare is your voacbulary?",
-      "https://pzlgames.com/games/rarewords/"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 08:07:08",
       "https://news.ycombinator.com/item?id=51019938"
     ],
@@ -141,16 +131,6 @@
   ],
   [
     [
-      "2026-12-23, 06:14:19",
-      "https://news.ycombinator.com/item?id=51019090"
-    ],
-    [
-      "Happy Birthday, London Underground",
-      "https://plus.maths.org/happy-birthday-london-underground"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 04:44:21",
       "https://news.ycombinator.com/item?id=51018472"
     ],
@@ -177,6 +157,16 @@
     [
       "Clint Eastwood has died",
       "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 01:16:36",
+      "https://news.ycombinator.com/item?id=51016887"
+    ],
+    [
+      "Tiny Hat Linux – the new distro for old computers",
+      "https://github.com/xyproto/tinyhat"
     ]
   ],
   [
@@ -287,6 +277,16 @@
     [
       "WebAssembly components define a canonical ABI for cross-language values",
       "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 23:23:01",
+      "https://news.ycombinator.com/item?id=50999095"
+    ],
+    [
+      "Curling Particles – Procedural GPU Patterns",
+      "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/"
     ]
   ],
   [
