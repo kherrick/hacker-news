@@ -42,6 +42,7 @@
 * [2026-12-21, 17:05:56](https://news.ycombinator.com/item?id=50993391) - [Pi Roam](https://pi.dev/roam)
 * [2026-12-21, 16:49:21](https://news.ycombinator.com/item?id=50993159) - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
 * [2026-12-21, 15:50:02](https://news.ycombinator.com/item?id=50992330) - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+* [2026-12-21, 15:43:22](https://news.ycombinator.com/item?id=50992215) - [How New York City Was Mapped by Air in 1924](https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924)
 * [2026-12-21, 15:26:51](https://news.ycombinator.com/item?id=50991945) - [Next.js now supports Go route handlers](https://nextjs.org/docs/app/api-reference/file-conventions/route-go)
 * [2026-12-21, 15:17:50](https://news.ycombinator.com/item?id=50991783) - [A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA](https://github.com/rdaum/rekursiv)
 * [2026-12-21, 15:01:32](https://news.ycombinator.com/item?id=50991571) - [Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)
