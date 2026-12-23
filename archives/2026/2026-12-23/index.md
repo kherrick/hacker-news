@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 08:57:45](https://news.ycombinator.com/item?id=51020354) - [Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
+* [2026-12-23, 08:34:17](https://news.ycombinator.com/item?id=51020168) - [Show HN: Rarewords – How rare is your voacbulary?](https://pzlgames.com/games/rarewords/)
 * [2026-12-23, 08:07:08](https://news.ycombinator.com/item?id=51019938) - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
 * [2026-12-23, 07:44:01](https://news.ycombinator.com/item?id=51019777) - [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
 * [2026-12-23, 07:13:13](https://news.ycombinator.com/item?id=51019509) - [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
