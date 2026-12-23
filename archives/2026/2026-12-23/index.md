@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:58:23](https://news.ycombinator.com/item?id=51025680) - [Why Nobody Can Find a New Job](https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new)
 * [2026-12-23, 16:41:44](https://news.ycombinator.com/item?id=51025439) - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)

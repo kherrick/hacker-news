@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:41:44](https://news.ycombinator.com/item?id=51025439) - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
@@ -28,7 +29,6 @@
 * [2026-12-22, 05:37:13](https://news.ycombinator.com/item?id=51002242) - [Rust Tokio Mutex vs. Std Mutex](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-22, 05:10:47](https://news.ycombinator.com/item?id=51002059) - [Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
-* [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
 * [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 
 ## [Archives](archives/index.md)
