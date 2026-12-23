@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 07:02:00](https://news.ycombinator.com/item?id=51019417) - [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
 * [2026-12-23, 06:40:37](https://news.ycombinator.com/item?id=51019266) - [METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 * [2026-12-23, 06:14:19](https://news.ycombinator.com/item?id=51019090) - [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
 * [2026-12-23, 06:05:09](https://news.ycombinator.com/item?id=51019021) - [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
