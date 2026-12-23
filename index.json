@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-23, 11:41:05",
+      "https://news.ycombinator.com/item?id=51021662"
+    ],
+    [
+      "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 11:29:39",
       "https://news.ycombinator.com/item?id=51021542"
     ],
@@ -37,6 +47,16 @@
     [
       "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "https://news.ycombinator.com/item?id=51020354"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 08:34:17",
+      "https://news.ycombinator.com/item?id=51020168"
+    ],
+    [
+      "Show HN: Rarewords – How rare is your voacbulary?",
+      "https://pzlgames.com/games/rarewords/"
     ]
   ],
   [
@@ -161,16 +181,6 @@
   ],
   [
     [
-      "2026-12-23, 00:08:06",
-      "https://news.ycombinator.com/item?id=51016173"
-    ],
-    [
-      "A woman who mapped the moon",
-      "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 22:02:33",
       "https://news.ycombinator.com/item?id=51014479"
     ],
@@ -287,16 +297,6 @@
     [
       "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
       "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 03:05:02",
-      "https://news.ycombinator.com/item?id=50984879"
-    ],
-    [
-      "We're probably looking at the end of running “stable versions”",
-      "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
     ]
   ]
 ]
