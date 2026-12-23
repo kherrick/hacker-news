@@ -27,8 +27,8 @@
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)
 * [2026-12-22, 13:38:26](https://news.ycombinator.com/item?id=51006486) - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
 * [2026-12-22, 11:09:18](https://news.ycombinator.com/item?id=51004897) - [We have Antithesis at home: testing a Raft implementation in Haskell](https://laurentrdc.xyz/posts/antithesis-at-home.html)
-* [2026-12-22, 01:48:30](https://news.ycombinator.com/item?id=51000559) - [Bike Around NYC](https://bikenyc.netlify.app/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
+* [2026-12-21, 15:26:51](https://news.ycombinator.com/item?id=50991945) - [Next.js now supports Go route handlers](https://nextjs.org/docs/app/api-reference/file-conventions/route-go)
 * [2026-12-21, 15:17:50](https://news.ycombinator.com/item?id=50991783) - [A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA](https://github.com/rdaum/rekursiv)
 
 ## [Archives](archives/index.md)
