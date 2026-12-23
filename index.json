@@ -151,16 +151,6 @@
   ],
   [
     [
-      "2026-12-23, 01:16:36",
-      "https://news.ycombinator.com/item?id=51016887"
-    ],
-    [
-      "Tiny Hat Linux – the new distro for old computers",
-      "https://github.com/xyproto/tinyhat"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 00:28:03",
       "https://news.ycombinator.com/item?id=51016411"
     ],
@@ -277,6 +267,16 @@
     [
       "WebAssembly components define a canonical ABI for cross-language values",
       "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 23:23:01",
+      "https://news.ycombinator.com/item?id=50999095"
+    ],
+    [
+      "Curling Particles – Procedural GPU Patterns",
+      "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/"
     ]
   ],
   [
