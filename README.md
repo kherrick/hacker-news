@@ -26,8 +26,8 @@
 * [2026-12-22, 18:44:32](https://news.ycombinator.com/item?id=51011192) - [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
 * [2026-12-22, 13:59:05](https://news.ycombinator.com/item?id=51006769) - [Why Tonga Is Betting on Underwater Volcano Power](https://spectrum.ieee.org/tonga-offshore-geothermal)
 * [2026-12-22, 08:37:11](https://news.ycombinator.com/item?id=51003493) - [A vet who bought a field near Mantua and turned it into a haven for waterbirds](https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/)
-* [2026-12-22, 05:37:13](https://news.ycombinator.com/item?id=51002242) - [Rust Tokio Mutex vs. Std Mutex](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
+* [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 * [2026-12-21, 15:43:22](https://news.ycombinator.com/item?id=50992215) - [How New York City Was Mapped by Air in 1924](https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924)
 * [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 
