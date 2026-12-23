@@ -54,6 +54,7 @@
 * [2026-12-21, 14:21:10](https://news.ycombinator.com/item?id=50990964) - [The next generation of game development](https://openai.com/index/next-generation-game-development/)
 * [2026-12-21, 13:58:01](https://news.ycombinator.com/item?id=50990681) - [OpenAI Voyager announced](https://openai.com/index/voyager/)
 * [2026-12-21, 13:56:21](https://news.ycombinator.com/item?id=50990663) - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+* [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
 * [2026-12-21, 12:54:46](https://news.ycombinator.com/item?id=50989948) - [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
 * [2026-12-21, 12:41:57](https://news.ycombinator.com/item?id=50989800) - [The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)
 * [2026-12-21, 12:39:59](https://news.ycombinator.com/item?id=50989780) - [Expanding proc macros without executing them](https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/)
