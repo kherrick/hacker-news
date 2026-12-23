@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA by 18% with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 16:17:24](https://news.ycombinator.com/item?id=51025085) - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
 * [2026-12-23, 15:42:18](https://news.ycombinator.com/item?id=51024575) - [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
 * [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
@@ -13,7 +14,6 @@
 * [2026-12-23, 12:58:14](https://news.ycombinator.com/item?id=51022452) - [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)
 * [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 * [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
-* [2026-12-23, 11:58:33](https://news.ycombinator.com/item?id=51021826) - [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
 * [2026-12-23, 10:34:21](https://news.ycombinator.com/item?id=51021098) - [How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)
 * [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
