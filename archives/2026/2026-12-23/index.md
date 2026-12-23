@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 14:08:29](https://news.ycombinator.com/item?id=51023248) - [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 * [2026-12-23, 13:25:58](https://news.ycombinator.com/item?id=51022771) - [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)
 * [2026-12-23, 13:24:42](https://news.ycombinator.com/item?id=51022760) - [The Great AI Freakout Is Coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
