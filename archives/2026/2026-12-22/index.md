@@ -70,6 +70,7 @@
 * [2026-12-22, 09:53:39](https://news.ycombinator.com/item?id=51004233) - [Show HN: Recovering your data from an undocumented file format using only vizbin](https://github.com/scottvr/vizbin)
 * [2026-12-22, 09:46:26](https://news.ycombinator.com/item?id=51004152) - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
 * [2026-12-22, 09:36:14](https://news.ycombinator.com/item?id=51004044) - [Ask HN: Any way we could have an alternative, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
+* [2026-12-22, 08:37:11](https://news.ycombinator.com/item?id=51003493) - [The vet who bought a field near Mantua and turned it into a haven for waterbirds](https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/)
 * [2026-12-22, 07:36:41](https://news.ycombinator.com/item?id=51002999) - [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 * [2026-12-22, 07:34:38](https://news.ycombinator.com/item?id=51002983) - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
 * [2026-12-22, 07:32:58](https://news.ycombinator.com/item?id=51002970) - [Zotero 11](https://www.zotero.org/blog/zotero-11/)
