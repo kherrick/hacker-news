@@ -15,7 +15,6 @@
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 * [2026-12-23, 02:59:09](https://news.ycombinator.com/item?id=51017768) - [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
-* [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-23, 00:08:06](https://news.ycombinator.com/item?id=51016173) - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
@@ -28,6 +27,7 @@
 * [2026-12-22, 15:53:07](https://news.ycombinator.com/item?id=51008513) - [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
 * [2026-12-22, 10:58:09](https://news.ycombinator.com/item?id=51004801) - [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
+* [2026-12-21, 23:23:01](https://news.ycombinator.com/item?id=50999095) - [Curling Particles – Procedural GPU Patterns](https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/)
 * [2026-12-21, 22:11:36](https://news.ycombinator.com/item?id=50998293) - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 * [2026-12-21, 03:05:02](https://news.ycombinator.com/item?id=50984879) - [We're probably looking at the end of running “stable versions”](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore)
 
