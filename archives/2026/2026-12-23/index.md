@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 11:41:05](https://news.ycombinator.com/item?id=51021662) - [We found two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
 * [2026-12-23, 10:46:08](https://news.ycombinator.com/item?id=51021197) - [Are We Starting to Talk Like Chatbots?](https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html)
 * [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
