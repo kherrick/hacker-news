@@ -10,6 +10,7 @@
 * [2026-12-23, 16:41:44](https://news.ycombinator.com/item?id=51025439) - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA by 18% with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 16:17:24](https://news.ycombinator.com/item?id=51025085) - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
+* [2026-12-23, 16:13:27](https://news.ycombinator.com/item?id=51025030) - [Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)
 * [2026-12-23, 15:42:18](https://news.ycombinator.com/item?id=51024575) - [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
 * [2026-12-23, 14:57:47](https://news.ycombinator.com/item?id=51023937) - [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
 * [2026-12-23, 14:52:28](https://news.ycombinator.com/item?id=51023871) - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
