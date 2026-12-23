@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 13:18:34](https://news.ycombinator.com/item?id=51022690) - [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
 * [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 * [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 12:14:13](https://news.ycombinator.com/item?id=51021960) - [Building a Flying Whale](https://uzupan.com/projects/flying-whale/)
