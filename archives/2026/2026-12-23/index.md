@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
+* [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 12:14:13](https://news.ycombinator.com/item?id=51021960) - [Building a Flying Whale](https://uzupan.com/projects/flying-whale/)
 * [2026-12-23, 11:58:33](https://news.ycombinator.com/item?id=51021826) - [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
 * [2026-12-23, 11:41:05](https://news.ycombinator.com/item?id=51021662) - [We found two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)

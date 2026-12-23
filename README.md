@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
+* [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 12:14:13](https://news.ycombinator.com/item?id=51021960) - [Building a Flying Whale](https://uzupan.com/projects/flying-whale/)
 * [2026-12-23, 11:58:33](https://news.ycombinator.com/item?id=51021826) - [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
 * [2026-12-23, 11:41:05](https://news.ycombinator.com/item?id=51021662) - [We found two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
@@ -16,7 +18,6 @@
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 * [2026-12-23, 02:59:09](https://news.ycombinator.com/item?id=51017768) - [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
-* [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
 * [2026-12-23, 00:08:06](https://news.ycombinator.com/item?id=51016173) - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
@@ -28,7 +29,6 @@
 * [2026-12-22, 15:53:07](https://news.ycombinator.com/item?id=51008513) - [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
 * [2026-12-22, 14:25:01](https://news.ycombinator.com/item?id=51007158) - [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)
 * [2026-12-22, 10:58:09](https://news.ycombinator.com/item?id=51004801) - [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
-* [2026-12-21, 23:23:01](https://news.ycombinator.com/item?id=50999095) - [Curling Particles – Procedural GPU Patterns](https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/)
 * [2026-12-21, 13:45:26](https://news.ycombinator.com/item?id=50990518) - [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
 
 ## [Archives](archives/index.md)
