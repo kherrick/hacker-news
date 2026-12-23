@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-23, 14:57:47](https://news.ycombinator.com/item?id=51023937) - [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
 * [2026-12-23, 14:52:28](https://news.ycombinator.com/item?id=51023871) - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
 * [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 * [2026-12-23, 14:32:22](https://news.ycombinator.com/item?id=51023585) - [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
 * [2026-12-23, 14:08:29](https://news.ycombinator.com/item?id=51023248) - [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
+* [2026-12-23, 14:00:19](https://news.ycombinator.com/item?id=51023153) - [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 * [2026-12-23, 13:25:58](https://news.ycombinator.com/item?id=51022771) - [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)
 * [2026-12-23, 13:19:20](https://news.ycombinator.com/item?id=51022703) - [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)

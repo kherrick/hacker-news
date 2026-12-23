@@ -10,6 +10,7 @@
 * [2026-12-23, 14:40:50](https://news.ycombinator.com/item?id=51023688) - [Mark Cuban's $150-a-month primary care proposal](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G)
 * [2026-12-23, 14:32:22](https://news.ycombinator.com/item?id=51023585) - [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
 * [2026-12-23, 14:08:29](https://news.ycombinator.com/item?id=51023248) - [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
+* [2026-12-23, 14:00:19](https://news.ycombinator.com/item?id=51023153) - [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 * [2026-12-23, 13:25:58](https://news.ycombinator.com/item?id=51022771) - [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)
 * [2026-12-23, 13:24:42](https://news.ycombinator.com/item?id=51022760) - [The Great AI Freakout Is Coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
