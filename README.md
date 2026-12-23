@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 07:10:24](https://news.ycombinator.com/item?id=51019482) - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
 * [2026-12-23, 07:02:00](https://news.ycombinator.com/item?id=51019417) - [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
 * [2026-12-23, 06:40:37](https://news.ycombinator.com/item?id=51019266) - [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 * [2026-12-23, 06:36:28](https://news.ycombinator.com/item?id=51019239) - [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
@@ -8,7 +9,6 @@
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
 * [2026-12-23, 05:03:17](https://news.ycombinator.com/item?id=51018567) - [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
 * [2026-12-23, 04:44:21](https://news.ycombinator.com/item?id=51018472) - [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
-* [2026-12-23, 04:20:28](https://news.ycombinator.com/item?id=51018319) - [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
 * [2026-12-23, 04:20:27](https://news.ycombinator.com/item?id=51018318) - [The Aurora Beta is here](https://aurorasilicon.org/blog/aurora-beta/)
 * [2026-12-23, 02:59:09](https://news.ycombinator.com/item?id=51017768) - [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
 * [2026-12-23, 01:42:43](https://news.ycombinator.com/item?id=51017091) - [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
