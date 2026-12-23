@@ -10,6 +10,7 @@
 * [2026-12-23, 19:56:25](https://news.ycombinator.com/item?id=51028083) - [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 * [2026-12-23, 19:26:21](https://news.ycombinator.com/item?id=51027707) - [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
 * [2026-12-23, 19:21:30](https://news.ycombinator.com/item?id=51027650) - [The Technobenedictine Way](https://longnow.org/ideas/digital-monasticism-benedict-john-last/)
+* [2026-12-23, 18:55:20](https://news.ycombinator.com/item?id=51027263) - [Gorilla Arm Syndrome (2022)](https://tiller.fyi/gorilla-arms/)
 * [2026-12-23, 17:58:39](https://news.ycombinator.com/item?id=51026488) - [What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
@@ -28,7 +29,6 @@
 * [2026-12-22, 08:37:11](https://news.ycombinator.com/item?id=51003493) - [A vet who bought a field near Mantua and turned it into a haven for waterbirds](https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/)
 * [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
-* [2026-12-21, 15:43:22](https://news.ycombinator.com/item?id=50992215) - [How New York City Was Mapped by Air in 1924](https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924)
 * [2026-12-16, 14:11:47](https://news.ycombinator.com/item?id=50919927) - [Finding Shakespeare in a Haystack](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
 
 ## [Archives](archives/index.md)
