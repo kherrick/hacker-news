@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-23, 06:14:19",
+      "https://news.ycombinator.com/item?id=51019090"
+    ],
+    [
+      "Happy Birthday, London Underground",
+      "https://plus.maths.org/happy-birthday-london-underground"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 06:05:09",
+      "https://news.ycombinator.com/item?id=51019021"
+    ],
+    [
+      "A simple trick to fix the data center debate",
+      "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 05:33:56",
       "https://news.ycombinator.com/item?id=51018766"
     ],
@@ -111,16 +131,6 @@
   ],
   [
     [
-      "2026-12-23, 00:16:32",
-      "https://news.ycombinator.com/item?id=51016262"
-    ],
-    [
-      "What made Bell Labs special? (2012) [pdf]",
-      "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 00:08:06",
       "https://news.ycombinator.com/item?id=51016173"
     ],
@@ -147,16 +157,6 @@
     [
       "VioletOS: Smartphone operating system built on the seL4 microkernel",
       "https://tellviolet.com/"
-    ]
-  ],
-  [
-    [
-      "2026-12-22, 22:36:08",
-      "https://news.ycombinator.com/item?id=51015022"
-    ],
-    [
-      "Forgejo source repository compromised by disgruntled contributor",
-      "https://social.anoxinon.de/@Codeberg/117831508891479730"
     ]
   ],
   [
@@ -197,16 +197,6 @@
     [
       "OpenRouter Introduces \"Verified ZDR\"",
       "https://openrouter.ai/blog/announcements/verified-zdr/"
-    ]
-  ],
-  [
-    [
-      "2026-12-22, 19:56:29",
-      "https://news.ycombinator.com/item?id=51012335"
-    ],
-    [
-      "Anthropic's Crypto-Notes",
-      "https://github.com/anthropics/crypto-notes"
     ]
   ],
   [
@@ -261,6 +251,16 @@
   ],
   [
     [
+      "2026-12-22, 11:33:43",
+      "https://news.ycombinator.com/item?id=51005138"
+    ],
+    [
+      "Osaka Castle spent 266 years without a keep",
+      "https://jivx.com/castles"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 22:11:36",
       "https://news.ycombinator.com/item?id=50998293"
     ],
@@ -281,22 +281,22 @@
   ],
   [
     [
-      "2026-12-21, 15:17:50",
-      "https://news.ycombinator.com/item?id=50991783"
-    ],
-    [
-      "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
-      "https://github.com/rdaum/rekursiv"
-    ]
-  ],
-  [
-    [
       "2026-12-21, 03:05:02",
       "https://news.ycombinator.com/item?id=50984879"
     ],
     [
       "We're probably looking at the end of running \"stable versions\"",
       "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
+    ]
+  ],
+  [
+    [
+      "2026-12-16, 14:11:47",
+      "https://news.ycombinator.com/item?id=50919927"
+    ],
+    [
+      "Finding Shakespeare in a Haystack",
+      "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
     ]
   ]
 ]
