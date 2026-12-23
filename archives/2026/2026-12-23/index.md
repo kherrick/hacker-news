@@ -6,6 +6,7 @@
 
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 * [2026-12-23, 13:25:58](https://news.ycombinator.com/item?id=51022771) - [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)
+* [2026-12-23, 13:24:42](https://news.ycombinator.com/item?id=51022760) - [The Great AI Freakout Is Coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
 * [2026-12-23, 13:19:20](https://news.ycombinator.com/item?id=51022703) - [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
 * [2026-12-23, 13:18:34](https://news.ycombinator.com/item?id=51022690) - [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
 * [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
