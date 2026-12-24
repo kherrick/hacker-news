@@ -101,16 +101,6 @@
   ],
   [
     [
-      "2026-12-23, 21:53:41",
-      "https://news.ycombinator.com/item?id=51029408"
-    ],
-    [
-      "Ironies of Automation [pdf] (1983)",
-      "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 21:18:15",
       "https://news.ycombinator.com/item?id=51029028"
     ],
@@ -287,6 +277,16 @@
     [
       "Deterministic GPU training and inference with integers instead of floats",
       "https://github.com/dj-haley/nocklayer"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 14:57:21",
+      "https://news.ycombinator.com/item?id=51007596"
+    ],
+    [
+      "Coloring Call Stacks",
+      "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html"
     ]
   ],
   [
