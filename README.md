@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 * [2026-12-24, 14:10:34](https://news.ycombinator.com/item?id=51037898) - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:33:24](https://news.ycombinator.com/item?id=51037432) - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
 * [2026-12-24, 13:12:45](https://news.ycombinator.com/item?id=51037202) - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
@@ -18,7 +19,6 @@
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-23, 23:53:32](https://news.ycombinator.com/item?id=51030873) - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 * [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
-* [2026-12-23, 21:18:15](https://news.ycombinator.com/item?id=51029028) - [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
