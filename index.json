@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-24, 08:26:30",
-      "https://news.ycombinator.com/item?id=51034855"
-    ],
-    [
-      "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
-      "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 08:12:25",
       "https://news.ycombinator.com/item?id=51034783"
     ],
@@ -217,6 +207,16 @@
     [
       "Beating optimized CUDA with ordinary Rust",
       "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 06:27:34",
+      "https://news.ycombinator.com/item?id=51019176"
+    ],
+    [
+      "Moonshot Kimi 3.2 Flash",
+      "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
     ]
   ],
   [
