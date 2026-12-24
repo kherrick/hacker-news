@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 21:21:53](https://news.ycombinator.com/item?id=51042923) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
+* [2026-12-24, 20:41:33](https://news.ycombinator.com/item?id=51042539) - [US ambassador to Belgium threatens country](https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/)
 * [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 20:02:13](https://news.ycombinator.com/item?id=51042083) - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
 * [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
@@ -22,12 +24,10 @@
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
-* [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 07:04:44](https://news.ycombinator.com/item?id=51019439) - [How Paul Dirac Discovered His Famous Equation](https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous)
 * [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-23, 04:50:36](https://news.ycombinator.com/item?id=51018510) - [Einstein and Gödel, Reversed](https://mikecaulfield.substack.com/p/einstein-and-godel-reversed)
 * [2026-12-22, 23:19:21](https://news.ycombinator.com/item?id=51015581) - [Anatomy of a Shakespeare Discovery](https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/)
-* [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 17:27:32](https://news.ycombinator.com/item?id=51010047) - [White-tailed deer glow under UV light, generating photoluminescence](https://news.uga.edu/glowing-deer/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 

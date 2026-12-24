@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 21:21:53](https://news.ycombinator.com/item?id=51042923) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
+* [2026-12-24, 20:41:33](https://news.ycombinator.com/item?id=51042539) - [US ambassador to Belgium threatens country](https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/)
 * [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 20:02:13](https://news.ycombinator.com/item?id=51042083) - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
 * [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
