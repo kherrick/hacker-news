@@ -51,6 +51,7 @@
 * [2026-12-23, 13:24:42](https://news.ycombinator.com/item?id=51022760) - [The Great AI Freakout Is Coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
 * [2026-12-23, 13:19:20](https://news.ycombinator.com/item?id=51022703) - [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
 * [2026-12-23, 13:18:34](https://news.ycombinator.com/item?id=51022690) - [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
+* [2026-12-23, 13:03:36](https://news.ycombinator.com/item?id=51022509) - [Pontiac Made Just 72 of the Last Great Muscle Car](https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/)
 * [2026-12-23, 12:58:14](https://news.ycombinator.com/item?id=51022452) - [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)
 * [2026-12-23, 12:36:47](https://news.ycombinator.com/item?id=51022222) - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 * [2026-12-23, 12:35:09](https://news.ycombinator.com/item?id=51022204) - [A Former Student Tricked Me for a NYT Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
