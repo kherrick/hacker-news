@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-24, 05:23:39](https://news.ycombinator.com/item?id=51033607) - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
 * [2026-12-24, 02:13:48](https://news.ycombinator.com/item?id=51032133) - [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 * [2026-12-24, 01:38:28](https://news.ycombinator.com/item?id=51031812) - [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
@@ -23,7 +24,6 @@
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
-* [2026-12-23, 00:50:00](https://news.ycombinator.com/item?id=51016656) - [OLED ink jet printing: introduction and market status (2025)](https://www.oled-info.com/oled-inkjet-printing)
 * [2026-12-23, 00:25:44](https://news.ycombinator.com/item?id=51016384) - [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)
 * [2026-12-22, 18:25:40](https://news.ycombinator.com/item?id=51010937) - [Unflattening a singleton array to one with (2^63-1)^2 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
