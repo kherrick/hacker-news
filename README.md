@@ -28,7 +28,7 @@
 * [2026-12-23, 14:39:11](https://news.ycombinator.com/item?id=51023662) - [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
 * [2026-12-23, 07:04:44](https://news.ycombinator.com/item?id=51019439) - [How Paul Dirac Discovered His Famous Equation](https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous)
-* [2026-12-23, 04:50:36](https://news.ycombinator.com/item?id=51018510) - [Einstein and Gödel, Reversed](https://mikecaulfield.substack.com/p/einstein-and-godel-reversed)
+* [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
 ## [Archives](archives/index.md)
