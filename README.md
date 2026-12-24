@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-23, 23:53:32](https://news.ycombinator.com/item?id=51030873) - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 * [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
 * [2026-12-23, 23:10:10](https://news.ycombinator.com/item?id=51030446) - [I Stand with ASML](https://lithowar.com/stand-with-asml/)
 * [2026-12-23, 23:06:06](https://news.ycombinator.com/item?id=51030392) - [Ono-Sendai Model 7](https://runbeyondreality.com/)
@@ -21,7 +22,6 @@
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 14:52:28](https://news.ycombinator.com/item?id=51023871) - [Is technological stagnation behind construction's poor productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
-* [2026-12-23, 14:00:19](https://news.ycombinator.com/item?id=51023153) - [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
 * [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 * [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 07:10:24](https://news.ycombinator.com/item?id=51019482) - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)

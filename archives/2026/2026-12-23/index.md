@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 23:53:32](https://news.ycombinator.com/item?id=51030873) - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 * [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
 * [2026-12-23, 23:10:10](https://news.ycombinator.com/item?id=51030446) - [I Stand with ASML](https://lithowar.com/stand-with-asml/)
 * [2026-12-23, 23:06:06](https://news.ycombinator.com/item?id=51030392) - [Ono-Sendai Model 7](https://runbeyondreality.com/)
