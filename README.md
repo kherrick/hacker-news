@@ -8,7 +8,6 @@
 * [2026-12-24, 00:50:46](https://news.ycombinator.com/item?id=51031398) - [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
 * [2026-12-23, 23:53:32](https://news.ycombinator.com/item?id=51030873) - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 * [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
-* [2026-12-23, 23:22:17](https://news.ycombinator.com/item?id=51030561) - [DOSember 2026: Super VGA and the Edge of Yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
 * [2026-12-23, 23:10:10](https://news.ycombinator.com/item?id=51030446) - [I Stand with ASML](https://lithowar.com/stand-with-asml/)
 * [2026-12-23, 23:06:06](https://news.ycombinator.com/item?id=51030392) - [Ono-Sendai Model 7](https://runbeyondreality.com/)
 * [2026-12-23, 22:12:22](https://news.ycombinator.com/item?id=51029680) - [The Tragedy of WebRTC](https://pion.ly/blog/the-tragedy-of-webrtc/)
@@ -28,6 +27,7 @@
 * [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 18:25:40](https://news.ycombinator.com/item?id=51010937) - [Unflattening a singleton array to one with (2^63-1)^2 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
+* [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
 * [2026-12-22, 14:57:21](https://news.ycombinator.com/item?id=51007596) - [Coloring Call Stacks](https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
