@@ -31,11 +31,21 @@
   ],
   [
     [
+      "2026-12-24, 15:57:28",
+      "https://news.ycombinator.com/item?id=51039187"
+    ],
+    [
+      "MGBA 0.11.0",
+      "https://mgba.io/2026/12/23/mgba-0.11.0/"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 15:42:51",
       "https://news.ycombinator.com/item?id=51039008"
     ],
     [
-      "The Hackintosh Is Back",
+      "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
     ]
   ],
@@ -67,16 +77,6 @@
     [
       "Show HN: BUSE – Block Devices in Userspace",
       "https://github.com/guilt/buse"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 12:47:51",
-      "https://news.ycombinator.com/item?id=51036911"
-    ],
-    [
-      "OpenAI has banned composing music in Codex",
-      "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
     ]
   ],
   [
@@ -181,6 +181,16 @@
   ],
   [
     [
+      "2026-12-23, 21:18:15",
+      "https://news.ycombinator.com/item?id=51029028"
+    ],
+    [
+      "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 17:46:50",
       "https://news.ycombinator.com/item?id=51026332"
     ],
@@ -201,22 +211,12 @@
   ],
   [
     [
-      "2026-12-23, 13:03:36",
-      "https://news.ycombinator.com/item?id=51022509"
+      "2026-12-23, 16:29:20",
+      "https://news.ycombinator.com/item?id=51025260"
     ],
     [
-      "Pontiac Made Just 72 of the Last Great Muscle Car",
-      "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 12:35:09",
-      "https://news.ycombinator.com/item?id=51022204"
-    ],
-    [
-      "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+      "Beating optimized CUDA with ordinary Rust",
+      "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     ]
   ],
   [
