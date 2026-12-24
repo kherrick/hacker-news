@@ -21,7 +21,7 @@
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
-* [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+* [2026-12-23, 12:35:09](https://news.ycombinator.com/item?id=51022204) - [A Former Student Tricked Me for a NYT Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
 * [2026-12-23, 04:22:38](https://news.ycombinator.com/item?id=51018338) - [Phantom of Heilbronn](https://en.wikipedia.org/wiki/Phantom_of_Heilbronn)
 * [2026-12-23, 00:25:44](https://news.ycombinator.com/item?id=51016384) - [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)
 * [2026-12-22, 21:57:43](https://news.ycombinator.com/item?id=51014394) - [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
