@@ -68,6 +68,7 @@
 * [2026-12-23, 11:29:39](https://news.ycombinator.com/item?id=51021542) - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
 * [2026-12-23, 10:46:08](https://news.ycombinator.com/item?id=51021197) - [Are We Starting to Talk Like Chatbots?](https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html)
 * [2026-12-23, 10:34:21](https://news.ycombinator.com/item?id=51021098) - [How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)
+* [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
 * [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 08:57:45](https://news.ycombinator.com/item?id=51020354) - [Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
 * [2026-12-23, 08:34:17](https://news.ycombinator.com/item?id=51020168) - [Show HN: Rarewords – How rare is your voacbulary?](https://pzlgames.com/games/rarewords/)
