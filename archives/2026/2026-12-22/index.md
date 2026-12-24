@@ -49,6 +49,7 @@
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 * [2026-12-22, 16:57:38](https://news.ycombinator.com/item?id=51009572) - [Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/)
 * [2026-12-22, 16:53:20](https://news.ycombinator.com/item?id=51009503) - [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)
+* [2026-12-22, 16:51:30](https://news.ycombinator.com/item?id=51009467) - [Beyond the camera bump – An interview with MetaOptics](https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics)
 * [2026-12-22, 16:23:26](https://news.ycombinator.com/item?id=51009012) - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 * [2026-12-22, 16:16:01](https://news.ycombinator.com/item?id=51008888) - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 * [2026-12-22, 16:12:04](https://news.ycombinator.com/item?id=51008815) - [ICE is building a surveillance system to track US drivers in real time](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
