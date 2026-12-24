@@ -90,6 +90,7 @@
 * [2026-12-23, 01:16:36](https://news.ycombinator.com/item?id=51016887) - [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
 * [2026-12-23, 00:50:00](https://news.ycombinator.com/item?id=51016656) - [OLED ink jet printing: introduction and market status (2025)](https://www.oled-info.com/oled-inkjet-printing)
 * [2026-12-23, 00:28:03](https://news.ycombinator.com/item?id=51016411) - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
+* [2026-12-23, 00:25:44](https://news.ycombinator.com/item?id=51016384) - [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)
 * [2026-12-23, 00:22:09](https://news.ycombinator.com/item?id=51016339) - [Letting Go of an Identity](https://jaronpate.com/writing/2026/letting-go)
 * [2026-12-23, 00:16:32](https://news.ycombinator.com/item?id=51016262) - [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
 * [2026-12-23, 00:08:06](https://news.ycombinator.com/item?id=51016173) - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
