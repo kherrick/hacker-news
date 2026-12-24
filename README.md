@@ -1,6 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 18:33:57](https://news.ycombinator.com/item?id=51041097) - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
 * [2026-12-24, 18:29:22](https://news.ycombinator.com/item?id=51041036) - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+* [2026-12-24, 17:56:56](https://news.ycombinator.com/item?id=51040683) - [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html)
 * [2026-12-24, 17:36:43](https://news.ycombinator.com/item?id=51040449) - [How A Solar Storm Early Warning System Will Alert Earth](https://spectrum.ieee.org/guarding-from-solar-storms)
 * [2026-12-24, 17:05:01](https://news.ycombinator.com/item?id=51040075) - [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
@@ -15,7 +17,6 @@
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-24, 03:58:11](https://news.ycombinator.com/item?id=51032936) - [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
 * [2026-12-24, 00:09:53](https://news.ycombinator.com/item?id=51031019) - [A surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/)
-* [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
 * [2026-12-23, 23:50:16](https://news.ycombinator.com/item?id=51030842) - [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness)
 * [2026-12-23, 21:16:35](https://news.ycombinator.com/item?id=51029005) - [Show HN: Elaris – A UX focused browser powered by Ladybird](https://www.elarisbrowser.com/)
 * [2026-12-23, 20:50:59](https://news.ycombinator.com/item?id=51028723) - [For decades, he unclogged Mexico City's sewers. No one wants to replace him](https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html)
@@ -27,7 +28,6 @@
 * [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-23, 01:25:21](https://news.ycombinator.com/item?id=51016958) - [Community Sans: an average of crowdsourced handwriting](https://communitysans.com/)
 * [2026-12-22, 23:19:21](https://news.ycombinator.com/item?id=51015581) - [Anatomy of a Shakespeare Discovery](https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/)
-* [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 17:27:32](https://news.ycombinator.com/item?id=51010047) - [White-tailed deer glow under UV light, generating photoluminescence](https://news.uga.edu/glowing-deer/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
