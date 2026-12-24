@@ -32,6 +32,7 @@
 * [2026-12-22, 19:46:26](https://news.ycombinator.com/item?id=51012156) - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 * [2026-12-22, 19:28:08](https://news.ycombinator.com/item?id=51011848) - [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
 * [2026-12-22, 19:19:08](https://news.ycombinator.com/item?id=51011715) - [Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%](https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results)
+* [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 18:58:47](https://news.ycombinator.com/item?id=51011417) - [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)
 * [2026-12-22, 18:44:32](https://news.ycombinator.com/item?id=51011192) - [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
 * [2026-12-22, 18:36:05](https://news.ycombinator.com/item?id=51011081) - [Forgejo repo on Codeberg potentially compromised](https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047)
