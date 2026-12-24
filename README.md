@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-24, 16:31:38](https://news.ycombinator.com/item?id=51039616) - [SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave](https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169)
 * [2026-12-24, 15:58:39](https://news.ycombinator.com/item?id=51039208) - [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Merry Christmas!](https://news.ycombinator.com/item?id=51039205)
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
@@ -26,6 +25,7 @@
 * [2026-12-23, 13:03:36](https://news.ycombinator.com/item?id=51022509) - [Pontiac Made Just 72 of the Last Great Muscle Car](https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/)
 * [2026-12-23, 12:35:09](https://news.ycombinator.com/item?id=51022204) - [A Former Student Tricked Me for a NYT Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
 * [2026-12-23, 01:25:21](https://news.ycombinator.com/item?id=51016958) - [Community Sans: an average of crowdsourced handwriting](https://communitysans.com/)
+* [2026-12-22, 21:57:43](https://news.ycombinator.com/item?id=51014394) - [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
 * [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
 * [2026-12-22, 17:27:32](https://news.ycombinator.com/item?id=51010047) - [White-tailed deer glow under UV light, generating photoluminescence](https://news.uga.edu/glowing-deer/)
