@@ -23,7 +23,7 @@
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
-* [2026-12-23, 13:43:24](https://news.ycombinator.com/item?id=51022963) - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+* [2026-12-23, 07:10:24](https://news.ycombinator.com/item?id=51019482) - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
 * [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 * [2026-12-23, 00:50:00](https://news.ycombinator.com/item?id=51016656) - [OLED ink jet printing: introduction and market status (2025)](https://www.oled-info.com/oled-inkjet-printing)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
