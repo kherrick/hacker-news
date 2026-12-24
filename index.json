@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-24, 18:29:22",
+      "https://news.ycombinator.com/item?id=51041036"
+    ],
+    [
+      "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "https://github.com/margelo/nitro-ui"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 17:36:43",
+      "https://news.ycombinator.com/item?id=51040449"
+    ],
+    [
+      "How A Solar Storm Early Warning System Will Alert Earth",
+      "https://spectrum.ieee.org/guarding-from-solar-storms"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 17:05:01",
       "https://news.ycombinator.com/item?id=51040075"
     ],
@@ -27,26 +47,6 @@
     [
       "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 14:10:34",
-      "https://news.ycombinator.com/item?id=51037898"
-    ],
-    [
-      "Rust 1.101",
-      "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 13:12:45",
-      "https://news.ycombinator.com/item?id=51037202"
-    ],
-    [
-      "Show HN: BUSE – Block Devices in Userspace",
-      "https://github.com/guilt/buse"
     ]
   ],
   [
@@ -171,6 +171,16 @@
   ],
   [
     [
+      "2026-12-23, 21:16:35",
+      "https://news.ycombinator.com/item?id=51029005"
+    ],
+    [
+      "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "https://www.elarisbrowser.com/"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 20:50:59",
       "https://news.ycombinator.com/item?id=51028723"
     ],
@@ -187,16 +197,6 @@
     [
       "Show HN: Say Sans – see how English sounds",
       "https://adam.am/saysans/"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 19:21:30",
-      "https://news.ycombinator.com/item?id=51027650"
-    ],
-    [
-      "The Technobenedictine Way",
-      "https://longnow.org/ideas/digital-monasticism-benedict-john-last/"
     ]
   ],
   [
