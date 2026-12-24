@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 14:10:34](https://news.ycombinator.com/item?id=51037898) - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:33:24](https://news.ycombinator.com/item?id=51037432) - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
 * [2026-12-24, 13:12:45](https://news.ycombinator.com/item?id=51037202) - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 * [2026-12-24, 12:47:51](https://news.ycombinator.com/item?id=51036911) - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
