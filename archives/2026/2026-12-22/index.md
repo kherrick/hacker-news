@@ -46,6 +46,7 @@
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
 * [2026-12-22, 17:35:41](https://news.ycombinator.com/item?id=51010164) - [Creepy AI in a Doctor's Visit](https://news.ycombinator.com/item?id=51010164)
 * [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
+* [2026-12-22, 17:27:32](https://news.ycombinator.com/item?id=51010047) - [White-tailed deer glow under UV light, generating photoluminescence](https://news.uga.edu/glowing-deer/)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 * [2026-12-22, 16:57:38](https://news.ycombinator.com/item?id=51009572) - [Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/)
 * [2026-12-22, 16:53:20](https://news.ycombinator.com/item?id=51009503) - [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)

@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 15:58:39](https://news.ycombinator.com/item?id=51039208) - [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)
+* [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Merry Christmas!](https://news.ycombinator.com/item?id=51039205)
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 * [2026-12-24, 14:10:34](https://news.ycombinator.com/item?id=51037898) - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:33:24](https://news.ycombinator.com/item?id=51037432) - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
