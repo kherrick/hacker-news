@@ -71,16 +71,6 @@
   ],
   [
     [
-      "2026-12-24, 12:13:57",
-      "https://news.ycombinator.com/item?id=51036536"
-    ],
-    [
-      "French court forces public DNS providers to censor data visualization site [pdf]",
-      "https://mafrance.app/jugementOVMF.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 11:33:09",
       "https://news.ycombinator.com/item?id=51036170"
     ],
@@ -197,6 +187,16 @@
     [
       "Shellvetica",
       "https://eieio.games/shellvetica/"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 16:29:20",
+      "https://news.ycombinator.com/item?id=51025260"
+    ],
+    [
+      "Beating optimized CUDA with ordinary Rust",
+      "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     ]
   ],
   [
