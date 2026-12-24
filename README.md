@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-24, 08:26:30](https://news.ycombinator.com/item?id=51034855) - [I Won Fabraix's Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid)
 * [2026-12-24, 08:12:25](https://news.ycombinator.com/item?id=51034783) - [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
 * [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 * [2026-12-24, 07:01:01](https://news.ycombinator.com/item?id=51034329) - [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
@@ -22,6 +21,7 @@
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:29:20](https://news.ycombinator.com/item?id=51025260) - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+* [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 * [2026-12-23, 04:22:38](https://news.ycombinator.com/item?id=51018338) - [Phantom of Heilbronn](https://en.wikipedia.org/wiki/Phantom_of_Heilbronn)
 * [2026-12-23, 00:25:44](https://news.ycombinator.com/item?id=51016384) - [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)
 * [2026-12-22, 21:57:43](https://news.ycombinator.com/item?id=51014394) - [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
