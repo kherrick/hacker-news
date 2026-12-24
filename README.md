@@ -26,9 +26,9 @@
 * [2026-12-23, 12:33:51](https://news.ycombinator.com/item?id=51022194) - [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 * [2026-12-23, 07:10:24](https://news.ycombinator.com/item?id=51019482) - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
 * [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
-* [2026-12-23, 00:50:00](https://news.ycombinator.com/item?id=51016656) - [OLED ink jet printing: introduction and market status (2025)](https://www.oled-info.com/oled-inkjet-printing)
 * [2026-12-22, 18:44:32](https://news.ycombinator.com/item?id=51011192) - [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
 * [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
+* [2026-12-22, 03:05:33](https://news.ycombinator.com/item?id=51001215) - [C Appreciation: Curl](https://aartaka.me/curl.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
 ## [Archives](archives/index.md)
