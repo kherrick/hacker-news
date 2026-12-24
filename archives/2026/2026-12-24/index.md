@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 20:02:13](https://news.ycombinator.com/item?id=51042083) - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
 * [2026-12-24, 18:33:57](https://news.ycombinator.com/item?id=51041097) - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
 * [2026-12-24, 18:29:22](https://news.ycombinator.com/item?id=51041036) - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
 * [2026-12-24, 17:56:56](https://news.ycombinator.com/item?id=51040683) - [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html)
