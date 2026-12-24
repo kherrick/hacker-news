@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
 * [2026-12-24, 07:52:25](https://news.ycombinator.com/item?id=51034665) - [Martin Fowler's Take on Coding in the Age of AI Agents](https://martinfowler.com/fragments/2026-12-21.html)
+* [2026-12-24, 07:52:14](https://news.ycombinator.com/item?id=51034663) - [The new programming languages are telling you what your job is now](https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now)
 * [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 * [2026-12-24, 07:01:01](https://news.ycombinator.com/item?id=51034329) - [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
