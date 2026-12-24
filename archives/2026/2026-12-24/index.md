@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 18:29:22](https://news.ycombinator.com/item?id=51041036) - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+* [2026-12-24, 17:36:43](https://news.ycombinator.com/item?id=51040449) - [How A Solar Storm Early Warning System Will Alert Earth](https://spectrum.ieee.org/guarding-from-solar-storms)
 * [2026-12-24, 17:05:01](https://news.ycombinator.com/item?id=51040075) - [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 * [2026-12-24, 16:31:38](https://news.ycombinator.com/item?id=51039616) - [SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave](https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169)
 * [2026-12-24, 15:58:39](https://news.ycombinator.com/item?id=51039208) - [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)
