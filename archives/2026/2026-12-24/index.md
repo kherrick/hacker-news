@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 22:37:23](https://news.ycombinator.com/item?id=51043687) - [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine)
 * [2026-12-24, 22:16:21](https://news.ycombinator.com/item?id=51043481) - [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)
 * [2026-12-24, 21:58:46](https://news.ycombinator.com/item?id=51043296) - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 * [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)

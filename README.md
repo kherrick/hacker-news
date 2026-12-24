@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 22:37:23](https://news.ycombinator.com/item?id=51043687) - [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine)
 * [2026-12-24, 21:58:46](https://news.ycombinator.com/item?id=51043296) - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 * [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
 * [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
@@ -27,7 +28,6 @@
 * [2026-12-23, 15:29:43](https://news.ycombinator.com/item?id=51024401) - [Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit)
 * [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
 * [2026-12-23, 07:04:44](https://news.ycombinator.com/item?id=51019439) - [How Paul Dirac Discovered His Famous Equation](https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous)
-* [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-23, 04:50:36](https://news.ycombinator.com/item?id=51018510) - [Einstein and Gödel, Reversed](https://mikecaulfield.substack.com/p/einstein-and-godel-reversed)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
