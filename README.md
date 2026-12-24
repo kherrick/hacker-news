@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 13:12:45](https://news.ycombinator.com/item?id=51037202) - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 * [2026-12-24, 12:47:51](https://news.ycombinator.com/item?id=51036911) - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
 * [2026-12-24, 11:45:46](https://news.ycombinator.com/item?id=51036267) - [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
 * [2026-12-24, 11:35:41](https://news.ycombinator.com/item?id=51036197) - [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
@@ -28,7 +29,6 @@
 * [2026-12-22, 21:57:43](https://news.ycombinator.com/item?id=51014394) - [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
 * [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
-* [2026-12-22, 16:51:30](https://news.ycombinator.com/item?id=51009467) - [Beyond the camera bump – An interview with MetaOptics](https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
 ## [Archives](archives/index.md)
