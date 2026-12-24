@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 08:26:30](https://news.ycombinator.com/item?id=51034855) - [I Won Fabraix's Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid)
+* [2026-12-24, 08:12:25](https://news.ycombinator.com/item?id=51034783) - [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
 * [2026-12-24, 07:52:25](https://news.ycombinator.com/item?id=51034665) - [Martin Fowler's Take on Coding in the Age of AI Agents](https://martinfowler.com/fragments/2026-12-21.html)
 * [2026-12-24, 07:52:14](https://news.ycombinator.com/item?id=51034663) - [The new programming languages are telling you what your job is now](https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now)
 * [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
