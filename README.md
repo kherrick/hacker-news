@@ -17,7 +17,6 @@
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-24, 03:58:11](https://news.ycombinator.com/item?id=51032936) - [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
 * [2026-12-24, 00:09:53](https://news.ycombinator.com/item?id=51031019) - [A surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/)
-* [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
 * [2026-12-23, 23:50:16](https://news.ycombinator.com/item?id=51030842) - [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness)
 * [2026-12-23, 20:50:59](https://news.ycombinator.com/item?id=51028723) - [For decades, he unclogged Mexico City's sewers. No one wants to replace him](https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html)
 * [2026-12-23, 20:34:29](https://news.ycombinator.com/item?id=51028540) - [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)
@@ -28,6 +27,7 @@
 * [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-23, 01:25:21](https://news.ycombinator.com/item?id=51016958) - [Community Sans: an average of crowdsourced handwriting](https://communitysans.com/)
 * [2026-12-22, 23:19:21](https://news.ycombinator.com/item?id=51015581) - [Anatomy of a Shakespeare Discovery](https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/)
+* [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 17:27:32](https://news.ycombinator.com/item?id=51010047) - [White-tailed deer glow under UV light, generating photoluminescence](https://news.uga.edu/glowing-deer/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
