@@ -10,7 +10,6 @@
 * [2026-12-23, 23:10:10](https://news.ycombinator.com/item?id=51030446) - [I Stand with ASML](https://lithowar.com/stand-with-asml/)
 * [2026-12-23, 23:06:06](https://news.ycombinator.com/item?id=51030392) - [Ono-Sendai Model 7](https://runbeyondreality.com/)
 * [2026-12-23, 22:12:22](https://news.ycombinator.com/item?id=51029680) - [The Tragedy of WebRTC](https://pion.ly/blog/the-tragedy-of-webrtc/)
-* [2026-12-23, 21:53:41](https://news.ycombinator.com/item?id=51029408) - [Ironies of Automation [pdf] (1983)](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
 * [2026-12-23, 21:18:15](https://news.ycombinator.com/item?id=51029028) - [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 * [2026-12-23, 21:04:41](https://news.ycombinator.com/item?id=51028871) - [Exercise does not cause atrial fibrillation in men, new research suggests](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
 * [2026-12-23, 20:57:30](https://news.ycombinator.com/item?id=51028780) - [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
@@ -29,6 +28,7 @@
 * [2026-12-22, 18:25:40](https://news.ycombinator.com/item?id=51010937) - [Unflattening a singleton array to one with (2^63-1)^2 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
 * [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
+* [2026-12-22, 14:57:21](https://news.ycombinator.com/item?id=51007596) - [Coloring Call Stacks](https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
 ## [Archives](archives/index.md)

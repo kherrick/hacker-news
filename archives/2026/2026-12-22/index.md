@@ -58,6 +58,7 @@
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
 * [2026-12-22, 15:18:47](https://news.ycombinator.com/item?id=51007925) - [Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608)
 * [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
+* [2026-12-22, 14:57:21](https://news.ycombinator.com/item?id=51007596) - [Coloring Call Stacks](https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html)
 * [2026-12-22, 14:25:01](https://news.ycombinator.com/item?id=51007158) - [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)
 * [2026-12-22, 14:13:17](https://news.ycombinator.com/item?id=51006986) - [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/)
 * [2026-12-22, 14:08:25](https://news.ycombinator.com/item?id=51006911) - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
