@@ -16,6 +16,7 @@
 * [2026-12-22, 22:11:17](https://news.ycombinator.com/item?id=51014616) - [Anthropic Crypto-Notes](https://github.com/anthropics/crypto-notes/tree/main)
 * [2026-12-22, 22:02:33](https://news.ycombinator.com/item?id=51014479) - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
 * [2026-12-22, 22:02:13](https://news.ycombinator.com/item?id=51014469) - [Claude says this is the Ultimate Question (whose answer is 42)](https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d)
+* [2026-12-22, 21:57:43](https://news.ycombinator.com/item?id=51014394) - [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
 * [2026-12-22, 21:39:26](https://news.ycombinator.com/item?id=51014113) - [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
 * [2026-12-22, 21:37:04](https://news.ycombinator.com/item?id=51014069) - [BOOX Picco](https://shop.boox.com/products/picco)
 * [2026-12-22, 21:34:35](https://news.ycombinator.com/item?id=51014014) - [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
