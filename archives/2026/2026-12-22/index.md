@@ -40,6 +40,7 @@
 * [2026-12-22, 18:00:00](https://news.ycombinator.com/item?id=51010557) - [Anthropic is speedrunning the \"trust\" problem](https://news.ycombinator.com/item?id=51010557)
 * [2026-12-22, 17:56:45](https://news.ycombinator.com/item?id=51010508) - [I Audited Rattle, Anthropic's New Language: 70% Open Source, 6% New Code](https://www.garygitton.com/notes/rattle-lineage-audit)
 * [2026-12-22, 17:47:17](https://news.ycombinator.com/item?id=51010356) - [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)
+* [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
 * [2026-12-22, 17:35:41](https://news.ycombinator.com/item?id=51010164) - [Creepy AI in a Doctor's Visit](https://news.ycombinator.com/item?id=51010164)
 * [2026-12-22, 17:33:23](https://news.ycombinator.com/item?id=51010129) - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
 * [2026-12-22, 17:21:32](https://news.ycombinator.com/item?id=51009951) - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
