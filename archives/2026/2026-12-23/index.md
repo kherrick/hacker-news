@@ -49,6 +49,7 @@
 * [2026-12-23, 14:52:28](https://news.ycombinator.com/item?id=51023871) - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
 * [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 * [2026-12-23, 14:40:50](https://news.ycombinator.com/item?id=51023688) - [Mark Cuban's $150-a-month primary care proposal](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G)
+* [2026-12-23, 14:39:11](https://news.ycombinator.com/item?id=51023662) - [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-23, 14:32:22](https://news.ycombinator.com/item?id=51023585) - [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
 * [2026-12-23, 14:13:58](https://news.ycombinator.com/item?id=51023313) - [Projecting on Blankness about Death](https://www.oaklandreviewofbooks.org/projecting-on-blankness-about-death/)
 * [2026-12-23, 14:08:29](https://news.ycombinator.com/item?id=51023248) - [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
