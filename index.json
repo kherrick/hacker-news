@@ -35,7 +35,7 @@
       "https://news.ycombinator.com/item?id=51037898"
     ],
     [
-      "Rust 1.101.0",
+      "Rust 1.101",
       "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
     ]
   ],
@@ -81,6 +81,16 @@
   ],
   [
     [
+      "2026-12-24, 10:33:33",
+      "https://news.ycombinator.com/item?id=51035762"
+    ],
+    [
+      "I built a live commentator for my kids' table hockey game",
+      "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 10:20:46",
       "https://news.ycombinator.com/item?id=51035653"
     ],
@@ -121,6 +131,26 @@
   ],
   [
     [
+      "2026-12-24, 03:58:11",
+      "https://news.ycombinator.com/item?id=51032936"
+    ],
+    [
+      "The IBM mainframe: How it runs and why it survives (2023)",
+      "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 00:09:53",
+      "https://news.ycombinator.com/item?id=51031019"
+    ],
+    [
+      "A surgery could help prosthetics feel like a natural extension of the body",
+      "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 23:51:07",
       "https://news.ycombinator.com/item?id=51030851"
     ],
@@ -131,22 +161,12 @@
   ],
   [
     [
-      "2026-12-23, 22:34:30",
-      "https://news.ycombinator.com/item?id=51030004"
+      "2026-12-23, 23:50:16",
+      "https://news.ycombinator.com/item?id=51030842"
     ],
     [
-      "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
-      "https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 21:16:35",
-      "https://news.ycombinator.com/item?id=51029005"
-    ],
-    [
-      "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "https://www.elarisbrowser.com/"
+      "The hard problem of consciousness doesn't correlate with anything",
+      "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
     ]
   ],
   [
@@ -197,16 +217,6 @@
     [
       "Gorilla Arm Syndrome (2022)",
       "https://tiller.fyi/gorilla-arms/"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 17:46:50",
-      "https://news.ycombinator.com/item?id=51026332"
-    ],
-    [
-      "Show HN: Tracking HN sentiment on AI labs and their models",
-      "https://www.adriankrebs.ch/hn-lab-sentiment/"
     ]
   ],
   [
@@ -271,16 +281,6 @@
   ],
   [
     [
-      "2026-12-22, 17:40:08",
-      "https://news.ycombinator.com/item?id=51010247"
-    ],
-    [
-      "The PalmPilot was a software wonderland–no app store required",
-      "https://www.fastcompany.com/91648185/palmpilot-apps"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 17:27:32",
       "https://news.ycombinator.com/item?id=51010047"
     ],
@@ -291,12 +291,12 @@
   ],
   [
     [
-      "2026-12-22, 00:22:44",
-      "https://news.ycombinator.com/item?id=50999769"
+      "2026-12-21, 14:59:51",
+      "https://news.ycombinator.com/item?id=50991550"
     ],
     [
-      "We are entering the software singularity",
-      "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+      "Getting Started with Open Models",
+      "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
     ]
   ]
 ]
