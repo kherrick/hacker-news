@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 06:01:36](https://news.ycombinator.com/item?id=51033881) - [OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race](https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html)
 * [2026-12-24, 05:23:39](https://news.ycombinator.com/item?id=51033607) - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
 * [2026-12-24, 02:13:48](https://news.ycombinator.com/item?id=51032133) - [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 * [2026-12-24, 01:38:28](https://news.ycombinator.com/item?id=51031812) - [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
@@ -27,7 +28,6 @@
 * [2026-12-23, 00:25:44](https://news.ycombinator.com/item?id=51016384) - [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)
 * [2026-12-22, 18:25:40](https://news.ycombinator.com/item?id=51010937) - [Unflattening a singleton array to one with (2^63-1)^2 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
-* [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
 * [2026-12-22, 14:57:21](https://news.ycombinator.com/item?id=51007596) - [Coloring Call Stacks](https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
