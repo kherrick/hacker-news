@@ -46,6 +46,7 @@
 * [2026-12-21, 15:26:51](https://news.ycombinator.com/item?id=50991945) - [Next.js now supports Go route handlers](https://nextjs.org/docs/app/api-reference/file-conventions/route-go)
 * [2026-12-21, 15:17:50](https://news.ycombinator.com/item?id=50991783) - [A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA](https://github.com/rdaum/rekursiv)
 * [2026-12-21, 15:01:32](https://news.ycombinator.com/item?id=50991571) - [Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)
+* [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 * [2026-12-21, 14:58:50](https://news.ycombinator.com/item?id=50991524) - [Quantifier Elimination](https://www.strandmark.net/noquant.html)
 * [2026-12-21, 14:56:45](https://news.ycombinator.com/item?id=50991498) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 * [2026-12-21, 14:47:59](https://news.ycombinator.com/item?id=50991354) - [The Psychological Operation of Sentient Artificial Intelligence](https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/)
