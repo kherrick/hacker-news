@@ -231,16 +231,6 @@
   ],
   [
     [
-      "2026-12-23, 07:10:24",
-      "https://news.ycombinator.com/item?id=51019482"
-    ],
-    [
-      "Baldur's Gate II",
-      "https://www.filfre.net/2026/12/baldurs-gate-ii/"
-    ]
-  ],
-  [
-    [
       "2026-12-23, 06:27:34",
       "https://news.ycombinator.com/item?id=51019176"
     ],
@@ -257,6 +247,16 @@
     [
       "OLED ink jet printing: introduction and market status (2025)",
       "https://www.oled-info.com/oled-inkjet-printing"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 18:25:40",
+      "https://news.ycombinator.com/item?id=51010937"
+    ],
+    [
+      "Unflattening a singleton array to one with (2^63-1)^2 elements",
+      "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html"
     ]
   ],
   [
