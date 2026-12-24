@@ -131,6 +131,16 @@
   ],
   [
     [
+      "2026-12-23, 20:49:18",
+      "https://news.ycombinator.com/item?id=51028704"
+    ],
+    [
+      "Ask HN: Books where one page holds what took you years to learn?",
+      "https://news.ycombinator.com/item?id=51028704"
+    ]
+  ],
+  [
+    [
       "2026-12-23, 20:45:35",
       "https://news.ycombinator.com/item?id=51028661"
     ],
@@ -217,16 +227,6 @@
     [
       "Beating optimized CUDA with ordinary Rust",
       "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 13:43:24",
-      "https://news.ycombinator.com/item?id=51022963"
-    ],
-    [
-      "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "https://github.com/erfanzar/inferrex"
     ]
   ],
   [
