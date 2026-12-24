@@ -11,7 +11,6 @@
 * [2026-12-23, 21:18:15](https://news.ycombinator.com/item?id=51029028) - [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 * [2026-12-23, 21:04:41](https://news.ycombinator.com/item?id=51028871) - [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
 * [2026-12-23, 20:57:30](https://news.ycombinator.com/item?id=51028780) - [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
-* [2026-12-23, 20:49:18](https://news.ycombinator.com/item?id=51028704) - [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704)
 * [2026-12-23, 20:45:35](https://news.ycombinator.com/item?id=51028661) - [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1)
 * [2026-12-23, 20:41:53](https://news.ycombinator.com/item?id=51028620) - [Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering)
 * [2026-12-23, 20:02:11](https://news.ycombinator.com/item?id=51028154) - [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
@@ -28,6 +27,7 @@
 * [2026-12-23, 06:27:34](https://news.ycombinator.com/item?id=51019176) - [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 * [2026-12-23, 00:50:00](https://news.ycombinator.com/item?id=51016656) - [OLED ink jet printing: introduction and market status (2025)](https://www.oled-info.com/oled-inkjet-printing)
 * [2026-12-22, 18:44:32](https://news.ycombinator.com/item?id=51011192) - [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
+* [2026-12-22, 15:28:53](https://news.ycombinator.com/item?id=51008110) - [Where the joules go in verified code: Rattle's zlib, measured](https://chakibbelgaid.com/writing/rattle-zlib-energy/)
 * [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 

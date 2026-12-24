@@ -52,6 +52,7 @@
 * [2026-12-22, 15:53:08](https://news.ycombinator.com/item?id=51008514) - [Show HN: Native macOS Immich App](https://semblense.ricobeck.de)
 * [2026-12-22, 15:53:07](https://news.ycombinator.com/item?id=51008513) - [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
 * [2026-12-22, 15:33:22](https://news.ycombinator.com/item?id=51008187) - [US hospitals are pushing AI. Nurses say it makes everything worse](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns)
+* [2026-12-22, 15:28:53](https://news.ycombinator.com/item?id=51008110) - [Where the joules go in verified code: Rattle's zlib, measured](https://chakibbelgaid.com/writing/rattle-zlib-energy/)
 * [2026-12-22, 15:24:53](https://news.ycombinator.com/item?id=51008021) - [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
 * [2026-12-22, 15:18:47](https://news.ycombinator.com/item?id=51007925) - [Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608)
 * [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
