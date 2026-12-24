@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 * [2026-12-24, 07:01:01](https://news.ycombinator.com/item?id=51034329) - [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-24, 05:23:39](https://news.ycombinator.com/item?id=51033607) - [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
@@ -27,7 +28,6 @@
 * [2026-12-22, 19:03:56](https://news.ycombinator.com/item?id=51011477) - [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
 * [2026-12-22, 18:25:40](https://news.ycombinator.com/item?id=51010937) - [Unflattening a singleton array to one with (2^63-1)^2 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 17:40:08](https://news.ycombinator.com/item?id=51010247) - [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
-* [2026-12-22, 15:01:42](https://news.ycombinator.com/item?id=51007683) - [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
 * [2026-12-22, 14:57:21](https://news.ycombinator.com/item?id=51007596) - [Coloring Call Stacks](https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html)
 * [2026-12-22, 00:22:44](https://news.ycombinator.com/item?id=50999769) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
