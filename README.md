@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 13:33:24](https://news.ycombinator.com/item?id=51037432) - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
 * [2026-12-24, 13:12:45](https://news.ycombinator.com/item?id=51037202) - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 * [2026-12-24, 12:47:51](https://news.ycombinator.com/item?id=51036911) - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
 * [2026-12-24, 11:45:46](https://news.ycombinator.com/item?id=51036267) - [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
@@ -13,7 +14,6 @@
 * [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 * [2026-12-24, 07:01:01](https://news.ycombinator.com/item?id=51034329) - [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
-* [2026-12-24, 02:13:48](https://news.ycombinator.com/item?id=51032133) - [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 * [2026-12-24, 01:38:28](https://news.ycombinator.com/item?id=51031812) - [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
 * [2026-12-23, 23:53:32](https://news.ycombinator.com/item?id=51030873) - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 * [2026-12-23, 23:51:07](https://news.ycombinator.com/item?id=51030851) - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
