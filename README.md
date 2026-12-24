@@ -3,6 +3,7 @@
 * [2026-12-24, 21:21:53](https://news.ycombinator.com/item?id=51042923) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
 * [2026-12-24, 20:41:33](https://news.ycombinator.com/item?id=51042539) - [US ambassador to Belgium threatens country](https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/)
 * [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
+* [2026-12-24, 20:18:17](https://news.ycombinator.com/item?id=51042275) - [Oracle's cloud division faces 100-hour weeks,pay complaints and departures](https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7)
 * [2026-12-24, 20:02:13](https://news.ycombinator.com/item?id=51042083) - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
 * [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 18:33:57](https://news.ycombinator.com/item?id=51041097) - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
@@ -28,7 +29,6 @@
 * [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-23, 04:50:36](https://news.ycombinator.com/item?id=51018510) - [Einstein and Gödel, Reversed](https://mikecaulfield.substack.com/p/einstein-and-godel-reversed)
 * [2026-12-22, 23:19:21](https://news.ycombinator.com/item?id=51015581) - [Anatomy of a Shakespeare Discovery](https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/)
-* [2026-12-22, 17:27:32](https://news.ycombinator.com/item?id=51010047) - [White-tailed deer glow under UV light, generating photoluminescence](https://news.uga.edu/glowing-deer/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
 ## [Archives](archives/index.md)
