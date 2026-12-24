@@ -261,16 +261,6 @@
   ],
   [
     [
-      "2026-12-23, 00:50:00",
-      "https://news.ycombinator.com/item?id=51016656"
-    ],
-    [
-      "OLED ink jet printing: introduction and market status (2025)",
-      "https://www.oled-info.com/oled-inkjet-printing"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 18:44:32",
       "https://news.ycombinator.com/item?id=51011192"
     ],
@@ -287,6 +277,16 @@
     [
       "Deterministic GPU training and inference with integers instead of floats",
       "https://github.com/dj-haley/nocklayer"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 03:05:33",
+      "https://news.ycombinator.com/item?id=51001215"
+    ],
+    [
+      "C Appreciation: Curl",
+      "https://aartaka.me/curl.html"
     ]
   ],
   [
