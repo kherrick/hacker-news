@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 11:33:09](https://news.ycombinator.com/item?id=51036170) - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 * [2026-12-24, 11:23:22](https://news.ycombinator.com/item?id=51036098) - [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
 * [2026-12-24, 11:07:04](https://news.ycombinator.com/item?id=51035998) - [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
 * [2026-12-24, 10:20:46](https://news.ycombinator.com/item?id=51035653) - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)

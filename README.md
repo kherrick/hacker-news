@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-24, 11:33:09](https://news.ycombinator.com/item?id=51036170) - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 * [2026-12-24, 11:23:22](https://news.ycombinator.com/item?id=51036098) - [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
 * [2026-12-24, 11:07:04](https://news.ycombinator.com/item?id=51035998) - [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
 * [2026-12-24, 10:20:46](https://news.ycombinator.com/item?id=51035653) - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
@@ -15,7 +16,6 @@
 * [2026-12-23, 21:18:15](https://news.ycombinator.com/item?id=51029028) - [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 * [2026-12-23, 21:04:41](https://news.ycombinator.com/item?id=51028871) - [Exercise does not cause atrial fibrillation in men, new research suggests](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
 * [2026-12-23, 20:57:30](https://news.ycombinator.com/item?id=51028780) - [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
-* [2026-12-23, 20:45:35](https://news.ycombinator.com/item?id=51028661) - [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1)
 * [2026-12-23, 20:02:11](https://news.ycombinator.com/item?id=51028154) - [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
 * [2026-12-23, 19:56:25](https://news.ycombinator.com/item?id=51028083) - [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
