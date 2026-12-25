@@ -1,12 +1,42 @@
 [
   [
     [
+      "2026-12-25, 13:10:21",
+      "https://news.ycombinator.com/item?id=51049178"
+    ],
+    [
+      "Ruby 4.1.0 Released",
+      "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 12:45:18",
       "https://news.ycombinator.com/item?id=51048937"
     ],
     [
       "Opus disagreed with my decisions changed my project and lied about it",
       "https://twitter.com/ky__zo/status/2136193907243286847"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 12:36:02",
+      "https://news.ycombinator.com/item?id=51048870"
+    ],
+    [
+      "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 12:30:48",
+      "https://news.ycombinator.com/item?id=51048822"
+    ],
+    [
+      "How Perplexity made sessions faster",
+      "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"
     ]
   ],
   [
@@ -91,16 +121,6 @@
   ],
   [
     [
-      "2026-12-25, 04:43:34",
-      "https://news.ycombinator.com/item?id=51046210"
-    ],
-    [
-      "Windows 3.1 source code from OS/2 leaked",
-      "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code"
-    ]
-  ],
-  [
-    [
       "2026-12-25, 03:05:17",
       "https://news.ycombinator.com/item?id=51045657"
     ],
@@ -157,16 +177,6 @@
     [
       "Backdoor in upstream anacron since Dec 2025",
       "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 18:33:57",
-      "https://news.ycombinator.com/item?id=51041097"
-    ],
-    [
-      "An Ode to Header Files (2025)",
-      "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
     ]
   ],
   [
@@ -277,16 +287,6 @@
     [
       "Shellvetica",
       "https://eieio.games/shellvetica/"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 10:29:11",
-      "https://news.ycombinator.com/item?id=51021064"
-    ],
-    [
-      "Cutting files is a broken abstraction",
-      "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/"
     ]
   ],
   [
