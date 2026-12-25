@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
+* [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 17:15:56](https://news.ycombinator.com/item?id=51051509) - [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)
 * [2026-12-25, 17:03:56](https://news.ycombinator.com/item?id=51051388) - [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
