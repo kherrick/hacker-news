@@ -9,6 +9,7 @@
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
 * [2026-12-25, 16:47:52](https://news.ycombinator.com/item?id=51051239) - [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
 * [2026-12-25, 16:21:43](https://news.ycombinator.com/item?id=51050983) - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
+* [2026-12-25, 16:13:28](https://news.ycombinator.com/item?id=51050900) - [Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE](https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/)
 * [2026-12-25, 15:56:49](https://news.ycombinator.com/item?id=51050732) - [$200 Snapdragon C (ARM) Laptop 4GB/128GB](https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
 * [2026-12-25, 15:44:32](https://news.ycombinator.com/item?id=51050613) - [Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out](https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/)
