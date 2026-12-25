@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
+* [2026-12-25, 15:27:18](https://news.ycombinator.com/item?id=51050450) - [Show HN: Pinterest for Sideprojects](https://hacklab.so)
 * [2026-12-25, 14:59:14](https://news.ycombinator.com/item?id=51050198) - [The Grug Brained AI-Developer: An LLM Appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
