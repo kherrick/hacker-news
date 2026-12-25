@@ -20,7 +20,6 @@
 * [2026-12-25, 17:44:51](https://news.ycombinator.com/item?id=51051835) - [Leonard Bernstein – What is a Melody? [video]](https://www.youtube.com/watch?v=rytQgMhjh5I)
 * [2026-12-25, 17:35:19](https://news.ycombinator.com/item?id=51051727) - [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
-* [2026-12-25, 16:21:43](https://news.ycombinator.com/item?id=51050983) - [Ask HN: Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative](https://docs.inference.coop/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
@@ -28,6 +27,7 @@
 * [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:03:11](https://news.ycombinator.com/item?id=51048642) - [The Teletext Museum](https://teletext.mb21.co.uk/)
+* [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
 
