@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer](https://grugbrain.dev/)
 * [2026-12-25, 13:10:21](https://news.ycombinator.com/item?id=51049178) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
 * [2026-12-25, 12:45:18](https://news.ycombinator.com/item?id=51048937) - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
 * [2026-12-25, 12:36:02](https://news.ycombinator.com/item?id=51048870) - [Series of failures caused measles epidemic, killed more than 1400 in Bangladesh](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)
