@@ -2,9 +2,8 @@
 
 * [2026-12-25, 16:21:43](https://news.ycombinator.com/item?id=51050983) - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
-* [2026-12-25, 15:44:32](https://news.ycombinator.com/item?id=51050613) - [Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out](https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
-* [2026-12-25, 15:27:18](https://news.ycombinator.com/item?id=51050450) - [Show HN: Pinterest for Sideprojects](https://hacklab.so)
+* [2026-12-25, 14:59:14](https://news.ycombinator.com/item?id=51050198) - [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
 * [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
@@ -27,6 +26,7 @@
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 * [2026-12-24, 11:23:22](https://news.ycombinator.com/item?id=51036098) - [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
+* [2026-12-23, 23:50:16](https://news.ycombinator.com/item?id=51030842) - [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness)
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
