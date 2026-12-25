@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
 * [2026-12-25, 11:44:04](https://news.ycombinator.com/item?id=51048515) - [Object shot down by Finland \"highly likely\" a Russian cruise missile](https://yle.fi/a/74-20264001)
+* [2026-12-25, 11:34:31](https://news.ycombinator.com/item?id=51048456) - [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)
 * [2026-12-25, 08:33:49](https://news.ycombinator.com/item?id=51047450) - [You Are in a Simulation](https://simulation.segfaulte.com/)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
