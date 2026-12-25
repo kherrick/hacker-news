@@ -31,11 +31,21 @@
   ],
   [
     [
+      "2026-12-25, 19:38:50",
+      "https://news.ycombinator.com/item?id=51052999"
+    ],
+    [
+      "Ask HN: Am I the only one who finds today's HN difficult to look at?",
+      "https://news.ycombinator.com/item?id=51052999"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 19:15:02",
       "https://news.ycombinator.com/item?id=51052794"
     ],
     [
-      "Jev 1.16 Released",
+      "Jev 1.16",
       "https://typesafe.ai/blog/jev-1-16"
     ]
   ],
@@ -91,21 +101,11 @@
   ],
   [
     [
-      "2026-12-25, 17:56:10",
-      "https://news.ycombinator.com/item?id=51051982"
-    ],
-    [
-      "Is Your API Latin or Mandarin?",
-      "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin"
-    ]
-  ],
-  [
-    [
       "2026-12-25, 17:48:18",
       "https://news.ycombinator.com/item?id=51051890"
     ],
     [
-      "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
       "https://github.com/italianconcerto/roguelm"
     ]
   ],
@@ -155,7 +155,7 @@
       "https://news.ycombinator.com/item?id=51050669"
     ],
     [
-      "Inference Cooperative is AI under users' control",
+      "Inference Cooperative",
       "https://docs.inference.coop/"
     ]
   ],
@@ -251,16 +251,6 @@
   ],
   [
     [
-      "2026-12-25, 12:45:18",
-      "https://news.ycombinator.com/item?id=51048937"
-    ],
-    [
-      "Opus disagreed with my decisions changed my project and lied about it",
-      "https://twitter.com/ky__zo/status/2136193907243286847"
-    ]
-  ],
-  [
-    [
       "2026-12-25, 11:12:12",
       "https://news.ycombinator.com/item?id=51048325"
     ],
@@ -297,6 +287,16 @@
     [
       "Open-source AI backers are organizing for a Washington fight",
       "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 17:13:48",
+      "https://news.ycombinator.com/item?id=51025885"
+    ],
+    [
+      "Shellvetica",
+      "https://eieio.games/shellvetica/"
     ]
   ]
 ]
