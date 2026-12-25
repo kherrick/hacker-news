@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-25, 20:05:39",
+      "https://news.ycombinator.com/item?id=51053272"
+    ],
+    [
+      "I Built a Ruby Compiler",
+      "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 19:58:31",
+      "https://news.ycombinator.com/item?id=51053188"
+    ],
+    [
+      "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 19:15:02",
       "https://news.ycombinator.com/item?id=51052794"
     ],
@@ -91,16 +111,6 @@
   ],
   [
     [
-      "2026-12-25, 17:15:56",
-      "https://news.ycombinator.com/item?id=51051509"
-    ],
-    [
-      "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "https://github.com/ErikHellman/kiri/"
-    ]
-  ],
-  [
-    [
       "2026-12-25, 17:03:56",
       "https://news.ycombinator.com/item?id=51051388"
     ],
@@ -187,16 +197,6 @@
     [
       "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 14:02:29",
-      "https://news.ycombinator.com/item?id=51049676"
-    ],
-    [
-      "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "https://github.com/cl3m/swift-native"
     ]
   ],
   [
