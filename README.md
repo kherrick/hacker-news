@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 17:15:56](https://news.ycombinator.com/item?id=51051509) - [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)
 * [2026-12-25, 17:03:56](https://news.ycombinator.com/item?id=51051388) - [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
 * [2026-12-25, 16:47:52](https://news.ycombinator.com/item?id=51051239) - [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
@@ -25,7 +26,6 @@
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 03:05:17](https://news.ycombinator.com/item?id=51045657) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [2026-12-25, 02:58:54](https://news.ycombinator.com/item?id=51045612) - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-* [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
 * [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
