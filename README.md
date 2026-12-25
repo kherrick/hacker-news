@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-25, 03:13:52](https://news.ycombinator.com/item?id=51045715) - [Apocalypse Warning System](https://apocalypse.watch/)
 * [2026-12-25, 02:58:54](https://news.ycombinator.com/item?id=51045612) - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
 * [2026-12-25, 02:49:27](https://news.ycombinator.com/item?id=51045551) - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
 * [2026-12-25, 01:04:56](https://news.ycombinator.com/item?id=51044928) - [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
@@ -28,6 +27,7 @@
 * [2026-12-23, 15:29:43](https://news.ycombinator.com/item?id=51024401) - [Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit)
 * [2026-12-23, 14:39:11](https://news.ycombinator.com/item?id=51023662) - [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
+* [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
