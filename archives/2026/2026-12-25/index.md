@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
 * [2026-12-25, 20:05:39](https://news.ycombinator.com/item?id=51053272) - [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 * [2026-12-25, 19:58:31](https://news.ycombinator.com/item?id=51053188) - [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 * [2026-12-25, 19:53:20](https://news.ycombinator.com/item?id=51053147) - [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)

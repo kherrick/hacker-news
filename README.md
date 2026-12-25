@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
 * [2026-12-25, 20:05:39](https://news.ycombinator.com/item?id=51053272) - [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 * [2026-12-25, 19:58:31](https://news.ycombinator.com/item?id=51053188) - [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 * [2026-12-25, 19:53:20](https://news.ycombinator.com/item?id=51053147) - [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
@@ -8,7 +9,6 @@
 * [2026-12-25, 18:49:05](https://news.ycombinator.com/item?id=51052555) - [Why does England have green belts?](https://worksinprogress.co/issue/why-does-england-have-green-belts/)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
-* [2026-12-25, 18:06:58](https://news.ycombinator.com/item?id=51052117) - [LiveWhere: What is it like to live there?](https://livewhere.ilias.in/)
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 17:59:16](https://news.ycombinator.com/item?id=51052017) - [What makes a quantum programming language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 17:57:49](https://news.ycombinator.com/item?id=51051998) - [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)
