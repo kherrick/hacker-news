@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 20:05:39](https://news.ycombinator.com/item?id=51053272) - [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+* [2026-12-25, 19:58:31](https://news.ycombinator.com/item?id=51053188) - [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 * [2026-12-25, 19:15:02](https://news.ycombinator.com/item?id=51052794) - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
@@ -9,7 +11,6 @@
 * [2026-12-25, 17:56:10](https://news.ycombinator.com/item?id=51051982) - [Is Your API Latin or Mandarin?](https://truelathe.com/blog/is-your-API-Latin-or-Mandarin)
 * [2026-12-25, 17:48:18](https://news.ycombinator.com/item?id=51051890) - [Show HN: Rogue edits open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)
 * [2026-12-25, 17:35:19](https://news.ycombinator.com/item?id=51051727) - [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
-* [2026-12-25, 17:15:56](https://news.ycombinator.com/item?id=51051509) - [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)
 * [2026-12-25, 17:03:56](https://news.ycombinator.com/item?id=51051388) - [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
 * [2026-12-25, 16:21:43](https://news.ycombinator.com/item?id=51050983) - [Ask HN: Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
@@ -19,7 +20,6 @@
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
 * [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
-* [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
 * [2026-12-25, 14:00:12](https://news.ycombinator.com/item?id=51049653) - [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:52:34](https://news.ycombinator.com/item?id=51048999) - [France suspends online fine payments after ANSSI confirms compromise](https://hol.org/blog/france-antai-amendes-fine-payment-suspended)
