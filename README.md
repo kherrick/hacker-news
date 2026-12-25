@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 21:17:37](https://news.ycombinator.com/item?id=51054032) - [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
 * [2026-12-25, 21:11:10](https://news.ycombinator.com/item?id=51053961) - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
 * [2026-12-25, 20:44:57](https://news.ycombinator.com/item?id=51053701) - [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
 * [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
@@ -21,7 +22,6 @@
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative](https://docs.inference.coop/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
-* [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
 * [2026-12-25, 14:11:51](https://news.ycombinator.com/item?id=51049767) - [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/)
 * [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
 * [2026-12-25, 13:50:14](https://news.ycombinator.com/item?id=51049564) - [A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker](https://progklub.si/news/programmable-christmas-tree/)
