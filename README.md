@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+* [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
 * [2026-12-25, 05:54:30](https://news.ycombinator.com/item?id=51046539) - [Evenlab, a new color space](https://meetevenlab.vercel.app/)
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 04:43:34](https://news.ycombinator.com/item?id=51046210) - [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
@@ -26,7 +27,6 @@
 * [2026-12-23, 20:34:29](https://news.ycombinator.com/item?id=51028540) - [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
-* [2026-12-23, 15:29:43](https://news.ycombinator.com/item?id=51024401) - [Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit)
 * [2026-12-23, 14:39:11](https://news.ycombinator.com/item?id=51023662) - [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)

@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+* [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
 * [2026-12-25, 05:54:30](https://news.ycombinator.com/item?id=51046539) - [Evenlab, a new color space](https://meetevenlab.vercel.app/)
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 04:43:34](https://news.ycombinator.com/item?id=51046210) - [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
