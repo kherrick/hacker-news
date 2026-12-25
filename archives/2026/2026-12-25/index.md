@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
 * [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
 * [2026-12-25, 14:00:12](https://news.ycombinator.com/item?id=51049653) - [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer](https://grugbrain.dev/)
