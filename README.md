@@ -24,12 +24,12 @@
 * [2026-12-25, 12:52:34](https://news.ycombinator.com/item?id=51048999) - [France suspends online fine payments after ANSSI confirms compromise](https://hol.org/blog/france-antai-amendes-fine-payment-suspended)
 * [2026-12-25, 12:47:03](https://news.ycombinator.com/item?id=51048950) - [Tell HN: Bitbucket deleted my years old repositories without warning](https://news.ycombinator.com/item?id=51048950)
 * [2026-12-25, 12:45:18](https://news.ycombinator.com/item?id=51048937) - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
-* [2026-12-25, 12:36:02](https://news.ycombinator.com/item?id=51048870) - [Series of failures caused measles epidemic, killed more than 1400 in Bangladesh](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)
 * [2026-12-25, 11:12:12](https://news.ycombinator.com/item?id=51048325) - [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 03:05:17](https://news.ycombinator.com/item?id=51045657) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+* [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 
 ## [Archives](archives/index.md)
 
