@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 00:18:36](https://news.ycombinator.com/item?id=51044577) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51044577)
 * [2026-12-24, 22:37:23](https://news.ycombinator.com/item?id=51043687) - [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine)
 * [2026-12-24, 21:58:46](https://news.ycombinator.com/item?id=51043296) - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 * [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
@@ -18,7 +19,6 @@
 * [2026-12-24, 10:20:46](https://news.ycombinator.com/item?id=51035653) - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
 * [2026-12-24, 07:51:17](https://news.ycombinator.com/item?id=51034656) - [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
 * [2026-12-24, 03:58:11](https://news.ycombinator.com/item?id=51032936) - [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
-* [2026-12-24, 00:09:53](https://news.ycombinator.com/item?id=51031019) - [A surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/)
 * [2026-12-23, 23:50:16](https://news.ycombinator.com/item?id=51030842) - [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness)
 * [2026-12-23, 20:50:59](https://news.ycombinator.com/item?id=51028723) - [For decades, he unclogged Mexico City's sewers. No one wants to replace him](https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html)
 * [2026-12-23, 20:34:29](https://news.ycombinator.com/item?id=51028540) - [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)
