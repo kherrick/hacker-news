@@ -4,9 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 12:45:18](https://news.ycombinator.com/item?id=51048937) - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
 * [2026-12-25, 11:44:04](https://news.ycombinator.com/item?id=51048515) - [Object shot down by Finland \"highly likely\" a Russian cruise missile](https://yle.fi/a/74-20264001)
 * [2026-12-25, 11:39:20](https://news.ycombinator.com/item?id=51048483) - [Trying Nuance Audio's Glasses](https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html)
 * [2026-12-25, 11:34:31](https://news.ycombinator.com/item?id=51048456) - [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)
+* [2026-12-25, 11:12:12](https://news.ycombinator.com/item?id=51048325) - [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
 * [2026-12-25, 08:33:49](https://news.ycombinator.com/item?id=51047450) - [You Are in a Simulation](https://simulation.segfaulte.com/)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
