@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 04:43:34](https://news.ycombinator.com/item?id=51046210) - [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
 * [2026-12-25, 03:13:52](https://news.ycombinator.com/item?id=51045715) - [Apocalypse Warning System](https://apocalypse.watch/)
 * [2026-12-25, 03:09:24](https://news.ycombinator.com/item?id=51045685) - [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
 * [2026-12-25, 02:58:54](https://news.ycombinator.com/item?id=51045612) - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
