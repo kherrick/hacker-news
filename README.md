@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 21:29:57](https://news.ycombinator.com/item?id=51054158) - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 * [2026-12-25, 21:17:37](https://news.ycombinator.com/item?id=51054032) - [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
 * [2026-12-25, 21:11:10](https://news.ycombinator.com/item?id=51053961) - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
 * [2026-12-25, 20:44:57](https://news.ycombinator.com/item?id=51053701) - [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
@@ -27,7 +28,6 @@
 * [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:03:11](https://news.ycombinator.com/item?id=51048642) - [The Teletext Museum](https://teletext.mb21.co.uk/)
-* [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
 
