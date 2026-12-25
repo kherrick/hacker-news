@@ -7,6 +7,7 @@
 * [2026-12-25, 18:35:20](https://news.ycombinator.com/item?id=51052393) - [Merry Christmas from the Rietta Family](https://rietta.com/blog/merry-christmas-2026/)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
+* [2026-12-25, 18:06:58](https://news.ycombinator.com/item?id=51052117) - [LiveWhere: What is it like to live there?](https://livewhere.ilias.in/)
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 18:00:57](https://news.ycombinator.com/item?id=51052040) - [Chronos – Can you tell when a video was recorded from the hum in the room?](https://www.tomdco.com/projects/chronos)
 * [2026-12-25, 17:59:16](https://news.ycombinator.com/item?id=51052017) - [What Makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
