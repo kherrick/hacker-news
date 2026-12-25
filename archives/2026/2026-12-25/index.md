@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 19:15:02](https://news.ycombinator.com/item?id=51052794) - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
 * [2026-12-25, 18:35:20](https://news.ycombinator.com/item?id=51052393) - [Merry Christmas from the Rietta Family](https://rietta.com/blog/merry-christmas-2026/)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
