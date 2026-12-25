@@ -21,6 +21,16 @@
   ],
   [
     [
+      "2026-12-25, 19:50:33",
+      "https://news.ycombinator.com/item?id=51053113"
+    ],
+    [
+      "Hy4.1 Flash",
+      "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 19:15:02",
       "https://news.ycombinator.com/item?id=51052794"
     ],
@@ -65,7 +75,7 @@
       "https://news.ycombinator.com/item?id=51052051"
     ],
     [
-      "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "Freenet 1.0",
       "https://freenet.org/about/news/freenet-1-0/"
     ]
   ],
@@ -197,16 +207,6 @@
     [
       "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 14:02:29",
-      "https://news.ycombinator.com/item?id=51049676"
-    ],
-    [
-      "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "https://github.com/cl3m/swift-native"
     ]
   ],
   [
