@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 20:44:57](https://news.ycombinator.com/item?id=51053701) - [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
 * [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
 * [2026-12-25, 20:05:39](https://news.ycombinator.com/item?id=51053272) - [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 * [2026-12-25, 19:58:31](https://news.ycombinator.com/item?id=51053188) - [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
@@ -41,6 +42,7 @@
 * [2026-12-25, 14:59:14](https://news.ycombinator.com/item?id=51050198) - [The Grug Brained AI-Developer: An LLM Appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
+* [2026-12-25, 14:11:51](https://news.ycombinator.com/item?id=51049767) - [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/)
 * [2026-12-25, 14:06:50](https://news.ycombinator.com/item?id=51049713) - [Ask HN: What's up with all the AI hate?](https://news.ycombinator.com/item?id=51049713)
 * [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
 * [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
