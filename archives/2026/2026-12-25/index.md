@@ -11,6 +11,7 @@
 * [2026-12-25, 17:59:16](https://news.ycombinator.com/item?id=51052017) - [What Makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 17:56:10](https://news.ycombinator.com/item?id=51051982) - [Is Your API Latin or Mandarin?](https://truelathe.com/blog/is-your-API-Latin-or-Mandarin)
 * [2026-12-25, 17:48:18](https://news.ycombinator.com/item?id=51051890) - [Show HN: Rogue edits open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)
+* [2026-12-25, 17:35:19](https://news.ycombinator.com/item?id=51051727) - [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 * [2026-12-25, 17:15:56](https://news.ycombinator.com/item?id=51051509) - [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)
 * [2026-12-25, 17:03:56](https://news.ycombinator.com/item?id=51051388) - [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
