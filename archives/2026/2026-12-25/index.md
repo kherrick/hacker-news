@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 17:03:56](https://news.ycombinator.com/item?id=51051388) - [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
+* [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
 * [2026-12-25, 16:47:52](https://news.ycombinator.com/item?id=51051239) - [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
 * [2026-12-25, 16:21:43](https://news.ycombinator.com/item?id=51050983) - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
