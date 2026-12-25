@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-25, 11:44:04](https://news.ycombinator.com/item?id=51048515) - [Object shot down by Finland \"highly likely\" a Russian cruise missile](https://yle.fi/a/74-20264001)
+* [2026-12-25, 11:39:20](https://news.ycombinator.com/item?id=51048483) - [Trying Nuance Audio's Glasses](https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html)
 * [2026-12-25, 11:34:31](https://news.ycombinator.com/item?id=51048456) - [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
@@ -19,7 +20,6 @@
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 * [2026-12-24, 11:33:09](https://news.ycombinator.com/item?id=51036170) - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 * [2026-12-24, 11:23:22](https://news.ycombinator.com/item?id=51036098) - [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
-* [2026-12-24, 11:07:04](https://news.ycombinator.com/item?id=51035998) - [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
 * [2026-12-24, 10:33:33](https://news.ycombinator.com/item?id=51035762) - [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
 * [2026-12-24, 03:58:11](https://news.ycombinator.com/item?id=51032936) - [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
 * [2026-12-23, 23:50:16](https://news.ycombinator.com/item?id=51030842) - [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness)
