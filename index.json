@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-25, 18:35:20",
+      "https://news.ycombinator.com/item?id=51052393"
+    ],
+    [
+      "Merry Christmas from the Rietta Family",
+      "https://rietta.com/blog/merry-christmas-2026/"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 18:26:27",
       "https://news.ycombinator.com/item?id=51052301"
     ],
@@ -17,6 +27,46 @@
     [
       "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
       "https://freenet.org/about/news/freenet-1-0/"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 18:00:57",
+      "https://news.ycombinator.com/item?id=51052040"
+    ],
+    [
+      "Chronos – Can you tell when a video was recorded from the hum in the room?",
+      "https://www.tomdco.com/projects/chronos"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 17:59:16",
+      "https://news.ycombinator.com/item?id=51052017"
+    ],
+    [
+      "What Makes a Quantum Programming Language?",
+      "https://abhamra.com/blog/what-makes-a-quantum-pl/"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 17:56:10",
+      "https://news.ycombinator.com/item?id=51051982"
+    ],
+    [
+      "Is Your API Latin or Mandarin?",
+      "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 17:48:18",
+      "https://news.ycombinator.com/item?id=51051890"
+    ],
+    [
+      "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "https://github.com/italianconcerto/roguelm"
     ]
   ],
   [
@@ -131,16 +181,6 @@
   ],
   [
     [
-      "2026-12-25, 14:02:29",
-      "https://news.ycombinator.com/item?id=51049676"
-    ],
-    [
-      "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "https://github.com/cl3m/swift-native"
-    ]
-  ],
-  [
-    [
       "2026-12-25, 14:00:12",
       "https://news.ycombinator.com/item?id=51049653"
     ],
@@ -187,26 +227,6 @@
     [
       "Opus disagreed with my decisions changed my project and lied about it",
       "https://twitter.com/ky__zo/status/2136193907243286847"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 12:36:02",
-      "https://news.ycombinator.com/item?id=51048870"
-    ],
-    [
-      "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 12:30:48",
-      "https://news.ycombinator.com/item?id=51048822"
-    ],
-    [
-      "How Perplexity made sessions faster",
-      "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"
     ]
   ],
   [
@@ -261,16 +281,6 @@
   ],
   [
     [
-      "2026-12-24, 21:42:31",
-      "https://news.ycombinator.com/item?id=51043148"
-    ],
-    [
-      "A full 0-click AirDrop chain from a TLS bug",
-      "https://calif.io/research/airdrop"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 19:48:05",
       "https://news.ycombinator.com/item?id=51041924"
     ],
@@ -287,16 +297,6 @@
     [
       "Open-source AI backers are organizing for a Washington fight",
       "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 17:13:48",
-      "https://news.ycombinator.com/item?id=51025885"
-    ],
-    [
-      "Shellvetica",
-      "https://eieio.games/shellvetica/"
     ]
   ]
 ]
