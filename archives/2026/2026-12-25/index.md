@@ -5,8 +5,10 @@
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
 * [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
+* [2026-12-25, 14:00:12](https://news.ycombinator.com/item?id=51049653) - [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer](https://grugbrain.dev/)
 * [2026-12-25, 13:10:21](https://news.ycombinator.com/item?id=51049178) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
+* [2026-12-25, 12:52:34](https://news.ycombinator.com/item?id=51048999) - [France suspends online fine payments after ANSSI confirms compromise](https://hol.org/blog/france-antai-amendes-fine-payment-suspended)
 * [2026-12-25, 12:45:18](https://news.ycombinator.com/item?id=51048937) - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
 * [2026-12-25, 12:36:02](https://news.ycombinator.com/item?id=51048870) - [Series of failures caused measles epidemic, killed more than 1400 in Bangladesh](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)
 * [2026-12-25, 12:30:48](https://news.ycombinator.com/item?id=51048822) - [How Perplexity made sessions faster](https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster)
