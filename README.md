@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-25, 08:33:49](https://news.ycombinator.com/item?id=51047450) - [You Are in a Simulation](https://simulation.segfaulte.com/)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
 * [2026-12-25, 05:54:30](https://news.ycombinator.com/item?id=51046539) - [Evenlab, a new color space](https://meetevenlab.vercel.app/)
@@ -29,6 +28,7 @@
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 14:39:11](https://news.ycombinator.com/item?id=51023662) - [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-23, 10:29:11](https://news.ycombinator.com/item?id=51021064) - [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
+* [2026-12-23, 09:36:47](https://news.ycombinator.com/item?id=51020661) - [The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 * [2026-12-21, 14:59:51](https://news.ycombinator.com/item?id=50991550) - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
 ## [Archives](archives/index.md)
