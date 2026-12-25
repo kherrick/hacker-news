@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer](https://grugbrain.dev/)
 * [2026-12-25, 13:10:21](https://news.ycombinator.com/item?id=51049178) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
 * [2026-12-25, 12:45:18](https://news.ycombinator.com/item?id=51048937) - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
@@ -16,7 +17,6 @@
 * [2026-12-25, 02:58:54](https://news.ycombinator.com/item?id=51045612) - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
 * [2026-12-25, 02:49:27](https://news.ycombinator.com/item?id=51045551) - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
 * [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
-* [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 17:05:01](https://news.ycombinator.com/item?id=51040075) - [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
