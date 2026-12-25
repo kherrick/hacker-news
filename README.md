@@ -2,7 +2,6 @@
 
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [IEEE Commemorates 150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 * [2026-12-25, 21:29:57](https://news.ycombinator.com/item?id=51054158) - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
-* [2026-12-25, 21:17:37](https://news.ycombinator.com/item?id=51054032) - [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
 * [2026-12-25, 21:11:10](https://news.ycombinator.com/item?id=51053961) - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
 * [2026-12-25, 20:44:57](https://news.ycombinator.com/item?id=51053701) - [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
 * [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
@@ -21,6 +20,7 @@
 * [2026-12-25, 17:44:51](https://news.ycombinator.com/item?id=51051835) - [Leonard Bernstein – What is a Melody? [video]](https://www.youtube.com/watch?v=rytQgMhjh5I)
 * [2026-12-25, 17:35:19](https://news.ycombinator.com/item?id=51051727) - [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 * [2026-12-25, 16:49:28](https://news.ycombinator.com/item?id=51051252) - [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
+* [2026-12-25, 16:21:43](https://news.ycombinator.com/item?id=51050983) - [Ask HN: Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative](https://docs.inference.coop/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
