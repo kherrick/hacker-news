@@ -18,6 +18,7 @@
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:24:43](https://news.ycombinator.com/item?id=51049880) - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
 * [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
+* [2026-12-25, 14:02:29](https://news.ycombinator.com/item?id=51049676) - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
 * [2026-12-25, 14:00:12](https://news.ycombinator.com/item?id=51049653) - [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:52:34](https://news.ycombinator.com/item?id=51048999) - [France suspends online fine payments after ANSSI confirms compromise](https://hol.org/blog/france-antai-amendes-fine-payment-suspended)
@@ -28,7 +29,6 @@
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 03:05:17](https://news.ycombinator.com/item?id=51045657) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [2026-12-25, 02:58:54](https://news.ycombinator.com/item?id=51045612) - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-* [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 
 ## [Archives](archives/index.md)
