@@ -4,7 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 13:10:21](https://news.ycombinator.com/item?id=51049178) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
 * [2026-12-25, 12:45:18](https://news.ycombinator.com/item?id=51048937) - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
+* [2026-12-25, 12:36:02](https://news.ycombinator.com/item?id=51048870) - [Series of failures caused measles epidemic, killed more than 1400 in Bangladesh](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)
+* [2026-12-25, 12:30:48](https://news.ycombinator.com/item?id=51048822) - [How Perplexity made sessions faster](https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster)
 * [2026-12-25, 11:44:04](https://news.ycombinator.com/item?id=51048515) - [Object shot down by Finland \"highly likely\" a Russian cruise missile](https://yle.fi/a/74-20264001)
 * [2026-12-25, 11:39:20](https://news.ycombinator.com/item?id=51048483) - [Trying Nuance Audio's Glasses](https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html)
 * [2026-12-25, 11:34:31](https://news.ycombinator.com/item?id=51048456) - [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)
