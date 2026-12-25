@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+* [2026-12-25, 05:54:30](https://news.ycombinator.com/item?id=51046539) - [Evenlab, a new color space](https://meetevenlab.vercel.app/)
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 04:43:34](https://news.ycombinator.com/item?id=51046210) - [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
 * [2026-12-25, 03:09:24](https://news.ycombinator.com/item?id=51045685) - [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
@@ -12,7 +13,6 @@
 * [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 19:48:05](https://news.ycombinator.com/item?id=51041924) - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 18:33:57](https://news.ycombinator.com/item?id=51041097) - [An Ode to Header Files (2025)](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
-* [2026-12-24, 17:56:56](https://news.ycombinator.com/item?id=51040683) - [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html)
 * [2026-12-24, 17:05:01](https://news.ycombinator.com/item?id=51040075) - [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
