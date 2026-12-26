@@ -2,7 +2,7 @@
 
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 * [2026-12-26, 17:32:50](https://news.ycombinator.com/item?id=51063915) - [Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
-* [2026-12-26, 17:23:59](https://news.ycombinator.com/item?id=51063812) - [Ask HN: How are you hoping build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
+* [2026-12-26, 17:00:32](https://news.ycombinator.com/item?id=51063507) - [Why doesn't the compiler do that?](https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/)
 * [2026-12-26, 16:48:44](https://news.ycombinator.com/item?id=51063338) - [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
 * [2026-12-26, 16:42:17](https://news.ycombinator.com/item?id=51063238) - [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
 * [2026-12-26, 16:19:19](https://news.ycombinator.com/item?id=51062875) - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
