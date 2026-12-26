@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 15:33:02](https://news.ycombinator.com/item?id=51062162) - [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
 * [2026-12-26, 15:29:30](https://news.ycombinator.com/item?id=51062125) - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
 * [2026-12-26, 15:20:23](https://news.ycombinator.com/item?id=51062008) - [Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
 * [2026-12-26, 15:18:05](https://news.ycombinator.com/item?id=51061973) - [US warship spotted off Cuba as fears of military strike mount](https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/)
