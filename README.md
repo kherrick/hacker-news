@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-26, 04:40:48](https://news.ycombinator.com/item?id=51057482) - [Goodbye, Indie Hacking](https://www.coryzue.com/writing/the-end-of-an-era/)
+* [2026-12-26, 05:10:08](https://news.ycombinator.com/item?id=51057654) - [You Are Not Google](https://thiesen.dev/posts/you-are-not-google/)
 * [2026-12-26, 02:35:56](https://news.ycombinator.com/item?id=51056627) - [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
 * [2026-12-26, 01:53:14](https://news.ycombinator.com/item?id=51056331) - [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
