@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 06:21:09](https://news.ycombinator.com/item?id=51058031) - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
 * [2026-12-26, 05:10:08](https://news.ycombinator.com/item?id=51057654) - [You Are Not Google](https://thiesen.dev/posts/you-are-not-google/)
 * [2026-12-26, 04:40:48](https://news.ycombinator.com/item?id=51057482) - [Ten years of indie hacking, killed by AI](https://www.coryzue.com/writing/the-end-of-an-era/)
 * [2026-12-26, 02:35:56](https://news.ycombinator.com/item?id=51056627) - [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
