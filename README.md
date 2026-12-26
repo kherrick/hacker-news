@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 * [2026-12-26, 17:23:59](https://news.ycombinator.com/item?id=51063812) - [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
 * [2026-12-26, 16:48:44](https://news.ycombinator.com/item?id=51063338) - [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
@@ -11,7 +12,6 @@
 * [2026-12-26, 15:10:46](https://news.ycombinator.com/item?id=51061881) - [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
-* [2026-12-26, 14:04:54](https://news.ycombinator.com/item?id=51061126) - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 12:00:09](https://news.ycombinator.com/item?id=51060154) - [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)
 * [2026-12-26, 11:10:31](https://news.ycombinator.com/item?id=51059804) - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
