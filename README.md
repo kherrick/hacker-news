@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-26, 00:55:47](https://news.ycombinator.com/item?id=51055881) - [Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit](https://news.ycombinator.com/item?id=51055881)
+* [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips – ASM International](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
 * [2026-12-26, 00:25:10](https://news.ycombinator.com/item?id=51055600) - [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
 * [2026-12-26, 00:19:57](https://news.ycombinator.com/item?id=51055548) - [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
 * [2026-12-25, 23:17:07](https://news.ycombinator.com/item?id=51054983) - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
-* [2026-12-25, 20:44:57](https://news.ycombinator.com/item?id=51053701) - [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
 * [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
 * [2026-12-25, 20:05:39](https://news.ycombinator.com/item?id=51053272) - [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 * [2026-12-25, 19:58:31](https://news.ycombinator.com/item?id=51053188) - [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
