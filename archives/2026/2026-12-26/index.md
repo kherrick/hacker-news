@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:23:20](https://news.ycombinator.com/item?id=51066178) - [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
