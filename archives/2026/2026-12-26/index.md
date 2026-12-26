@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 16:19:19](https://news.ycombinator.com/item?id=51062875) - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+* [2026-12-26, 16:09:16](https://news.ycombinator.com/item?id=51062716) - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
 * [2026-12-26, 15:33:02](https://news.ycombinator.com/item?id=51062162) - [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
 * [2026-12-26, 15:29:30](https://news.ycombinator.com/item?id=51062125) - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
 * [2026-12-26, 15:20:23](https://news.ycombinator.com/item?id=51062008) - [Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
@@ -12,6 +14,7 @@
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The Bitter Lesson of Biology](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
 * [2026-12-26, 14:19:02](https://news.ycombinator.com/item?id=51061295) - [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
+* [2026-12-26, 14:18:15](https://news.ycombinator.com/item?id=51061284) - [Show HN: Last Page](https://last-page-game.vercel.app)
 * [2026-12-26, 14:11:10](https://news.ycombinator.com/item?id=51061201) - [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)
 * [2026-12-26, 14:04:54](https://news.ycombinator.com/item?id=51061126) - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
 * [2026-12-26, 14:04:26](https://news.ycombinator.com/item?id=51061116) - [If AI is so good, why is no one using it?](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)
