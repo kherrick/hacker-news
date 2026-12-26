@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-25, 23:17:07](https://news.ycombinator.com/item?id=51054983) - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 * [2026-12-25, 21:29:57](https://news.ycombinator.com/item?id=51054158) - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 * [2026-12-25, 21:17:37](https://news.ycombinator.com/item?id=51054032) - [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
@@ -24,7 +25,6 @@
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:11:51](https://news.ycombinator.com/item?id=51049767) - [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/)
-* [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:03:11](https://news.ycombinator.com/item?id=51048642) - [The Teletext Museum](https://teletext.mb21.co.uk/)
 * [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)
