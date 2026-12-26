@@ -2,10 +2,9 @@
 
 * [2026-12-26, 14:11:10](https://news.ycombinator.com/item?id=51061201) - [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)
 * [2026-12-26, 14:04:54](https://news.ycombinator.com/item?id=51061126) - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
-* [2026-12-26, 13:49:38](https://news.ycombinator.com/item?id=51060984) - [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)
-* [2026-12-26, 13:49:14](https://news.ycombinator.com/item?id=51060980) - [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.com/news/articles/cqdrrd642v36o)
 * [2026-12-26, 13:48:56](https://news.ycombinator.com/item?id=51060978) - [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)
 * [2026-12-26, 13:43:39](https://news.ycombinator.com/item?id=51060935) - [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)
+* [2026-12-26, 13:37:46](https://news.ycombinator.com/item?id=51060903) - [Ask HN: When was last time AI answered you honestly \"I Don't know\"](https://news.ycombinator.com/item?id=51060903)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 13:05:59](https://news.ycombinator.com/item?id=51060623) - [Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946)
 * [2026-12-26, 12:09:13](https://news.ycombinator.com/item?id=51060211) - [A Year of GrapheneOS](https://mossward.li/articles/a-year-of-grapheneos/)
@@ -29,6 +28,7 @@
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
+* [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 
 ## [Archives](archives/index.md)
