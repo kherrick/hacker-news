@@ -7,6 +7,7 @@
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:23:20](https://news.ycombinator.com/item?id=51066178) - [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
+* [2026-12-26, 18:58:43](https://news.ycombinator.com/item?id=51065080) - [Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser](https://nycoverworld.volkopat.me)
 * [2026-12-26, 17:42:35](https://news.ycombinator.com/item?id=51064056) - [Ansible Galaxy Is Unavailable](https://galaxy.ansible.com/)
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 * [2026-12-26, 17:32:50](https://news.ycombinator.com/item?id=51063915) - [Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)

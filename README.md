@@ -2,6 +2,7 @@
 
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:23:20](https://news.ycombinator.com/item?id=51066178) - [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
+* [2026-12-26, 18:58:43](https://news.ycombinator.com/item?id=51065080) - [Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser](https://nycoverworld.volkopat.me)
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 * [2026-12-26, 17:23:59](https://news.ycombinator.com/item?id=51063812) - [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
 * [2026-12-26, 16:48:44](https://news.ycombinator.com/item?id=51063338) - [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
@@ -9,7 +10,6 @@
 * [2026-12-26, 16:19:19](https://news.ycombinator.com/item?id=51062875) - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 * [2026-12-26, 16:09:16](https://news.ycombinator.com/item?id=51062716) - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
 * [2026-12-26, 15:33:02](https://news.ycombinator.com/item?id=51062162) - [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
-* [2026-12-26, 15:29:30](https://news.ycombinator.com/item?id=51062125) - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
 * [2026-12-26, 15:10:46](https://news.ycombinator.com/item?id=51061881) - [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
