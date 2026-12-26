@@ -26,8 +26,8 @@
 * [2026-12-25, 20:55:43](https://news.ycombinator.com/item?id=51053815) - [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/)
 * [2026-12-25, 19:23:56](https://news.ycombinator.com/item?id=51052870) - [CosyAI: Cooperative Self-Hosting](https://cosyai.org/cooperative-self-hosting/)
 * [2026-12-25, 19:02:26](https://news.ycombinator.com/item?id=51052680) - [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)
+* [2026-12-24, 04:28:16](https://news.ycombinator.com/item?id=51033195) - [Along the River Run](https://theamericanscholar.org/along-the-river-run/)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
-* [2026-12-23, 20:31:40](https://news.ycombinator.com/item?id=51028505) - [Lost in the Labyrinth: A Collector's Guide to Ergodic Literature](https://beautifulbooks.info/ergodic-literature-guide/)
 * [2026-12-23, 17:18:05](https://news.ycombinator.com/item?id=51025944) - [Why milk comes in bags in parts of Canada (2020)](https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420)
 * [2026-12-23, 16:02:12](https://news.ycombinator.com/item?id=51024835) - [Midnight in Hanoi](https://vincecoppola.substack.com/p/midnight-in-hanoi)
 

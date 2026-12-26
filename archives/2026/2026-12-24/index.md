@@ -47,6 +47,7 @@
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-24, 06:01:36](https://news.ycombinator.com/item?id=51033881) - [OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race](https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html)
 * [2026-12-24, 05:23:39](https://news.ycombinator.com/item?id=51033607) - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+* [2026-12-24, 04:28:16](https://news.ycombinator.com/item?id=51033195) - [Along the River Run](https://theamericanscholar.org/along-the-river-run/)
 * [2026-12-24, 03:58:11](https://news.ycombinator.com/item?id=51032936) - [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
 * [2026-12-24, 02:13:48](https://news.ycombinator.com/item?id=51032133) - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
