@@ -15,7 +15,6 @@
 * [2026-12-26, 06:49:32](https://news.ycombinator.com/item?id=51058181) - [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
 * [2026-12-26, 06:32:15](https://news.ycombinator.com/item?id=51058093) - [Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm)
 * [2026-12-26, 06:21:09](https://news.ycombinator.com/item?id=51058031) - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
-* [2026-12-26, 01:53:14](https://news.ycombinator.com/item?id=51056331) - [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 * [2026-12-25, 21:29:57](https://news.ycombinator.com/item?id=51054158) - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
@@ -30,6 +29,7 @@
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
+* [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 
 ## [Archives](archives/index.md)
 
