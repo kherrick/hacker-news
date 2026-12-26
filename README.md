@@ -2,6 +2,7 @@
 
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 * [2026-12-26, 17:32:50](https://news.ycombinator.com/item?id=51063915) - [Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
+* [2026-12-26, 17:23:59](https://news.ycombinator.com/item?id=51063812) - [Ask HN: How are you hoping build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
 * [2026-12-26, 17:00:32](https://news.ycombinator.com/item?id=51063507) - [Why doesn't the compiler do that?](https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/)
 * [2026-12-26, 16:48:44](https://news.ycombinator.com/item?id=51063338) - [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
 * [2026-12-26, 16:42:17](https://news.ycombinator.com/item?id=51063238) - [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
@@ -19,7 +20,6 @@
 * [2026-12-26, 10:52:03](https://news.ycombinator.com/item?id=51059688) - [Logic Theorist](https://en.wikipedia.org/wiki/Logic_Theorist)
 * [2026-12-26, 10:26:18](https://news.ycombinator.com/item?id=51059526) - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
 * [2026-12-26, 08:22:22](https://news.ycombinator.com/item?id=51058779) - [Moonotype: A font that runs Lua](https://moonotype.jross.dev/)
-* [2026-12-26, 06:49:32](https://news.ycombinator.com/item?id=51058181) - [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
 * [2026-12-26, 06:07:48](https://news.ycombinator.com/item?id=51057952) - [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-25, 22:33:15](https://news.ycombinator.com/item?id=51054650) - [HORNET: High-Speed Onion Routing at the Network Layer (2016)](https://arxiv.org/abs/1507.05724)
