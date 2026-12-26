@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 02:02:33](https://news.ycombinator.com/item?id=51056397) - [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)
 * [2026-12-26, 01:55:21](https://news.ycombinator.com/item?id=51056347) - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips – ASM International](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
@@ -24,7 +25,6 @@
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 * [2026-12-25, 14:11:51](https://news.ycombinator.com/item?id=51049767) - [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/)
-* [2026-12-25, 14:05:26](https://news.ycombinator.com/item?id=51049698) - [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:03:11](https://news.ycombinator.com/item?id=51048642) - [The Teletext Museum](https://teletext.mb21.co.uk/)
 * [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 02:02:33](https://news.ycombinator.com/item?id=51056397) - [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)
 * [2026-12-26, 01:55:21](https://news.ycombinator.com/item?id=51056347) - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-26, 00:55:47](https://news.ycombinator.com/item?id=51055881) - [Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit](https://news.ycombinator.com/item?id=51055881)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips – ASM International](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
