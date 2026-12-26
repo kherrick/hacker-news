@@ -1,5 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 15:29:30](https://news.ycombinator.com/item?id=51062125) - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
+* [2026-12-26, 15:20:23](https://news.ycombinator.com/item?id=51062008) - [Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
+* [2026-12-26, 15:18:05](https://news.ycombinator.com/item?id=51061973) - [US warship spotted off Cuba as fears of military strike mount](https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/)
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The Bitter Lesson of Biology](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
 * [2026-12-26, 14:19:02](https://news.ycombinator.com/item?id=51061295) - [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
@@ -23,13 +26,10 @@
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 17:57:49](https://news.ycombinator.com/item?id=51051998) - [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)
-* [2026-12-25, 17:44:51](https://news.ycombinator.com/item?id=51051835) - [Leonard Bernstein – What is a Melody? [video]](https://www.youtube.com/watch?v=rytQgMhjh5I)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative](https://docs.inference.coop/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
-* [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
-* [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 
 ## [Archives](archives/index.md)
 
