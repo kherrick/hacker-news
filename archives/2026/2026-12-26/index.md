@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 10:26:18](https://news.ycombinator.com/item?id=51059526) - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
 * [2026-12-26, 10:14:27](https://news.ycombinator.com/item?id=51059460) - [Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml](https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061)
 * [2026-12-26, 09:26:25](https://news.ycombinator.com/item?id=51059162) - [One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland](https://100toolkit.com/blog/kh101-finland/)
 * [2026-12-26, 07:02:46](https://news.ycombinator.com/item?id=51058253) - [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)
