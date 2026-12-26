@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 16:42:17](https://news.ycombinator.com/item?id=51063238) - [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
 * [2026-12-26, 16:19:19](https://news.ycombinator.com/item?id=51062875) - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 * [2026-12-26, 16:09:16](https://news.ycombinator.com/item?id=51062716) - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
 * [2026-12-26, 15:33:02](https://news.ycombinator.com/item?id=51062162) - [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
@@ -25,7 +26,6 @@
 * [2026-12-25, 19:53:20](https://news.ycombinator.com/item?id=51053147) - [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
-* [2026-12-25, 17:57:49](https://news.ycombinator.com/item?id=51051998) - [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative](https://docs.inference.coop/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)

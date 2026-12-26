@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 16:42:17](https://news.ycombinator.com/item?id=51063238) - [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
 * [2026-12-26, 16:19:19](https://news.ycombinator.com/item?id=51062875) - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 * [2026-12-26, 16:09:16](https://news.ycombinator.com/item?id=51062716) - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
 * [2026-12-26, 15:33:02](https://news.ycombinator.com/item?id=51062162) - [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
