@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 00:55:47](https://news.ycombinator.com/item?id=51055881) - [Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit](https://news.ycombinator.com/item?id=51055881)
 * [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
 * [2026-12-26, 00:25:10](https://news.ycombinator.com/item?id=51055600) - [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
 * [2026-12-26, 00:19:57](https://news.ycombinator.com/item?id=51055548) - [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
@@ -14,7 +15,6 @@
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
-* [2026-12-25, 17:59:16](https://news.ycombinator.com/item?id=51052017) - [What makes a quantum programming language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 17:57:49](https://news.ycombinator.com/item?id=51051998) - [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)
 * [2026-12-25, 17:48:18](https://news.ycombinator.com/item?id=51051890) - [Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)
 * [2026-12-25, 17:44:51](https://news.ycombinator.com/item?id=51051835) - [Leonard Bernstein – What is a Melody? [video]](https://www.youtube.com/watch?v=rytQgMhjh5I)
