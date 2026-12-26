@@ -37,6 +37,7 @@
 * [2026-12-23, 18:04:00](https://news.ycombinator.com/item?id=51026544) - [Jobs That AI Will Take over First (Is Yours on the List?)](https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/)
 * [2026-12-23, 17:58:39](https://news.ycombinator.com/item?id=51026488) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 17:46:50](https://news.ycombinator.com/item?id=51026332) - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+* [2026-12-23, 17:18:05](https://news.ycombinator.com/item?id=51025944) - [Why milk comes in bags in parts of Canada (2020)](https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420)
 * [2026-12-23, 17:15:15](https://news.ycombinator.com/item?id=51025904) - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 * [2026-12-23, 17:13:48](https://news.ycombinator.com/item?id=51025885) - [Shellvetica](https://eieio.games/shellvetica/)
 * [2026-12-23, 16:58:23](https://news.ycombinator.com/item?id=51025680) - [Why Nobody Can Find a New Job](https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new)

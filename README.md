@@ -3,7 +3,6 @@
 * [2026-12-26, 21:38:21](https://news.ycombinator.com/item?id=51067022) - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 * [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 * [2026-12-26, 21:16:53](https://news.ycombinator.com/item?id=51066780) - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
-* [2026-12-26, 21:03:07](https://news.ycombinator.com/item?id=51066633) - [Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:23:20](https://news.ycombinator.com/item?id=51066178) - [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
@@ -29,6 +28,7 @@
 * [2026-12-25, 19:02:26](https://news.ycombinator.com/item?id=51052680) - [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
 * [2026-12-23, 20:31:40](https://news.ycombinator.com/item?id=51028505) - [Lost in the Labyrinth: A Collector's Guide to Ergodic Literature](https://beautifulbooks.info/ergodic-literature-guide/)
+* [2026-12-23, 17:18:05](https://news.ycombinator.com/item?id=51025944) - [Why milk comes in bags in parts of Canada (2020)](https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420)
 * [2026-12-23, 16:02:12](https://news.ycombinator.com/item?id=51024835) - [Midnight in Hanoi](https://vincecoppola.substack.com/p/midnight-in-hanoi)
 
 ## [Archives](archives/index.md)
