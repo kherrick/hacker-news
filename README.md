@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-26, 23:19:56](https://news.ycombinator.com/item?id=51068052) - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-* [2026-12-26, 22:49:13](https://news.ycombinator.com/item?id=51067754) - [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)
 * [2026-12-26, 22:31:45](https://news.ycombinator.com/item?id=51067585) - [Ask HN: Is your 3D printer worth the time and money for you?](https://news.ycombinator.com/item?id=51067585)
 * [2026-12-26, 21:54:54](https://news.ycombinator.com/item?id=51067212) - [State of Obsidian 2026](https://obsidian.md/2026/)
 * [2026-12-26, 21:38:21](https://news.ycombinator.com/item?id=51067022) - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
@@ -18,6 +17,7 @@
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 12:00:09](https://news.ycombinator.com/item?id=51060154) - [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)
 * [2026-12-26, 10:52:03](https://news.ycombinator.com/item?id=51059688) - [Logic Theorist](https://en.wikipedia.org/wiki/Logic_Theorist)
+* [2026-12-26, 10:26:18](https://news.ycombinator.com/item?id=51059526) - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
 * [2026-12-26, 08:22:22](https://news.ycombinator.com/item?id=51058779) - [Moonotype: A font that runs Lua](https://moonotype.jross.dev/)
 * [2026-12-26, 06:21:09](https://news.ycombinator.com/item?id=51058031) - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
 * [2026-12-26, 06:07:48](https://news.ycombinator.com/item?id=51057952) - [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
