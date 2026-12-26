@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 09:26:25](https://news.ycombinator.com/item?id=51059162) - [One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland](https://100toolkit.com/blog/kh101-finland/)
 * [2026-12-26, 07:02:46](https://news.ycombinator.com/item?id=51058253) - [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)
 * [2026-12-26, 06:49:32](https://news.ycombinator.com/item?id=51058181) - [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
 * [2026-12-26, 06:32:15](https://news.ycombinator.com/item?id=51058093) - [Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm)
@@ -18,7 +19,6 @@
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 17:57:49](https://news.ycombinator.com/item?id=51051998) - [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)
 * [2026-12-25, 17:44:51](https://news.ycombinator.com/item?id=51051835) - [Leonard Bernstein – What is a Melody? [video]](https://www.youtube.com/watch?v=rytQgMhjh5I)
-* [2026-12-25, 17:35:19](https://news.ycombinator.com/item?id=51051727) - [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative](https://docs.inference.coop/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
