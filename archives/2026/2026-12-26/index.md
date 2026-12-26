@@ -4,8 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 21:38:21](https://news.ycombinator.com/item?id=51067022) - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 * [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 * [2026-12-26, 21:16:53](https://news.ycombinator.com/item?id=51066780) - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
+* [2026-12-26, 21:03:07](https://news.ycombinator.com/item?id=51066633) - [Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:23:20](https://news.ycombinator.com/item?id=51066178) - [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
