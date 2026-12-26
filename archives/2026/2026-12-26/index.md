@@ -5,8 +5,10 @@
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
 * [2026-12-26, 13:49:38](https://news.ycombinator.com/item?id=51060984) - [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)
+* [2026-12-26, 13:49:14](https://news.ycombinator.com/item?id=51060980) - [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.com/news/articles/cqdrrd642v36o)
 * [2026-12-26, 13:48:56](https://news.ycombinator.com/item?id=51060978) - [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)
 * [2026-12-26, 13:43:39](https://news.ycombinator.com/item?id=51060935) - [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)
+* [2026-12-26, 13:37:46](https://news.ycombinator.com/item?id=51060903) - [Ask HN: When was last time AI answered you honestly \"I Don't know\"](https://news.ycombinator.com/item?id=51060903)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 13:05:59](https://news.ycombinator.com/item?id=51060623) - [Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946)
 * [2026-12-26, 12:09:13](https://news.ycombinator.com/item?id=51060211) - [A Year of GrapheneOS](https://mossward.li/articles/a-year-of-grapheneos/)
