@@ -2,6 +2,7 @@
 
 * [2026-12-26, 23:19:56](https://news.ycombinator.com/item?id=51068052) - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
 * [2026-12-26, 22:31:45](https://news.ycombinator.com/item?id=51067585) - [Ask HN: Is your 3D printer worth the time and money for you?](https://news.ycombinator.com/item?id=51067585)
+* [2026-12-26, 21:54:54](https://news.ycombinator.com/item?id=51067212) - [State of Obsidian 2026](https://obsidian.md/2026/)
 * [2026-12-26, 21:38:21](https://news.ycombinator.com/item?id=51067022) - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 * [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 * [2026-12-26, 21:16:53](https://news.ycombinator.com/item?id=51066780) - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
@@ -15,7 +16,6 @@
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 12:00:09](https://news.ycombinator.com/item?id=51060154) - [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)
-* [2026-12-26, 11:10:31](https://news.ycombinator.com/item?id=51059804) - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
 * [2026-12-26, 10:52:03](https://news.ycombinator.com/item?id=51059688) - [Logic Theorist](https://en.wikipedia.org/wiki/Logic_Theorist)
 * [2026-12-26, 10:26:18](https://news.ycombinator.com/item?id=51059526) - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
 * [2026-12-26, 08:22:22](https://news.ycombinator.com/item?id=51058779) - [Moonotype: A font that runs Lua](https://moonotype.jross.dev/)
