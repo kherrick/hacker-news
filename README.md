@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
 * [2026-12-26, 00:25:10](https://news.ycombinator.com/item?id=51055600) - [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
 * [2026-12-26, 00:19:57](https://news.ycombinator.com/item?id=51055548) - [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
 * [2026-12-25, 23:17:07](https://news.ycombinator.com/item?id=51054983) - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
@@ -10,7 +11,6 @@
 * [2026-12-25, 19:58:31](https://news.ycombinator.com/item?id=51053188) - [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 * [2026-12-25, 19:53:20](https://news.ycombinator.com/item?id=51053147) - [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
 * [2026-12-25, 19:50:33](https://news.ycombinator.com/item?id=51053113) - [Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)
-* [2026-12-25, 19:15:02](https://news.ycombinator.com/item?id=51052794) - [Jev 1.16](https://typesafe.ai/blog/jev-1-16)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 * [2026-12-25, 18:26:27](https://news.ycombinator.com/item?id=51052301) - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
 * [2026-12-25, 18:01:56](https://news.ycombinator.com/item?id=51052051) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
