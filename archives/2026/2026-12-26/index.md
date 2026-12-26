@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 12:00:09](https://news.ycombinator.com/item?id=51060154) - [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)
 * [2026-12-26, 11:10:31](https://news.ycombinator.com/item?id=51059804) - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
 * [2026-12-26, 10:26:18](https://news.ycombinator.com/item?id=51059526) - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
 * [2026-12-26, 10:14:27](https://news.ycombinator.com/item?id=51059460) - [Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml](https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061)
