@@ -2,7 +2,6 @@
 
 * [2026-12-26, 04:40:48](https://news.ycombinator.com/item?id=51057482) - [Goodbye, Indie Hacking](https://www.coryzue.com/writing/the-end-of-an-era/)
 * [2026-12-26, 02:35:56](https://news.ycombinator.com/item?id=51056627) - [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
-* [2026-12-26, 02:23:44](https://news.ycombinator.com/item?id=51056536) - [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
 * [2026-12-26, 01:53:14](https://news.ycombinator.com/item?id=51056331) - [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
@@ -30,6 +29,7 @@
 * [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
+* [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 
 ## [Archives](archives/index.md)
 
