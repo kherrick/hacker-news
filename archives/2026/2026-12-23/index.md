@@ -24,6 +24,7 @@
 * [2026-12-23, 20:41:53](https://news.ycombinator.com/item?id=51028620) - [Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering)
 * [2026-12-23, 20:34:29](https://news.ycombinator.com/item?id=51028540) - [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)
 * [2026-12-23, 20:32:09](https://news.ycombinator.com/item?id=51028508) - [UK Judiciary Shares AI Prompts for Litigants in Person](https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/)
+* [2026-12-23, 20:31:40](https://news.ycombinator.com/item?id=51028505) - [Lost in the Labyrinth: A Collector's Guide to Ergodic Literature](https://beautifulbooks.info/ergodic-literature-guide/)
 * [2026-12-23, 20:02:11](https://news.ycombinator.com/item?id=51028154) - [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
 * [2026-12-23, 19:56:25](https://news.ycombinator.com/item?id=51028083) - [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 * [2026-12-23, 19:34:22](https://news.ycombinator.com/item?id=51027798) - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
