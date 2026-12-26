@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-26, 14:11:10](https://news.ycombinator.com/item?id=51061201) - [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)
+* [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The Bitter Lesson of Biology](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
+* [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
+* [2026-12-26, 14:19:02](https://news.ycombinator.com/item?id=51061295) - [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
 * [2026-12-26, 14:04:54](https://news.ycombinator.com/item?id=51061126) - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
-* [2026-12-26, 13:48:56](https://news.ycombinator.com/item?id=51060978) - [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)
 * [2026-12-26, 13:43:39](https://news.ycombinator.com/item?id=51060935) - [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)
-* [2026-12-26, 13:37:46](https://news.ycombinator.com/item?id=51060903) - [Ask HN: When was last time AI answered you honestly \"I Don't know\"](https://news.ycombinator.com/item?id=51060903)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 13:05:59](https://news.ycombinator.com/item?id=51060623) - [Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946)
 * [2026-12-26, 12:09:13](https://news.ycombinator.com/item?id=51060211) - [A Year of GrapheneOS](https://mossward.li/articles/a-year-of-grapheneos/)
