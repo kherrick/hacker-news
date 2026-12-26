@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-26, 00:55:47](https://news.ycombinator.com/item?id=51055881) - [Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit](https://news.ycombinator.com/item?id=51055881)
+* [2026-12-26, 01:55:21](https://news.ycombinator.com/item?id=51056347) - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips – ASM International](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
 * [2026-12-26, 00:25:10](https://news.ycombinator.com/item?id=51055600) - [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
