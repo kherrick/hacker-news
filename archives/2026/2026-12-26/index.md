@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
 * [2026-12-26, 04:40:48](https://news.ycombinator.com/item?id=51057482) - [Ten years of indie hacking, killed by AI](https://www.coryzue.com/writing/the-end-of-an-era/)
+* [2026-12-26, 02:35:56](https://news.ycombinator.com/item?id=51056627) - [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
 * [2026-12-26, 02:23:44](https://news.ycombinator.com/item?id=51056536) - [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
 * [2026-12-26, 02:02:33](https://news.ycombinator.com/item?id=51056397) - [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)
 * [2026-12-26, 01:55:21](https://news.ycombinator.com/item?id=51056347) - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
