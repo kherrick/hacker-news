@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
+* [2026-12-26, 12:09:13](https://news.ycombinator.com/item?id=51060211) - [A Year of GrapheneOS](https://mossward.li/articles/a-year-of-grapheneos/)
 * [2026-12-26, 12:00:09](https://news.ycombinator.com/item?id=51060154) - [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)
 * [2026-12-26, 11:10:31](https://news.ycombinator.com/item?id=51059804) - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
 * [2026-12-26, 10:26:18](https://news.ycombinator.com/item?id=51059526) - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
@@ -12,7 +14,6 @@
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 * [2026-12-25, 21:29:57](https://news.ycombinator.com/item?id=51054158) - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
-* [2026-12-25, 20:26:59](https://news.ycombinator.com/item?id=51053511) - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
 * [2026-12-25, 20:05:39](https://news.ycombinator.com/item?id=51053272) - [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 * [2026-12-25, 19:53:20](https://news.ycombinator.com/item?id=51053147) - [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
 * [2026-12-25, 18:32:19](https://news.ycombinator.com/item?id=51052363) - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
@@ -25,7 +26,6 @@
 * [2026-12-25, 14:11:51](https://news.ycombinator.com/item?id=51049767) - [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/)
 * [2026-12-25, 13:35:44](https://news.ycombinator.com/item?id=51049398) - [The Grug Brained Developer (2022)](https://grugbrain.dev/)
 * [2026-12-25, 12:03:11](https://news.ycombinator.com/item?id=51048642) - [The Teletext Museum](https://teletext.mb21.co.uk/)
-* [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
 * [2026-12-23, 19:17:45](https://news.ycombinator.com/item?id=51027595) - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
