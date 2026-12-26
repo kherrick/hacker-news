@@ -8,6 +8,7 @@
 * [2026-12-26, 15:29:30](https://news.ycombinator.com/item?id=51062125) - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
 * [2026-12-26, 15:20:23](https://news.ycombinator.com/item?id=51062008) - [Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
 * [2026-12-26, 15:18:05](https://news.ycombinator.com/item?id=51061973) - [US warship spotted off Cuba as fears of military strike mount](https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/)
+* [2026-12-26, 15:10:46](https://news.ycombinator.com/item?id=51061881) - [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The Bitter Lesson of Biology](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
 * [2026-12-26, 14:19:02](https://news.ycombinator.com/item?id=51061295) - [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
