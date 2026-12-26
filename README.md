@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+* [2026-12-26, 21:16:53](https://news.ycombinator.com/item?id=51066780) - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:23:20](https://news.ycombinator.com/item?id=51066178) - [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
@@ -13,7 +14,6 @@
 * [2026-12-26, 15:10:46](https://news.ycombinator.com/item?id=51061881) - [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
-* [2026-12-26, 14:04:54](https://news.ycombinator.com/item?id=51061126) - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 12:00:09](https://news.ycombinator.com/item?id=51060154) - [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)
 * [2026-12-26, 11:10:31](https://news.ycombinator.com/item?id=51059804) - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
