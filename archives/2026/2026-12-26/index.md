@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 02:23:44](https://news.ycombinator.com/item?id=51056536) - [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
 * [2026-12-26, 02:02:33](https://news.ycombinator.com/item?id=51056397) - [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)
 * [2026-12-26, 01:55:21](https://news.ycombinator.com/item?id=51056347) - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 * [2026-12-26, 01:53:14](https://news.ycombinator.com/item?id=51056331) - [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
