@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 04:40:48](https://news.ycombinator.com/item?id=51057482) - [Ten years of indie hacking, killed by AI](https://www.coryzue.com/writing/the-end-of-an-era/)
 * [2026-12-26, 02:23:44](https://news.ycombinator.com/item?id=51056536) - [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
 * [2026-12-26, 01:53:14](https://news.ycombinator.com/item?id=51056331) - [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
 * [2026-12-26, 00:39:14](https://news.ycombinator.com/item?id=51055742) - [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 * [2026-12-26, 00:37:41](https://news.ycombinator.com/item?id=51055724) - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
-* [2026-12-26, 00:25:10](https://news.ycombinator.com/item?id=51055600) - [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
 * [2026-12-26, 00:19:57](https://news.ycombinator.com/item?id=51055548) - [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
 * [2026-12-25, 23:17:07](https://news.ycombinator.com/item?id=51054983) - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
