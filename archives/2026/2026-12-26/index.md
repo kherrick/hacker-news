@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 07:02:46](https://news.ycombinator.com/item?id=51058253) - [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)
+* [2026-12-26, 06:49:32](https://news.ycombinator.com/item?id=51058181) - [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
 * [2026-12-26, 06:21:09](https://news.ycombinator.com/item?id=51058031) - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
 * [2026-12-26, 05:10:08](https://news.ycombinator.com/item?id=51057654) - [You Are Not Google](https://thiesen.dev/posts/you-are-not-google/)
 * [2026-12-26, 04:40:48](https://news.ycombinator.com/item?id=51057482) - [Ten years of indie hacking, killed by AI](https://www.coryzue.com/writing/the-end-of-an-era/)
