@@ -47,6 +47,7 @@
 * [2026-12-24, 07:52:14](https://news.ycombinator.com/item?id=51034663) - [The new programming languages are telling you what your job is now](https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now)
 * [2026-12-24, 07:51:17](https://news.ycombinator.com/item?id=51034656) - [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
 * [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+* [2026-12-24, 07:08:17](https://news.ycombinator.com/item?id=51034370) - [Unraveling the Iridescence of Bird Feathers](https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/)
 * [2026-12-24, 07:01:01](https://news.ycombinator.com/item?id=51034329) - [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
 * [2026-12-24, 06:35:52](https://news.ycombinator.com/item?id=51034145) - [Varifocal liquid lens slims and speeds photography optics](https://newatlas.com/photography/flat-liquid-lens-nanoparticles/)
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
