@@ -10,6 +10,7 @@
 * [2026-12-27, 04:11:48](https://news.ycombinator.com/item?id=51070233) - [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
+* [2026-12-27, 02:56:20](https://news.ycombinator.com/item?id=51069721) - [Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]](https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf)
 * [2026-12-27, 02:48:26](https://news.ycombinator.com/item?id=51069669) - [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)
 * [2026-12-27, 02:36:47](https://news.ycombinator.com/item?id=51069581) - [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)
 * [2026-12-27, 02:35:48](https://news.ycombinator.com/item?id=51069573) - [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
