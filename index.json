@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-27, 09:16:39",
+      "https://news.ycombinator.com/item?id=51072023"
+    ],
+    [
+      "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "https://www.nippon.com/en/articles/-/58275"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 09:00:01",
       "https://news.ycombinator.com/item?id=51071910"
     ],
@@ -217,16 +227,6 @@
     [
       "Roughly Here: Finds where you are from network delay alone",
       "https://roughlyhere.com/"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 19:02:26",
-      "https://news.ycombinator.com/item?id=51052680"
-    ],
-    [
-      "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "https://github.com/bazelbuild/bazel/issues/32824"
     ]
   ],
   [
