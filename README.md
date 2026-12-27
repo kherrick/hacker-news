@@ -1,11 +1,11 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 09:00:01](https://news.ycombinator.com/item?id=51071910) - [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 * [2026-12-27, 06:47:44](https://news.ycombinator.com/item?id=51071138) - [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
 * [2026-12-27, 04:46:00](https://news.ycombinator.com/item?id=51070459) - [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
 * [2026-12-27, 04:36:46](https://news.ycombinator.com/item?id=51070392) - [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
 * [2026-12-27, 04:16:32](https://news.ycombinator.com/item?id=51070257) - [OSAI Defense](https://osaidefense.org/)
-* [2026-12-27, 04:11:48](https://news.ycombinator.com/item?id=51070233) - [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 * [2026-12-27, 02:28:47](https://news.ycombinator.com/item?id=51069516) - [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 09:00:01](https://news.ycombinator.com/item?id=51071910) - [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)
 * [2026-12-27, 07:32:47](https://news.ycombinator.com/item?id=51071424) - [OpenAI proves the non-rank part of BSD as well](https://github.com/openai/math/blob/main/CONTENTS.md)
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 * [2026-12-27, 06:47:44](https://news.ycombinator.com/item?id=51071138) - [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
