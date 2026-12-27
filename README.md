@@ -3,7 +3,6 @@
 * [2026-12-27, 15:05:27](https://news.ycombinator.com/item?id=51074580) - [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
 * [2026-12-27, 15:01:07](https://news.ycombinator.com/item?id=51074534) - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 * [2026-12-27, 14:29:52](https://news.ycombinator.com/item?id=51074176) - [Rust's LLM policy doesn't work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
-* [2026-12-27, 14:08:15](https://news.ycombinator.com/item?id=51073954) - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
 * [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 * [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 * [2026-12-27, 12:48:39](https://news.ycombinator.com/item?id=51073273) - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
@@ -29,6 +28,7 @@
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 * [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-24, 07:08:17](https://news.ycombinator.com/item?id=51034370) - [Unraveling the Iridescence of Bird Feathers](https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/)
+* [2026-12-24, 05:09:37](https://news.ycombinator.com/item?id=51033495) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
