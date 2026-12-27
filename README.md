@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-27, 19:03:14](https://news.ycombinator.com/item?id=51076993) - [Ask HN: What's with the AI psychosis psyop on this forum these days?](https://news.ycombinator.com/item?id=51076993)
+* [2026-12-27, 19:34:00](https://news.ycombinator.com/item?id=51077295) - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
+* [2026-12-27, 19:18:59](https://news.ycombinator.com/item?id=51077159) - [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027)
 * [2026-12-27, 18:46:34](https://news.ycombinator.com/item?id=51076855) - [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
 * [2026-12-27, 18:26:01](https://news.ycombinator.com/item?id=51076681) - [Tell HN: Dot refuses to run sudo, lies about reason](https://news.ycombinator.com/item?id=51076681)
 * [2026-12-27, 16:58:30](https://news.ycombinator.com/item?id=51075782) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
@@ -22,7 +23,6 @@
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
-* [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 12:00:17](https://news.ycombinator.com/item?id=51036405) - [How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
