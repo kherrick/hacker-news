@@ -80,6 +80,7 @@
 * [2026-12-25, 05:34:38](https://news.ycombinator.com/item?id=51046440) - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 * [2026-12-25, 04:43:34](https://news.ycombinator.com/item?id=51046210) - [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
 * [2026-12-25, 04:38:21](https://news.ycombinator.com/item?id=51046184) - [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
+* [2026-12-25, 04:02:39](https://news.ycombinator.com/item?id=51045989) - [Scheme Index (R7RS Large and SRFIs)](https://scheme-index.aartaka.me/r7rs_all.html)
 * [2026-12-25, 03:13:52](https://news.ycombinator.com/item?id=51045715) - [Apocalypse Warning System](https://apocalypse.watch/)
 * [2026-12-25, 03:09:24](https://news.ycombinator.com/item?id=51045685) - [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
 * [2026-12-25, 03:05:17](https://news.ycombinator.com/item?id=51045657) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
