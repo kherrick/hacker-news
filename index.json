@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-27, 07:32:47",
-      "https://news.ycombinator.com/item?id=51071424"
-    ],
-    [
-      "OpenAI proves the non-rank part of BSD as well",
-      "https://github.com/openai/math/blob/main/CONTENTS.md"
-    ]
-  ],
-  [
-    [
       "2026-12-27, 06:48:48",
       "https://news.ycombinator.com/item?id=51071146"
     ],
@@ -91,16 +81,6 @@
   ],
   [
     [
-      "2026-12-27, 02:35:48",
-      "https://news.ycombinator.com/item?id=51069573"
-    ],
-    [
-      "Show HN: An ESP32 Car Gauge",
-      "https://github.com/zhengnanli/round-gauge"
-    ]
-  ],
-  [
-    [
       "2026-12-27, 02:28:47",
       "https://news.ycombinator.com/item?id=51069516"
     ],
@@ -117,6 +97,16 @@
     [
       "The Art of the Holzhausen",
       "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 21:54:54",
+      "https://news.ycombinator.com/item?id=51067212"
+    ],
+    [
+      "State of Obsidian 2026",
+      "https://obsidian.md/2026/"
     ]
   ],
   [
@@ -237,6 +227,16 @@
     [
       "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
       "https://github.com/bazelbuild/bazel/issues/32824"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 08:42:21",
+      "https://news.ycombinator.com/item?id=51047491"
+    ],
+    [
+      "Rethinking the Linux desktop as a terminal multiplexer",
+      "https://ratspace.io/"
     ]
   ],
   [
