@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 05:12:31](https://news.ycombinator.com/item?id=51070619) - [Europe builds world-class EVs – but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
 * [2026-12-27, 04:36:46](https://news.ycombinator.com/item?id=51070392) - [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
 * [2026-12-27, 04:25:33](https://news.ycombinator.com/item?id=51070318) - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
 * [2026-12-27, 04:16:32](https://news.ycombinator.com/item?id=51070257) - [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
