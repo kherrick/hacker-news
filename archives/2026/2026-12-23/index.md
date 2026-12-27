@@ -93,6 +93,7 @@
 * [2026-12-23, 06:05:09](https://news.ycombinator.com/item?id=51019021) - [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
 * [2026-12-23, 05:58:16](https://news.ycombinator.com/item?id=51018966) - [A (Long) Peek into Reinforcement Learning (2018)](https://lilianweng.github.io/posts/2018-02-19-rl-overview/)
 * [2026-12-23, 05:48:59](https://news.ycombinator.com/item?id=51018893) - [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
+* [2026-12-23, 05:39:38](https://news.ycombinator.com/item?id=51018813) - [The Vindication of Ernst Mach?](https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us)
 * [2026-12-23, 05:33:56](https://news.ycombinator.com/item?id=51018766) - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
 * [2026-12-23, 05:03:17](https://news.ycombinator.com/item?id=51018567) - [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
 * [2026-12-23, 04:50:36](https://news.ycombinator.com/item?id=51018510) - [Einstein and Gödel, Reversed](https://mikecaulfield.substack.com/p/einstein-and-godel-reversed)

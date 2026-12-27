@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 19:03:14](https://news.ycombinator.com/item?id=51076993) - [Ask HN: What's with the AI psychosis psyop on this forum these days?](https://news.ycombinator.com/item?id=51076993)
 * [2026-12-27, 18:46:34](https://news.ycombinator.com/item?id=51076855) - [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
 * [2026-12-27, 18:26:01](https://news.ycombinator.com/item?id=51076681) - [Tell HN: Dot refuses to run sudo, lies about reason](https://news.ycombinator.com/item?id=51076681)
 * [2026-12-27, 16:58:30](https://news.ycombinator.com/item?id=51075782) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
