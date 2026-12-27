@@ -46,6 +46,7 @@
 * [2026-12-24, 07:51:17](https://news.ycombinator.com/item?id=51034656) - [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
 * [2026-12-24, 07:18:00](https://news.ycombinator.com/item?id=51034426) - [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 * [2026-12-24, 07:01:01](https://news.ycombinator.com/item?id=51034329) - [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+* [2026-12-24, 06:35:52](https://news.ycombinator.com/item?id=51034145) - [Varifocal liquid lens slims and speeds photography optics](https://newatlas.com/photography/flat-liquid-lens-nanoparticles/)
 * [2026-12-24, 06:01:58](https://news.ycombinator.com/item?id=51033885) - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 * [2026-12-24, 06:01:36](https://news.ycombinator.com/item?id=51033881) - [OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race](https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html)
 * [2026-12-24, 05:23:39](https://news.ycombinator.com/item?id=51033607) - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
