@@ -1,22 +1,22 @@
 [
   [
     [
+      "2026-12-27, 06:48:48",
+      "https://news.ycombinator.com/item?id=51071146"
+    ],
+    [
+      "Dav1d 1.6.0 Concorde",
+      "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 06:47:44",
       "https://news.ycombinator.com/item?id=51071138"
     ],
     [
       "Stryker – What is mutation testing?",
       "https://stryker-mutator.io/docs/"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 05:12:31",
-      "https://news.ycombinator.com/item?id=51070619"
-    ],
-    [
-      "Europe builds world-class EVs – but will Americans pay the price?",
-      "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
     ]
   ],
   [
@@ -241,16 +241,6 @@
   ],
   [
     [
-      "2026-12-25, 19:02:26",
-      "https://news.ycombinator.com/item?id=51052680"
-    ],
-    [
-      "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "https://github.com/bazelbuild/bazel/issues/32824"
-    ]
-  ],
-  [
-    [
       "2026-12-25, 08:42:21",
       "https://news.ycombinator.com/item?id=51047491"
     ],
@@ -267,6 +257,16 @@
     [
       "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
       "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 09:07:27",
+      "https://news.ycombinator.com/item?id=51035138"
+    ],
+    [
+      "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
     ]
   ],
   [
