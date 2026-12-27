@@ -75,6 +75,7 @@
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
 * [2026-12-25, 08:42:21](https://news.ycombinator.com/item?id=51047491) - [Rethinking the Linux desktop as a terminal multiplexer](https://ratspace.io/)
 * [2026-12-25, 08:33:49](https://news.ycombinator.com/item?id=51047450) - [You Are in a Simulation](https://simulation.segfaulte.com/)
+* [2026-12-25, 07:53:13](https://news.ycombinator.com/item?id=51047217) - [Verified optimization for Doppio, a Lean proof checker](https://leanprover.github.io/doppio/)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
 * [2026-12-25, 05:54:30](https://news.ycombinator.com/item?id=51046539) - [Evenlab, a new color space](https://meetevenlab.vercel.app/)
