@@ -6,6 +6,7 @@
 
 * [2026-12-27, 14:08:15](https://news.ycombinator.com/item?id=51073954) - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
 * [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+* [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 * [2026-12-27, 12:48:39](https://news.ycombinator.com/item?id=51073273) - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
 * [2026-12-27, 12:42:29](https://news.ycombinator.com/item?id=51073219) - [Managers, here's why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
 * [2026-12-27, 12:36:53](https://news.ycombinator.com/item?id=51073170) - [\"Goodbye, World \" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
