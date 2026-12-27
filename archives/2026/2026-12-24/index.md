@@ -39,6 +39,7 @@
 * [2026-12-24, 11:07:04](https://news.ycombinator.com/item?id=51035998) - [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
 * [2026-12-24, 10:33:33](https://news.ycombinator.com/item?id=51035762) - [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
 * [2026-12-24, 10:20:46](https://news.ycombinator.com/item?id=51035653) - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
+* [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-24, 08:26:30](https://news.ycombinator.com/item?id=51034855) - [I Won Fabraix's Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid)
 * [2026-12-24, 08:12:25](https://news.ycombinator.com/item?id=51034783) - [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
 * [2026-12-24, 07:52:25](https://news.ycombinator.com/item?id=51034665) - [Martin Fowler's Take on Coding in the Age of AI Agents](https://martinfowler.com/fragments/2026-12-21.html)
