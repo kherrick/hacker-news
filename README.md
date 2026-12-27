@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 22:34:42](https://news.ycombinator.com/item?id=51078967) - [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/)
 * [2026-12-27, 21:31:43](https://news.ycombinator.com/item?id=51078422) - [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
 * [2026-12-27, 21:24:28](https://news.ycombinator.com/item?id=51078365) - [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
 * [2026-12-27, 19:34:00](https://news.ycombinator.com/item?id=51077295) - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
@@ -26,7 +27,6 @@
 * [2026-12-24, 21:23:17](https://news.ycombinator.com/item?id=51042938) - [Frequency Modulation Synthesis](https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/)
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
-* [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-23, 15:53:17](https://news.ycombinator.com/item?id=51024725) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 * [2026-12-23, 05:39:38](https://news.ycombinator.com/item?id=51018813) - [The Vindication of Ernst Mach?](https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us)
