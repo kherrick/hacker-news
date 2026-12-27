@@ -1,12 +1,22 @@
 [
   [
     [
-      "2026-12-27, 02:36:47",
-      "https://news.ycombinator.com/item?id=51069581"
+      "2026-12-27, 02:48:26",
+      "https://news.ycombinator.com/item?id=51069669"
     ],
     [
-      "Nvidia GPUs and foundation models are obsolete",
-      "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/"
+      "Ask HN: How Would AI Smell?",
+      "https://news.ycombinator.com/item?id=51069669"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 02:35:48",
+      "https://news.ycombinator.com/item?id=51069573"
+    ],
+    [
+      "Show HN: An ESP32 Car Gauge",
+      "https://github.com/zhengnanli/round-gauge"
     ]
   ],
   [
@@ -97,16 +107,6 @@
     [
       "Proxmox VE flaw lets container console users run commands as root on the host",
       "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 16:48:44",
-      "https://news.ycombinator.com/item?id=51063338"
-    ],
-    [
-      "My blog does not have DNSSEC any more",
-      "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
     ]
   ],
   [
