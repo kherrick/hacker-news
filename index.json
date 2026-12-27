@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-27, 20:32:02",
-      "https://news.ycombinator.com/item?id=51077889"
-    ],
-    [
-      "The smallest MNIST classifier (95% in 154 bytes, weights included)",
-      "https://twitter.com/MilesCranmer/status/2137236204248764563"
-    ]
-  ],
-  [
-    [
       "2026-12-27, 19:34:00",
       "https://news.ycombinator.com/item?id=51077295"
     ],
@@ -187,6 +177,16 @@
     [
       "Dav1d 1.6.0 Concorde",
       "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 03:57:34",
+      "https://news.ycombinator.com/item?id=51070142"
+    ],
+    [
+      "Dither is a programming language for creative coding",
+      "https://dither-lang.netlify.app/"
     ]
   ],
   [
