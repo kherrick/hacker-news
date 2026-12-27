@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 04:36:46](https://news.ycombinator.com/item?id=51070392) - [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
 * [2026-12-27, 04:25:33](https://news.ycombinator.com/item?id=51070318) - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
+* [2026-12-27, 04:16:32](https://news.ycombinator.com/item?id=51070257) - [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
 * [2026-12-27, 04:11:48](https://news.ycombinator.com/item?id=51070233) - [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
