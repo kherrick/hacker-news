@@ -6,6 +6,7 @@
 
 * [2026-12-27, 12:48:39](https://news.ycombinator.com/item?id=51073273) - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
 * [2026-12-27, 12:42:29](https://news.ycombinator.com/item?id=51073219) - [Managers, here's why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
+* [2026-12-27, 12:36:53](https://news.ycombinator.com/item?id=51073170) - [\"Goodbye, World \" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the World's most wanted men. So he bought a west African country](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
