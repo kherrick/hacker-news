@@ -10,6 +10,7 @@
 * [2026-12-26, 22:49:13](https://news.ycombinator.com/item?id=51067754) - [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)
 * [2026-12-26, 22:31:58](https://news.ycombinator.com/item?id=51067587) - [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587)
 * [2026-12-26, 22:31:45](https://news.ycombinator.com/item?id=51067585) - [Ask HN: Is your 3D printer worth the time and money for you?](https://news.ycombinator.com/item?id=51067585)
+* [2026-12-26, 22:05:23](https://news.ycombinator.com/item?id=51067323) - [Mars Cannot Be Observed](https://erwinflaming.ca/mars)
 * [2026-12-26, 21:54:54](https://news.ycombinator.com/item?id=51067212) - [State of Obsidian 2026](https://obsidian.md/2026/)
 * [2026-12-26, 21:38:21](https://news.ycombinator.com/item?id=51067022) - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 * [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
