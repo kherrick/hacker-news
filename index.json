@@ -31,6 +31,26 @@
   ],
   [
     [
+      "2026-12-27, 09:00:01",
+      "https://news.ycombinator.com/item?id=51071910"
+    ],
+    [
+      "Ask HN: Writing a Book",
+      "https://news.ycombinator.com/item?id=51071910"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 07:54:18",
+      "https://news.ycombinator.com/item?id=51071534"
+    ],
+    [
+      "OSMates, Parallels Alternative for macOS",
+      "https://osmates.com/"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 06:48:48",
       "https://news.ycombinator.com/item?id=51071146"
     ],
@@ -161,32 +181,12 @@
   ],
   [
     [
-      "2026-12-26, 17:35:31",
-      "https://news.ycombinator.com/item?id=51063954"
-    ],
-    [
-      "Proxmox VE flaw lets container console users run commands as root on the host",
-      "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
-    ]
-  ],
-  [
-    [
       "2026-12-26, 16:19:19",
       "https://news.ycombinator.com/item?id=51062875"
     ],
     [
       "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 16:00:24",
-      "https://news.ycombinator.com/item?id=51062572"
-    ],
-    [
-      "How BART (Balanced Routing Tables) works",
-      "https://gaissmai.github.io/bart/"
     ]
   ],
   [
