@@ -22,7 +22,7 @@
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-25, 07:53:13](https://news.ycombinator.com/item?id=51047217) - [Verified optimization for Doppio, a Lean proof checker](https://leanprover.github.io/doppio/)
-* [2026-12-25, 00:23:52](https://news.ycombinator.com/item?id=51044613) - [ClassicTraffic – traffic camera timelapses from across the United States](https://classictraffic.fyi/)
+* [2026-12-24, 20:57:56](https://news.ycombinator.com/item?id=51042691) - [A geometric investigation of lunar orientation](https://xnn.ch/research/lunar-orientation/)
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 12:00:17](https://news.ycombinator.com/item?id=51036405) - [How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)

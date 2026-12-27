@@ -10,6 +10,7 @@
 * [2026-12-24, 21:58:46](https://news.ycombinator.com/item?id=51043296) - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 * [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
 * [2026-12-24, 21:21:53](https://news.ycombinator.com/item?id=51042923) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
+* [2026-12-24, 20:57:56](https://news.ycombinator.com/item?id=51042691) - [A geometric investigation of lunar orientation](https://xnn.ch/research/lunar-orientation/)
 * [2026-12-24, 20:41:33](https://news.ycombinator.com/item?id=51042539) - [US ambassador to Belgium threatens country](https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/)
 * [2026-12-24, 20:40:16](https://news.ycombinator.com/item?id=51042528) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 20:18:17](https://news.ycombinator.com/item?id=51042275) - [Oracle's cloud division faces 100-hour weeks,pay complaints and departures](https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7)
