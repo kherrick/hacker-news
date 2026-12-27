@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 02:36:47](https://news.ycombinator.com/item?id=51069581) - [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)
 * [2026-12-27, 01:59:18](https://news.ycombinator.com/item?id=51069310) - [Is by humans, for humans and about humans – statement of purpose](https://sic.pm/about/purpose/)
 * [2026-12-27, 00:26:40](https://news.ycombinator.com/item?id=51068653) - [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/)
 * [2026-12-26, 23:19:56](https://news.ycombinator.com/item?id=51068052) - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
@@ -20,14 +21,13 @@
 * [2026-12-26, 08:22:22](https://news.ycombinator.com/item?id=51058779) - [Moonotype: A font that runs Lua](https://moonotype.jross.dev/)
 * [2026-12-26, 06:21:09](https://news.ycombinator.com/item?id=51058031) - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
 * [2026-12-26, 06:07:48](https://news.ycombinator.com/item?id=51057952) - [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
-* [2026-12-26, 01:35:21](https://news.ycombinator.com/item?id=51056205) - [Static site hosting, only slightly overengineered](https://overengineer.dev/blog/2026/12/26/static-site-hosting/)
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
-* [2026-12-25, 22:33:15](https://news.ycombinator.com/item?id=51054650) - [HORNET: High-Speed Onion Routing at the Network Layer (2016)](https://arxiv.org/abs/1507.05724)
 * [2026-12-25, 20:55:43](https://news.ycombinator.com/item?id=51053815) - [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/)
 * [2026-12-25, 19:23:56](https://news.ycombinator.com/item?id=51052870) - [CosyAI: Cooperative Self-Hosting](https://cosyai.org/cooperative-self-hosting/)
 * [2026-12-25, 19:02:26](https://news.ycombinator.com/item?id=51052680) - [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)
 * [2026-12-25, 08:42:21](https://news.ycombinator.com/item?id=51047491) - [Rethinking the Linux desktop as a terminal multiplexer](https://ratspace.io/)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
+* [2026-12-24, 02:10:35](https://news.ycombinator.com/item?id=51032086) - [Chia Amisola: There Are No Gardens on the Internet](https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet)
 * [2026-12-23, 17:18:05](https://news.ycombinator.com/item?id=51025944) - [Why milk comes in bags in parts of Canada (2020)](https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420)
 * [2026-12-23, 16:02:12](https://news.ycombinator.com/item?id=51024835) - [Midnight in Hanoi](https://vincecoppola.substack.com/p/midnight-in-hanoi)
 
