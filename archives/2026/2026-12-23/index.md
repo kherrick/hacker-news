@@ -50,6 +50,7 @@
 * [2026-12-23, 15:42:18](https://news.ycombinator.com/item?id=51024575) - [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
 * [2026-12-23, 15:29:43](https://news.ycombinator.com/item?id=51024401) - [Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit)
 * [2026-12-23, 14:57:47](https://news.ycombinator.com/item?id=51023937) - [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
+* [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 * [2026-12-23, 14:52:28](https://news.ycombinator.com/item?id=51023871) - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
 * [2026-12-23, 14:42:01](https://news.ycombinator.com/item?id=51023701) - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 * [2026-12-23, 14:40:50](https://news.ycombinator.com/item?id=51023688) - [Mark Cuban's $150-a-month primary care proposal](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G)

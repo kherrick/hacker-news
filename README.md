@@ -23,13 +23,13 @@
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-25, 20:55:43](https://news.ycombinator.com/item?id=51053815) - [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/)
 * [2026-12-25, 19:02:26](https://news.ycombinator.com/item?id=51052680) - [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)
-* [2026-12-25, 08:42:21](https://news.ycombinator.com/item?id=51047491) - [Rethinking the Linux desktop as a terminal multiplexer](https://ratspace.io/)
 * [2026-12-24, 12:03:17](https://news.ycombinator.com/item?id=51036435) - [Kioxia develops firmware-based SSD recovery for radiation errors in orbit](https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/)
 * [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-24, 06:35:52](https://news.ycombinator.com/item?id=51034145) - [Varifocal liquid lens slims and speeds photography optics](https://newatlas.com/photography/flat-liquid-lens-nanoparticles/)
 * [2026-12-24, 05:09:37](https://news.ycombinator.com/item?id=51033495) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
 * [2026-12-23, 18:42:58](https://news.ycombinator.com/item?id=51027089) - [Experimental Rust verifier for the SHRINCS signature scheme](https://github.com/yuvadm/shrincs)
+* [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
 
