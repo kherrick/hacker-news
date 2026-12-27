@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 20:32:02](https://news.ycombinator.com/item?id=51077889) - [The smallest MNIST classifier (95% in 154 bytes, weights included)](https://twitter.com/MilesCranmer/status/2137236204248764563)
 * [2026-12-27, 19:34:00](https://news.ycombinator.com/item?id=51077295) - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
 * [2026-12-27, 19:28:49](https://news.ycombinator.com/item?id=51077249) - [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
 * [2026-12-27, 19:02:55](https://news.ycombinator.com/item?id=51076992) - [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
@@ -16,7 +17,6 @@
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the world’s most wanted men, so he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
-* [2026-12-27, 10:10:21](https://news.ycombinator.com/item?id=51072320) - [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
 * [2026-12-27, 09:16:39](https://news.ycombinator.com/item?id=51072023) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
