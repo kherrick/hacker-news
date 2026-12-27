@@ -221,22 +221,22 @@
   ],
   [
     [
-      "2026-12-25, 19:02:26",
-      "https://news.ycombinator.com/item?id=51052680"
-    ],
-    [
-      "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "https://github.com/bazelbuild/bazel/issues/32824"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 12:03:17",
       "https://news.ycombinator.com/item?id=51036435"
     ],
     [
       "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
       "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 10:27:21",
+      "https://news.ycombinator.com/item?id=51035710"
+    ],
+    [
+      "I spent 4 days trying to fake a human mouse",
+      "https://sylvestre.dev/blog/human-mouse-movement"
     ]
   ],
   [
