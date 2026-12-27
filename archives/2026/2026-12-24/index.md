@@ -25,6 +25,7 @@
 * [2026-12-24, 15:57:28](https://news.ycombinator.com/item?id=51039187) - [MGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 * [2026-12-24, 14:10:34](https://news.ycombinator.com/item?id=51037898) - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+* [2026-12-24, 13:34:21](https://news.ycombinator.com/item?id=51037440) - [I Used to Place Every Brick](https://zacksiri.dev/posts/i-used-to-place-every-brick/)
 * [2026-12-24, 13:33:24](https://news.ycombinator.com/item?id=51037432) - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
 * [2026-12-24, 13:12:45](https://news.ycombinator.com/item?id=51037202) - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 * [2026-12-24, 12:47:51](https://news.ycombinator.com/item?id=51036911) - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
