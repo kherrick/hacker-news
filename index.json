@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-27, 11:10:56",
+      "https://news.ycombinator.com/item?id=51072633"
+    ],
+    [
+      "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "https://eprint.iacr.org/2026/3595"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 10:13:54",
       "https://news.ycombinator.com/item?id=51072336"
     ],
@@ -157,16 +167,6 @@
     [
       "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 17:35:31",
-      "https://news.ycombinator.com/item?id=51063954"
-    ],
-    [
-      "Proxmox VE flaw lets container console users run commands as root on the host",
-      "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
     ]
   ],
   [
