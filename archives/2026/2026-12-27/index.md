@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 07:32:47](https://news.ycombinator.com/item?id=51071424) - [OpenAI proves the non-rank part of BSD as well](https://github.com/openai/math/blob/main/CONTENTS.md)
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 * [2026-12-27, 06:47:44](https://news.ycombinator.com/item?id=51071138) - [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
 * [2026-12-27, 05:12:31](https://news.ycombinator.com/item?id=51070619) - [Europe builds world-class EVs – but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
