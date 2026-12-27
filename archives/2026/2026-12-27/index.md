@@ -7,6 +7,7 @@
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the World's most wanted men. So he bought a west African country](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+* [2026-12-27, 10:10:21](https://news.ycombinator.com/item?id=51072320) - [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
 * [2026-12-27, 09:53:54](https://news.ycombinator.com/item?id=51072218) - [Show HN: OpenSurgery – practice surgery in your browser](https://www.opensurgery.com)
 * [2026-12-27, 09:16:39](https://news.ycombinator.com/item?id=51072023) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
 * [2026-12-27, 09:00:01](https://news.ycombinator.com/item?id=51071910) - [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)

@@ -3,6 +3,7 @@
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the World's most wanted men. So he bought a west African country](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+* [2026-12-27, 10:10:21](https://news.ycombinator.com/item?id=51072320) - [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
 * [2026-12-27, 09:16:39](https://news.ycombinator.com/item?id=51072023) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 * [2026-12-27, 06:47:44](https://news.ycombinator.com/item?id=51071138) - [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
@@ -27,7 +28,6 @@
 * [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-24, 07:08:17](https://news.ycombinator.com/item?id=51034370) - [Unraveling the Iridescence of Bird Feathers](https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/)
 * [2026-12-24, 05:09:37](https://news.ycombinator.com/item?id=51033495) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
-* [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
 * [2026-12-23, 18:42:58](https://news.ycombinator.com/item?id=51027089) - [Experimental Rust verifier for the SHRINCS signature scheme](https://github.com/yuvadm/shrincs)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
