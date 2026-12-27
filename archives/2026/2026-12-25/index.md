@@ -48,6 +48,7 @@
 * [2026-12-25, 15:44:32](https://news.ycombinator.com/item?id=51050613) - [Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out](https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 15:27:18](https://news.ycombinator.com/item?id=51050450) - [Show HN: Pinterest for Sideprojects](https://hacklab.so)
+* [2026-12-25, 15:25:04](https://news.ycombinator.com/item?id=51050428) - [MASS: Music Assistant Shelf Selector](https://beyondtheveg.co.uk/mass/)
 * [2026-12-25, 15:19:36](https://news.ycombinator.com/item?id=51050386) - [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386)
 * [2026-12-25, 14:59:14](https://news.ycombinator.com/item?id=51050198) - [The Grug Brained AI-Developer: An LLM Appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 14:59:10](https://news.ycombinator.com/item?id=51050196) - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)

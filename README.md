@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-27, 23:05:55](https://news.ycombinator.com/item?id=51079241) - [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
+* [2026-12-27, 22:34:42](https://news.ycombinator.com/item?id=51078967) - [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/)
 * [2026-12-27, 21:31:43](https://news.ycombinator.com/item?id=51078422) - [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
 * [2026-12-27, 21:24:28](https://news.ycombinator.com/item?id=51078365) - [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
 * [2026-12-27, 19:34:00](https://news.ycombinator.com/item?id=51077295) - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
@@ -22,14 +23,13 @@
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
-* [2026-12-26, 06:02:44](https://news.ycombinator.com/item?id=51057916) - [Chinese Puzzle Ball](https://en.wikipedia.org/wiki/Chinese_puzzle_ball)
+* [2026-12-25, 15:25:04](https://news.ycombinator.com/item?id=51050428) - [MASS: Music Assistant Shelf Selector](https://beyondtheveg.co.uk/mass/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
 * [2026-12-24, 21:23:17](https://news.ycombinator.com/item?id=51042938) - [Frequency Modulation Synthesis](https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/)
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 * [2026-12-23, 15:53:17](https://news.ycombinator.com/item?id=51024725) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
-* [2026-12-23, 05:39:38](https://news.ycombinator.com/item?id=51018813) - [The Vindication of Ernst Mach?](https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us)
 
 ## [Archives](archives/index.md)
 
