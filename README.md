@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 02:48:26](https://news.ycombinator.com/item?id=51069669) - [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)
 * [2026-12-27, 02:35:48](https://news.ycombinator.com/item?id=51069573) - [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
 * [2026-12-27, 02:28:47](https://news.ycombinator.com/item?id=51069516) - [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
@@ -29,7 +30,6 @@
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
 * [2026-12-24, 02:10:35](https://news.ycombinator.com/item?id=51032086) - [Chia Amisola: There Are No Gardens on the Internet](https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet)
 * [2026-12-23, 17:18:05](https://news.ycombinator.com/item?id=51025944) - [Why milk comes in bags in parts of Canada (2020)](https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420)
-* [2026-12-23, 16:02:12](https://news.ycombinator.com/item?id=51024835) - [Midnight in Hanoi](https://vincecoppola.substack.com/p/midnight-in-hanoi)
 
 ## [Archives](archives/index.md)
 
