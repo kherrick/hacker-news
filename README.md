@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 14:08:15](https://news.ycombinator.com/item?id=51073954) - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
 * [2026-12-27, 12:48:39](https://news.ycombinator.com/item?id=51073273) - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
 * [2026-12-27, 12:42:29](https://news.ycombinator.com/item?id=51073219) - [Why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
 * [2026-12-27, 12:36:53](https://news.ycombinator.com/item?id=51073170) - [\"Goodbye, World \" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
@@ -14,8 +15,6 @@
 * [2026-12-27, 04:36:46](https://news.ycombinator.com/item?id=51070392) - [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
-* [2026-12-26, 21:54:54](https://news.ycombinator.com/item?id=51067212) - [State of Obsidian 2026](https://obsidian.md/2026/)
-* [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 * [2026-12-26, 20:44:20](https://news.ycombinator.com/item?id=51066416) - [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 16:54:35](https://news.ycombinator.com/item?id=51063422) - [Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)
@@ -25,6 +24,7 @@
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-25, 07:53:13](https://news.ycombinator.com/item?id=51047217) - [Verified optimization for Doppio, a Lean proof checker](https://leanprover.github.io/doppio/)
 * [2026-12-25, 00:23:52](https://news.ycombinator.com/item?id=51044613) - [ClassicTraffic – traffic camera timelapses from across the United States](https://classictraffic.fyi/)
+* [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 * [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-24, 07:08:17](https://news.ycombinator.com/item?id=51034370) - [Unraveling the Iridescence of Bird Feathers](https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/)

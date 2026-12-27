@@ -29,6 +29,7 @@
 * [2026-12-24, 13:33:24](https://news.ycombinator.com/item?id=51037432) - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
 * [2026-12-24, 13:12:45](https://news.ycombinator.com/item?id=51037202) - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 * [2026-12-24, 12:47:51](https://news.ycombinator.com/item?id=51036911) - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
+* [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 12:13:57](https://news.ycombinator.com/item?id=51036536) - [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf)
 * [2026-12-24, 12:03:17](https://news.ycombinator.com/item?id=51036435) - [Kioxia develops firmware-based SSD recovery for radiation errors in orbit](https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/)
 * [2026-12-24, 11:45:46](https://news.ycombinator.com/item?id=51036267) - [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
