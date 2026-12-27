@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-26, 23:50:13",
-      "https://news.ycombinator.com/item?id=51068337"
-    ],
-    [
-      "Made a tiny hosting and mail panel for 256-512MB VPS boxes",
-      "https://github.com/goigarg/shivpanel"
-    ]
-  ],
-  [
-    [
       "2026-12-26, 23:38:35",
       "https://news.ycombinator.com/item?id=51068225"
     ],
@@ -117,6 +107,16 @@
     [
       "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 15:33:02",
+      "https://news.ycombinator.com/item?id=51062162"
+    ],
+    [
+      "If using Opus 5.6, check your projects and skills with a different provider",
+      "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
     ]
   ],
   [
@@ -261,22 +261,22 @@
   ],
   [
     [
+      "2026-12-25, 08:42:21",
+      "https://news.ycombinator.com/item?id=51047491"
+    ],
+    [
+      "Rethinking the Linux desktop as a terminal multiplexer",
+      "https://ratspace.io/"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 04:02:39",
       "https://news.ycombinator.com/item?id=51045989"
     ],
     [
       "Scheme Index (R7RS Large and SRFIs)",
       "https://scheme-index.aartaka.me/r7rs_all.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 04:28:16",
-      "https://news.ycombinator.com/item?id=51033195"
-    ],
-    [
-      "Along the River Run",
-      "https://theamericanscholar.org/along-the-river-run/"
     ]
   ],
   [
