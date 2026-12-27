@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 23:05:55](https://news.ycombinator.com/item?id=51079241) - [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
 * [2026-12-27, 22:34:42](https://news.ycombinator.com/item?id=51078967) - [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/)
 * [2026-12-27, 21:31:43](https://news.ycombinator.com/item?id=51078422) - [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
 * [2026-12-27, 21:24:28](https://news.ycombinator.com/item?id=51078365) - [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
