@@ -73,6 +73,7 @@
 * [2026-12-25, 11:12:12](https://news.ycombinator.com/item?id=51048325) - [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
 * [2026-12-25, 10:52:14](https://news.ycombinator.com/item?id=51048204) - [A V.92 software modem that connects to real modems, plus the BBS](https://github.com/D-Modem)
 * [2026-12-25, 09:12:35](https://news.ycombinator.com/item?id=51047663) - [C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)
+* [2026-12-25, 08:42:21](https://news.ycombinator.com/item?id=51047491) - [Rethinking the Linux desktop as a terminal multiplexer](https://ratspace.io/)
 * [2026-12-25, 08:33:49](https://news.ycombinator.com/item?id=51047450) - [You Are in a Simulation](https://simulation.segfaulte.com/)
 * [2026-12-25, 07:01:20](https://news.ycombinator.com/item?id=51046929) - [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 * [2026-12-25, 06:44:12](https://news.ycombinator.com/item?id=51046821) - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
