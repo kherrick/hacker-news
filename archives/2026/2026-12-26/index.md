@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 23:38:35](https://news.ycombinator.com/item?id=51068225) - [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
 * [2026-12-26, 23:19:56](https://news.ycombinator.com/item?id=51068052) - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
 * [2026-12-26, 22:49:13](https://news.ycombinator.com/item?id=51067754) - [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)
 * [2026-12-26, 22:31:58](https://news.ycombinator.com/item?id=51067587) - [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587)

@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-26, 23:38:35](https://news.ycombinator.com/item?id=51068225) - [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
 * [2026-12-26, 23:19:56](https://news.ycombinator.com/item?id=51068052) - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-* [2026-12-26, 22:31:58](https://news.ycombinator.com/item?id=51067587) - [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587)
+* [2026-12-26, 21:54:54](https://news.ycombinator.com/item?id=51067212) - [State of Obsidian 2026](https://obsidian.md/2026/)
 * [2026-12-26, 21:38:21](https://news.ycombinator.com/item?id=51067022) - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 * [2026-12-26, 21:18:28](https://news.ycombinator.com/item?id=51066798) - [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 * [2026-12-26, 21:03:07](https://news.ycombinator.com/item?id=51066633) - [Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)
@@ -13,7 +14,6 @@
 * [2026-12-26, 15:33:02](https://news.ycombinator.com/item?id=51062162) - [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
 * [2026-12-26, 15:10:46](https://news.ycombinator.com/item?id=51061881) - [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
 * [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
-* [2026-12-26, 14:28:07](https://news.ycombinator.com/item?id=51061402) - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
 * [2026-12-26, 13:08:10](https://news.ycombinator.com/item?id=51060641) - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 * [2026-12-26, 11:10:31](https://news.ycombinator.com/item?id=51059804) - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
 * [2026-12-26, 10:52:03](https://news.ycombinator.com/item?id=51059688) - [Logic Theorist](https://en.wikipedia.org/wiki/Logic_Theorist)
