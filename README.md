@@ -4,7 +4,6 @@
 * [2026-12-27, 06:47:44](https://news.ycombinator.com/item?id=51071138) - [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
 * [2026-12-27, 04:46:00](https://news.ycombinator.com/item?id=51070459) - [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
 * [2026-12-27, 04:36:46](https://news.ycombinator.com/item?id=51070392) - [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
-* [2026-12-27, 04:25:33](https://news.ycombinator.com/item?id=51070318) - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
 * [2026-12-27, 04:16:32](https://news.ycombinator.com/item?id=51070257) - [OSAI Defense](https://osaidefense.org/)
 * [2026-12-27, 04:11:48](https://news.ycombinator.com/item?id=51070233) - [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
@@ -24,12 +23,13 @@
 * [2026-12-26, 06:07:48](https://news.ycombinator.com/item?id=51057952) - [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-25, 20:55:43](https://news.ycombinator.com/item?id=51053815) - [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/)
-* [2026-12-25, 08:42:21](https://news.ycombinator.com/item?id=51047491) - [Rethinking the Linux desktop as a terminal multiplexer](https://ratspace.io/)
+* [2026-12-25, 19:02:26](https://news.ycombinator.com/item?id=51052680) - [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)
 * [2026-12-24, 12:03:17](https://news.ycombinator.com/item?id=51036435) - [Kioxia develops firmware-based SSD recovery for radiation errors in orbit](https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/)
 * [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
 * [2026-12-24, 06:35:52](https://news.ycombinator.com/item?id=51034145) - [Varifocal liquid lens slims and speeds photography optics](https://newatlas.com/photography/flat-liquid-lens-nanoparticles/)
 * [2026-12-24, 05:09:37](https://news.ycombinator.com/item?id=51033495) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
+* [2026-12-23, 18:42:58](https://news.ycombinator.com/item?id=51027089) - [Experimental Rust verifier for the SHRINCS signature scheme](https://github.com/yuvadm/shrincs)
 
 ## [Archives](archives/index.md)
 
