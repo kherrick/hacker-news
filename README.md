@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-27, 15:01:07](https://news.ycombinator.com/item?id=51074534) - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+* [2026-12-27, 14:29:52](https://news.ycombinator.com/item?id=51074176) - [Rust's LLM policy doesn't work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
 * [2026-12-27, 14:08:15](https://news.ycombinator.com/item?id=51073954) - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
 * [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 * [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
@@ -19,7 +20,6 @@
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 16:54:35](https://news.ycombinator.com/item?id=51063422) - [Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)
 * [2026-12-26, 16:19:19](https://news.ycombinator.com/item?id=51062875) - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-* [2026-12-26, 14:51:39](https://news.ycombinator.com/item?id=51061657) - [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
 * [2026-12-26, 00:31:37](https://news.ycombinator.com/item?id=51055663) - [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
 * [2026-12-25, 07:53:13](https://news.ycombinator.com/item?id=51047217) - [Verified optimization for Doppio, a Lean proof checker](https://leanprover.github.io/doppio/)
 * [2026-12-25, 00:23:52](https://news.ycombinator.com/item?id=51044613) - [ClassicTraffic – traffic camera timelapses from across the United States](https://classictraffic.fyi/)
