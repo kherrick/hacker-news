@@ -1,22 +1,22 @@
 [
   [
     [
+      "2026-12-27, 01:59:18",
+      "https://news.ycombinator.com/item?id=51069310"
+    ],
+    [
+      "Is by humans, for humans and about humans – statement of purpose",
+      "https://sic.pm/about/purpose/"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 00:26:40",
       "https://news.ycombinator.com/item?id=51068653"
     ],
     [
       "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
       "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 23:38:35",
-      "https://news.ycombinator.com/item?id=51068225"
-    ],
-    [
-      "US bill would require identity checks to download certain AI models",
-      "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
     ]
   ],
   [
@@ -81,12 +81,32 @@
   ],
   [
     [
+      "2026-12-26, 20:01:22",
+      "https://news.ycombinator.com/item?id=51065904"
+    ],
+    [
+      "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 17:35:31",
       "https://news.ycombinator.com/item?id=51063954"
     ],
     [
       "Proxmox VE flaw lets container console users run commands as root on the host",
       "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 16:48:44",
+      "https://news.ycombinator.com/item?id=51063338"
+    ],
+    [
+      "My blog does not have DNSSEC any more",
+      "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
     ]
   ],
   [
@@ -101,12 +121,12 @@
   ],
   [
     [
-      "2026-12-26, 15:33:02",
-      "https://news.ycombinator.com/item?id=51062162"
+      "2026-12-26, 16:00:24",
+      "https://news.ycombinator.com/item?id=51062572"
     ],
     [
-      "If using Opus 5.6, check your projects and skills with a different provider",
-      "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      "How BART Works",
+      "https://gaissmai.github.io/bart/"
     ]
   ],
   [
@@ -131,42 +151,22 @@
   ],
   [
     [
+      "2026-12-26, 13:31:03",
+      "https://news.ycombinator.com/item?id=51060847"
+    ],
+    [
+      "Publishing Git repos with a static site generator",
+      "https://alexwlchan.net/2026/static-git/"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 13:08:10",
       "https://news.ycombinator.com/item?id=51060641"
     ],
     [
       "Simpler, Faster, Alternative to Nix",
       "https://namios.dev/#"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 11:10:31",
-      "https://news.ycombinator.com/item?id=51059804"
-    ],
-    [
-      "London's facial recognition cameras blur the lines between security and privacy",
-      "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 10:52:03",
-      "https://news.ycombinator.com/item?id=51059688"
-    ],
-    [
-      "Logic Theorist",
-      "https://en.wikipedia.org/wiki/Logic_Theorist"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 10:26:18",
-      "https://news.ycombinator.com/item?id=51059526"
-    ],
-    [
-      "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "https://github.com/MaxGramser/homeassistant_espscreen"
     ]
   ],
   [
@@ -197,6 +197,16 @@
     [
       "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 01:35:21",
+      "https://news.ycombinator.com/item?id=51056205"
+    ],
+    [
+      "Static site hosting, only slightly overengineered",
+      "https://overengineer.dev/blog/2026/12/26/static-site-hosting/"
     ]
   ],
   [
@@ -261,32 +271,22 @@
   ],
   [
     [
-      "2026-12-25, 04:02:39",
-      "https://news.ycombinator.com/item?id=51045989"
-    ],
-    [
-      "Scheme Index (R7RS Large and SRFIs)",
-      "https://scheme-index.aartaka.me/r7rs_all.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 04:28:16",
-      "https://news.ycombinator.com/item?id=51033195"
-    ],
-    [
-      "Along the River Run",
-      "https://theamericanscholar.org/along-the-river-run/"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 02:53:05",
       "https://news.ycombinator.com/item?id=51032454"
     ],
     [
       "We Built the Saturn V",
       "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 02:10:35",
+      "https://news.ycombinator.com/item?id=51032086"
+    ],
+    [
+      "Chia Amisola: There Are No Gardens on the Internet",
+      "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet"
     ]
   ],
   [
