@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-27, 09:53:54](https://news.ycombinator.com/item?id=51072218) - [Show HN: OpenSurgery – practice surgery in your browser](https://www.opensurgery.com)
 * [2026-12-27, 09:16:39](https://news.ycombinator.com/item?id=51072023) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
 * [2026-12-27, 09:00:01](https://news.ycombinator.com/item?id=51071910) - [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)

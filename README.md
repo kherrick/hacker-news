@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-27, 09:53:54](https://news.ycombinator.com/item?id=51072218) - [Show HN: OpenSurgery – practice surgery in your browser](https://www.opensurgery.com)
 * [2026-12-27, 09:16:39](https://news.ycombinator.com/item?id=51072023) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
 * [2026-12-27, 09:00:01](https://news.ycombinator.com/item?id=51071910) - [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)
@@ -26,7 +27,6 @@
 * [2026-12-24, 12:03:17](https://news.ycombinator.com/item?id=51036435) - [Kioxia develops firmware-based SSD recovery for radiation errors in orbit](https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 * [2026-12-24, 09:07:27](https://news.ycombinator.com/item?id=51035138) - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)
-* [2026-12-24, 06:35:52](https://news.ycombinator.com/item?id=51034145) - [Varifocal liquid lens slims and speeds photography optics](https://newatlas.com/photography/flat-liquid-lens-nanoparticles/)
 * [2026-12-24, 05:09:37](https://news.ycombinator.com/item?id=51033495) - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 * [2026-12-23, 18:42:58](https://news.ycombinator.com/item?id=51027089) - [Experimental Rust verifier for the SHRINCS signature scheme](https://github.com/yuvadm/shrincs)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [\"I Built a Camera Lens That Works Like the Human Eye\" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
