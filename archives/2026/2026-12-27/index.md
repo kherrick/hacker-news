@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 16:58:30](https://news.ycombinator.com/item?id=51075782) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 * [2026-12-27, 16:51:00](https://news.ycombinator.com/item?id=51075712) - [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:26](https://news.ycombinator.com/item?id=51075346) - [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
 * [2026-12-27, 15:05:27](https://news.ycombinator.com/item?id=51074580) - [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
