@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 15:05:27](https://news.ycombinator.com/item?id=51074580) - [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
 * [2026-12-27, 15:01:07](https://news.ycombinator.com/item?id=51074534) - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 * [2026-12-27, 14:29:52](https://news.ycombinator.com/item?id=51074176) - [Rust's LLM policy doesn't work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
 * [2026-12-27, 14:08:15](https://news.ycombinator.com/item?id=51073954) - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
