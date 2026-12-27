@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-27, 19:38:08](https://news.ycombinator.com/item?id=51077345) - [The Fred Fish Disks: How Amiga Software Really Spread](https://philreichert.org/read/0254-fred-fish-public-domain-ecosystem.html)
 * [2026-12-27, 19:34:00](https://news.ycombinator.com/item?id=51077295) - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
 * [2026-12-27, 19:28:49](https://news.ycombinator.com/item?id=51077249) - [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
 * [2026-12-27, 19:18:59](https://news.ycombinator.com/item?id=51077159) - [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027)
@@ -23,6 +22,7 @@
 * [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
+* [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 12:00:17](https://news.ycombinator.com/item?id=51036405) - [How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)

@@ -88,6 +88,7 @@
 * [2026-12-25, 03:05:17](https://news.ycombinator.com/item?id=51045657) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [2026-12-25, 02:58:54](https://news.ycombinator.com/item?id=51045612) - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
 * [2026-12-25, 02:49:27](https://news.ycombinator.com/item?id=51045551) - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
+* [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
 * [2026-12-25, 01:04:56](https://news.ycombinator.com/item?id=51044928) - [Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
 * [2026-12-25, 00:23:52](https://news.ycombinator.com/item?id=51044613) - [ClassicTraffic – traffic camera timelapses from across the United States](https://classictraffic.fyi/)
 * [2026-12-25, 00:18:36](https://news.ycombinator.com/item?id=51044577) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51044577)
