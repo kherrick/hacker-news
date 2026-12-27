@@ -51,6 +51,7 @@
 * [2026-12-24, 03:58:11](https://news.ycombinator.com/item?id=51032936) - [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
 * [2026-12-24, 02:53:05](https://news.ycombinator.com/item?id=51032454) - [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)
 * [2026-12-24, 02:13:48](https://news.ycombinator.com/item?id=51032133) - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+* [2026-12-24, 02:10:35](https://news.ycombinator.com/item?id=51032086) - [Chia Amisola: There Are No Gardens on the Internet](https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet)
 * [2026-12-24, 01:38:28](https://news.ycombinator.com/item?id=51031812) - [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
 * [2026-12-24, 00:50:46](https://news.ycombinator.com/item?id=51031398) - [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
 * [2026-12-24, 00:49:37](https://news.ycombinator.com/item?id=51031390) - [Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF)
