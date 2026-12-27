@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-27, 15:01:07",
+      "https://news.ycombinator.com/item?id=51074534"
+    ],
+    [
+      "Dedicated Cryptanalysis Safeguards for Gemini",
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 14:08:15",
       "https://news.ycombinator.com/item?id=51073954"
     ],
@@ -141,16 +151,6 @@
   ],
   [
     [
-      "2026-12-26, 21:18:28",
-      "https://news.ycombinator.com/item?id=51066798"
-    ],
-    [
-      "Is buffer overflow detection already clean in Qwen3-32B?",
-      "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
-    ]
-  ],
-  [
-    [
       "2026-12-26, 20:44:20",
       "https://news.ycombinator.com/item?id=51066416"
     ],
@@ -201,16 +201,6 @@
   ],
   [
     [
-      "2026-12-26, 06:07:48",
-      "https://news.ycombinator.com/item?id=51057952"
-    ],
-    [
-      "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
-    ]
-  ],
-  [
-    [
       "2026-12-26, 00:31:37",
       "https://news.ycombinator.com/item?id=51055663"
     ],
@@ -247,6 +237,16 @@
     [
       "Tailremote, a WebRTC desktop streaming that fits on a floppy",
       "https://github.com/LewisOrton/tailremote"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 12:00:17",
+      "https://news.ycombinator.com/item?id=51036405"
+    ],
+    [
+      "How Does the P-85 EPiano2 Bark?",
+      "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark"
     ]
   ],
   [
