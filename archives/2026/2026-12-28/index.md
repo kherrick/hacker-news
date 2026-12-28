@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 12:43:26](https://news.ycombinator.com/item?id=51086720) - [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
 * [2026-12-28, 12:39:41](https://news.ycombinator.com/item?id=51086663) - [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
 * [2026-12-28, 11:09:37](https://news.ycombinator.com/item?id=51085572) - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
 * [2026-12-28, 11:07:42](https://news.ycombinator.com/item?id=51085553) - [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
