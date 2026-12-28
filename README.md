@@ -2,11 +2,11 @@
 
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
 * [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
+* [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 19:36:56](https://news.ycombinator.com/item?id=51092939) - [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
 * [2026-12-28, 19:28:44](https://news.ycombinator.com/item?id=51092820) - [Tell HN: I am still not convinced](https://news.ycombinator.com/item?id=51092820)
-* [2026-12-28, 18:28:15](https://news.ycombinator.com/item?id=51091911) - [Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks](https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z)
 * [2026-12-28, 18:07:30](https://news.ycombinator.com/item?id=51091554) - [Chemical from car tires might disrupt human brain cells and promote dementia](https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/)
 * [2026-12-28, 18:06:20](https://news.ycombinator.com/item?id=51091536) - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 * [2026-12-28, 17:03:47](https://news.ycombinator.com/item?id=51090522) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
