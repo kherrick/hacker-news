@@ -2,7 +2,6 @@
 
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 * [2026-12-28, 03:23:34](https://news.ycombinator.com/item?id=51081274) - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
-* [2026-12-28, 03:00:08](https://news.ycombinator.com/item?id=51081082) - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 * [2026-12-28, 02:42:00](https://news.ycombinator.com/item?id=51080911) - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
@@ -29,6 +28,7 @@
 * [2026-12-26, 07:25:32](https://news.ycombinator.com/item?id=51058395) - [The Fate of Classics](https://acoup.blog/2026/12/04/collections-the-fate-of-classics/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
 * [2026-12-24, 21:23:55](https://news.ycombinator.com/item?id=51042946) - [The Art and Architecture of the Temporary Barricade (2016)](https://placesjournal.org/article/architecture-of-barricades/)
+* [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [I built a camera lens that works like the human eye [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
