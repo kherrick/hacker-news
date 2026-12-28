@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-28, 17:23:58](https://news.ycombinator.com/item?id=51090817) - [Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba](https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w)
 * [2026-12-28, 17:03:47](https://news.ycombinator.com/item?id=51090522) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
 * [2026-12-28, 17:00:54](https://news.ycombinator.com/item?id=51090466) - [Major Breach of Ansible's Official Registry](https://lava.security/blog/ansible-galaxy-compromise)
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
@@ -16,8 +15,8 @@
 * [2026-12-28, 11:09:37](https://news.ycombinator.com/item?id=51085572) - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
 * [2026-12-28, 10:30:31](https://news.ycombinator.com/item?id=51085152) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 * [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
-* [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [U.S. has launched military strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
+* [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
@@ -29,6 +28,7 @@
 * [2026-12-26, 16:54:35](https://news.ycombinator.com/item?id=51063422) - [Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)
 * [2026-12-25, 23:54:59](https://news.ycombinator.com/item?id=51055323) - [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
+* [2026-12-24, 19:00:05](https://news.ycombinator.com/item?id=51041372) - [Using Codex for echolocation on a Pixel 8](https://corlin.io/echo-orbit)
 * [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
 ## [Archives](archives/index.md)
