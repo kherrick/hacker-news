@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 * [2026-12-28, 12:43:26](https://news.ycombinator.com/item?id=51086720) - [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
 * [2026-12-28, 12:39:41](https://news.ycombinator.com/item?id=51086663) - [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
@@ -28,7 +29,6 @@
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-24, 19:00:05](https://news.ycombinator.com/item?id=51041372) - [Using Codex for echolocation on a Pixel 8](https://corlin.io/echo-orbit)
-* [2026-12-24, 15:21:47](https://news.ycombinator.com/item?id=51038736) - [My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle](https://fabian-kuebler.com/posts/ambitious-christmas-present/)
 * [2026-12-23, 18:38:31](https://news.ycombinator.com/item?id=51027024) - [A 3.7B-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
 
 ## [Archives](archives/index.md)
