@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
+* [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 19:36:56](https://news.ycombinator.com/item?id=51092939) - [Blood, sweat, and beers: Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
 * [2026-12-28, 19:28:44](https://news.ycombinator.com/item?id=51092820) - [I am still not convinced](https://news.ycombinator.com/item?id=51092820)
@@ -15,7 +16,6 @@
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 * [2026-12-28, 12:43:26](https://news.ycombinator.com/item?id=51086720) - [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
-* [2026-12-28, 12:39:41](https://news.ycombinator.com/item?id=51086663) - [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
 * [2026-12-28, 12:36:17](https://news.ycombinator.com/item?id=51086611) - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
 * [2026-12-28, 11:09:37](https://news.ycombinator.com/item?id=51085572) - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
 * [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
