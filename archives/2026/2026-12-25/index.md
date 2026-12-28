@@ -47,6 +47,7 @@
 * [2026-12-25, 15:56:49](https://news.ycombinator.com/item?id=51050732) - [$200 Snapdragon C (ARM) Laptop 4GB/128GB](https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409)
 * [2026-12-25, 15:49:54](https://news.ycombinator.com/item?id=51050669) - [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
 * [2026-12-25, 15:44:32](https://news.ycombinator.com/item?id=51050613) - [Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out](https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/)
+* [2026-12-25, 15:34:32](https://news.ycombinator.com/item?id=51050531) - [Got a New Phone? Here's How to Melt Your Old One with Thermite](https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/)
 * [2026-12-25, 15:34:21](https://news.ycombinator.com/item?id=51050528) - [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
 * [2026-12-25, 15:27:18](https://news.ycombinator.com/item?id=51050450) - [Show HN: Pinterest for Sideprojects](https://hacklab.so)
 * [2026-12-25, 15:25:04](https://news.ycombinator.com/item?id=51050428) - [MASS: Music Assistant Shelf Selector](https://beyondtheveg.co.uk/mass/)
