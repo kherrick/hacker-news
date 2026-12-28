@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 21:22:32](https://news.ycombinator.com/item?id=51094527) - [Federal law enforcement is trying to unmask anonymous online critics of ICE](https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media)
 * [2026-12-28, 20:39:24](https://news.ycombinator.com/item?id=51093891) - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:38](https://news.ycombinator.com/item?id=51093845) - [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
@@ -25,7 +26,6 @@
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
-* [2026-12-26, 21:24:07](https://news.ycombinator.com/item?id=51066865) - [R12288 Coordinates to Die (From the Antikythera Journal)](https://coordinates.antikythera.org/)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
 * [2026-12-26, 14:57:17](https://news.ycombinator.com/item?id=51061716) - [Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf)
 * [2026-12-25, 23:54:59](https://news.ycombinator.com/item?id=51055323) - [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 21:22:32](https://news.ycombinator.com/item?id=51094527) - [Federal law enforcement is trying to unmask anonymous online critics of ICE](https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media)
 * [2026-12-28, 20:39:24](https://news.ycombinator.com/item?id=51093891) - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:38](https://news.ycombinator.com/item?id=51093845) - [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
