@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US Launches Strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
 * [2026-12-28, 07:38:47](https://news.ycombinator.com/item?id=51083345) - [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
 * [2026-12-28, 05:26:04](https://news.ycombinator.com/item?id=51082303) - [Ask HN: What does AI 2.0 look like?](https://news.ycombinator.com/item?id=51082303)

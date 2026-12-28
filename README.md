@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US Launches Strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
+* [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
 * [2026-12-28, 07:38:47](https://news.ycombinator.com/item?id=51083345) - [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
 * [2026-12-28, 04:39:26](https://news.ycombinator.com/item?id=51081936) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 03:57:44](https://news.ycombinator.com/item?id=51081568) - [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/)
