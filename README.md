@@ -28,7 +28,7 @@
 * [2026-12-26, 14:08:57](https://news.ycombinator.com/item?id=51061178) - [Ove-the-Air Computation Uses Interference to Crunch Data](https://spectrum.ieee.org/wireless-network-over-air-computation)
 * [2026-12-26, 07:25:32](https://news.ycombinator.com/item?id=51058395) - [The Fate of Classics](https://acoup.blog/2026/12/04/collections-the-fate-of-classics/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
-* [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
+* [2026-12-24, 12:51:29](https://news.ycombinator.com/item?id=51036952) - [DotMatrix: A coding font struck dot by dot](https://gissio.github.io/font_DotMatrix/)
 * [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [I built a camera lens that works like the human eye [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
