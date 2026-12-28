@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
 * [2026-12-28, 11:09:37](https://news.ycombinator.com/item?id=51085572) - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
+* [2026-12-28, 11:07:42](https://news.ycombinator.com/item?id=51085553) - [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 * [2026-12-28, 10:49:57](https://news.ycombinator.com/item?id=51085372) - [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
 * [2026-12-28, 10:30:31](https://news.ycombinator.com/item?id=51085152) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 * [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
