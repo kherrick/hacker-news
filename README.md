@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 16:19:28](https://news.ycombinator.com/item?id=51089836) - [Are the Pelicans Unique?](https://www.justindfuller.com/programming/are-the-pelicans-unique)
 * [2026-12-28, 15:43:25](https://news.ycombinator.com/item?id=51089303) - [Magic the Gathering and D&D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
@@ -23,7 +24,6 @@
 * [2026-12-28, 00:46:43](https://news.ycombinator.com/item?id=51079983) - [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
 * [2026-12-28, 00:32:13](https://news.ycombinator.com/item?id=51079885) - [Unbricking a Fiio Echo Mini](https://anarc.at/blog/2026-12-26-fiio-unbrick/)
 * [2026-12-27, 16:51:00](https://news.ycombinator.com/item?id=51075712) - [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
-* [2026-12-27, 15:02:38](https://news.ycombinator.com/item?id=51074546) - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 * [2026-12-25, 23:54:59](https://news.ycombinator.com/item?id=51055323) - [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-25, 15:44:31](https://news.ycombinator.com/item?id=51050612) - [Simulating audio effects with SPICE (2013)](https://hforsten.com/simulating-audio-effects-with-spice.html)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 16:19:28](https://news.ycombinator.com/item?id=51089836) - [Are the Pelicans Unique?](https://www.justindfuller.com/programming/are-the-pelicans-unique)
 * [2026-12-28, 15:43:25](https://news.ycombinator.com/item?id=51089303) - [Magic the Gathering and D&D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 15:18:27](https://news.ycombinator.com/item?id=51088919) - [Yann LeCun \"Give me one example where you think I was wrong.\"](https://yann.ml/)
