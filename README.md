@@ -1,7 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US Launches Strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
-* [2026-12-28, 04:52:40](https://news.ycombinator.com/item?id=51082059) - [Do we need a cloud for small software?](https://www.ycombinator.com/rfs#a-cloud-for-small-software)
+* [2026-12-28, 07:38:47](https://news.ycombinator.com/item?id=51083345) - [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
 * [2026-12-28, 04:39:26](https://news.ycombinator.com/item?id=51081936) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 03:57:44](https://news.ycombinator.com/item?id=51081568) - [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
@@ -28,8 +28,8 @@
 * [2026-12-26, 13:03:53](https://news.ycombinator.com/item?id=51060602) - [China's lab-grown diamond boom, fading demand squeeze global industry](https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/)
 * [2026-12-26, 07:25:32](https://news.ycombinator.com/item?id=51058395) - [The Fate of Classics](https://acoup.blog/2026/12/04/collections-the-fate-of-classics/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
-* [2026-12-24, 12:51:29](https://news.ycombinator.com/item?id=51036952) - [DotMatrix: A coding font struck dot by dot](https://gissio.github.io/font_DotMatrix/)
 * [2026-12-23, 18:38:31](https://news.ycombinator.com/item?id=51027024) - [A 3.7B-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
+* [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [I built a camera lens that works like the human eye [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
 
