@@ -28,7 +28,7 @@
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-25, 15:34:32](https://news.ycombinator.com/item?id=51050531) - [Got a New Phone? Here's How to Melt Your Old One with Thermite](https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
-* [2026-12-24, 15:21:47](https://news.ycombinator.com/item?id=51038736) - [My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle](https://fabian-kuebler.com/posts/ambitious-christmas-present/)
+* [2026-12-24, 19:00:05](https://news.ycombinator.com/item?id=51041372) - [Using Codex for echolocation on a Pixel 8](https://corlin.io/echo-orbit)
 * [2026-12-23, 18:38:31](https://news.ycombinator.com/item?id=51027024) - [A 3.7B-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
 
 ## [Archives](archives/index.md)
