@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 15:13:28](https://news.ycombinator.com/item?id=51088841) - [Why you can't get into big marathons anymore](https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/)
+* [2026-12-28, 14:20:26](https://news.ycombinator.com/item?id=51087972) - [How Much Did the US Strike on Cuba Cost?](https://www.thepricer.org/how-much-did-the-us-strike-on-cuba-cost/)
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:38:58](https://news.ycombinator.com/item?id=51087392) - [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
@@ -24,7 +25,6 @@
 * [2026-12-28, 00:19:36](https://news.ycombinator.com/item?id=51079804) - [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
 * [2026-12-27, 16:51:00](https://news.ycombinator.com/item?id=51075712) - [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 15:02:38](https://news.ycombinator.com/item?id=51074546) - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
-* [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-25, 15:44:31](https://news.ycombinator.com/item?id=51050612) - [Simulating audio effects with SPICE (2013)](https://hforsten.com/simulating-audio-effects-with-spice.html)
 * [2026-12-24, 19:00:05](https://news.ycombinator.com/item?id=51041372) - [Using Codex for echolocation on a Pixel 8](https://corlin.io/echo-orbit)

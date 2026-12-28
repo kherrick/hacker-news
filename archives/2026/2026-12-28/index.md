@@ -6,6 +6,7 @@
 
 * [2026-12-28, 15:13:28](https://news.ycombinator.com/item?id=51088841) - [Why you can't get into big marathons anymore](https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/)
 * [2026-12-28, 14:30:45](https://news.ycombinator.com/item?id=51088098) - [Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098)
+* [2026-12-28, 14:20:26](https://news.ycombinator.com/item?id=51087972) - [How Much Did the US Strike on Cuba Cost?](https://www.thepricer.org/how-much-did-the-us-strike-on-cuba-cost/)
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:38:58](https://news.ycombinator.com/item?id=51087392) - [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
 * [2026-12-28, 13:25:04](https://news.ycombinator.com/item?id=51087197) - [AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/)
