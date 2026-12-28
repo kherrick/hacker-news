@@ -9,6 +9,7 @@
 * [2026-12-24, 22:16:21](https://news.ycombinator.com/item?id=51043481) - [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)
 * [2026-12-24, 21:58:46](https://news.ycombinator.com/item?id=51043296) - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 * [2026-12-24, 21:42:31](https://news.ycombinator.com/item?id=51043148) - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
+* [2026-12-24, 21:23:55](https://news.ycombinator.com/item?id=51042946) - [The Art and Architecture of the Temporary Barricade (2016)](https://placesjournal.org/article/architecture-of-barricades/)
 * [2026-12-24, 21:23:17](https://news.ycombinator.com/item?id=51042938) - [Frequency Modulation Synthesis](https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/)
 * [2026-12-24, 21:21:53](https://news.ycombinator.com/item?id=51042923) - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
 * [2026-12-24, 20:57:56](https://news.ycombinator.com/item?id=51042691) - [A geometric investigation of lunar orientation](https://xnn.ch/research/lunar-orientation/)
