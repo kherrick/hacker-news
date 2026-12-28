@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+* [2026-12-28, 19:28:44](https://news.ycombinator.com/item?id=51092820) - [I am still not convinced](https://news.ycombinator.com/item?id=51092820)
 * [2026-12-28, 18:39:27](https://news.ycombinator.com/item?id=51092087) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-28, 18:28:15](https://news.ycombinator.com/item?id=51091911) - [Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks](https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z)
 * [2026-12-28, 18:07:30](https://news.ycombinator.com/item?id=51091554) - [Chemical from car tires might disrupt human brain cells and promote dementia](https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/)
@@ -24,7 +25,6 @@
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
 * [2026-12-28, 01:14:56](https://news.ycombinator.com/item?id=51080177) - [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
-* [2026-12-28, 00:32:13](https://news.ycombinator.com/item?id=51079885) - [Unbricking a Fiio Echo Mini](https://anarc.at/blog/2026-12-26-fiio-unbrick/)
 * [2026-12-26, 21:24:07](https://news.ycombinator.com/item?id=51066865) - [R12288 Coordinates to Die (From the Antikythera Journal)](https://coordinates.antikythera.org/)
 * [2026-12-26, 16:54:35](https://news.ycombinator.com/item?id=51063422) - [Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)
 * [2026-12-25, 23:54:59](https://news.ycombinator.com/item?id=51055323) - [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)
