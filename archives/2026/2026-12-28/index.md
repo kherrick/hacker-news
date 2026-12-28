@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 03:56:36](https://news.ycombinator.com/item?id=51081563) - [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://xxcancel.com/mgrczyk/status/2136614860826067238)
 * [2026-12-28, 03:23:34](https://news.ycombinator.com/item?id=51081274) - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
 * [2026-12-28, 03:17:33](https://news.ycombinator.com/item?id=51081228) - [Ask HN: Why don't tech workers have a strong union?](https://news.ycombinator.com/item?id=51081228)
 * [2026-12-28, 03:00:08](https://news.ycombinator.com/item?id=51081082) - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
@@ -11,6 +12,7 @@
 * [2026-12-28, 02:42:00](https://news.ycombinator.com/item?id=51080911) - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 * [2026-12-28, 02:37:09](https://news.ycombinator.com/item?id=51080871) - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+* [2026-12-28, 01:53:02](https://news.ycombinator.com/item?id=51080516) - [How to make atomically precise materials](https://playground.thrice.me/mbe/)
 * [2026-12-28, 01:49:16](https://news.ycombinator.com/item?id=51080492) - [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
 * [2026-12-28, 01:14:56](https://news.ycombinator.com/item?id=51080177) - [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
 * [2026-12-28, 01:08:01](https://news.ycombinator.com/item?id=51080118) - [Why people don't use RSS readers](https://dynomight.net/feed-readers/)
