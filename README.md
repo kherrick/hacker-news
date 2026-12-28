@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 03:56:36](https://news.ycombinator.com/item?id=51081563) - [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://xxcancel.com/mgrczyk/status/2136614860826067238)
+* [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 * [2026-12-28, 03:23:34](https://news.ycombinator.com/item?id=51081274) - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
-* [2026-12-28, 03:00:08](https://news.ycombinator.com/item?id=51081082) - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking (and Not the Other Way Around)](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 * [2026-12-28, 02:42:00](https://news.ycombinator.com/item?id=51080911) - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
