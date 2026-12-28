@@ -4,7 +4,7 @@
 * [2026-12-28, 22:25:55](https://news.ycombinator.com/item?id=51095482) - [The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-28, 22:04:21](https://news.ycombinator.com/item?id=51095170) - [Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]](https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer)
-* [2026-12-28, 21:43:25](https://news.ycombinator.com/item?id=51094853) - [Hollywood Might Be Doomed](https://moritz.so/thoughts/hollywood-might-be-doomed/)
+* [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 20:39:57](https://news.ycombinator.com/item?id=51093899) - [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)
 * [2026-12-28, 20:39:24](https://news.ycombinator.com/item?id=51093891) - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
