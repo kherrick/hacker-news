@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 09:19:16](https://news.ycombinator.com/item?id=51084437) - [Abolish AI: There're many who reject the logic of the machine. You are not alone](https://abolish-ai.net/)
+* [2026-12-28, 09:15:47](https://news.ycombinator.com/item?id=51084404) - [The Fault Lines Under the AI Boom](https://www.innerkore.com/blog/ai-boom-fault-lines/)
 * [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
@@ -24,12 +26,10 @@
 * [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
-* [2026-12-26, 07:25:32](https://news.ycombinator.com/item?id=51058395) - [The Fate of Classics](https://acoup.blog/2026/12/04/collections-the-fate-of-classics/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
 * [2026-12-24, 15:21:47](https://news.ycombinator.com/item?id=51038736) - [My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle](https://fabian-kuebler.com/posts/ambitious-christmas-present/)
 * [2026-12-23, 18:38:31](https://news.ycombinator.com/item?id=51027024) - [A 3.7B-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
 * [2026-12-23, 15:47:01](https://news.ycombinator.com/item?id=51024641) - [Show HN: Bureau – Write your C++ game UI with React](https://bureau.tubatuba.net/)
-* [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [I built a camera lens that works like the human eye [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
 

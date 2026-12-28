@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 09:19:16](https://news.ycombinator.com/item?id=51084437) - [Abolish AI: There're many who reject the logic of the machine. You are not alone](https://abolish-ai.net/)
+* [2026-12-28, 09:15:47](https://news.ycombinator.com/item?id=51084404) - [The Fault Lines Under the AI Boom](https://www.innerkore.com/blog/ai-boom-fault-lines/)
 * [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
