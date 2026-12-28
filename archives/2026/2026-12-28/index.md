@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 04:39:26](https://news.ycombinator.com/item?id=51081936) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 03:56:36](https://news.ycombinator.com/item?id=51081563) - [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://xxcancel.com/mgrczyk/status/2136614860826067238)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 * [2026-12-28, 03:23:34](https://news.ycombinator.com/item?id=51081274) - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
