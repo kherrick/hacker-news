@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 22:04:21](https://news.ycombinator.com/item?id=51095170) - [Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]](https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer)
 * [2026-12-28, 21:52:42](https://news.ycombinator.com/item?id=51095001) - [Show HN: Domegle – A decentralized, open-source Omegle alternative](https://news.ycombinator.com/item?id=51095001)
 * [2026-12-28, 21:43:25](https://news.ycombinator.com/item?id=51094853) - [Hollywood Might Be Doomed](https://moritz.so/thoughts/hollywood-might-be-doomed/)
 * [2026-12-28, 21:13:19](https://news.ycombinator.com/item?id=51094404) - [Caldera – Abstract Strategy Game](https://github.com/TheImmortalPython/caldera-game)
@@ -16,7 +17,6 @@
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 19:36:56](https://news.ycombinator.com/item?id=51092939) - [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
-* [2026-12-28, 18:06:20](https://news.ycombinator.com/item?id=51091536) - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 * [2026-12-28, 17:03:47](https://news.ycombinator.com/item?id=51090522) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
 * [2026-12-28, 17:00:54](https://news.ycombinator.com/item?id=51090466) - [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
