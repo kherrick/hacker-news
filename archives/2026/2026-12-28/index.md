@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 14:30:45](https://news.ycombinator.com/item?id=51088098) - [Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098)
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
+* [2026-12-28, 13:38:58](https://news.ycombinator.com/item?id=51087392) - [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
 * [2026-12-28, 13:25:04](https://news.ycombinator.com/item?id=51087197) - [AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 * [2026-12-28, 12:43:26](https://news.ycombinator.com/item?id=51086720) - [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)

@@ -38,6 +38,7 @@
 * [2026-12-24, 12:51:29](https://news.ycombinator.com/item?id=51036952) - [DotMatrix: A coding font struck dot by dot](https://gissio.github.io/font_DotMatrix/)
 * [2026-12-24, 12:47:51](https://news.ycombinator.com/item?id=51036911) - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
+* [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 * [2026-12-24, 12:13:57](https://news.ycombinator.com/item?id=51036536) - [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf)
 * [2026-12-24, 12:03:17](https://news.ycombinator.com/item?id=51036435) - [Kioxia develops firmware-based SSD recovery for radiation errors in orbit](https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/)
 * [2026-12-24, 12:00:17](https://news.ycombinator.com/item?id=51036405) - [How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark)
