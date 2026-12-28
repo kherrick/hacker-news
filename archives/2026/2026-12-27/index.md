@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 23:05:55](https://news.ycombinator.com/item?id=51079241) - [Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"](https://twitter.com/nicodalporto/status/2137242152950452287)
 * [2026-12-27, 23:05:55](https://news.ycombinator.com/item?id=51079241) - [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
 * [2026-12-27, 22:55:25](https://news.ycombinator.com/item?id=51079145) - [Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/)
 * [2026-12-27, 22:34:42](https://news.ycombinator.com/item?id=51078967) - [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/)
