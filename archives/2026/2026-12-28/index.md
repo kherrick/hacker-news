@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
 * [2026-12-28, 05:26:04](https://news.ycombinator.com/item?id=51082303) - [Ask HN: What does AI 2.0 look like?](https://news.ycombinator.com/item?id=51082303)
+* [2026-12-28, 04:52:40](https://news.ycombinator.com/item?id=51082059) - [Do we need a cloud for small software?](https://www.ycombinator.com/rfs#a-cloud-for-small-software)
 * [2026-12-28, 04:39:26](https://news.ycombinator.com/item?id=51081936) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 03:56:36](https://news.ycombinator.com/item?id=51081563) - [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://xxcancel.com/mgrczyk/status/2136614860826067238)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
