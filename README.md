@@ -2,7 +2,6 @@
 
 * [2026-12-27, 21:31:43](https://news.ycombinator.com/item?id=51078422) - [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
 * [2026-12-27, 21:24:28](https://news.ycombinator.com/item?id=51078365) - [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
-* [2026-12-27, 19:34:00](https://news.ycombinator.com/item?id=51077295) - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
 * [2026-12-27, 19:28:49](https://news.ycombinator.com/item?id=51077249) - [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
 * [2026-12-27, 19:02:55](https://news.ycombinator.com/item?id=51076992) - [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
 * [2026-12-27, 18:46:34](https://news.ycombinator.com/item?id=51076855) - [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
@@ -19,6 +18,7 @@
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-27, 09:16:39](https://news.ycombinator.com/item?id=51072023) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
 * [2026-12-27, 06:48:48](https://news.ycombinator.com/item?id=51071146) - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
+* [2026-12-27, 03:57:34](https://news.ycombinator.com/item?id=51070142) - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
 * [2026-12-27, 03:47:52](https://news.ycombinator.com/item?id=51070087) - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-25, 15:25:04](https://news.ycombinator.com/item?id=51050428) - [MASS: Music Assistant Shelf Selector](https://beyondtheveg.co.uk/mass/)
