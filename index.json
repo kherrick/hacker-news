@@ -221,16 +221,6 @@
   ],
   [
     [
-      "2026-12-28, 00:56:44",
-      "https://news.ycombinator.com/item?id=51080048"
-    ],
-    [
-      "M4 Max on Linux: up to 2.8× the battery life",
-      "https://axxzywastaken.github.io/aurora-feed/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 00:46:43",
       "https://news.ycombinator.com/item?id=51079983"
     ],
@@ -247,6 +237,26 @@
     [
       "Unbricking a Fiio Echo Mini",
       "https://anarc.at/blog/2026-12-26-fiio-unbrick/"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 16:51:00",
+      "https://news.ycombinator.com/item?id=51075712"
+    ],
+    [
+      "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "http://chunkofcoal.com/posts/gpu-json/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 21:24:07",
+      "https://news.ycombinator.com/item?id=51066865"
+    ],
+    [
+      "R12288 Coordinates to Die (From the Antikythera Journal)",
+      "https://coordinates.antikythera.org/"
     ]
   ],
   [
@@ -277,16 +287,6 @@
     [
       "Fsend – Computer-to-computer file transfer",
       "https://github.com/polius/fsend"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 19:00:05",
-      "https://news.ycombinator.com/item?id=51041372"
-    ],
-    [
-      "Using Codex for echolocation on a Pixel 8",
-      "https://corlin.io/echo-orbit"
     ]
   ],
   [
