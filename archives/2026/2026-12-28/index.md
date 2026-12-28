@@ -4,8 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 21:52:42](https://news.ycombinator.com/item?id=51095001) - [Show HN: Domegle – A decentralized, open-source Omegle alternative](https://news.ycombinator.com/item?id=51095001)
+* [2026-12-28, 21:43:25](https://news.ycombinator.com/item?id=51094853) - [Hollywood Might Be Doomed](https://moritz.so/thoughts/hollywood-might-be-doomed/)
 * [2026-12-28, 21:22:32](https://news.ycombinator.com/item?id=51094527) - [Federal law enforcement is trying to unmask anonymous online critics of ICE](https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media)
 * [2026-12-28, 21:13:19](https://news.ycombinator.com/item?id=51094404) - [Caldera – Abstract Strategy Game](https://github.com/TheImmortalPython/caldera-game)
+* [2026-12-28, 20:39:57](https://news.ycombinator.com/item?id=51093899) - [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)
 * [2026-12-28, 20:39:24](https://news.ycombinator.com/item?id=51093891) - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:38](https://news.ycombinator.com/item?id=51093845) - [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
