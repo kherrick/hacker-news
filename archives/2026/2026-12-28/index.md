@@ -4,6 +4,13 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 20:39:24](https://news.ycombinator.com/item?id=51093891) - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
+* [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+* [2026-12-28, 20:36:38](https://news.ycombinator.com/item?id=51093845) - [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
+* [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
+* [2026-12-28, 20:35:37](https://news.ycombinator.com/item?id=51093827) - [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
+* [2026-12-28, 20:32:51](https://news.ycombinator.com/item?id=51093775) - [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)
+* [2026-12-28, 20:24:47](https://news.ycombinator.com/item?id=51093641) - [A font that turns everything into asterisks, except hunter2](https://github.com/m8urnett/hunter2)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
 * [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
