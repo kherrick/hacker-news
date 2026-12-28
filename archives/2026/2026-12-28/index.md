@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 18:06:20](https://news.ycombinator.com/item?id=51091536) - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 * [2026-12-28, 17:23:58](https://news.ycombinator.com/item?id=51090817) - [Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba](https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w)
 * [2026-12-28, 17:23:45](https://news.ycombinator.com/item?id=51090812) - [US Military attack on Cuba violates international law says UN chief](https://news.un.org/en/story/2026/12/1169081)
 * [2026-12-28, 17:03:47](https://news.ycombinator.com/item?id=51090522) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
@@ -36,6 +37,7 @@
 * [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
+* [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US Launches Strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
 * [2026-12-28, 07:38:47](https://news.ycombinator.com/item?id=51083345) - [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
 * [2026-12-28, 05:26:04](https://news.ycombinator.com/item?id=51082303) - [Ask HN: What does AI 2.0 look like?](https://news.ycombinator.com/item?id=51082303)
