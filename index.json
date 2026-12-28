@@ -241,22 +241,22 @@
   ],
   [
     [
-      "2026-12-27, 13:29:24",
-      "https://news.ycombinator.com/item?id=51073598"
-    ],
-    [
-      "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-    ]
-  ],
-  [
-    [
       "2026-12-27, 11:10:56",
       "https://news.ycombinator.com/item?id=51072633"
     ],
     [
       "New Collision Attacks on SHA-512",
       "https://eprint.iacr.org/2026/3595"
+    ]
+  ],
+  [
+    [
+      "2026-12-25, 21:47:00",
+      "https://news.ycombinator.com/item?id=51054311"
+    ],
+    [
+      "Fsend – Computer-to-computer file transfer",
+      "https://github.com/polius/fsend"
     ]
   ],
   [
