@@ -28,6 +28,7 @@
 * [2026-12-24, 15:58:26](https://news.ycombinator.com/item?id=51039205) - [Merry Christmas!](https://news.ycombinator.com/item?id=51039205)
 * [2026-12-24, 15:57:28](https://news.ycombinator.com/item?id=51039187) - [MGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 15:42:51](https://news.ycombinator.com/item?id=51039008) - [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+* [2026-12-24, 15:21:47](https://news.ycombinator.com/item?id=51038736) - [My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle](https://fabian-kuebler.com/posts/ambitious-christmas-present/)
 * [2026-12-24, 15:10:29](https://news.ycombinator.com/item?id=51038586) - [Untitled Parquet Joke](https://blog.leiysky.dev/untitled-parquet-joke/)
 * [2026-12-24, 14:10:34](https://news.ycombinator.com/item?id=51037898) - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:34:21](https://news.ycombinator.com/item?id=51037440) - [I Used to Place Every Brick](https://zacksiri.dev/posts/i-used-to-place-every-brick/)
