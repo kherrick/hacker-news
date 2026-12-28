@@ -42,6 +42,7 @@
 * [2026-12-26, 14:19:02](https://news.ycombinator.com/item?id=51061295) - [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
 * [2026-12-26, 14:18:15](https://news.ycombinator.com/item?id=51061284) - [Show HN: Last Page](https://last-page-game.vercel.app)
 * [2026-12-26, 14:11:10](https://news.ycombinator.com/item?id=51061201) - [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)
+* [2026-12-26, 14:08:57](https://news.ycombinator.com/item?id=51061178) - [Ove-the-Air Computation Uses Interference to Crunch Data](https://spectrum.ieee.org/wireless-network-over-air-computation)
 * [2026-12-26, 14:04:54](https://news.ycombinator.com/item?id=51061126) - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
 * [2026-12-26, 14:04:26](https://news.ycombinator.com/item?id=51061116) - [If AI is so good, why is no one using it?](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)
 * [2026-12-26, 13:49:38](https://news.ycombinator.com/item?id=51060984) - [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)

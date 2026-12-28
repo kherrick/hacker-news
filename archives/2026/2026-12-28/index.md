@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
 * [2026-12-28, 01:14:56](https://news.ycombinator.com/item?id=51080177) - [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
+* [2026-12-28, 01:08:01](https://news.ycombinator.com/item?id=51080118) - [Why people don't use RSS readers](https://dynomight.net/feed-readers/)
 * [2026-12-28, 01:04:18](https://news.ycombinator.com/item?id=51080089) - [Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934)
 * [2026-12-28, 00:56:44](https://news.ycombinator.com/item?id=51080048) - [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
 * [2026-12-28, 00:54:50](https://news.ycombinator.com/item?id=51080029) - [I want my MTV Rewind](https://wantmymtv.org/)
