@@ -12,6 +12,7 @@
 * [2026-12-28, 20:32:51](https://news.ycombinator.com/item?id=51093775) - [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)
 * [2026-12-28, 20:24:47](https://news.ycombinator.com/item?id=51093641) - [A font that turns everything into asterisks, except hunter2](https://github.com/m8urnett/hunter2)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+* [2026-12-28, 20:15:36](https://news.ycombinator.com/item?id=51093486) - [OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist)
 * [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
