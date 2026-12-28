@@ -1,8 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 10:49:57](https://news.ycombinator.com/item?id=51085372) - [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
-* [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
-* [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
+* [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [U.S. Has Launched Military Strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
 * [2026-12-28, 07:38:47](https://news.ycombinator.com/item?id=51083345) - [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
@@ -18,6 +17,7 @@
 * [2026-12-28, 00:46:43](https://news.ycombinator.com/item?id=51079983) - [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
 * [2026-12-28, 00:21:13](https://news.ycombinator.com/item?id=51079811) - [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/)
 * [2026-12-28, 00:19:36](https://news.ycombinator.com/item?id=51079804) - [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+* [2026-12-27, 23:05:55](https://news.ycombinator.com/item?id=51079241) - [Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"](https://twitter.com/nicodalporto/status/2137242152950452287)
 * [2026-12-27, 16:51:00](https://news.ycombinator.com/item?id=51075712) - [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 15:05:27](https://news.ycombinator.com/item?id=51074580) - [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
 * [2026-12-27, 15:02:38](https://news.ycombinator.com/item?id=51074546) - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
