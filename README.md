@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 02:37:09](https://news.ycombinator.com/item?id=51080871) - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
+* [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
 * [2026-12-28, 01:49:16](https://news.ycombinator.com/item?id=51080492) - [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
-* [2026-12-28, 01:08:01](https://news.ycombinator.com/item?id=51080118) - [Why people don't use RSS readers](https://dynomight.net/feed-readers/)
 * [2026-12-28, 00:56:44](https://news.ycombinator.com/item?id=51080048) - [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
 * [2026-12-28, 00:54:50](https://news.ycombinator.com/item?id=51080029) - [I want my MTV Rewind](https://wantmymtv.org/)
 * [2026-12-28, 00:46:43](https://news.ycombinator.com/item?id=51079983) - [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
