@@ -41,16 +41,6 @@
   ],
   [
     [
-      "2026-12-28, 00:44:18",
-      "https://news.ycombinator.com/item?id=51079971"
-    ],
-    [
-      "Yes, P-256 is probably cooked",
-      "https://int08h.com/post/how-cooked-are-your-keys/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 00:25:12",
       "https://news.ycombinator.com/item?id=51079836"
     ],
@@ -77,6 +67,16 @@
     [
       "AI in 2050: Three obsessions and a utopia",
       "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 22:55:25",
+      "https://news.ycombinator.com/item?id=51079145"
+    ],
+    [
+      "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
     ]
   ],
   [
