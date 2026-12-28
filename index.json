@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-28, 13:07:00",
+      "https://news.ycombinator.com/item?id=51086990"
+    ],
+    [
+      "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+    ]
+  ],
+  [
+    [
       "2026-12-28, 12:43:26",
       "https://news.ycombinator.com/item?id=51086720"
     ],
@@ -197,16 +207,6 @@
     [
       "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "https://status.ansible.community"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 00:21:13",
-      "https://news.ycombinator.com/item?id=51079811"
-    ],
-    [
-      "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "https://echo.ls/smb1-ace/"
     ]
   ],
   [
