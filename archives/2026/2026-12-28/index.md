@@ -15,3 +15,4 @@
 * [2026-12-28, 00:25:12](https://news.ycombinator.com/item?id=51079836) - [Open Source Is Broken](https://kerrick.blog/articles/2026/open-source-is-broken/)
 * [2026-12-28, 00:21:13](https://news.ycombinator.com/item?id=51079811) - [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/)
 * [2026-12-28, 00:19:36](https://news.ycombinator.com/item?id=51079804) - [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+* [2026-12-28, 00:07:54](https://news.ycombinator.com/item?id=51079731) - [Anthropic engineer argues Claude should have conditional lethal authority](https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes)
