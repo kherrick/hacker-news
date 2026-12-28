@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-28, 15:18:27](https://news.ycombinator.com/item?id=51088919) - [Yann LeCun \"Give me one example where you think I was wrong.\"](https://yann.ml/)
+* [2026-12-28, 15:43:25](https://news.ycombinator.com/item?id=51089303) - [Magic the Gathering and D&D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
+* [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:38:58](https://news.ycombinator.com/item?id=51087392) - [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
@@ -14,7 +15,6 @@
 * [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 * [2026-12-28, 07:38:47](https://news.ycombinator.com/item?id=51083345) - [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
-* [2026-12-28, 04:39:26](https://news.ycombinator.com/item?id=51081936) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
