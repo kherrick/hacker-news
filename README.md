@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
+* [2026-12-28, 13:25:04](https://news.ycombinator.com/item?id=51087197) - [AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 * [2026-12-28, 12:43:26](https://news.ycombinator.com/item?id=51086720) - [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
 * [2026-12-28, 12:39:41](https://news.ycombinator.com/item?id=51086663) - [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
@@ -15,8 +16,8 @@
 * [2026-12-28, 04:39:26](https://news.ycombinator.com/item?id=51081936) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
-* [2026-12-28, 02:42:00](https://news.ycombinator.com/item?id=51080911) - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+* [2026-12-28, 01:49:16](https://news.ycombinator.com/item?id=51080492) - [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
 * [2026-12-28, 01:14:56](https://news.ycombinator.com/item?id=51080177) - [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
 * [2026-12-28, 00:56:44](https://news.ycombinator.com/item?id=51080048) - [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
 * [2026-12-28, 00:46:43](https://news.ycombinator.com/item?id=51079983) - [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
@@ -28,7 +29,6 @@
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-25, 15:44:31](https://news.ycombinator.com/item?id=51050612) - [Simulating audio effects with SPICE (2013)](https://hforsten.com/simulating-audio-effects-with-spice.html)
 * [2026-12-24, 19:00:05](https://news.ycombinator.com/item?id=51041372) - [Using Codex for echolocation on a Pixel 8](https://corlin.io/echo-orbit)
-* [2026-12-24, 15:21:47](https://news.ycombinator.com/item?id=51038736) - [My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle](https://fabian-kuebler.com/posts/ambitious-christmas-present/)
 * [2026-12-23, 18:38:31](https://news.ycombinator.com/item?id=51027024) - [A 3.7B-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
 
 ## [Archives](archives/index.md)
