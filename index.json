@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-28, 02:37:09",
-      "https://news.ycombinator.com/item?id=51080871"
-    ],
-    [
-      "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "https://news.ycombinator.com/item?id=51080871"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 02:32:15",
       "https://news.ycombinator.com/item?id=51080837"
     ],
@@ -277,6 +267,16 @@
     [
       "Frequency Modulation Synthesis",
       "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/"
+    ]
+  ],
+  [
+    [
+      "2026-12-24, 12:27:54",
+      "https://news.ycombinator.com/item?id=51036693"
+    ],
+    [
+      "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "https://github.com/LewisOrton/tailremote"
     ]
   ],
   [
