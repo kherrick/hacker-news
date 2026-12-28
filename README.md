@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-28, 16:29:37](https://news.ycombinator.com/item?id=51089986) - [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986)
+* [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
 * [2026-12-28, 15:43:25](https://news.ycombinator.com/item?id=51089303) - [Magic the Gathering and D&D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
