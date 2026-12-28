@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 09:09:05](https://news.ycombinator.com/item?id=51084326) - [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
 * [2026-12-28, 08:42:48](https://news.ycombinator.com/item?id=51084032) - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US Launches Strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
