@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 22:35:04](https://news.ycombinator.com/item?id=51095595) - [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
 * [2026-12-28, 22:25:55](https://news.ycombinator.com/item?id=51095482) - [The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
 * [2026-12-28, 22:04:21](https://news.ycombinator.com/item?id=51095170) - [Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]](https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer)
 * [2026-12-28, 21:52:42](https://news.ycombinator.com/item?id=51095001) - [Show HN: Domegle – A decentralized, open-source Omegle alternative](https://news.ycombinator.com/item?id=51095001)
@@ -17,7 +18,6 @@
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 19:36:56](https://news.ycombinator.com/item?id=51092939) - [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
-* [2026-12-28, 17:03:47](https://news.ycombinator.com/item?id=51090522) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
 * [2026-12-28, 17:00:54](https://news.ycombinator.com/item?id=51090466) - [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
@@ -27,8 +27,8 @@
 * [2026-12-28, 12:36:17](https://news.ycombinator.com/item?id=51086611) - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+* [2026-12-27, 12:07:51](https://news.ycombinator.com/item?id=51072976) - [Show HN: Macbeth as Puppet Theater](https://macbeth.10kilobyte.com/)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
-* [2026-12-26, 14:57:17](https://news.ycombinator.com/item?id=51061716) - [Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf)
 * [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
 ## [Archives](archives/index.md)
