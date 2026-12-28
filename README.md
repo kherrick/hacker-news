@@ -2,7 +2,6 @@
 
 * [2026-12-28, 11:09:37](https://news.ycombinator.com/item?id=51085572) - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
 * [2026-12-28, 11:07:42](https://news.ycombinator.com/item?id=51085553) - [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-* [2026-12-28, 10:56:53](https://news.ycombinator.com/item?id=51085457) - [Did the Greeks believe in their robots? (2013) [pdf]](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DBC2382196660C31F8269227B05D883/S1750270513000079a.pdf/did_the_greeks_believe_in_their_robots.pdf)
 * [2026-12-28, 10:49:57](https://news.ycombinator.com/item?id=51085372) - [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
 * [2026-12-28, 10:30:31](https://news.ycombinator.com/item?id=51085152) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 * [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
@@ -25,6 +24,7 @@
 * [2026-12-27, 15:05:27](https://news.ycombinator.com/item?id=51074580) - [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
 * [2026-12-27, 15:02:38](https://news.ycombinator.com/item?id=51074546) - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 * [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+* [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
