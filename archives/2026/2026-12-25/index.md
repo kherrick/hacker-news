@@ -7,6 +7,7 @@
 * [2026-12-25, 23:17:07](https://news.ycombinator.com/item?id=51054983) - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 * [2026-12-25, 22:34:07](https://news.ycombinator.com/item?id=51054657) - [IEEE Commemorates 150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 * [2026-12-25, 22:33:15](https://news.ycombinator.com/item?id=51054650) - [HORNET: High-Speed Onion Routing at the Network Layer (2016)](https://arxiv.org/abs/1507.05724)
+* [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-25, 21:29:57](https://news.ycombinator.com/item?id=51054158) - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 * [2026-12-25, 21:17:37](https://news.ycombinator.com/item?id=51054032) - [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
 * [2026-12-25, 21:11:10](https://news.ycombinator.com/item?id=51053961) - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
