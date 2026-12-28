@@ -26,9 +26,9 @@
 * [2026-12-28, 09:21:31](https://news.ycombinator.com/item?id=51084462) - [NetHack 5.0.1](https://www.nethack.org/common/index.html)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
-* [2026-12-26, 22:05:23](https://news.ycombinator.com/item?id=51067323) - [Mars Cannot Be Observed](https://erwinflaming.ca/mars)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
 * [2026-12-26, 14:57:17](https://news.ycombinator.com/item?id=51061716) - [Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf)
+* [2026-12-25, 23:54:59](https://news.ycombinator.com/item?id=51055323) - [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)
 * [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
 ## [Archives](archives/index.md)
