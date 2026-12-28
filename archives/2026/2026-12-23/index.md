@@ -49,6 +49,7 @@
 * [2026-12-23, 16:13:27](https://news.ycombinator.com/item?id=51025030) - [Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)
 * [2026-12-23, 16:02:12](https://news.ycombinator.com/item?id=51024835) - [Midnight in Hanoi](https://vincecoppola.substack.com/p/midnight-in-hanoi)
 * [2026-12-23, 15:53:17](https://news.ycombinator.com/item?id=51024725) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
+* [2026-12-23, 15:47:01](https://news.ycombinator.com/item?id=51024641) - [Show HN: Bureau – Write your C++ game UI with React](https://bureau.tubatuba.net/)
 * [2026-12-23, 15:42:18](https://news.ycombinator.com/item?id=51024575) - [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
 * [2026-12-23, 15:29:43](https://news.ycombinator.com/item?id=51024401) - [Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit)
 * [2026-12-23, 14:57:47](https://news.ycombinator.com/item?id=51023937) - [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
