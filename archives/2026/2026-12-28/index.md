@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+* [2026-12-28, 19:36:56](https://news.ycombinator.com/item?id=51092939) - [Blood, sweat, and beers: Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
 * [2026-12-28, 19:28:44](https://news.ycombinator.com/item?id=51092820) - [I am still not convinced](https://news.ycombinator.com/item?id=51092820)
 * [2026-12-28, 19:19:43](https://news.ycombinator.com/item?id=51092698) - [The current president of MIT faked her cancer research](https://twitter.com/friknjoebravo77/status/2137209652924629044)
 * [2026-12-28, 18:39:27](https://news.ycombinator.com/item?id=51092087) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
