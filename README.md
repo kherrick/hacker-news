@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
 * [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
@@ -23,10 +24,9 @@
 * [2026-12-28, 08:31:20](https://news.ycombinator.com/item?id=51083908) - [Playing chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
-* [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
 * [2026-12-26, 21:24:07](https://news.ycombinator.com/item?id=51066865) - [R12288 Coordinates to Die (From the Antikythera Journal)](https://coordinates.antikythera.org/)
-* [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
+* [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
 * [2026-12-25, 23:54:59](https://news.ycombinator.com/item?id=51055323) - [Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)
 * [2026-12-25, 21:47:00](https://news.ycombinator.com/item?id=51054311) - [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 * [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
