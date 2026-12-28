@@ -1,10 +1,10 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 01:14:56](https://news.ycombinator.com/item?id=51080177) - [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
 * [2026-12-28, 01:04:18](https://news.ycombinator.com/item?id=51080089) - [Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934)
 * [2026-12-28, 00:56:44](https://news.ycombinator.com/item?id=51080048) - [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
 * [2026-12-28, 00:46:43](https://news.ycombinator.com/item?id=51079983) - [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
 * [2026-12-28, 00:43:51](https://news.ycombinator.com/item?id=51079966) - [P-256, Workhorse Elliptic Curve, Dies at 29](https://int08h.com/post/p-256-obituary/)
-* [2026-12-28, 00:43:04](https://news.ycombinator.com/item?id=51079959) - [Rust Version 1.101.0 Released](https://lwn.net/Articles/1116414/)
 * [2026-12-28, 00:25:12](https://news.ycombinator.com/item?id=51079836) - [Open Source Is Broken](https://kerrick.blog/articles/2026/open-source-is-broken/)
 * [2026-12-28, 00:21:13](https://news.ycombinator.com/item?id=51079811) - [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/)
 * [2026-12-28, 00:19:36](https://news.ycombinator.com/item?id=51079804) - [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
@@ -18,7 +18,6 @@
 * [2026-12-27, 15:02:38](https://news.ycombinator.com/item?id=51074546) - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 * [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 * [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-* [2026-12-27, 12:48:39](https://news.ycombinator.com/item?id=51073273) - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the world’s most wanted men, so he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
@@ -30,6 +29,7 @@
 * [2026-12-24, 12:27:54](https://news.ycombinator.com/item?id=51036693) - [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)
 * [2026-12-24, 10:27:21](https://news.ycombinator.com/item?id=51035710) - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 * [2026-12-23, 15:53:17](https://news.ycombinator.com/item?id=51024725) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
+* [2026-12-23, 14:53:05](https://news.ycombinator.com/item?id=51023882) - [I built a camera lens that works like the human eye [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
 
 ## [Archives](archives/index.md)
 
