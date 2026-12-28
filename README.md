@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-28, 03:23:34](https://news.ycombinator.com/item?id=51081274) - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
 * [2026-12-28, 03:17:33](https://news.ycombinator.com/item?id=51081228) - [Ask HN: Why don't tech workers have a strong union?](https://news.ycombinator.com/item?id=51081228)
 * [2026-12-28, 03:00:08](https://news.ycombinator.com/item?id=51081082) - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
 * [2026-12-28, 02:59:06](https://news.ycombinator.com/item?id=51081074) - [Writing Leads to Thinking (and Not the Other Way Around)](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
@@ -24,7 +25,6 @@
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 14:08:57](https://news.ycombinator.com/item?id=51061178) - [Ove-the-Air Computation Uses Interference to Crunch Data](https://spectrum.ieee.org/wireless-network-over-air-computation)
-* [2026-12-25, 20:38:25](https://news.ycombinator.com/item?id=51053626) - [Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay](https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/)
 * [2026-12-25, 02:05:02](https://news.ycombinator.com/item?id=51045308) - [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
 * [2026-12-24, 21:23:55](https://news.ycombinator.com/item?id=51042946) - [The Art and Architecture of the Temporary Barricade (2016)](https://placesjournal.org/article/architecture-of-barricades/)
 * [2026-12-24, 21:23:17](https://news.ycombinator.com/item?id=51042938) - [Frequency Modulation Synthesis](https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/)
