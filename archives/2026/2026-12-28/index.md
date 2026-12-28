@@ -4,7 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 19:19:43](https://news.ycombinator.com/item?id=51092698) - [The current president of MIT faked her cancer research](https://twitter.com/friknjoebravo77/status/2137209652924629044)
 * [2026-12-28, 18:39:27](https://news.ycombinator.com/item?id=51092087) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
+* [2026-12-28, 18:07:30](https://news.ycombinator.com/item?id=51091554) - [Chemical from car tires might disrupt human brain cells and promote dementia](https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/)
 * [2026-12-28, 18:06:20](https://news.ycombinator.com/item?id=51091536) - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 * [2026-12-28, 17:23:58](https://news.ycombinator.com/item?id=51090817) - [Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba](https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w)
 * [2026-12-28, 17:23:45](https://news.ycombinator.com/item?id=51090812) - [US Military attack on Cuba violates international law says UN chief](https://news.un.org/en/story/2026/12/1169081)
