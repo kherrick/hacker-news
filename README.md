@@ -27,9 +27,9 @@
 * [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
 * [2026-12-28, 09:13:51](https://news.ycombinator.com/item?id=51084377) - [Milk and Cookies: An Abstract Algebra](https://xorvoid.com/milk_and_cookies.html)
 * [2026-12-27, 22:56:12](https://news.ycombinator.com/item?id=51079151) - [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
-* [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
+* [2026-12-25, 06:22:06](https://news.ycombinator.com/item?id=51046697) - [ReBIOS: Get legacy BIOS back on UEFI-only systems](https://github.com/ReBIOS-Project/ReBIOS)
 
 ## [Archives](archives/index.md)
 
