@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-29, 00:18:46",
+      "https://news.ycombinator.com/item?id=51096845"
+    ],
+    [
+      "Inference Cooperative",
+      "https://inference.coop/"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 23:09:32",
+      "https://news.ycombinator.com/item?id=51096046"
+    ],
+    [
+      "Progress in the slow removal of high memory",
+      "https://lwn.net/Articles/1111617/"
+    ]
+  ],
+  [
+    [
       "2026-12-28, 22:35:04",
       "https://news.ycombinator.com/item?id=51095595"
     ],
@@ -131,16 +151,6 @@
   ],
   [
     [
-      "2026-12-28, 19:55:10",
-      "https://news.ycombinator.com/item?id=51093184"
-    ],
-    [
-      "Tell HN: Read more \"noob\" stories and comments",
-      "https://news.ycombinator.com/item?id=51093184"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 19:51:59",
       "https://news.ycombinator.com/item?id=51093131"
     ],
@@ -227,16 +237,6 @@
     [
       "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 12:43:26",
-      "https://news.ycombinator.com/item?id=51086720"
-    ],
-    [
-      "FastAPI now supports MCP (powered by FastMCP)",
-      "https://fastapi.tiangolo.com/tutorial/mcp/"
     ]
   ],
   [
