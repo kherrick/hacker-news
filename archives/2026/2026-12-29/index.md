@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
+* [2026-12-29, 07:17:37](https://news.ycombinator.com/item?id=51100230) - [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230)
 * [2026-12-29, 05:47:47](https://news.ycombinator.com/item?id=51099528) - [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 * [2026-12-29, 05:21:30](https://news.ycombinator.com/item?id=51099304) - [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
