@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+* [2026-12-29, 05:07:33](https://news.ycombinator.com/item?id=51099175) - [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
 * [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
 * [2026-12-29, 02:34:20](https://news.ycombinator.com/item?id=51098063) - [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
@@ -24,7 +25,6 @@
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 12:36:17](https://news.ycombinator.com/item?id=51086611) - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
-* [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
