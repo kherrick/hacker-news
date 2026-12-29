@@ -28,6 +28,7 @@
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 * [2026-12-26, 17:32:50](https://news.ycombinator.com/item?id=51063915) - [Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
 * [2026-12-26, 17:23:59](https://news.ycombinator.com/item?id=51063812) - [Ask HN: How are you hoping build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
+* [2026-12-26, 17:03:18](https://news.ycombinator.com/item?id=51063549) - [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
 * [2026-12-26, 17:00:32](https://news.ycombinator.com/item?id=51063507) - [Why doesn't the compiler do that?](https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/)
 * [2026-12-26, 16:54:35](https://news.ycombinator.com/item?id=51063422) - [Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)
 * [2026-12-26, 16:48:44](https://news.ycombinator.com/item?id=51063338) - [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
