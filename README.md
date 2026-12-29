@@ -14,6 +14,7 @@
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
+* [2026-12-28, 20:36:38](https://news.ycombinator.com/item?id=51093845) - [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
 * [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
@@ -29,7 +30,6 @@
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 * [2026-12-26, 23:11:07](https://news.ycombinator.com/item?id=51067945) - [Swipterm: Boot unmodified ARM64 Linux kernels on iOS](https://github.com/swipt-automation/Swipterm)
-* [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
 ## [Archives](archives/index.md)
 
