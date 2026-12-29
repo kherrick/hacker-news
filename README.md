@@ -12,7 +12,6 @@
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
 * [2026-12-28, 23:09:32](https://news.ycombinator.com/item?id=51096046) - [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
@@ -28,6 +27,7 @@
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-27, 22:56:12](https://news.ycombinator.com/item?id=51079151) - [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
+* [2026-12-27, 13:24:30](https://news.ycombinator.com/item?id=51073564) - [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 
