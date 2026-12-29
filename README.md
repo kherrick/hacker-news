@@ -22,12 +22,12 @@
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 13:47:54](https://news.ycombinator.com/item?id=51087520) - [ESPC386: An ESP32-Powered PC Emulator](https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/)
+* [2026-12-28, 12:41:24](https://news.ycombinator.com/item?id=51086682) - [Sinclair's Mysterious Japanese Laptop](https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop)
 * [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
 * [2026-12-28, 09:13:51](https://news.ycombinator.com/item?id=51084377) - [Milk and Cookies: An Abstract Algebra](https://xorvoid.com/milk_and_cookies.html)
 * [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-27, 22:56:12](https://news.ycombinator.com/item?id=51079151) - [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
-* [2026-12-27, 13:24:30](https://news.ycombinator.com/item?id=51073564) - [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 
