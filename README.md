@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-29, 13:01:28](https://news.ycombinator.com/item?id=51103021) - [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021)
 * [2026-12-29, 11:58:22](https://news.ycombinator.com/item?id=51102377) - [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
 * [2026-12-29, 11:37:46](https://news.ycombinator.com/item?id=51102198) - [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
 * [2026-12-29, 11:12:53](https://news.ycombinator.com/item?id=51101985) - [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
@@ -8,6 +7,7 @@
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 * [2026-12-29, 05:21:30](https://news.ycombinator.com/item?id=51099304) - [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
+* [2026-12-29, 02:34:20](https://news.ycombinator.com/item?id=51098063) - [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
 * [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
