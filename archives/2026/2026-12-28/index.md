@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 23:09:32](https://news.ycombinator.com/item?id=51096046) - [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
 * [2026-12-28, 22:35:04](https://news.ycombinator.com/item?id=51095595) - [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
 * [2026-12-28, 22:25:55](https://news.ycombinator.com/item?id=51095482) - [The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
