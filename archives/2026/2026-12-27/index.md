@@ -59,6 +59,7 @@
 * [2026-12-27, 02:36:47](https://news.ycombinator.com/item?id=51069581) - [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)
 * [2026-12-27, 02:35:48](https://news.ycombinator.com/item?id=51069573) - [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
 * [2026-12-27, 02:28:47](https://news.ycombinator.com/item?id=51069516) - [Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
+* [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 * [2026-12-27, 02:19:58](https://news.ycombinator.com/item?id=51069464) - [Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base](https://github.com/Pinchloaf/compute-on-demand-mainnet)
 * [2026-12-27, 01:59:18](https://news.ycombinator.com/item?id=51069310) - [Is by humans, for humans and about humans – statement of purpose](https://sic.pm/about/purpose/)
 * [2026-12-27, 00:26:40](https://news.ycombinator.com/item?id=51068653) - [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/)
