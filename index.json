@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-29, 07:17:37",
-      "https://news.ycombinator.com/item?id=51100230"
-    ],
-    [
-      "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-      "https://news.ycombinator.com/item?id=51100230"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 05:28:12",
       "https://news.ycombinator.com/item?id=51099356"
     ],
@@ -127,6 +117,16 @@
     [
       "The recovery of the Morris Worm's original source code, after 38 years",
       "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 21:28:47",
+      "https://news.ycombinator.com/item?id=51094636"
+    ],
+    [
+      "Show HN: Stem Fission, a new music source separation model",
+      "https://github.com/facebookresearch/stem-fission"
     ]
   ],
   [
@@ -255,7 +255,7 @@
       "https://news.ycombinator.com/item?id=51079151"
     ],
     [
-      "Show HN: gpucc – A C compiler that runs on the GPU",
+      "Show HN: gpucc – An experimental fully GPU-based C compiler",
       "https://github.com/kklemon/gpucc"
     ]
   ],
