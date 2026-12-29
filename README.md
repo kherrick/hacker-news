@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 01:12:08](https://news.ycombinator.com/item?id=51097384) - [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
 * [2026-12-29, 01:05:50](https://news.ycombinator.com/item?id=51097345) - [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
 * [2026-12-28, 23:09:32](https://news.ycombinator.com/item?id=51096046) - [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
 * [2026-12-28, 22:35:04](https://news.ycombinator.com/item?id=51095595) - [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
 * [2026-12-28, 22:25:55](https://news.ycombinator.com/item?id=51095482) - [The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-28, 22:04:21](https://news.ycombinator.com/item?id=51095170) - [Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]](https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer)
 * [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 20:39:57](https://news.ycombinator.com/item?id=51093899) - [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)
 * [2026-12-28, 20:39:24](https://news.ycombinator.com/item?id=51093891) - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
