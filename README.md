@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 22:09:08](https://news.ycombinator.com/item?id=51110905) - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 * [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
 * [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
@@ -16,6 +17,7 @@
 * [2026-12-29, 16:30:26](https://news.ycombinator.com/item?id=51106023) - [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 15:45:09](https://news.ycombinator.com/item?id=51105330) - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
 * [2026-12-29, 15:33:56](https://news.ycombinator.com/item?id=51105149) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
+* [2026-12-29, 15:16:26](https://news.ycombinator.com/item?id=51104864) - [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 * [2026-12-29, 14:34:50](https://news.ycombinator.com/item?id=51104263) - [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
@@ -26,8 +28,6 @@
 * [2026-12-29, 05:12:17](https://news.ycombinator.com/item?id=51099219) - [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
-* [2026-12-29, 02:29:01](https://news.ycombinator.com/item?id=51098008) - [Portland, OR: Why \"the city that works\" stopped working](https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working)
-* [2026-12-29, 01:24:31](https://news.ycombinator.com/item?id=51097477) - [Why you can't have more than 2,322,868 similarly‐named files in a Windows dir](https://dreamstation.systems/personal/win83names.html)
 * [2026-12-28, 22:40:34](https://news.ycombinator.com/item?id=51095675) - [REMspace founder Michael Raduga's experiments with lucid dreaming](https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/)
 * [2026-12-28, 21:47:36](https://news.ycombinator.com/item?id=51094921) - [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
 
