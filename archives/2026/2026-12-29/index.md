@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
 * [2026-12-29, 21:01:31](https://news.ycombinator.com/item?id=51109908) - [I'm Done with Software](https://burkeholland.github.io/posts/im-done-with-software/)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 * [2026-12-29, 20:46:58](https://news.ycombinator.com/item?id=51109718) - [Trust in Claude Is Eroding](https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding)
@@ -14,6 +15,7 @@
 * [2026-12-29, 20:34:54](https://news.ycombinator.com/item?id=51109563) - [Opus 5.6 refuses to write Umber Finch](https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829)
 * [2026-12-29, 20:25:42](https://news.ycombinator.com/item?id=51109415) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+* [2026-12-29, 20:16:18](https://news.ycombinator.com/item?id=51109285) - [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)
 * [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
 * [2026-12-29, 20:05:44](https://news.ycombinator.com/item?id=51109140) - [I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid](https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
@@ -51,6 +53,7 @@
 * [2026-12-29, 14:28:09](https://news.ycombinator.com/item?id=51104172) - [Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?](https://news.ycombinator.com/item?id=51104172)
 * [2026-12-29, 14:26:54](https://news.ycombinator.com/item?id=51104148) - [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+* [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
 * [2026-12-29, 13:22:29](https://news.ycombinator.com/item?id=51103319) - [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
 * [2026-12-29, 13:01:28](https://news.ycombinator.com/item?id=51103021) - [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021)
 * [2026-12-29, 11:58:22](https://news.ycombinator.com/item?id=51102377) - [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
