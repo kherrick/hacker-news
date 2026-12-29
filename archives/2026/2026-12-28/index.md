@@ -89,6 +89,7 @@
 * [2026-12-28, 02:42:00](https://news.ycombinator.com/item?id=51080911) - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 * [2026-12-28, 02:37:09](https://news.ycombinator.com/item?id=51080871) - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
 * [2026-12-28, 02:32:15](https://news.ycombinator.com/item?id=51080837) - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+* [2026-12-28, 02:08:26](https://news.ycombinator.com/item?id=51080650) - [Gene change in cannibals reveals evolution in action (2009)](https://www.newscientist.com/article/1942872-gene-change-in-cannibals-reveals-evolution-in-action/)
 * [2026-12-28, 01:53:02](https://news.ycombinator.com/item?id=51080516) - [How to make atomically precise materials](https://playground.thrice.me/mbe/)
 * [2026-12-28, 01:49:16](https://news.ycombinator.com/item?id=51080492) - [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
 * [2026-12-28, 01:14:56](https://news.ycombinator.com/item?id=51080177) - [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
