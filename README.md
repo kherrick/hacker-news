@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
 * [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 01:12:08](https://news.ycombinator.com/item?id=51097384) - [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
@@ -14,7 +15,6 @@
 * [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 20:35:37](https://news.ycombinator.com/item?id=51093827) - [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
-* [2026-12-28, 20:15:36](https://news.ycombinator.com/item?id=51093486) - [OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)

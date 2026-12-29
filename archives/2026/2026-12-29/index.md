@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
 * [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 01:12:08](https://news.ycombinator.com/item?id=51097384) - [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
