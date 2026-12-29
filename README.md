@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-29, 19:14:39](https://news.ycombinator.com/item?id=51108402) - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
+* [2026-12-29, 19:02:16](https://news.ycombinator.com/item?id=51108219) - [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability)
 * [2026-12-29, 18:59:30](https://news.ycombinator.com/item?id=51108165) - [Ask HN: What is the end game of AI?](https://news.ycombinator.com/item?id=51108165)
 * [2026-12-29, 18:48:53](https://news.ycombinator.com/item?id=51108037) - [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/abs/2609.16720)
 * [2026-12-29, 18:35:58](https://news.ycombinator.com/item?id=51107861) - [The great de-skilling of tech workers](https://johncodes.com/archive/2026/12-29-im-angry/)
@@ -23,7 +24,6 @@
 * [2026-12-29, 11:12:53](https://news.ycombinator.com/item?id=51101985) - [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
 * [2026-12-29, 10:54:19](https://news.ycombinator.com/item?id=51101836) - [Times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
-* [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-28, 13:58:56](https://news.ycombinator.com/item?id=51087680) - [Building a C++ Build System with C++ Modules Support](https://ozgurakkurt.com/blog/cpp-build-system/)
 * [2026-12-28, 12:20:17](https://news.ycombinator.com/item?id=51086379) - [Counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
 * [2026-12-27, 11:03:37](https://news.ycombinator.com/item?id=51072595) - [Human Clock](https://humanclock.com/)
