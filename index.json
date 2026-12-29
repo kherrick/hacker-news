@@ -121,6 +121,16 @@
   ],
   [
     [
+      "2026-12-29, 17:06:32",
+      "https://news.ycombinator.com/item?id=51106581"
+    ],
+    [
+      "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 16:56:17",
       "https://news.ycombinator.com/item?id=51106419"
     ],
@@ -211,6 +221,16 @@
   ],
   [
     [
+      "2026-12-29, 11:25:41",
+      "https://news.ycombinator.com/item?id=51102087"
+    ],
+    [
+      "The only way that math will survive is by becoming an experimental science",
+      "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 10:54:19",
       "https://news.ycombinator.com/item?id=51101836"
     ],
@@ -221,12 +241,32 @@
   ],
   [
     [
+      "2026-12-29, 05:16:12",
+      "https://news.ycombinator.com/item?id=51099258"
+    ],
+    [
+      "EWM – Emacs Wayland Manager",
+      "https://codeberg.org/ezemtsov/ewm"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 03:28:32",
       "https://news.ycombinator.com/item?id=51098444"
     ],
     [
       "A rare look inside the shuttered San Francisco Centre mall",
       "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 00:28:19",
+      "https://news.ycombinator.com/item?id=51096951"
+    ],
+    [
+      "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "https://omalled.com/projects/apps/uncraq/"
     ]
   ],
   [
@@ -251,52 +291,12 @@
   ],
   [
     [
-      "2026-12-28, 10:18:12",
-      "https://news.ycombinator.com/item?id=51085018"
-    ],
-    [
-      "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "https://iamtechartist.com/medical-imaging/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 00:32:13",
       "https://news.ycombinator.com/item?id=51079885"
     ],
     [
       "Unbricking a Fiio Echo Mini",
       "https://anarc.at/blog/2026-12-26-fiio-unbrick/"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 22:56:12",
-      "https://news.ycombinator.com/item?id=51079151"
-    ],
-    [
-      "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "https://github.com/kklemon/gpucc"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 11:03:37",
-      "https://news.ycombinator.com/item?id=51072595"
-    ],
-    [
-      "Human Clock",
-      "https://humanclock.com/"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 06:22:06",
-      "https://news.ycombinator.com/item?id=51046697"
-    ],
-    [
-      "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "https://github.com/ReBIOS-Project/ReBIOS"
     ]
   ]
 ]
