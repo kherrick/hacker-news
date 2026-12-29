@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 11:37:46",
+      "https://news.ycombinator.com/item?id=51102198"
+    ],
+    [
+      "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 11:12:53",
       "https://news.ycombinator.com/item?id=51101985"
     ],
@@ -21,32 +31,12 @@
   ],
   [
     [
-      "2026-12-29, 10:41:16",
-      "https://news.ycombinator.com/item?id=51101734"
-    ],
-    [
-      "UK jobs being 'devoured' by AI",
-      "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 10:28:33",
       "https://news.ycombinator.com/item?id=51101638"
     ],
     [
       "Weight-loss drugs could slow ageing process, say scientists",
       "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 08:28:10",
-      "https://news.ycombinator.com/item?id=51100778"
-    ],
-    [
-      "LinkedIn is increasingly being used as a dating site",
-      "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site"
     ]
   ],
   [
@@ -277,6 +267,16 @@
     [
       "Show HN: gpucc – An experimental fully GPU-based C compiler",
       "https://github.com/kklemon/gpucc"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 21:19:58",
+      "https://news.ycombinator.com/item?id=51078317"
+    ],
+    [
+      "DOS64SMP – x86-64 DOS Extender",
+      "https://github.com/TheWhiteAmbit/dos64smp"
     ]
   ],
   [
