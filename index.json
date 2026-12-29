@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 15:20:13",
+      "https://news.ycombinator.com/item?id=51104927"
+    ],
+    [
+      "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 14:34:56",
       "https://news.ycombinator.com/item?id=51104266"
     ],
@@ -257,16 +267,6 @@
     [
       "PocketNT: Run Windows on ARM64 programs natively on Android",
       "https://github.com/everettjf/PocketNT"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 02:22:32",
-      "https://news.ycombinator.com/item?id=51069475"
-    ],
-    [
-      "Lockfree Programming: A Mental Model",
-      "https://xorvoid.com/lockfree_programming_a_mental_model.html"
     ]
   ],
   [
