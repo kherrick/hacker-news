@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 20:01:30",
+      "https://news.ycombinator.com/item?id=51109070"
+    ],
+    [
+      "A 26-year-old glibc bug that gives you root without a password",
+      "https://wakefield.co/research/glibc-local-privilege-escalation"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 19:14:39",
       "https://news.ycombinator.com/item?id=51108402"
     ],
@@ -141,16 +151,6 @@
   ],
   [
     [
-      "2026-12-29, 15:20:13",
-      "https://news.ycombinator.com/item?id=51104927"
-    ],
-    [
-      "Be careful, you cannot trust vibe coded projects even if they are open source",
-      "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 15:18:47",
       "https://news.ycombinator.com/item?id=51104907"
     ],
@@ -241,22 +241,22 @@
   ],
   [
     [
-      "2026-12-28, 13:58:56",
-      "https://news.ycombinator.com/item?id=51087680"
-    ],
-    [
-      "Building a C++ Build System with C++ Modules Support",
-      "https://ozgurakkurt.com/blog/cpp-build-system/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 12:20:17",
       "https://news.ycombinator.com/item?id=51086379"
     ],
     [
       "Counting large numbers of events in small floating point registers",
       "https://dotat.at/@/2026-12-02-approx-count.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 00:32:13",
+      "https://news.ycombinator.com/item?id=51079885"
+    ],
+    [
+      "Unbricking a Fiio Echo Mini",
+      "https://anarc.at/blog/2026-12-26-fiio-unbrick/"
     ]
   ],
   [
