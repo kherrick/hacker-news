@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 15:45:09](https://news.ycombinator.com/item?id=51105330) - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
 * [2026-12-29, 15:23:27](https://news.ycombinator.com/item?id=51104987) - [In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
 * [2026-12-29, 15:20:13](https://news.ycombinator.com/item?id=51104927) - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
 * [2026-12-29, 15:18:47](https://news.ycombinator.com/item?id=51104907) - [What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)
