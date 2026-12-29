@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 14:34:56](https://news.ycombinator.com/item?id=51104266) - [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
+* [2026-12-29, 14:28:09](https://news.ycombinator.com/item?id=51104172) - [Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?](https://news.ycombinator.com/item?id=51104172)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:22:29](https://news.ycombinator.com/item?id=51103319) - [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
 * [2026-12-29, 13:01:28](https://news.ycombinator.com/item?id=51103021) - [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021)
