@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 17:38:47",
+      "https://news.ycombinator.com/item?id=51107070"
+    ],
+    [
+      "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "https://github.com/kpdyer/dualcoll"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 17:03:22",
       "https://news.ycombinator.com/item?id=51106526"
     ],
@@ -47,16 +57,6 @@
     [
       "F/OSS Comics #18: The Birth of 386BSD",
       "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 16:08:33",
-      "https://news.ycombinator.com/item?id=51105698"
-    ],
-    [
-      "Anthropic ignores training opt-out if your account is flagged for safety review",
-      "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy"
     ]
   ],
   [
