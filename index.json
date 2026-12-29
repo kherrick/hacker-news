@@ -91,12 +91,12 @@
   ],
   [
     [
-      "2026-12-29, 13:22:29",
-      "https://news.ycombinator.com/item?id=51103319"
+      "2026-12-29, 11:58:22",
+      "https://news.ycombinator.com/item?id=51102377"
     ],
     [
-      "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "https://github.com/constantterm/gln/tree/main"
+      "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "https://github.com/constantterm/gln"
     ]
   ],
   [
@@ -125,18 +125,8 @@
       "https://news.ycombinator.com/item?id=51101836"
     ],
     [
-      "Those times the US military tried to shoot down the planet Venus",
+      "Times the US military tried to shoot down the planet Venus",
       "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 05:21:30",
-      "https://news.ycombinator.com/item?id=51099304"
-    ],
-    [
-      "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-      "https://github.com/JacksonDam/32Silicon"
     ]
   ],
   [
@@ -177,6 +167,16 @@
     [
       "Humane",
       "https://www.yanirnulman.com/humane"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 00:58:12",
+      "https://news.ycombinator.com/item?id=51097277"
+    ],
+    [
+      "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/"
     ]
   ],
   [
