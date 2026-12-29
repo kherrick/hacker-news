@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
-* [2026-12-29, 07:17:37](https://news.ycombinator.com/item?id=51100230) - [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230)
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 * [2026-12-29, 05:21:30](https://news.ycombinator.com/item?id=51099304) - [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
 * [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Every \"rogue AI\" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
@@ -30,6 +29,7 @@
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
+* [2026-12-26, 23:11:07](https://news.ycombinator.com/item?id=51067945) - [Swipterm: Boot unmodified ARM64 Linux kernels on iOS](https://github.com/swipt-automation/Swipterm)
 
 ## [Archives](archives/index.md)
 
