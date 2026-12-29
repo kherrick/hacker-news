@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
+* [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 * [2026-12-29, 21:01:31](https://news.ycombinator.com/item?id=51109908) - [I'm Done with Software](https://burkeholland.github.io/posts/im-done-with-software/)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 * [2026-12-29, 20:46:58](https://news.ycombinator.com/item?id=51109718) - [Trust in Claude Is Eroding](https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding)
@@ -55,6 +56,7 @@
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
 * [2026-12-29, 13:22:29](https://news.ycombinator.com/item?id=51103319) - [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
+* [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 13:01:28](https://news.ycombinator.com/item?id=51103021) - [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021)
 * [2026-12-29, 11:58:22](https://news.ycombinator.com/item?id=51102377) - [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
 * [2026-12-29, 11:56:16](https://news.ycombinator.com/item?id=51102346) - [Terry A. Davis](https://en.wikipedia.org/wiki/Terry_A._Davis)
@@ -79,6 +81,7 @@
 * [2026-12-29, 05:07:33](https://news.ycombinator.com/item?id=51099175) - [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
 * [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
+* [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:28:32](https://news.ycombinator.com/item?id=51098444) - [A rare look inside the shuttered San Francisco Centre mall](https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/)
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-29, 02:34:20](https://news.ycombinator.com/item?id=51098063) - [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
