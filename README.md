@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 15:20:13](https://news.ycombinator.com/item?id=51104927) - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
 * [2026-12-29, 14:34:56](https://news.ycombinator.com/item?id=51104266) - [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
 * [2026-12-29, 14:28:09](https://news.ycombinator.com/item?id=51104172) - [Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?](https://news.ycombinator.com/item?id=51104172)
 * [2026-12-29, 14:26:54](https://news.ycombinator.com/item?id=51104148) - [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)
@@ -26,7 +27,6 @@
 * [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 03:17:23](https://news.ycombinator.com/item?id=51069843) - [PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT)
-* [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 * [2026-12-26, 17:03:18](https://news.ycombinator.com/item?id=51063549) - [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
 * [2026-12-26, 16:52:27](https://news.ycombinator.com/item?id=51063393) - [Orbit verticality and size as predictors of vertical pupils in nocturnal mammals](https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of)
 * [2026-12-25, 06:22:06](https://news.ycombinator.com/item?id=51046697) - [ReBIOS: Get legacy BIOS back on UEFI-only systems](https://github.com/ReBIOS-Project/ReBIOS)

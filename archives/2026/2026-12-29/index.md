@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 15:20:13](https://news.ycombinator.com/item?id=51104927) - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
 * [2026-12-29, 14:34:56](https://news.ycombinator.com/item?id=51104266) - [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
 * [2026-12-29, 14:28:09](https://news.ycombinator.com/item?id=51104172) - [Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?](https://news.ycombinator.com/item?id=51104172)
 * [2026-12-29, 14:26:54](https://news.ycombinator.com/item?id=51104148) - [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)
