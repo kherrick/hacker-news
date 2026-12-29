@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 19:02:16](https://news.ycombinator.com/item?id=51108219) - [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability)
+* [2026-12-29, 18:35:58](https://news.ycombinator.com/item?id=51107861) - [The great de-skilling of tech workers](https://johncodes.com/archive/2026/12-29-im-angry/)
 * [2026-12-29, 18:35:08](https://news.ycombinator.com/item?id=51107845) - [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
 * [2026-12-29, 17:38:47](https://news.ycombinator.com/item?id=51107070) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
@@ -21,13 +23,11 @@
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
 * [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
-* [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-28, 13:58:56](https://news.ycombinator.com/item?id=51087680) - [Building a C++ Build System with C++ Modules Support](https://ozgurakkurt.com/blog/cpp-build-system/)
 * [2026-12-28, 12:20:17](https://news.ycombinator.com/item?id=51086379) - [Counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
-* [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
+* [2026-12-27, 11:03:37](https://news.ycombinator.com/item?id=51072595) - [Human Clock](https://humanclock.com/)
 * [2026-12-27, 03:17:23](https://news.ycombinator.com/item?id=51069843) - [PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT)
-* [2026-12-26, 18:51:14](https://news.ycombinator.com/item?id=51064980) - [Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%](https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/)
 * [2026-12-26, 17:03:18](https://news.ycombinator.com/item?id=51063549) - [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
 * [2026-12-25, 06:22:06](https://news.ycombinator.com/item?id=51046697) - [ReBIOS: Get legacy BIOS back on UEFI-only systems](https://github.com/ReBIOS-Project/ReBIOS)
 

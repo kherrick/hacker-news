@@ -39,6 +39,7 @@
 * [2026-12-27, 12:36:53](https://news.ycombinator.com/item?id=51073170) - [\"Goodbye, World \" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
 * [2026-12-27, 12:07:51](https://news.ycombinator.com/item?id=51072976) - [Show HN: Macbeth as Puppet Theater](https://macbeth.10kilobyte.com/)
 * [2026-12-27, 11:10:56](https://news.ycombinator.com/item?id=51072633) - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+* [2026-12-27, 11:03:37](https://news.ycombinator.com/item?id=51072595) - [Human Clock](https://humanclock.com/)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the World's most wanted men. So he bought a west African country](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)
 * [2026-12-27, 10:48:46](https://news.ycombinator.com/item?id=51072509) - [He was one of the World's most wanted men. So he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
 * [2026-12-27, 10:13:54](https://news.ycombinator.com/item?id=51072336) - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)

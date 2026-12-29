@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 19:02:16](https://news.ycombinator.com/item?id=51108219) - [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability)
+* [2026-12-29, 18:35:58](https://news.ycombinator.com/item?id=51107861) - [The great de-skilling of tech workers](https://johncodes.com/archive/2026/12-29-im-angry/)
 * [2026-12-29, 18:35:08](https://news.ycombinator.com/item?id=51107845) - [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
 * [2026-12-29, 17:38:47](https://news.ycombinator.com/item?id=51107070) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
 * [2026-12-29, 17:03:22](https://news.ycombinator.com/item?id=51106526) - [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
