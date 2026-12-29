@@ -29,6 +29,7 @@
 * [2026-12-29, 18:35:08](https://news.ycombinator.com/item?id=51107845) - [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
 * [2026-12-29, 17:38:47](https://news.ycombinator.com/item?id=51107070) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
 * [2026-12-29, 17:35:56](https://news.ycombinator.com/item?id=51107022) - [Google pranksters trick tourists into visiting 'puddle' in Manchester](https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester)
+* [2026-12-29, 17:13:12](https://news.ycombinator.com/item?id=51106701) - [TexFont: A font that typesets LaTeX](https://theblazehen.github.io/texfont/)
 * [2026-12-29, 17:06:32](https://news.ycombinator.com/item?id=51106581) - [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
 * [2026-12-29, 17:03:22](https://news.ycombinator.com/item?id=51106526) - [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
 * [2026-12-29, 17:01:06](https://news.ycombinator.com/item?id=51106490) - [Niri window manager v26.12 released](https://github.com/niri-wm/niri/releases/tag/v26.12)
