@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-29, 11:12:53",
+      "https://news.ycombinator.com/item?id=51101985"
+    ],
+    [
+      "Anthropic removes Claude feature that silently scanned your devices",
+      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 10:54:19",
+      "https://news.ycombinator.com/item?id=51101836"
+    ],
+    [
+      "Those times the US military tried to shoot down the planet Venus",
+      "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 10:41:16",
       "https://news.ycombinator.com/item?id=51101734"
     ],
@@ -201,16 +221,6 @@
   ],
   [
     [
-      "2026-12-28, 15:40:59",
-      "https://news.ycombinator.com/item?id=51089265"
-    ],
-    [
-      "QBasically",
-      "https://www.qbasically.com/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 13:47:54",
       "https://news.ycombinator.com/item?id=51087520"
     ],
@@ -267,16 +277,6 @@
     [
       "Show HN: gpucc – An experimental fully GPU-based C compiler",
       "https://github.com/kklemon/gpucc"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 21:19:58",
-      "https://news.ycombinator.com/item?id=51078317"
-    ],
-    [
-      "DOS64SMP – x86-64 DOS Extender",
-      "https://github.com/TheWhiteAmbit/dos64smp"
     ]
   ],
   [
