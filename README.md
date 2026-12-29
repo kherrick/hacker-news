@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 10:41:16](https://news.ycombinator.com/item?id=51101734) - [UK jobs being 'devoured' by AI](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)
 * [2026-12-29, 10:28:33](https://news.ycombinator.com/item?id=51101638) - [Weight-loss drugs could slow ageing process, say scientists](https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists)
 * [2026-12-29, 08:28:10](https://news.ycombinator.com/item?id=51100778) - [LinkedIn is increasingly being used as a dating site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
@@ -11,7 +12,6 @@
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
