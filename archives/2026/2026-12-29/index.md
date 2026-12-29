@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 10:28:33](https://news.ycombinator.com/item?id=51101638) - [Weight-loss drugs could slow ageing process, say scientists](https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists)
 * [2026-12-29, 08:28:10](https://news.ycombinator.com/item?id=51100778) - [LinkedIn is increasingly being used as a dating site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
 * [2026-12-29, 07:17:37](https://news.ycombinator.com/item?id=51100230) - [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230)
