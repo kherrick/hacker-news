@@ -23,6 +23,7 @@
 * [2026-12-26, 20:01:22](https://news.ycombinator.com/item?id=51065904) - [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 19:49:28](https://news.ycombinator.com/item?id=51065739) - [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)
 * [2026-12-26, 18:58:43](https://news.ycombinator.com/item?id=51065080) - [Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser](https://nycoverworld.volkopat.me)
+* [2026-12-26, 18:51:14](https://news.ycombinator.com/item?id=51064980) - [Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%](https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/)
 * [2026-12-26, 18:05:59](https://news.ycombinator.com/item?id=51064384) - [Interview with Ken Silverman, creator of Build (2024)](https://www.doomworld.com/forum/topic/145837-back-to-the-past-part-3-interview-with-ken-silverman-creator-of-build-from-technical-details-and-duke-nukem-3d-to-ion-fury/)
 * [2026-12-26, 17:42:35](https://news.ycombinator.com/item?id=51064056) - [Ansible Galaxy Is Unavailable](https://galaxy.ansible.com/)
 * [2026-12-26, 17:35:31](https://news.ycombinator.com/item?id=51063954) - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
