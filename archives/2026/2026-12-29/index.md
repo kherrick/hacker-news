@@ -4,7 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 19:14:39](https://news.ycombinator.com/item?id=51108402) - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
 * [2026-12-29, 19:02:16](https://news.ycombinator.com/item?id=51108219) - [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability)
+* [2026-12-29, 18:59:30](https://news.ycombinator.com/item?id=51108165) - [Ask HN: What is the end game of AI?](https://news.ycombinator.com/item?id=51108165)
+* [2026-12-29, 18:48:53](https://news.ycombinator.com/item?id=51108037) - [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/abs/2609.16720)
 * [2026-12-29, 18:35:58](https://news.ycombinator.com/item?id=51107861) - [The great de-skilling of tech workers](https://johncodes.com/archive/2026/12-29-im-angry/)
 * [2026-12-29, 18:35:08](https://news.ycombinator.com/item?id=51107845) - [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
 * [2026-12-29, 17:38:47](https://news.ycombinator.com/item?id=51107070) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
