@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 20:40:52](https://news.ycombinator.com/item?id=51109643) - [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
 * [2026-12-29, 20:05:44](https://news.ycombinator.com/item?id=51109140) - [I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid](https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part)
