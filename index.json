@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 01:30:04",
+      "https://news.ycombinator.com/item?id=51097527"
+    ],
+    [
+      "OpenRouter for Uncensored Models",
+      "https://openuncensored.com"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 01:18:53",
       "https://news.ycombinator.com/item?id=51097445"
     ],
@@ -137,16 +147,6 @@
     [
       "Linux man-pages are no longer maintained due to lack of funding",
       "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 20:15:36",
-      "https://news.ycombinator.com/item?id=51093486"
-    ],
-    [
-      "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist"
     ]
   ],
   [
