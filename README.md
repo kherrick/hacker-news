@@ -27,8 +27,8 @@
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 * [2026-12-28, 12:36:17](https://news.ycombinator.com/item?id=51086611) - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
+* [2026-12-27, 12:39:33](https://news.ycombinator.com/item?id=51073191) - [Fingerprinting the Encoder – Part II](https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
-* [2026-12-26, 18:05:59](https://news.ycombinator.com/item?id=51064384) - [Interview with Ken Silverman, creator of Build (2024)](https://www.doomworld.com/forum/topic/145837-back-to-the-past-part-3-interview-with-ken-silverman-creator-of-build-from-technical-details-and-duke-nukem-3d-to-ion-fury/)
 * [2026-12-24, 12:23:51](https://news.ycombinator.com/item?id=51036649) - [A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
 ## [Archives](archives/index.md)
