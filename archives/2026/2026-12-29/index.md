@@ -4,8 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 21:01:31](https://news.ycombinator.com/item?id=51109908) - [I'm Done with Software](https://burkeholland.github.io/posts/im-done-with-software/)
 * [2026-12-29, 20:41:26](https://news.ycombinator.com/item?id=51109651) - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
 * [2026-12-29, 20:40:52](https://news.ycombinator.com/item?id=51109643) - [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)
+* [2026-12-29, 20:40:10](https://news.ycombinator.com/item?id=51109633) - [Six Polls Say Americans Have Lost Confidence in Food Safety](https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/)
+* [2026-12-29, 20:34:54](https://news.ycombinator.com/item?id=51109563) - [Opus 5.6 refuses to write Umber Finch](https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829)
 * [2026-12-29, 20:25:42](https://news.ycombinator.com/item?id=51109415) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
@@ -14,6 +17,7 @@
 * [2026-12-29, 19:30:05](https://news.ycombinator.com/item?id=51108600) - [Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading](https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading)
 * [2026-12-29, 19:14:39](https://news.ycombinator.com/item?id=51108402) - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
 * [2026-12-29, 19:14:09](https://news.ycombinator.com/item?id=51108394) - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+* [2026-12-29, 19:11:52](https://news.ycombinator.com/item?id=51108351) - [Troomi: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-29, 19:02:16](https://news.ycombinator.com/item?id=51108219) - [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability)
 * [2026-12-29, 18:59:30](https://news.ycombinator.com/item?id=51108165) - [Ask HN: What is the end game of AI?](https://news.ycombinator.com/item?id=51108165)
 * [2026-12-29, 18:48:53](https://news.ycombinator.com/item?id=51108037) - [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/abs/2609.16720)
