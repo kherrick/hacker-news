@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 08:28:10",
+      "https://news.ycombinator.com/item?id=51100778"
+    ],
+    [
+      "LinkedIn is increasingly being used as a dating site",
+      "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 07:39:35",
       "https://news.ycombinator.com/item?id=51100388"
     ],
@@ -27,16 +37,6 @@
     [
       "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
       "https://github.com/JacksonDam/32Silicon"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 04:13:21",
-      "https://news.ycombinator.com/item?id=51098769"
-    ],
-    [
-      "Every \"rogue AI\" incident was prompted to go rogue",
-      "https://emeraldbook.org/news/dec-2526-2/"
     ]
   ],
   [
@@ -117,6 +117,16 @@
     [
       "The recovery of the Morris Worm's original source code, after 38 years",
       "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 21:28:47",
+      "https://news.ycombinator.com/item?id=51094636"
+    ],
+    [
+      "Show HN: Stem Fission, a new music source separation model",
+      "https://github.com/facebookresearch/stem-fission"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "Lockfree Programming: A Mental Model",
       "https://xorvoid.com/lockfree_programming_a_mental_model.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 23:11:07",
-      "https://news.ycombinator.com/item?id=51067945"
-    ],
-    [
-      "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
-      "https://github.com/swipt-automation/Swipterm"
     ]
   ]
 ]
