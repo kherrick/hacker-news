@@ -2,8 +2,8 @@
 
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
-* [2026-12-29, 20:05:44](https://news.ycombinator.com/item?id=51109140) - [I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid](https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+* [2026-12-29, 19:30:05](https://news.ycombinator.com/item?id=51108600) - [Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading](https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading)
 * [2026-12-29, 19:14:39](https://news.ycombinator.com/item?id=51108402) - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
 * [2026-12-29, 19:14:09](https://news.ycombinator.com/item?id=51108394) - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
 * [2026-12-29, 18:48:53](https://news.ycombinator.com/item?id=51108037) - [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/abs/2609.16720)
