@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/)
 * [2026-12-29, 03:28:32](https://news.ycombinator.com/item?id=51098444) - [A rare look inside the shuttered San Francisco Centre mall](https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/)
 * [2026-12-29, 02:34:20](https://news.ycombinator.com/item?id=51098063) - [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
@@ -25,7 +26,6 @@
 * [2026-12-28, 13:41:43](https://news.ycombinator.com/item?id=51087429) - [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:07:00](https://news.ycombinator.com/item?id=51086990) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 * [2026-12-28, 12:36:17](https://news.ycombinator.com/item?id=51086611) - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
-* [2026-12-28, 07:39:31](https://news.ycombinator.com/item?id=51083354) - [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 * [2026-12-26, 23:11:07](https://news.ycombinator.com/item?id=51067945) - [Swipterm: Boot unmodified ARM64 Linux kernels on iOS](https://github.com/swipt-automation/Swipterm)
