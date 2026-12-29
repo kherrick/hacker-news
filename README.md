@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-29, 00:28:19](https://news.ycombinator.com/item?id=51096951) - [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
+* [2026-12-29, 01:05:50](https://news.ycombinator.com/item?id=51097345) - [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
 * [2026-12-28, 23:09:32](https://news.ycombinator.com/item?id=51096046) - [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
 * [2026-12-28, 22:35:04](https://news.ycombinator.com/item?id=51095595) - [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
