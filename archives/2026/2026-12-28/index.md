@@ -58,6 +58,7 @@
 * [2026-12-28, 12:41:24](https://news.ycombinator.com/item?id=51086682) - [Sinclair's Mysterious Japanese Laptop](https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop)
 * [2026-12-28, 12:39:41](https://news.ycombinator.com/item?id=51086663) - [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
 * [2026-12-28, 12:36:17](https://news.ycombinator.com/item?id=51086611) - [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211)
+* [2026-12-28, 12:20:17](https://news.ycombinator.com/item?id=51086379) - [Counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
 * [2026-12-28, 11:09:37](https://news.ycombinator.com/item?id=51085572) - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
 * [2026-12-28, 11:07:42](https://news.ycombinator.com/item?id=51085553) - [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 * [2026-12-28, 10:56:53](https://news.ycombinator.com/item?id=51085457) - [Did the Greeks believe in their robots? (2013) [pdf]](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DBC2382196660C31F8269227B05D883/S1750270513000079a.pdf/did_the_greeks_believe_in_their_robots.pdf)
