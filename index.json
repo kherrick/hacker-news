@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 15:45:09",
+      "https://news.ycombinator.com/item?id=51105330"
+    ],
+    [
+      "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "https://github.com/simeronAI/marlin"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 15:23:27",
       "https://news.ycombinator.com/item?id=51104987"
     ],
@@ -227,16 +237,6 @@
     [
       "ESPC386: An ESP32-Powered PC Emulator",
       "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 12:41:24",
-      "https://news.ycombinator.com/item?id=51086682"
-    ],
-    [
-      "Sinclair's Mysterious Japanese Laptop",
-      "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop"
     ]
   ],
   [
