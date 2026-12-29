@@ -141,16 +141,6 @@
   ],
   [
     [
-      "2026-12-28, 20:36:38",
-      "https://news.ycombinator.com/item?id=51093845"
-    ],
-    [
-      "Beyond the Git bottleneck: scaling Git on any server",
-      "https://www.source.dev/journal/beyond-the-git-bottleneck"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 20:36:07",
       "https://news.ycombinator.com/item?id=51093837"
     ],
@@ -257,6 +247,16 @@
     [
       "US launches airstrikes on Cuba",
       "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 22:56:12",
+      "https://news.ycombinator.com/item?id=51079151"
+    ],
+    [
+      "Show HN: gpucc – A C compiler that runs on the GPU",
+      "https://github.com/kklemon/gpucc"
     ]
   ],
   [
