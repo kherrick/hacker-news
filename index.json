@@ -61,16 +61,6 @@
   ],
   [
     [
-      "2026-12-29, 11:58:22",
-      "https://news.ycombinator.com/item?id=51102377"
-    ],
-    [
-      "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "https://github.com/constantterm/gln"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 11:37:46",
       "https://news.ycombinator.com/item?id=51102198"
     ],
@@ -267,6 +257,16 @@
     [
       "PocketNT: Run Windows on ARM64 programs natively on Android",
       "https://github.com/everettjf/PocketNT"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 02:22:32",
+      "https://news.ycombinator.com/item?id=51069475"
+    ],
+    [
+      "Lockfree Programming: A Mental Model",
+      "https://xorvoid.com/lockfree_programming_a_mental_model.html"
     ]
   ],
   [
