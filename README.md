@@ -2,6 +2,7 @@
 
 * [2026-12-29, 17:03:22](https://news.ycombinator.com/item?id=51106526) - [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
+* [2026-12-29, 16:35:56](https://news.ycombinator.com/item?id=51106096) - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
 * [2026-12-29, 16:30:26](https://news.ycombinator.com/item?id=51106023) - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 16:15:51](https://news.ycombinator.com/item?id=51105800) - [F/OSS Comics #18: The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
 * [2026-12-29, 15:45:09](https://news.ycombinator.com/item?id=51105330) - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
@@ -21,7 +22,6 @@
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 00:58:12](https://news.ycombinator.com/item?id=51097277) - [The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages](https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 12:20:17](https://news.ycombinator.com/item?id=51086379) - [Counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
