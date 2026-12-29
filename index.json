@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-29, 07:39:35",
-      "https://news.ycombinator.com/item?id=51100388"
-    ],
-    [
-      "Building a joyful and extensive font-testing machine",
-      "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 05:28:12",
       "https://news.ycombinator.com/item?id=51099356"
     ],
@@ -297,6 +287,16 @@
     [
       "Lockfree Programming: A Mental Model",
       "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 23:11:07",
+      "https://news.ycombinator.com/item?id=51067945"
+    ],
+    [
+      "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+      "https://github.com/swipt-automation/Swipterm"
     ]
   ]
 ]
