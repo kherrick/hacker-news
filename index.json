@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-29, 14:28:09",
+      "https://news.ycombinator.com/item?id=51104172"
+    ],
+    [
+      "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "https://news.ycombinator.com/item?id=51104172"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 14:16:35",
       "https://news.ycombinator.com/item?id=51104011"
     ],
@@ -35,7 +45,7 @@
       "https://news.ycombinator.com/item?id=51102377"
     ],
     [
-      "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
       "https://github.com/constantterm/gln"
     ]
   ],
@@ -191,16 +201,6 @@
   ],
   [
     [
-      "2026-12-28, 19:36:56",
-      "https://news.ycombinator.com/item?id=51092939"
-    ],
-    [
-      "Mosquito biting preferences at a large music festival",
-      "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 16:52:49",
       "https://news.ycombinator.com/item?id=51090336"
     ],
@@ -241,22 +241,22 @@
   ],
   [
     [
-      "2026-12-28, 09:13:51",
-      "https://news.ycombinator.com/item?id=51084377"
-    ],
-    [
-      "Milk and Cookies: An Abstract Algebra",
-      "https://xorvoid.com/milk_and_cookies.html"
-    ]
-  ],
-  [
-    [
       "2026-12-27, 08:02:30",
       "https://news.ycombinator.com/item?id=51071582"
     ],
     [
       "NetBSD: The operating system that refuses to retire",
       "https://yespress.io/netbsd"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 03:17:23",
+      "https://news.ycombinator.com/item?id=51069843"
+    ],
+    [
+      "PocketNT: Run Windows on ARM64 programs natively on Android",
+      "https://github.com/everettjf/PocketNT"
     ]
   ],
   [
