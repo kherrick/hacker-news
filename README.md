@@ -1,9 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 08:28:10](https://news.ycombinator.com/item?id=51100778) - [LinkedIn is increasingly being used as a dating site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 * [2026-12-29, 05:21:30](https://news.ycombinator.com/item?id=51099304) - [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
-* [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Every \"rogue AI\" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
 * [2026-12-29, 02:34:20](https://news.ycombinator.com/item?id=51098063) - [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
@@ -12,6 +12,7 @@
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
 * [2026-12-28, 23:09:32](https://news.ycombinator.com/item?id=51096046) - [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
+* [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 20:16:25](https://news.ycombinator.com/item?id=51093501) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
@@ -29,7 +30,6 @@
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
-* [2026-12-26, 23:11:07](https://news.ycombinator.com/item?id=51067945) - [Swipterm: Boot unmodified ARM64 Linux kernels on iOS](https://github.com/swipt-automation/Swipterm)
 
 ## [Archives](archives/index.md)
 
