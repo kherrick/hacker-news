@@ -1,10 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 11:37:46](https://news.ycombinator.com/item?id=51102198) - [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
 * [2026-12-29, 11:12:53](https://news.ycombinator.com/item?id=51101985) - [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
 * [2026-12-29, 10:54:19](https://news.ycombinator.com/item?id=51101836) - [Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
-* [2026-12-29, 10:41:16](https://news.ycombinator.com/item?id=51101734) - [UK jobs being 'devoured' by AI](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)
 * [2026-12-29, 10:28:33](https://news.ycombinator.com/item?id=51101638) - [Weight-loss drugs could slow ageing process, say scientists](https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists)
-* [2026-12-29, 08:28:10](https://news.ycombinator.com/item?id=51100778) - [LinkedIn is increasingly being used as a dating site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 * [2026-12-29, 05:21:30](https://news.ycombinator.com/item?id=51099304) - [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
@@ -28,6 +27,7 @@
 * [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
 * [2026-12-28, 09:13:51](https://news.ycombinator.com/item?id=51084377) - [Milk and Cookies: An Abstract Algebra](https://xorvoid.com/milk_and_cookies.html)
 * [2026-12-27, 22:56:12](https://news.ycombinator.com/item?id=51079151) - [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
+* [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
 * [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 02:22:32](https://news.ycombinator.com/item?id=51069475) - [Lockfree Programming: A Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 
