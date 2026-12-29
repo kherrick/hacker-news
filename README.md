@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 16:30:26](https://news.ycombinator.com/item?id=51106023) - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 15:45:09](https://news.ycombinator.com/item?id=51105330) - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
 * [2026-12-29, 15:23:27](https://news.ycombinator.com/item?id=51104987) - [In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
 * [2026-12-29, 15:20:13](https://news.ycombinator.com/item?id=51104927) - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
@@ -19,7 +20,6 @@
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 00:58:12](https://news.ycombinator.com/item?id=51097277) - [The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages](https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-28, 20:36:56](https://news.ycombinator.com/item?id=51093851) - [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
 * [2026-12-28, 20:36:07](https://news.ycombinator.com/item?id=51093837) - [Time to DeClaude](https://de-claude.net/)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
