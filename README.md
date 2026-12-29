@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-29, 16:34:59](https://news.ycombinator.com/item?id=51106088) - [AI Company Thinks It Should Run the World [video]](https://www.youtube.com/watch?v=X0w_iz7OM_o)
 * [2026-12-29, 16:30:26](https://news.ycombinator.com/item?id=51106023) - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 15:45:09](https://news.ycombinator.com/item?id=51105330) - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
 * [2026-12-29, 15:23:27](https://news.ycombinator.com/item?id=51104987) - [In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
@@ -25,7 +26,6 @@
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 13:47:54](https://news.ycombinator.com/item?id=51087520) - [ESPC386: An ESP32-Powered PC Emulator](https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/)
 * [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
-* [2026-12-27, 08:02:30](https://news.ycombinator.com/item?id=51071582) - [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 03:17:23](https://news.ycombinator.com/item?id=51069843) - [PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT)
 * [2026-12-26, 18:51:14](https://news.ycombinator.com/item?id=51064980) - [Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%](https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/)
 * [2026-12-26, 17:03:18](https://news.ycombinator.com/item?id=51063549) - [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
