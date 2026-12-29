@@ -10,6 +10,7 @@
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-28, 22:04:21](https://news.ycombinator.com/item?id=51095170) - [Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]](https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer)
 * [2026-12-28, 21:52:42](https://news.ycombinator.com/item?id=51095001) - [Show HN: Domegle – A decentralized, open-source Omegle alternative](https://news.ycombinator.com/item?id=51095001)
+* [2026-12-28, 21:47:36](https://news.ycombinator.com/item?id=51094921) - [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
 * [2026-12-28, 21:43:25](https://news.ycombinator.com/item?id=51094853) - [Hollywood Might Be Doomed](https://moritz.so/thoughts/hollywood-might-be-doomed/)
 * [2026-12-28, 21:28:47](https://news.ycombinator.com/item?id=51094636) - [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
 * [2026-12-28, 21:22:32](https://news.ycombinator.com/item?id=51094527) - [Federal law enforcement is trying to unmask anonymous online critics of ICE](https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media)

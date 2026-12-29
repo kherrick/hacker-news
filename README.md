@@ -2,7 +2,6 @@
 
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 * [2026-12-29, 20:45:35](https://news.ycombinator.com/item?id=51109699) - [BamboUI: C++20 UI Framework](https://bamboui.art/)
-* [2026-12-29, 20:41:26](https://news.ycombinator.com/item?id=51109651) - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
@@ -27,6 +26,7 @@
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-29, 02:29:01](https://news.ycombinator.com/item?id=51098008) - [Portland, OR: Why \"the city that works\" stopped working](https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working)
 * [2026-12-29, 00:28:19](https://news.ycombinator.com/item?id=51096951) - [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
+* [2026-12-28, 21:47:36](https://news.ycombinator.com/item?id=51094921) - [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
 * [2026-12-28, 13:58:56](https://news.ycombinator.com/item?id=51087680) - [Building a C++ build system with C++ modules support](https://ozgurakkurt.com/blog/cpp-build-system/)
 * [2026-12-28, 12:20:17](https://news.ycombinator.com/item?id=51086379) - [Counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
 * [2026-12-28, 00:32:13](https://news.ycombinator.com/item?id=51079885) - [Unbricking a Fiio Echo Mini](https://anarc.at/blog/2026-12-26-fiio-unbrick/)
