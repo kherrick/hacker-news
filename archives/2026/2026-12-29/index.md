@@ -38,5 +38,6 @@
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 01:12:08](https://news.ycombinator.com/item?id=51097384) - [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
 * [2026-12-29, 01:05:50](https://news.ycombinator.com/item?id=51097345) - [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
+* [2026-12-29, 00:58:12](https://news.ycombinator.com/item?id=51097277) - [The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages](https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/)
 * [2026-12-29, 00:28:19](https://news.ycombinator.com/item?id=51096951) - [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
