@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 05:47:47](https://news.ycombinator.com/item?id=51099528) - [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
 * [2026-12-29, 05:28:12](https://news.ycombinator.com/item?id=51099356) - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 * [2026-12-29, 05:07:33](https://news.ycombinator.com/item?id=51099175) - [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
 * [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/)
