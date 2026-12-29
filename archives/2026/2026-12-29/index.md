@@ -81,6 +81,7 @@
 * [2026-12-29, 05:12:17](https://news.ycombinator.com/item?id=51099219) - [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
 * [2026-12-29, 05:07:33](https://news.ycombinator.com/item?id=51099175) - [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
 * [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/)
+* [2026-12-29, 04:10:38](https://news.ycombinator.com/item?id=51098743) - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:28:32](https://news.ycombinator.com/item?id=51098444) - [A rare look inside the shuttered San Francisco Centre mall](https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/)
