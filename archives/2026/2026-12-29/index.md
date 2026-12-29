@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 19:14:39](https://news.ycombinator.com/item?id=51108402) - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
+* [2026-12-29, 19:14:09](https://news.ycombinator.com/item?id=51108394) - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
 * [2026-12-29, 19:02:16](https://news.ycombinator.com/item?id=51108219) - [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability)
 * [2026-12-29, 18:59:30](https://news.ycombinator.com/item?id=51108165) - [Ask HN: What is the end game of AI?](https://news.ycombinator.com/item?id=51108165)
 * [2026-12-29, 18:48:53](https://news.ycombinator.com/item?id=51108037) - [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/abs/2609.16720)
