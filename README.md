@@ -13,6 +13,7 @@
 * [2026-12-29, 11:37:46](https://news.ycombinator.com/item?id=51102198) - [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
 * [2026-12-29, 11:12:53](https://news.ycombinator.com/item?id=51101985) - [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
 * [2026-12-29, 10:54:19](https://news.ycombinator.com/item?id=51101836) - [Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
+* [2026-12-29, 05:21:30](https://news.ycombinator.com/item?id=51099304) - [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
 * [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
@@ -28,7 +29,6 @@
 * [2026-12-27, 03:17:23](https://news.ycombinator.com/item?id=51069843) - [PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT)
 * [2026-12-26, 18:51:14](https://news.ycombinator.com/item?id=51064980) - [Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%](https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/)
 * [2026-12-26, 17:03:18](https://news.ycombinator.com/item?id=51063549) - [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
-* [2026-12-26, 16:52:27](https://news.ycombinator.com/item?id=51063393) - [Orbit verticality and size as predictors of vertical pupils in nocturnal mammals](https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of)
 * [2026-12-25, 06:22:06](https://news.ycombinator.com/item?id=51046697) - [ReBIOS: Get legacy BIOS back on UEFI-only systems](https://github.com/ReBIOS-Project/ReBIOS)
 
 ## [Archives](archives/index.md)
