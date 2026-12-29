@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 00:28:19](https://news.ycombinator.com/item?id=51096951) - [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
 * [2026-12-29, 00:18:46](https://news.ycombinator.com/item?id=51096845) - [Inference Cooperative](https://inference.coop/)
