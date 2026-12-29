@@ -1,12 +1,22 @@
 [
   [
     [
-      "2026-12-29, 21:01:31",
-      "https://news.ycombinator.com/item?id=51109908"
+      "2026-12-29, 20:50:58",
+      "https://news.ycombinator.com/item?id=51109767"
     ],
     [
-      "I'm Done with Software",
-      "https://burkeholland.github.io/posts/im-done-with-software/"
+      "Ask HN: Best short but information dense books?",
+      "https://news.ycombinator.com/item?id=51109767"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 20:45:35",
+      "https://news.ycombinator.com/item?id=51109699"
+    ],
+    [
+      "BamboUI: C++20 UI Framework",
+      "https://bamboui.art/"
     ]
   ],
   [
@@ -71,22 +81,22 @@
   ],
   [
     [
+      "2026-12-29, 19:11:52",
+      "https://news.ycombinator.com/item?id=51108351"
+    ],
+    [
+      "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "https://pentester.ca/blog/troomi"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 18:48:53",
       "https://news.ycombinator.com/item?id=51108037"
     ],
     [
       "Discovery of auroral radio emission from the exoplanet β Pictoris b",
       "https://arxiv.org/abs/2609.16720"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 18:35:58",
-      "https://news.ycombinator.com/item?id=51107861"
-    ],
-    [
-      "The great de-skilling of tech workers",
-      "https://johncodes.com/archive/2026/12-29-im-angry/"
     ]
   ],
   [
@@ -131,16 +141,6 @@
   ],
   [
     [
-      "2026-12-29, 16:15:51",
-      "https://news.ycombinator.com/item?id=51105800"
-    ],
-    [
-      "F/OSS Comics #18: The Birth of 386BSD",
-      "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 15:45:09",
       "https://news.ycombinator.com/item?id=51105330"
     ],
@@ -151,12 +151,12 @@
   ],
   [
     [
-      "2026-12-29, 14:34:56",
-      "https://news.ycombinator.com/item?id=51104266"
+      "2026-12-29, 15:18:47",
+      "https://news.ycombinator.com/item?id=51104907"
     ],
     [
-      "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "https://kantiai.com/"
+      "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
     ]
   ],
   [
@@ -167,16 +167,6 @@
     [
       "1700 rave tapes uploaded to the Internet Archive",
       "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 14:28:09",
-      "https://news.ycombinator.com/item?id=51104172"
-    ],
-    [
-      "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-      "https://news.ycombinator.com/item?id=51104172"
     ]
   ],
   [
@@ -221,16 +211,6 @@
   ],
   [
     [
-      "2026-12-29, 11:37:46",
-      "https://news.ycombinator.com/item?id=51102198"
-    ],
-    [
-      "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 10:54:19",
       "https://news.ycombinator.com/item?id=51101836"
     ],
@@ -251,12 +231,32 @@
   ],
   [
     [
-      "2026-12-28, 02:08:26",
-      "https://news.ycombinator.com/item?id=51080650"
+      "2026-12-28, 13:58:56",
+      "https://news.ycombinator.com/item?id=51087680"
     ],
     [
-      "Gene change in cannibals reveals evolution in action (2009)",
-      "https://www.newscientist.com/article/1942872-gene-change-in-cannibals-reveals-evolution-in-action/"
+      "Building a C++ build system with C++ modules support",
+      "https://ozgurakkurt.com/blog/cpp-build-system/"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 12:20:17",
+      "https://news.ycombinator.com/item?id=51086379"
+    ],
+    [
+      "Counting large numbers of events in small floating point registers",
+      "https://dotat.at/@/2026-12-02-approx-count.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 10:18:12",
+      "https://news.ycombinator.com/item?id=51085018"
+    ],
+    [
+      "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "https://iamtechartist.com/medical-imaging/"
     ]
   ],
   [
@@ -291,12 +291,12 @@
   ],
   [
     [
-      "2026-12-26, 17:03:18",
-      "https://news.ycombinator.com/item?id=51063549"
+      "2026-12-25, 06:22:06",
+      "https://news.ycombinator.com/item?id=51046697"
     ],
     [
-      "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+      "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "https://github.com/ReBIOS-Project/ReBIOS"
     ]
   ]
 ]
