@@ -7,6 +7,7 @@
 * [2026-12-29, 17:38:47](https://news.ycombinator.com/item?id=51107070) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
 * [2026-12-29, 17:03:22](https://news.ycombinator.com/item?id=51106526) - [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
+* [2026-12-29, 16:49:53](https://news.ycombinator.com/item?id=51106320) - [TSMC is looking to raise prices by 5% to 10% next year](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/)
 * [2026-12-29, 16:35:56](https://news.ycombinator.com/item?id=51106096) - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
 * [2026-12-29, 16:34:59](https://news.ycombinator.com/item?id=51106088) - [AI Company Thinks It Should Run the World [video]](https://www.youtube.com/watch?v=X0w_iz7OM_o)
 * [2026-12-29, 16:30:26](https://news.ycombinator.com/item?id=51106023) - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)

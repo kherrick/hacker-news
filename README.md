@@ -1,8 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-29, 17:38:47](https://news.ycombinator.com/item?id=51107070) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
-* [2026-12-29, 17:03:22](https://news.ycombinator.com/item?id=51106526) - [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
+* [2026-12-29, 16:49:53](https://news.ycombinator.com/item?id=51106320) - [TSMC is looking to raise prices by 5% to 10% next year](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/)
 * [2026-12-29, 16:35:56](https://news.ycombinator.com/item?id=51106096) - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
 * [2026-12-29, 16:30:26](https://news.ycombinator.com/item?id=51106023) - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 16:15:51](https://news.ycombinator.com/item?id=51105800) - [F/OSS Comics #18: The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
@@ -23,7 +23,7 @@
 * [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 00:58:12](https://news.ycombinator.com/item?id=51097277) - [The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages](https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/)
 * [2026-12-28, 22:13:22](https://news.ycombinator.com/item?id=51095312) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-28, 13:47:54](https://news.ycombinator.com/item?id=51087520) - [ESPC386: An ESP32-Powered PC Emulator](https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/)
+* [2026-12-28, 13:58:56](https://news.ycombinator.com/item?id=51087680) - [Building a C++ Build System with C++ Modules Support](https://ozgurakkurt.com/blog/cpp-build-system/)
 * [2026-12-28, 12:20:17](https://news.ycombinator.com/item?id=51086379) - [Counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
 * [2026-12-28, 10:18:12](https://news.ycombinator.com/item?id=51085018) - [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
 * [2026-12-27, 03:17:23](https://news.ycombinator.com/item?id=51069843) - [PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT)
