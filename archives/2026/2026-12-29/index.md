@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+* [2026-12-29, 01:13:50](https://news.ycombinator.com/item?id=51097400) - [Humane](https://www.yanirnulman.com/humane)
 * [2026-12-29, 01:12:08](https://news.ycombinator.com/item?id=51097384) - [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
 * [2026-12-29, 01:05:50](https://news.ycombinator.com/item?id=51097345) - [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
 * [2026-12-29, 00:28:19](https://news.ycombinator.com/item?id=51096951) - [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
