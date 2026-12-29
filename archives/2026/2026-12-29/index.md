@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 21:01:31](https://news.ycombinator.com/item?id=51109908) - [I'm Done with Software](https://burkeholland.github.io/posts/im-done-with-software/)
+* [2026-12-29, 20:46:58](https://news.ycombinator.com/item?id=51109718) - [Trust in Claude Is Eroding](https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding)
 * [2026-12-29, 20:41:26](https://news.ycombinator.com/item?id=51109651) - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
 * [2026-12-29, 20:40:52](https://news.ycombinator.com/item?id=51109643) - [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)
 * [2026-12-29, 20:40:10](https://news.ycombinator.com/item?id=51109633) - [Six Polls Say Americans Have Lost Confidence in Food Safety](https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/)
