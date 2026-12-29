@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-29, 21:01:31",
-      "https://news.ycombinator.com/item?id=51109908"
-    ],
-    [
-      "I'm Done with Software",
-      "https://burkeholland.github.io/posts/im-done-with-software/"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 20:46:58",
       "https://news.ycombinator.com/item?id=51109718"
     ],
@@ -31,42 +21,12 @@
   ],
   [
     [
-      "2026-12-29, 20:40:52",
-      "https://news.ycombinator.com/item?id=51109643"
-    ],
-    [
-      "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-      "https://news.ycombinator.com/item?id=51109643"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 20:40:10",
       "https://news.ycombinator.com/item?id=51109633"
     ],
     [
-      "Six Polls Say Americans Have Lost Confidence in Food Safety",
+      "Six polls say Americans have lost confidence in food safety",
       "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 20:34:54",
-      "https://news.ycombinator.com/item?id=51109563"
-    ],
-    [
-      "Opus 5.6 refuses to write Umber Finch",
-      "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 20:25:42",
-      "https://news.ycombinator.com/item?id=51109415"
-    ],
-    [
-      "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai"
     ]
   ],
   [
@@ -155,7 +115,7 @@
       "https://news.ycombinator.com/item?id=51107845"
     ],
     [
-      "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "Why Anthropic is a bad company",
       "https://osano.ai/words/anthropic-is-evil"
     ]
   ],
@@ -185,7 +145,7 @@
       "https://news.ycombinator.com/item?id=51106023"
     ],
     [
-      "Building language models from scratch [video]",
+      "Small, quirky, needy: building language models from scratch [video]",
       "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     ]
   ],
@@ -261,6 +221,16 @@
   ],
   [
     [
+      "2026-12-29, 11:56:16",
+      "https://news.ycombinator.com/item?id=51102346"
+    ],
+    [
+      "Terry A. Davis",
+      "https://en.wikipedia.org/wiki/Terry_A._Davis"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 11:37:46",
       "https://news.ycombinator.com/item?id=51102198"
     ],
@@ -277,6 +247,36 @@
     [
       "Times the US military tried to shoot down the planet Venus",
       "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 03:28:32",
+      "https://news.ycombinator.com/item?id=51098444"
+    ],
+    [
+      "A rare look inside the shuttered San Francisco Centre mall",
+      "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 02:08:26",
+      "https://news.ycombinator.com/item?id=51080650"
+    ],
+    [
+      "Gene change in cannibals reveals evolution in action (2009)",
+      "https://www.newscientist.com/article/1942872-gene-change-in-cannibals-reveals-evolution-in-action/"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 22:56:12",
+      "https://news.ycombinator.com/item?id=51079151"
+    ],
+    [
+      "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "https://github.com/kklemon/gpucc"
     ]
   ],
   [
