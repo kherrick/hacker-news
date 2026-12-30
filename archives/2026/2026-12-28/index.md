@@ -32,6 +32,7 @@
 * [2026-12-28, 19:55:10](https://news.ycombinator.com/item?id=51093184) - [Tell HN: Read more \"noob\" stories and comments](https://news.ycombinator.com/item?id=51093184)
 * [2026-12-28, 19:51:59](https://news.ycombinator.com/item?id=51093131) - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 * [2026-12-28, 19:48:43](https://news.ycombinator.com/item?id=51093092) - [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
+* [2026-12-28, 19:42:48](https://news.ycombinator.com/item?id=51093009) - [The Linux router that ran out of memory without leaking buffers](https://blog.radix63.dk/posts/router-out-of-memory/)
 * [2026-12-28, 19:39:32](https://news.ycombinator.com/item?id=51092981) - [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 * [2026-12-28, 19:37:21](https://news.ycombinator.com/item?id=51092945) - [Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]](https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf)
 * [2026-12-28, 19:36:56](https://news.ycombinator.com/item?id=51092939) - [Blood, sweat, and beers: Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
