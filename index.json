@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-30, 18:16:55",
+      "https://news.ycombinator.com/item?id=51122040"
+    ],
+    [
+      "We studied the passwords everyone picks. Here's what we'd pick instead",
+      "https://totemkeys.com/password-patterns/"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 18:06:46",
+      "https://news.ycombinator.com/item?id=51121923"
+    ],
+    [
+      "All Oru woodburning stove monitors recalled",
+      "https://www.getoru.com/recall#refund"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 17:52:33",
       "https://news.ycombinator.com/item?id=51121758"
     ],
@@ -181,16 +201,6 @@
   ],
   [
     [
-      "2026-12-29, 23:33:38",
-      "https://news.ycombinator.com/item?id=51111927"
-    ],
-    [
-      "Happy 17th Birthday to Krebsonsecurity.com",
-      "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 20:50:58",
       "https://news.ycombinator.com/item?id=51109767"
     ],
@@ -227,16 +237,6 @@
     [
       "SectorC: A C Compiler that fits in the 512 byte boot sector",
       "https://github.com/xorvoid/sectorc"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 23:45:55",
-      "https://news.ycombinator.com/item?id=51096515"
-    ],
-    [
-      "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
-      "https://github.com/jjba23/anansi"
     ]
   ],
   [
