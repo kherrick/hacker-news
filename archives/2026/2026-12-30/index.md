@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 19:38:51](https://news.ycombinator.com/item?id=51123175) - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
 * [2026-12-30, 19:30:25](https://news.ycombinator.com/item?id=51123056) - [SpaceX reportedly used Anthropic's models to train Grok without permission](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 * [2026-12-30, 19:22:42](https://news.ycombinator.com/item?id=51122943) - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
 * [2026-12-30, 19:16:35](https://news.ycombinator.com/item?id=51122864) - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
@@ -11,6 +12,7 @@
 * [2026-12-30, 19:13:52](https://news.ycombinator.com/item?id=51122825) - [Claude 5.6 now bans genealogical research](https://imgur.com/a/3YQon9a)
 * [2026-12-30, 18:28:03](https://news.ycombinator.com/item?id=51122164) - [Ooops they did it again [video]](https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again)
 * [2026-12-30, 18:16:55](https://news.ycombinator.com/item?id=51122040) - [We studied the passwords everyone picks. Here's what we'd pick instead](https://totemkeys.com/password-patterns/)
+* [2026-12-30, 18:10:57](https://news.ycombinator.com/item?id=51121966) - [Hollowing out the entirety of society and economy](https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/)
 * [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 * [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
