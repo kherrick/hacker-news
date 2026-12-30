@@ -1,7 +1,8 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 22:10:02](https://news.ycombinator.com/item?id=51125217) - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
+* [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
 * [2026-12-30, 21:55:29](https://news.ycombinator.com/item?id=51125003) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
-* [2026-12-30, 21:11:31](https://news.ycombinator.com/item?id=51124433) - [Grace: a systems language that proves its own code](https://grace.egoist.dev/)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
 * [2026-12-30, 19:38:51](https://news.ycombinator.com/item?id=51123175) - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
@@ -10,7 +11,6 @@
 * [2026-12-30, 19:16:23](https://news.ycombinator.com/item?id=51122861) - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
 * [2026-12-30, 19:03:14](https://news.ycombinator.com/item?id=51122670) - [Ask HN: Which Linux distros are your favs?](https://news.ycombinator.com/item?id=51122670)
 * [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
-* [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 * [2026-12-30, 17:30:17](https://news.ycombinator.com/item?id=51121469) - [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)

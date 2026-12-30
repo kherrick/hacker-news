@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 22:10:02](https://news.ycombinator.com/item?id=51125217) - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
+* [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
 * [2026-12-30, 21:55:29](https://news.ycombinator.com/item?id=51125003) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
 * [2026-12-30, 21:11:31](https://news.ycombinator.com/item?id=51124433) - [Grace: a systems language that proves its own code](https://grace.egoist.dev/)
 * [2026-12-30, 20:14:05](https://news.ycombinator.com/item?id=51123733) - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
