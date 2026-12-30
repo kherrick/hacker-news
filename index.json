@@ -1,22 +1,52 @@
 [
   [
     [
+      "2026-12-30, 19:30:25",
+      "https://news.ycombinator.com/item?id=51123056"
+    ],
+    [
+      "SpaceX reportedly used Anthropic's models to train Grok without permission",
+      "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 19:22:42",
+      "https://news.ycombinator.com/item?id=51122943"
+    ],
+    [
+      "Past Imperfect: The art of telling the full story",
+      "https://yalereview.org/article/yiyun-li-past-imperfect"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 19:16:35",
+      "https://news.ycombinator.com/item?id=51122864"
+    ],
+    [
+      "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 19:16:23",
+      "https://news.ycombinator.com/item?id=51122861"
+    ],
+    [
+      "My Dinner with Rasputin (1924)",
+      "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 19:13:52",
       "https://news.ycombinator.com/item?id=51122825"
     ],
     [
       "Claude 5.6 now bans genealogical research",
       "https://imgur.com/a/3YQon9a"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 18:28:03",
-      "https://news.ycombinator.com/item?id=51122164"
-    ],
-    [
-      "Ooops they did it again [video]",
-      "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again"
     ]
   ],
   [
@@ -77,16 +107,6 @@
     [
       "Embracing USB-C",
       "https://chuck.is/usb-c/"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 17:09:31",
-      "https://news.ycombinator.com/item?id=51121230"
-    ],
-    [
-      "Show HN: Much Faster Rust Compiles",
-      "https://github.com/eisbaw/rustc-brr"
     ]
   ],
   [
@@ -191,42 +211,22 @@
   ],
   [
     [
-      "2026-12-29, 20:50:58",
-      "https://news.ycombinator.com/item?id=51109767"
-    ],
-    [
-      "Ask HN: Best short but information dense books?",
-      "https://news.ycombinator.com/item?id=51109767"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 20:01:30",
-      "https://news.ycombinator.com/item?id=51109070"
-    ],
-    [
-      "A 26-year-old glibc bug that gives you root without a password",
-      "https://wakefield.co/research/glibc-local-privilege-escalation"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 16:56:17",
-      "https://news.ycombinator.com/item?id=51106419"
-    ],
-    [
-      "Europe's Electricity, Live",
-      "https://380kv.eu/"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 14:48:19",
       "https://news.ycombinator.com/item?id=51104448"
     ],
     [
       "SectorC: A C Compiler that fits in the 512 byte boot sector",
       "https://github.com/xorvoid/sectorc"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 05:21:22",
+      "https://news.ycombinator.com/item?id=51099302"
+    ],
+    [
+      "An Iron Will: The Hidden Risks of Cast Iron Beams (2005)",
+      "https://buildingconservation.com/articles/anironwill/anironwill.htm"
     ]
   ],
   [
