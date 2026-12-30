@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 * [2026-12-30, 13:37:33](https://news.ycombinator.com/item?id=51118740) - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
 * [2026-12-30, 12:57:39](https://news.ycombinator.com/item?id=51118354) - [The end of coding, and the beginning of doing](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
 * [2026-12-30, 12:53:45](https://news.ycombinator.com/item?id=51118309) - [1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives](https://www.youtube.com/watch?v=JqJ159pngY8)
