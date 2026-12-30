@@ -1,6 +1,5 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-30, 18:16:55](https://news.ycombinator.com/item?id=51122040) - [We studied the passwords everyone picks. Here's what we'd pick instead](https://totemkeys.com/password-patterns/)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
 * [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 * [2026-12-30, 17:47:11](https://news.ycombinator.com/item?id=51121682) - [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/)
@@ -19,6 +18,7 @@
 * [2026-12-30, 07:55:12](https://news.ycombinator.com/item?id=51115843) - [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
 * [2026-12-30, 06:35:19](https://news.ycombinator.com/item?id=51115249) - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
 * [2026-12-30, 04:39:27](https://news.ycombinator.com/item?id=51114459) - [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+* [2026-12-29, 23:33:38](https://news.ycombinator.com/item?id=51111927) - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
