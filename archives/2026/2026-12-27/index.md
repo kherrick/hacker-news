@@ -24,6 +24,7 @@
 * [2026-12-27, 18:46:34](https://news.ycombinator.com/item?id=51076855) - [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
 * [2026-12-27, 18:26:01](https://news.ycombinator.com/item?id=51076681) - [Tell HN: Dot refuses to run sudo, lies about reason](https://news.ycombinator.com/item?id=51076681)
 * [2026-12-27, 18:20:22](https://news.ycombinator.com/item?id=51076627) - [Lotus 1-2-3 R3 copy protection](https://www.os2museum.com/wp/lotus-1-2-3-r3-copy-protection/)
+* [2026-12-27, 18:05:04](https://news.ycombinator.com/item?id=51076460) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 * [2026-12-27, 16:58:30](https://news.ycombinator.com/item?id=51075782) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 * [2026-12-27, 16:51:00](https://news.ycombinator.com/item?id=51075712) - [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
