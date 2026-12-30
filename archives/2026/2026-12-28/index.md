@@ -46,6 +46,7 @@
 * [2026-12-28, 17:44:53](https://news.ycombinator.com/item?id=51091116) - [The Usefulness of Useless Knowledge](https://www.ias.edu/ideas/usefulness-useless-knowledge)
 * [2026-12-28, 17:23:58](https://news.ycombinator.com/item?id=51090817) - [Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba](https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w)
 * [2026-12-28, 17:23:45](https://news.ycombinator.com/item?id=51090812) - [US Military attack on Cuba violates international law says UN chief](https://news.un.org/en/story/2026/12/1169081)
+* [2026-12-28, 17:11:32](https://news.ycombinator.com/item?id=51090634) - [Finding the Cattle Queen](https://www.nplusonemag.com/online-only/online-only/finding-the-cattle-queen/)
 * [2026-12-28, 17:03:47](https://news.ycombinator.com/item?id=51090522) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
 * [2026-12-28, 17:00:54](https://news.ycombinator.com/item?id=51090466) - [Major Breach of Ansible's Official Registry](https://lava.security/blog/ansible-galaxy-compromise)
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
