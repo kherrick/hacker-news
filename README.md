@@ -1,7 +1,11 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
+* [2026-12-30, 17:47:11](https://news.ycombinator.com/item?id=51121682) - [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/)
 * [2026-12-30, 17:35:24](https://news.ycombinator.com/item?id=51121539) - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
+* [2026-12-30, 17:30:17](https://news.ycombinator.com/item?id=51121469) - [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Embracing USB-C](https://chuck.is/usb-c/)
+* [2026-12-30, 17:09:31](https://news.ycombinator.com/item?id=51121230) - [Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
 * [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
@@ -17,10 +21,7 @@
 * [2026-12-29, 23:33:38](https://news.ycombinator.com/item?id=51111927) - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
-* [2026-12-29, 17:06:32](https://news.ycombinator.com/item?id=51106581) - [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
-* [2026-12-29, 15:33:56](https://news.ycombinator.com/item?id=51105149) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
-* [2026-12-29, 15:16:26](https://news.ycombinator.com/item?id=51104864) - [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 * [2026-12-29, 14:48:19](https://news.ycombinator.com/item?id=51104448) - [SectorC: A C Compiler that fits in the 512 byte boot sector](https://github.com/xorvoid/sectorc)
 * [2026-12-28, 23:45:55](https://news.ycombinator.com/item?id=51096515) - [Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp](https://github.com/jjba23/anansi)
 * [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
@@ -29,7 +30,6 @@
 * [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 18:05:04](https://news.ycombinator.com/item?id=51076460) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
-* [2026-12-27, 13:18:52](https://news.ycombinator.com/item?id=51073518) - [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/)
 
 ## [Archives](archives/index.md)
 
