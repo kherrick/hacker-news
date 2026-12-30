@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+* [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
 * [2026-12-30, 15:42:51](https://news.ycombinator.com/item?id=51120164) - [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/)
 * [2026-12-30, 15:06:49](https://news.ycombinator.com/item?id=51119713) - [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
 * [2026-12-30, 15:05:26](https://news.ycombinator.com/item?id=51119693) - [Anthropic is building a program to get right wing medias on board](https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/)
