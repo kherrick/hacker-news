@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 04:23:57](https://news.ycombinator.com/item?id=51114340) - [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)
+* [2026-12-30, 04:01:11](https://news.ycombinator.com/item?id=51114179) - [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
 * [2026-12-30, 02:47:06](https://news.ycombinator.com/item?id=51113632) - [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
 * [2026-12-30, 02:06:41](https://news.ycombinator.com/item?id=51113295) - [How to lose all your 1Password secrets in one tap](https://www.1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621)
 * [2026-12-30, 02:00:08](https://news.ycombinator.com/item?id=51113247) - [Show HN: VG – A heterogeneous parallel language for CPUs and GPUs](https://github.com/Kaiyao-Ge/vg-api)
