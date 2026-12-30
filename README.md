@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 07:44:12](https://news.ycombinator.com/item?id=51115743) - [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 * [2026-12-30, 06:35:19](https://news.ycombinator.com/item?id=51115249) - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
 * [2026-12-30, 04:39:27](https://news.ycombinator.com/item?id=51114459) - [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
 * [2026-12-30, 04:01:11](https://news.ycombinator.com/item?id=51114179) - [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
@@ -24,7 +25,6 @@
 * [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 11:30:35](https://news.ycombinator.com/item?id=51102137) - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 * [2026-12-29, 06:07:01](https://news.ycombinator.com/item?id=51099688) - [An image diffusion model inside a font](https://glyphs.maxbridgland.com/)
-* [2026-12-29, 05:16:12](https://news.ycombinator.com/item?id=51099258) - [EWM – Emacs Wayland Manager](https://codeberg.org/ezemtsov/ewm)
 * [2026-12-29, 05:12:17](https://news.ycombinator.com/item?id=51099219) - [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
