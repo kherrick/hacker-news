@@ -47,6 +47,7 @@
 * [2026-12-28, 17:00:54](https://news.ycombinator.com/item?id=51090466) - [Major Breach of Ansible's Official Registry](https://lava.security/blog/ansible-galaxy-compromise)
 * [2026-12-28, 16:52:49](https://news.ycombinator.com/item?id=51090336) - [Claymation with Three.js](https://github.com/fournarin/claymation)
 * [2026-12-28, 16:47:41](https://news.ycombinator.com/item?id=51090253) - [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban)
+* [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-28, 16:29:37](https://news.ycombinator.com/item?id=51089986) - [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986)
 * [2026-12-28, 16:19:28](https://news.ycombinator.com/item?id=51089836) - [Are the Pelicans Unique?](https://www.justindfuller.com/programming/are-the-pelicans-unique)
 * [2026-12-28, 15:43:25](https://news.ycombinator.com/item?id=51089303) - [Magic the Gathering and D&D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
