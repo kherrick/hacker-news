@@ -35,6 +35,7 @@
 * [2026-12-27, 13:45:12](https://news.ycombinator.com/item?id=51073734) - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 * [2026-12-27, 13:29:24](https://news.ycombinator.com/item?id=51073598) - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 * [2026-12-27, 13:24:30](https://news.ycombinator.com/item?id=51073564) - [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
+* [2026-12-27, 13:18:52](https://news.ycombinator.com/item?id=51073518) - [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/)
 * [2026-12-27, 12:48:39](https://news.ycombinator.com/item?id=51073273) - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
 * [2026-12-27, 12:42:29](https://news.ycombinator.com/item?id=51073219) - [Managers, here's why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
 * [2026-12-27, 12:39:33](https://news.ycombinator.com/item?id=51073191) - [Fingerprinting the Encoder – Part II](https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/)

@@ -21,7 +21,6 @@
 * [2026-12-29, 15:33:56](https://news.ycombinator.com/item?id=51105149) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 15:16:26](https://news.ycombinator.com/item?id=51104864) - [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-* [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 11:30:35](https://news.ycombinator.com/item?id=51102137) - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 * [2026-12-29, 06:07:01](https://news.ycombinator.com/item?id=51099688) - [An image diffusion model inside a font](https://glyphs.maxbridgland.com/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
@@ -30,6 +29,7 @@
 * [2026-12-28, 19:37:21](https://news.ycombinator.com/item?id=51092945) - [Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]](https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf)
 * [2026-12-28, 17:44:53](https://news.ycombinator.com/item?id=51091116) - [The Usefulness of Useless Knowledge](https://www.ias.edu/ideas/usefulness-useless-knowledge)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+* [2026-12-27, 13:18:52](https://news.ycombinator.com/item?id=51073518) - [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/)
 
 ## [Archives](archives/index.md)
 
