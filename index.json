@@ -211,16 +211,6 @@
   ],
   [
     [
-      "2026-12-29, 14:48:19",
-      "https://news.ycombinator.com/item?id=51104448"
-    ],
-    [
-      "SectorC: A C Compiler that fits in the 512 byte boot sector",
-      "https://github.com/xorvoid/sectorc"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 12:12:20",
       "https://news.ycombinator.com/item?id=51102497"
     ],
@@ -257,6 +247,16 @@
     [
       "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
       "https://dreamstation.systems/personal/win83names.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 19:42:48",
+      "https://news.ycombinator.com/item?id=51093009"
+    ],
+    [
+      "The Linux router that ran out of memory without leaking buffers",
+      "https://blog.radix63.dk/posts/router-out-of-memory/"
     ]
   ],
   [
