@@ -14,6 +14,7 @@
 * [2026-12-30, 19:16:35](https://news.ycombinator.com/item?id=51122864) - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
 * [2026-12-30, 19:16:23](https://news.ycombinator.com/item?id=51122861) - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
 * [2026-12-30, 19:13:52](https://news.ycombinator.com/item?id=51122825) - [Claude 5.6 now bans genealogical research](https://imgur.com/a/3YQon9a)
+* [2026-12-30, 19:03:14](https://news.ycombinator.com/item?id=51122670) - [Ask HN: Which Linux distros are your favs?](https://news.ycombinator.com/item?id=51122670)
 * [2026-12-30, 18:28:03](https://news.ycombinator.com/item?id=51122164) - [Ooops they did it again [video]](https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again)
 * [2026-12-30, 18:16:55](https://news.ycombinator.com/item?id=51122040) - [We studied the passwords everyone picks. Here's what we'd pick instead](https://totemkeys.com/password-patterns/)
 * [2026-12-30, 18:10:57](https://news.ycombinator.com/item?id=51121966) - [Hollowing out the entirety of society and economy](https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/)
