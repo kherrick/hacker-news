@@ -67,6 +67,7 @@
 * [2026-12-29, 11:30:35](https://news.ycombinator.com/item?id=51102137) - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 * [2026-12-29, 11:25:41](https://news.ycombinator.com/item?id=51102087) - [The only way that math will survive is by becoming an experimental science](https://sites.math.rutgers.edu/~zeilberg/Opinion199.html)
 * [2026-12-29, 11:21:28](https://news.ycombinator.com/item?id=51102057) - [Show HN: Night Photography Planner](https://starposure.com/)
+* [2026-12-29, 11:16:11](https://news.ycombinator.com/item?id=51102019) - [Why is it so hard to buy things that work?](https://danluu.com/nothing-works/)
 * [2026-12-29, 11:12:53](https://news.ycombinator.com/item?id=51101985) - [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
 * [2026-12-29, 10:54:19](https://news.ycombinator.com/item?id=51101836) - [Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
 * [2026-12-29, 10:41:16](https://news.ycombinator.com/item?id=51101734) - [UK jobs being 'devoured' by AI](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)
