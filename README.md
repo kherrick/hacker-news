@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+* [2026-12-30, 22:37:27](https://news.ycombinator.com/item?id=51125610) - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
 * [2026-12-30, 22:10:02](https://news.ycombinator.com/item?id=51125217) - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 * [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
 * [2026-12-30, 21:55:29](https://news.ycombinator.com/item?id=51125003) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
@@ -22,10 +24,8 @@
 * [2026-12-30, 10:37:45](https://news.ycombinator.com/item?id=51117176) - [A list of websites that are closed for the holidays](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 * [2026-12-30, 07:44:12](https://news.ycombinator.com/item?id=51115743) - [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 * [2026-12-29, 12:12:20](https://news.ycombinator.com/item?id=51102497) - [Why Copenhagen is the coolest place to knit](https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027)
-* [2026-12-29, 05:21:22](https://news.ycombinator.com/item?id=51099302) - [An Iron Will: The Hidden Risks of Cast Iron Beams (2005)](https://buildingconservation.com/articles/anironwill/anironwill.htm)
 * [2026-12-29, 01:40:34](https://news.ycombinator.com/item?id=51097614) - [Marjorie Rice’s Secret Pentagons (2017)](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/)
 * [2026-12-29, 01:24:31](https://news.ycombinator.com/item?id=51097477) - [Why you can't have more than 2,322,868 similarly‐named files in a Windows dir](https://dreamstation.systems/personal/win83names.html)
-* [2026-12-28, 19:42:48](https://news.ycombinator.com/item?id=51093009) - [The Linux router that ran out of memory without leaking buffers](https://blog.radix63.dk/posts/router-out-of-memory/)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 18:05:04](https://news.ycombinator.com/item?id=51076460) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
