@@ -151,16 +151,6 @@
   ],
   [
     [
-      "2026-12-29, 16:30:26",
-      "https://news.ycombinator.com/item?id=51106023"
-    ],
-    [
-      "Small, quirky, needy: building language models from scratch [video]",
-      "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 15:45:09",
       "https://news.ycombinator.com/item?id=51105330"
     ],
@@ -187,6 +177,16 @@
     [
       "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
       "https://john-leitch.github.io/win31.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 14:48:19",
+      "https://news.ycombinator.com/item?id=51104448"
+    ],
+    [
+      "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "https://github.com/xorvoid/sectorc"
     ]
   ],
   [
