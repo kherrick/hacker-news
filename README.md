@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-30, 04:39:27](https://news.ycombinator.com/item?id=51114459) - [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
-* [2026-12-30, 04:23:57](https://news.ycombinator.com/item?id=51114340) - [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)
 * [2026-12-30, 04:01:11](https://news.ycombinator.com/item?id=51114179) - [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
 * [2026-12-30, 02:47:06](https://news.ycombinator.com/item?id=51113632) - [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
 * [2026-12-30, 01:09:28](https://news.ycombinator.com/item?id=51112813) - [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
@@ -28,6 +27,7 @@
 * [2026-12-29, 11:30:35](https://news.ycombinator.com/item?id=51102137) - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
 * [2026-12-29, 06:07:01](https://news.ycombinator.com/item?id=51099688) - [An image diffusion model inside a font](https://glyphs.maxbridgland.com/)
+* [2026-12-29, 05:16:12](https://news.ycombinator.com/item?id=51099258) - [EWM – Emacs Wayland Manager](https://codeberg.org/ezemtsov/ewm)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-27, 15:34:57](https://news.ycombinator.com/item?id=51074882) - [Hash Algorithm Collision Vulnerabilities on Real-World Files](https://altchan.org/hh/71)
 
