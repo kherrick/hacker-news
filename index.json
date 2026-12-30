@@ -1,12 +1,12 @@
 [
   [
     [
-      "2026-12-30, 19:30:25",
-      "https://news.ycombinator.com/item?id=51123056"
+      "2026-12-30, 19:38:51",
+      "https://news.ycombinator.com/item?id=51123175"
     ],
     [
-      "SpaceX reportedly used Anthropic's models to train Grok without permission",
-      "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+      "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "https://massr.net/maths/two-synthetic-rh/"
     ]
   ],
   [
@@ -41,12 +41,12 @@
   ],
   [
     [
-      "2026-12-30, 19:13:52",
-      "https://news.ycombinator.com/item?id=51122825"
+      "2026-12-30, 18:10:57",
+      "https://news.ycombinator.com/item?id=51121966"
     ],
     [
-      "Claude 5.6 now bans genealogical research",
-      "https://imgur.com/a/3YQon9a"
+      "Hollowing out the entirety of society and economy",
+      "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/"
     ]
   ],
   [
@@ -81,16 +81,6 @@
   ],
   [
     [
-      "2026-12-30, 17:47:11",
-      "https://news.ycombinator.com/item?id=51121682"
-    ],
-    [
-      "Software Isn't Having a Comeback. Cybersecurity Is",
-      "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 17:30:17",
       "https://news.ycombinator.com/item?id=51121469"
     ],
@@ -105,8 +95,18 @@
       "https://news.ycombinator.com/item?id=51121362"
     ],
     [
-      "Embracing USB-C",
+      "Down the USB-C rabbit hole",
       "https://chuck.is/usb-c/"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 17:09:31",
+      "https://news.ycombinator.com/item?id=51121230"
+    ],
+    [
+      "Show HN: Much Faster Rust Compiles",
+      "https://github.com/eisbaw/rustc-brr"
     ]
   ],
   [
@@ -175,7 +175,7 @@
       "https://news.ycombinator.com/item?id=51117176"
     ],
     [
-      "Show HN: Websites that closed for the holidays for security reasons",
+      "A list of websites that are closed for the holidays",
       "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     ]
   ],
