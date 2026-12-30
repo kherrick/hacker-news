@@ -24,12 +24,12 @@
 * [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 11:30:35](https://news.ycombinator.com/item?id=51102137) - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 * [2026-12-29, 06:07:01](https://news.ycombinator.com/item?id=51099688) - [An image diffusion model inside a font](https://glyphs.maxbridgland.com/)
+* [2026-12-29, 05:16:12](https://news.ycombinator.com/item?id=51099258) - [EWM – Emacs Wayland Manager](https://codeberg.org/ezemtsov/ewm)
 * [2026-12-29, 05:12:17](https://news.ycombinator.com/item?id=51099219) - [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
 * [2026-12-28, 17:44:53](https://news.ycombinator.com/item?id=51091116) - [The Usefulness of Useless Knowledge](https://www.ias.edu/ideas/usefulness-useless-knowledge)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-* [2026-12-27, 15:34:57](https://news.ycombinator.com/item?id=51074882) - [Hash Algorithm Collision Vulnerabilities on Real-World Files](https://altchan.org/hh/71)
 
 ## [Archives](archives/index.md)
 
