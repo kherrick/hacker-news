@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+* [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
+* [2026-12-30, 19:44:03](https://news.ycombinator.com/item?id=51123267) - [AI is going to kill us all](https://news.ycombinator.com/item?id=51123267)
 * [2026-12-30, 19:38:51](https://news.ycombinator.com/item?id=51123175) - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
 * [2026-12-30, 19:30:25](https://news.ycombinator.com/item?id=51123056) - [SpaceX reportedly used Anthropic's models to train Grok without permission](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 * [2026-12-30, 19:22:42](https://news.ycombinator.com/item?id=51122943) - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
