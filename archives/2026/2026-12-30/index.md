@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 10:37:45](https://news.ycombinator.com/item?id=51117176) - [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 * [2026-12-30, 07:55:12](https://news.ycombinator.com/item?id=51115843) - [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
 * [2026-12-30, 07:44:12](https://news.ycombinator.com/item?id=51115743) - [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 * [2026-12-30, 06:35:19](https://news.ycombinator.com/item?id=51115249) - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
