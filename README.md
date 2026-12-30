@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 01:09:28](https://news.ycombinator.com/item?id=51112813) - [ChatGPT Is Not Your Friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
 * [2026-12-30, 00:04:58](https://news.ycombinator.com/item?id=51112272) - [Oooops they did it again](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
 * [2026-12-29, 23:33:38](https://news.ycombinator.com/item?id=51111927) - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 * [2026-12-29, 22:09:08](https://news.ycombinator.com/item?id=51110905) - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
@@ -29,7 +30,6 @@
 * [2026-12-29, 04:10:38](https://news.ycombinator.com/item?id=51098743) - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
-* [2026-12-28, 22:40:34](https://news.ycombinator.com/item?id=51095675) - [REMspace founder Michael Raduga's experiments with lucid dreaming](https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/)
 
 ## [Archives](archives/index.md)
 
