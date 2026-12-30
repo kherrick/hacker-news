@@ -2,6 +2,7 @@
 
 * [2026-12-30, 10:37:45](https://news.ycombinator.com/item?id=51117176) - [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 * [2026-12-30, 07:55:12](https://news.ycombinator.com/item?id=51115843) - [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
+* [2026-12-30, 07:44:12](https://news.ycombinator.com/item?id=51115743) - [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 * [2026-12-30, 06:35:19](https://news.ycombinator.com/item?id=51115249) - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
 * [2026-12-30, 05:06:33](https://news.ycombinator.com/item?id=51114644) - [Beating Super Mario Bros. In Under 1 Minute](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/)
 * [2026-12-30, 04:39:27](https://news.ycombinator.com/item?id=51114459) - [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
@@ -10,7 +11,6 @@
 * [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil](https://boppreh.com/strings)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
-* [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 19:14:09](https://news.ycombinator.com/item?id=51108394) - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
 * [2026-12-29, 19:11:52](https://news.ycombinator.com/item?id=51108351) - [Troomi: “Military-grade security” for kids, zero-grade security in practice](https://pentester.ca/blog/troomi)
@@ -25,10 +25,10 @@
 * [2026-12-29, 06:07:01](https://news.ycombinator.com/item?id=51099688) - [An image diffusion model inside a font](https://glyphs.maxbridgland.com/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
-* [2026-12-28, 20:22:30](https://news.ycombinator.com/item?id=51093600) - [Wayeb'](https://mossyskull.com/precolombians/wayeb/)
 * [2026-12-28, 19:37:21](https://news.ycombinator.com/item?id=51092945) - [Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]](https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf)
 * [2026-12-28, 17:44:53](https://news.ycombinator.com/item?id=51091116) - [The Usefulness of Useless Knowledge](https://www.ias.edu/ideas/usefulness-useless-knowledge)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+* [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 * [2026-12-27, 13:18:52](https://news.ycombinator.com/item?id=51073518) - [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/)
 
 ## [Archives](archives/index.md)
