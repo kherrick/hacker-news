@@ -101,16 +101,6 @@
   ],
   [
     [
-      "2026-12-29, 20:13:52",
-      "https://news.ycombinator.com/item?id=51109261"
-    ],
-    [
-      "5.4M Solar Panels",
-      "https://tech.marksblogg.com/american-solar-farms-v3.html"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 20:01:30",
       "https://news.ycombinator.com/item?id=51109070"
     ],
@@ -237,6 +227,16 @@
     [
       "A £6 radar motion sensor that detects people through a closed door",
       "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 23:45:55",
+      "https://news.ycombinator.com/item?id=51096515"
+    ],
+    [
+      "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "https://github.com/jjba23/anansi"
     ]
   ],
   [
