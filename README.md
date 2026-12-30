@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
+* [2026-12-30, 14:15:09](https://news.ycombinator.com/item?id=51119124) - ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/)
 * [2026-12-30, 13:37:33](https://news.ycombinator.com/item?id=51118740) - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
 * [2026-12-30, 10:37:45](https://news.ycombinator.com/item?id=51117176) - [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 * [2026-12-30, 07:55:12](https://news.ycombinator.com/item?id=51115843) - [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
@@ -10,7 +11,6 @@
 * [2026-12-29, 23:33:38](https://news.ycombinator.com/item?id=51111927) - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 * [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil](https://boppreh.com/strings)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
-* [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 19:14:09](https://news.ycombinator.com/item?id=51108394) - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
 * [2026-12-29, 19:11:52](https://news.ycombinator.com/item?id=51108351) - [Troomi: “Military-grade security” for kids, zero-grade security in practice](https://pentester.ca/blog/troomi)
