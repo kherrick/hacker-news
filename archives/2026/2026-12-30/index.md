@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 23:00:52](https://news.ycombinator.com/item?id=51125868) - [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-30, 22:37:27](https://news.ycombinator.com/item?id=51125610) - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
 * [2026-12-30, 22:34:47](https://news.ycombinator.com/item?id=51125566) - [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127)
