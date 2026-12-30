@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-30, 01:09:28](https://news.ycombinator.com/item?id=51112813) - [ChatGPT Is Not Your Friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
+* [2026-12-30, 01:09:28](https://news.ycombinator.com/item?id=51112813) - [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
 * [2026-12-30, 00:04:58](https://news.ycombinator.com/item?id=51112272) - [Oooops they did it again](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
 * [2026-12-29, 23:33:38](https://news.ycombinator.com/item?id=51111927) - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 * [2026-12-29, 22:09:08](https://news.ycombinator.com/item?id=51110905) - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
@@ -11,7 +11,7 @@
 * [2026-12-29, 20:13:52](https://news.ycombinator.com/item?id=51109261) - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
 * [2026-12-29, 20:01:30](https://news.ycombinator.com/item?id=51109070) - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 19:14:09](https://news.ycombinator.com/item?id=51108394) - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
-* [2026-12-29, 19:11:52](https://news.ycombinator.com/item?id=51108351) - [Troomi: \"Military-grade security\" for kids, zero-grade security in practice](https://pentester.ca/blog/troomi)
+* [2026-12-29, 19:11:52](https://news.ycombinator.com/item?id=51108351) - [Troomi: “Military-grade security” for kids, zero-grade security in practice](https://pentester.ca/blog/troomi)
 * [2026-12-29, 17:13:12](https://news.ycombinator.com/item?id=51106701) - [TexFont: A font that typesets LaTeX](https://theblazehen.github.io/texfont/)
 * [2026-12-29, 17:06:32](https://news.ycombinator.com/item?id=51106581) - [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
@@ -21,7 +21,6 @@
 * [2026-12-29, 15:16:26](https://news.ycombinator.com/item?id=51104864) - [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 * [2026-12-29, 14:34:50](https://news.ycombinator.com/item?id=51104263) - [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-* [2026-12-29, 13:18:23](https://news.ycombinator.com/item?id=51103251) - [Ract is a lightweight, Go in Ruby](https://github.com/thadeu/ract)
 * [2026-12-29, 11:58:22](https://news.ycombinator.com/item?id=51102377) - [Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
 * [2026-12-29, 11:30:35](https://news.ycombinator.com/item?id=51102137) - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
@@ -30,6 +29,7 @@
 * [2026-12-29, 04:10:38](https://news.ycombinator.com/item?id=51098743) - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
+* [2026-12-28, 21:47:36](https://news.ycombinator.com/item?id=51094921) - [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
 
 ## [Archives](archives/index.md)
 
