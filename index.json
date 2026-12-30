@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-30, 23:00:52",
+      "https://news.ycombinator.com/item?id=51125868"
+    ],
+    [
+      "How to Install Anubis on SteamOS",
+      "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 22:47:32",
       "https://news.ycombinator.com/item?id=51125724"
     ],
@@ -131,16 +141,6 @@
   ],
   [
     [
-      "2026-12-30, 18:09:34",
-      "https://news.ycombinator.com/item?id=51121955"
-    ],
-    [
-      "SpaceX used Anthropic AI to train Grok",
-      "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 17:30:17",
       "https://news.ycombinator.com/item?id=51121469"
     ],
@@ -261,6 +261,16 @@
   ],
   [
     [
+      "2026-12-28, 22:04:32",
+      "https://news.ycombinator.com/item?id=51095175"
+    ],
+    [
+      "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3"
+    ]
+  ],
+  [
+    [
       "2026-12-28, 16:44:20",
       "https://news.ycombinator.com/item?id=51090202"
     ],
@@ -277,16 +287,6 @@
     [
       "A rare portrait of the newsroom on the night the Titanic sank",
       "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 18:05:04",
-      "https://news.ycombinator.com/item?id=51076460"
-    ],
-    [
-      "Spooky False Sharing at a Distance",
-      "https://orlp.net/blog/spooky-false-sharing/"
     ]
   ],
   [
