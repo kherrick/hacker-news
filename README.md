@@ -2,7 +2,6 @@
 
 * [2026-12-30, 23:00:52](https://news.ycombinator.com/item?id=51125868) - [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-* [2026-12-30, 22:37:27](https://news.ycombinator.com/item?id=51125610) - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
 * [2026-12-30, 22:34:47](https://news.ycombinator.com/item?id=51125566) - [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127)
 * [2026-12-30, 22:10:02](https://news.ycombinator.com/item?id=51125217) - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 * [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
@@ -29,6 +28,7 @@
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
+* [2026-12-27, 18:05:04](https://news.ycombinator.com/item?id=51076460) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
 ## [Archives](archives/index.md)
