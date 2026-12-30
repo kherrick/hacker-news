@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
+* [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
 * [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 * [2026-12-30, 17:47:11](https://news.ycombinator.com/item?id=51121682) - [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/)
@@ -27,7 +27,7 @@
 * [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
 * [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - ['I'd rather go to prison than let anyone buy my art' Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-* [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
+* [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 18:05:04](https://news.ycombinator.com/item?id=51076460) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 

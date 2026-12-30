@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
 * [2026-12-30, 18:16:55](https://news.ycombinator.com/item?id=51122040) - [We studied the passwords everyone picks. Here's what we'd pick instead](https://totemkeys.com/password-patterns/)
+* [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 * [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
 * [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
