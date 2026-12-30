@@ -29,7 +29,7 @@
 * [2026-12-29, 04:10:38](https://news.ycombinator.com/item?id=51098743) - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
-* [2026-12-28, 21:47:36](https://news.ycombinator.com/item?id=51094921) - [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
+* [2026-12-28, 22:40:34](https://news.ycombinator.com/item?id=51095675) - [REMspace founder Michael Raduga's experiments with lucid dreaming](https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/)
 
 ## [Archives](archives/index.md)
 
