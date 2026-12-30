@@ -1,11 +1,11 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-30, 19:13:52](https://news.ycombinator.com/item?id=51122825) - [Claude 5.6 now bans genealogical research](https://imgur.com/a/3YQon9a)
+* [2026-12-30, 18:28:03](https://news.ycombinator.com/item?id=51122164) - [Ooops they did it again [video]](https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again)
 * [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX covertly used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
 * [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 * [2026-12-30, 17:47:11](https://news.ycombinator.com/item?id=51121682) - [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/)
-* [2026-12-30, 17:35:24](https://news.ycombinator.com/item?id=51121539) - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
 * [2026-12-30, 17:30:17](https://news.ycombinator.com/item?id=51121469) - [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Embracing USB-C](https://chuck.is/usb-c/)
 * [2026-12-30, 17:09:31](https://news.ycombinator.com/item?id=51121230) - [Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr)
