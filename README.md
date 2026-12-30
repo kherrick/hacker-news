@@ -2,6 +2,7 @@
 
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+* [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 * [2026-12-30, 15:42:51](https://news.ycombinator.com/item?id=51120164) - [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/)
 * [2026-12-30, 15:06:49](https://news.ycombinator.com/item?id=51119713) - [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
 * [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
@@ -25,7 +26,6 @@
 * [2026-12-28, 23:45:55](https://news.ycombinator.com/item?id=51096515) - [Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp](https://github.com/jjba23/anansi)
 * [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
 * [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - ['I'd rather go to prison than let anyone buy my art' Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
-* [2026-12-28, 17:11:32](https://news.ycombinator.com/item?id=51090634) - [Finding the Cattle Queen](https://www.nplusonemag.com/online-only/online-only/finding-the-cattle-queen/)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
