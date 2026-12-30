@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 21:55:29](https://news.ycombinator.com/item?id=51125003) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
 * [2026-12-30, 21:11:31](https://news.ycombinator.com/item?id=51124433) - [Grace: a systems language that proves its own code](https://grace.egoist.dev/)
 * [2026-12-30, 20:14:05](https://news.ycombinator.com/item?id=51123733) - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
@@ -9,7 +10,6 @@
 * [2026-12-30, 19:16:35](https://news.ycombinator.com/item?id=51122864) - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
 * [2026-12-30, 19:16:23](https://news.ycombinator.com/item?id=51122861) - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
 * [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
-* [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
 * [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 * [2026-12-30, 17:30:17](https://news.ycombinator.com/item?id=51121469) - [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
