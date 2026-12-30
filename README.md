@@ -29,7 +29,7 @@
 * [2026-12-29, 03:36:59](https://news.ycombinator.com/item?id=51098506) - [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 * [2026-12-29, 03:01:36](https://news.ycombinator.com/item?id=51098273) - [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-28, 22:40:34](https://news.ycombinator.com/item?id=51095675) - [REMspace founder Michael Raduga's experiments with lucid dreaming](https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/)
-* [2026-12-27, 18:20:22](https://news.ycombinator.com/item?id=51076627) - [Lotus 1-2-3 R3 copy protection](https://www.os2museum.com/wp/lotus-1-2-3-r3-copy-protection/)
+* [2026-12-28, 21:47:36](https://news.ycombinator.com/item?id=51094921) - [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
 
 ## [Archives](archives/index.md)
 
