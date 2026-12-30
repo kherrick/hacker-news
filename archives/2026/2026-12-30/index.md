@@ -4,8 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 15:42:51](https://news.ycombinator.com/item?id=51120164) - [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/)
 * [2026-12-30, 15:06:49](https://news.ycombinator.com/item?id=51119713) - [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
+* [2026-12-30, 15:05:26](https://news.ycombinator.com/item?id=51119693) - [Anthropic is building a program to get right wing medias on board](https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/)
 * [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 * [2026-12-30, 14:15:09](https://news.ycombinator.com/item?id=51119124) - ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/)
 * [2026-12-30, 13:37:33](https://news.ycombinator.com/item?id=51118740) - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
