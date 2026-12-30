@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 06:35:19](https://news.ycombinator.com/item?id=51115249) - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
 * [2026-12-30, 04:39:27](https://news.ycombinator.com/item?id=51114459) - [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
 * [2026-12-30, 04:23:57](https://news.ycombinator.com/item?id=51114340) - [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)
 * [2026-12-30, 04:01:11](https://news.ycombinator.com/item?id=51114179) - [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
