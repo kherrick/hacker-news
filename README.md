@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 20:14:05](https://news.ycombinator.com/item?id=51123733) - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
 * [2026-12-30, 19:38:51](https://news.ycombinator.com/item?id=51123175) - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
@@ -25,7 +26,6 @@
 * [2026-12-29, 05:21:22](https://news.ycombinator.com/item?id=51099302) - [An Iron Will: The Hidden Risks of Cast Iron Beams (2005)](https://buildingconservation.com/articles/anironwill/anironwill.htm)
 * [2026-12-29, 01:40:34](https://news.ycombinator.com/item?id=51097614) - [Marjorie Rice’s Secret Pentagons (2017)](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/)
 * [2026-12-29, 01:24:31](https://news.ycombinator.com/item?id=51097477) - [Why you can't have more than 2,322,868 similarly‐named files in a Windows dir](https://dreamstation.systems/personal/win83names.html)
-* [2026-12-28, 21:12:02](https://news.ycombinator.com/item?id=51094394) - [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 18:05:04](https://news.ycombinator.com/item?id=51076460) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)

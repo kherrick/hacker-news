@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 20:14:05](https://news.ycombinator.com/item?id=51123733) - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
 * [2026-12-30, 19:44:03](https://news.ycombinator.com/item?id=51123267) - [AI is going to kill us all](https://news.ycombinator.com/item?id=51123267)
