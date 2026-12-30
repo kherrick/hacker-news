@@ -94,6 +94,7 @@
 * [2026-12-29, 02:34:20](https://news.ycombinator.com/item?id=51098063) - [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
 * [2026-12-29, 02:29:01](https://news.ycombinator.com/item?id=51098008) - [Portland, OR: Why \"the city that works\" stopped working](https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working)
 * [2026-12-29, 02:05:49](https://news.ycombinator.com/item?id=51097830) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
+* [2026-12-29, 01:40:34](https://news.ycombinator.com/item?id=51097614) - [Marjorie Rice’s Secret Pentagons (2017)](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/)
 * [2026-12-29, 01:30:04](https://news.ycombinator.com/item?id=51097527) - [OpenRouter for Uncensored Models](https://openuncensored.com)
 * [2026-12-29, 01:24:31](https://news.ycombinator.com/item?id=51097477) - [Why you can't have more than 2,322,868 similarly‐named files in a Windows dir](https://dreamstation.systems/personal/win83names.html)
 * [2026-12-29, 01:18:53](https://news.ycombinator.com/item?id=51097445) - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
