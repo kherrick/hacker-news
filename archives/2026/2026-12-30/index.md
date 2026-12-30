@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 17:35:24](https://news.ycombinator.com/item?id=51121539) - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Embracing USB-C](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)

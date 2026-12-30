@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 17:35:24](https://news.ycombinator.com/item?id=51121539) - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Embracing USB-C](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
@@ -19,7 +20,6 @@
 * [2026-12-29, 17:06:32](https://news.ycombinator.com/item?id=51106581) - [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
 * [2026-12-29, 16:56:17](https://news.ycombinator.com/item?id=51106419) - [Europe's Electricity, Live](https://380kv.eu/)
 * [2026-12-29, 15:33:56](https://news.ycombinator.com/item?id=51105149) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
-* [2026-12-29, 15:16:26](https://news.ycombinator.com/item?id=51104864) - [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 * [2026-12-29, 14:48:19](https://news.ycombinator.com/item?id=51104448) - [SectorC: A C Compiler that fits in the 512 byte boot sector](https://github.com/xorvoid/sectorc)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-28, 23:45:55](https://news.ycombinator.com/item?id=51096515) - [Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp](https://github.com/jjba23/anansi)
