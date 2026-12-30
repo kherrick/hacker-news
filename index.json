@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-30, 02:06:41",
-      "https://news.ycombinator.com/item?id=51113295"
-    ],
-    [
-      "How to lose all your 1Password secrets in one tap",
-      "https://www.1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 02:00:08",
       "https://news.ycombinator.com/item?id=51113247"
     ],
@@ -297,6 +287,16 @@
     [
       "A £6 radar motion sensor that detects people through a closed door",
       "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 19:22:05",
+      "https://news.ycombinator.com/item?id=51092736"
+    ],
+    [
+      "Improving Andrew Kensler's Permute()",
+      "https://github.com/camel-cdr/cauldron/blob/main/tools/random/permute/README.md"
     ]
   ]
 ]
