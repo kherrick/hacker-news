@@ -48,6 +48,7 @@
 * [2026-12-30, 15:14:09](https://news.ycombinator.com/item?id=51119817) - [Concord: End-to-end encrypted communities on Nostr](https://concordprotocol.org/)
 * [2026-12-30, 15:06:49](https://news.ycombinator.com/item?id=51119713) - [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
 * [2026-12-30, 15:05:26](https://news.ycombinator.com/item?id=51119693) - [Anthropic is building a program to get right wing medias on board](https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/)
+* [2026-12-30, 14:51:36](https://news.ycombinator.com/item?id=51119503) - [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)
 * [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 * [2026-12-30, 14:15:09](https://news.ycombinator.com/item?id=51119124) - ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/)
 * [2026-12-30, 13:37:33](https://news.ycombinator.com/item?id=51118740) - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
