@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 15:09:24](https://news.ycombinator.com/item?id=51133791) - [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
 * [2026-12-31, 15:07:29](https://news.ycombinator.com/item?id=51133761) - [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 * [2026-12-31, 14:58:42](https://news.ycombinator.com/item?id=51133629) - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
@@ -23,7 +24,6 @@
 * [2026-12-31, 01:19:32](https://news.ycombinator.com/item?id=51127216) - [Computer, Please](https://computerplease.dev/)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
-* [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 * [2026-12-30, 14:51:36](https://news.ycombinator.com/item?id=51119503) - [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)
 * [2026-12-30, 09:22:20](https://news.ycombinator.com/item?id=51116563) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
