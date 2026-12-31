@@ -12,13 +12,12 @@
 * [2026-12-31, 14:48:13](https://news.ycombinator.com/item?id=51133483) - [US enacts first law banning prediction market contracts tied to war, terrorism](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html)
 * [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 13:55:13](https://news.ycombinator.com/item?id=51132740) - [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
-* [2026-12-31, 13:13:51](https://news.ycombinator.com/item?id=51132311) - [Kimi 3.2 Flash (332B)](https://twitter.com/casper_hansen_/status/2138353458055131327)
+* [2026-12-31, 13:49:01](https://news.ycombinator.com/item?id=51132673) - [Unrequested \"safety\" changes by Claude](https://claude-safety-audit.hambonethewise.workers.dev)
 * [2026-12-31, 13:07:42](https://news.ycombinator.com/item?id=51132243) - [Maybe We're All a Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
 * [2026-12-31, 12:59:39](https://news.ycombinator.com/item?id=51132170) - [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 * [2026-12-31, 09:42:04](https://news.ycombinator.com/item?id=51130541) - [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
-* [2026-12-31, 09:16:33](https://news.ycombinator.com/item?id=51130327) - [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 * [2026-12-31, 08:50:46](https://news.ycombinator.com/item?id=51130170) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 * [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
@@ -30,6 +29,7 @@
 * [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
 * [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
 * [2026-12-29, 12:20:07](https://news.ycombinator.com/item?id=51102564) - [Foldnano: Extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2)
+* [2026-12-28, 14:56:43](https://news.ycombinator.com/item?id=51088569) - [End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 
 ## [Archives](archives/index.md)
 

@@ -60,6 +60,7 @@
 * [2026-12-28, 15:40:59](https://news.ycombinator.com/item?id=51089265) - [QBasically](https://www.qbasically.com/)
 * [2026-12-28, 15:18:27](https://news.ycombinator.com/item?id=51088919) - [Yann LeCun \"Give me one example where you think I was wrong.\"](https://yann.ml/)
 * [2026-12-28, 15:13:28](https://news.ycombinator.com/item?id=51088841) - [Why you can't get into big marathons anymore](https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/)
+* [2026-12-28, 14:56:43](https://news.ycombinator.com/item?id=51088569) - [End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 * [2026-12-28, 14:30:45](https://news.ycombinator.com/item?id=51088098) - [Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098)
 * [2026-12-28, 14:20:26](https://news.ycombinator.com/item?id=51087972) - [How Much Did the US Strike on Cuba Cost?](https://www.thepricer.org/how-much-did-the-us-strike-on-cuba-cost/)
 * [2026-12-28, 13:58:56](https://news.ycombinator.com/item?id=51087680) - [Building a C++ Build System with C++ Modules Support](https://ozgurakkurt.com/blog/cpp-build-system/)
