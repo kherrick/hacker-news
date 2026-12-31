@@ -4,9 +4,12 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 22:33:02](https://news.ycombinator.com/item?id=51139671) - [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
 * [2026-12-31, 22:28:34](https://news.ycombinator.com/item?id=51139625) - [Open Problems in History](https://historyproblems.com/about)
 * [2026-12-31, 22:05:10](https://news.ycombinator.com/item?id=51139415) - [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
 * [2026-12-31, 22:05:00](https://news.ycombinator.com/item?id=51139410) - [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf)
+* [2026-12-31, 22:05:00](https://news.ycombinator.com/item?id=51139409) - [Ask HN: Good Alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
+* [2026-12-31, 21:41:33](https://news.ycombinator.com/item?id=51139180) - [Fil-C Forks](https://fil-c.org/forks)
 * [2026-12-31, 21:12:35](https://news.ycombinator.com/item?id=51138850) - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 20:11:10](https://news.ycombinator.com/item?id=51138194) - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
