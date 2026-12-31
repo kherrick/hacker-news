@@ -2,6 +2,7 @@
 
 * [2026-12-31, 22:33:02](https://news.ycombinator.com/item?id=51139671) - [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
 * [2026-12-31, 22:28:34](https://news.ycombinator.com/item?id=51139625) - [Open Problems in History](https://historyproblems.com/about)
+* [2026-12-31, 22:13:04](https://news.ycombinator.com/item?id=51139488) - [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
 * [2026-12-31, 22:05:10](https://news.ycombinator.com/item?id=51139415) - [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
 * [2026-12-31, 22:05:00](https://news.ycombinator.com/item?id=51139410) - [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf)
 * [2026-12-31, 22:05:00](https://news.ycombinator.com/item?id=51139409) - [Ask HN: Good Alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
@@ -22,7 +23,6 @@
 * [2026-12-31, 12:59:39](https://news.ycombinator.com/item?id=51132170) - [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
-* [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
 * [2026-12-30, 14:05:21](https://news.ycombinator.com/item?id=51119028) - [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)
 * [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
