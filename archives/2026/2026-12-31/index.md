@@ -4,7 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 18:04:40](https://news.ycombinator.com/item?id=51136376) - [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
+* [2026-12-31, 17:52:21](https://news.ycombinator.com/item?id=51136215) - [Google Glasses](https://glasses.google/)
 * [2026-12-31, 17:22:05](https://news.ycombinator.com/item?id=51135759) - [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
+* [2026-12-31, 17:18:23](https://news.ycombinator.com/item?id=51135704) - [US National Debt Reaches $40.86T](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
 * [2026-12-31, 16:39:45](https://news.ycombinator.com/item?id=51135159) - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 * [2026-12-31, 16:34:00](https://news.ycombinator.com/item?id=51135083) - [Microsoft's AI Chief: 15 predictions for 2027](https://x.com/mustafasuleyman/status/2137942334503370810)
 * [2026-12-31, 16:34:00](https://news.ycombinator.com/item?id=51135083) - [Microsoft's AI Chief: 15 predictions for 2027](https://news.ycombinator.com/item?id=51135083)
