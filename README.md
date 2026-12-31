@@ -1,6 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-31, 19:00:34](https://news.ycombinator.com/item?id=51137223) - [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic)
+* [2026-12-31, 18:35:42](https://news.ycombinator.com/item?id=51136885) - [River-1-Base (2.66T-parameter open-weight model)](https://river.ai/river-1-base)
 * [2026-12-31, 18:04:40](https://news.ycombinator.com/item?id=51136376) - [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
 * [2026-12-31, 17:22:05](https://news.ycombinator.com/item?id=51135759) - [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
 * [2026-12-31, 16:39:45](https://news.ycombinator.com/item?id=51135159) - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
@@ -21,7 +22,6 @@
 * [2026-12-31, 08:50:46](https://news.ycombinator.com/item?id=51130170) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 * [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
-* [2026-12-31, 01:19:32](https://news.ycombinator.com/item?id=51127216) - [Computer, Please](https://computerplease.dev/)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-30, 14:51:36](https://news.ycombinator.com/item?id=51119503) - [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)
 * [2026-12-30, 14:05:21](https://news.ycombinator.com/item?id=51119028) - [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)
