@@ -1,12 +1,12 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-31, 18:04:40](https://news.ycombinator.com/item?id=51136376) - [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
+* [2026-12-31, 18:00:35](https://news.ycombinator.com/item?id=51136327) - [Anthropic is f***ing done](https://twitter.com/atmoio/status/2138267028167467154)
 * [2026-12-31, 17:52:21](https://news.ycombinator.com/item?id=51136215) - [Google Glasses](https://glasses.google/)
 * [2026-12-31, 17:22:05](https://news.ycombinator.com/item?id=51135759) - [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
 * [2026-12-31, 17:18:23](https://news.ycombinator.com/item?id=51135704) - [US National Debt Reaches $40.86T](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
 * [2026-12-31, 16:39:45](https://news.ycombinator.com/item?id=51135159) - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 * [2026-12-31, 16:22:24](https://news.ycombinator.com/item?id=51134890) - [Claude sent plaintext chat titles to third-party tracker via cloaked subdomain](https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers)
-* [2026-12-31, 15:09:24](https://news.ycombinator.com/item?id=51133791) - [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 * [2026-12-31, 14:58:42](https://news.ycombinator.com/item?id=51133629) - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
 * [2026-12-31, 14:51:14](https://news.ycombinator.com/item?id=51133521) - [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
@@ -14,7 +14,6 @@
 * [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 13:55:13](https://news.ycombinator.com/item?id=51132740) - [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
 * [2026-12-31, 13:49:01](https://news.ycombinator.com/item?id=51132673) - [Unrequested \"safety\" changes by Claude](https://claude-safety-audit.hambonethewise.workers.dev)
-* [2026-12-31, 13:13:51](https://news.ycombinator.com/item?id=51132311) - [Kimi 3.2 Flash (332B)](https://twitter.com/casper_hansen_/status/2138353458055131327)
 * [2026-12-31, 13:07:42](https://news.ycombinator.com/item?id=51132243) - [Maybe We're All a Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
 * [2026-12-31, 12:59:39](https://news.ycombinator.com/item?id=51132170) - [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
@@ -30,6 +29,7 @@
 * [2026-12-29, 15:18:35](https://news.ycombinator.com/item?id=51104900) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
 * [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
+* [2026-12-29, 12:20:07](https://news.ycombinator.com/item?id=51102564) - [Foldnano: Extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2)
 
 ## [Archives](archives/index.md)
 

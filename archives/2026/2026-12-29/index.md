@@ -72,6 +72,7 @@
 * [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 13:01:28](https://news.ycombinator.com/item?id=51103021) - [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021)
 * [2026-12-29, 13:00:09](https://news.ycombinator.com/item?id=51103003) - [Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering)
+* [2026-12-29, 12:20:07](https://news.ycombinator.com/item?id=51102564) - [Foldnano: Extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2)
 * [2026-12-29, 12:12:20](https://news.ycombinator.com/item?id=51102497) - [Why Copenhagen is the coolest place to knit](https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027)
 * [2026-12-29, 11:58:22](https://news.ycombinator.com/item?id=51102377) - [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
 * [2026-12-29, 11:56:16](https://news.ycombinator.com/item?id=51102346) - [Terry A. Davis](https://en.wikipedia.org/wiki/Terry_A._Davis)

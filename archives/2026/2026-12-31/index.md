@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
 * [2026-12-31, 18:04:40](https://news.ycombinator.com/item?id=51136376) - [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
+* [2026-12-31, 18:00:35](https://news.ycombinator.com/item?id=51136327) - [Anthropic is f***ing done](https://twitter.com/atmoio/status/2138267028167467154)
 * [2026-12-31, 17:52:21](https://news.ycombinator.com/item?id=51136215) - [Google Glasses](https://glasses.google/)
 * [2026-12-31, 17:22:05](https://news.ycombinator.com/item?id=51135759) - [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
 * [2026-12-31, 17:18:23](https://news.ycombinator.com/item?id=51135704) - [US National Debt Reaches $40.86T](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
