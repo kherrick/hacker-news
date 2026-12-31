@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 05:56:02](https://news.ycombinator.com/item?id=51129158) - [Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic)
 * [2026-12-31, 04:22:03](https://news.ycombinator.com/item?id=51128612) - [Request Your Claude Data](https://declauding.org/)
 * [2026-12-31, 04:10:11](https://news.ycombinator.com/item?id=51128534) - [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
 * [2026-12-31, 02:01:13](https://news.ycombinator.com/item?id=51127563) - [Tactical Lessons of the Gaza War: 2023-2026 [pdf]](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf)
