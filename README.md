@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 21:12:35](https://news.ycombinator.com/item?id=51138850) - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 20:11:10](https://news.ycombinator.com/item?id=51138194) - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
 * [2026-12-31, 19:27:22](https://news.ycombinator.com/item?id=51137617) - [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
@@ -20,15 +21,14 @@
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 * [2026-12-31, 09:42:04](https://news.ycombinator.com/item?id=51130541) - [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
-* [2026-12-31, 09:16:33](https://news.ycombinator.com/item?id=51130327) - [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 * [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
 * [2026-12-30, 14:05:21](https://news.ycombinator.com/item?id=51119028) - [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)
 * [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 * [2026-12-29, 15:18:35](https://news.ycombinator.com/item?id=51104900) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
-* [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
 * [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
 * [2026-12-29, 12:20:07](https://news.ycombinator.com/item?id=51102564) - [Foldnano: Extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2)
+* [2026-12-29, 04:54:48](https://news.ycombinator.com/item?id=51099077) - [Cyclone vs. the file cache: Benchmarking a memory-mapped page cache](https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/)
 * [2026-12-28, 14:56:43](https://news.ycombinator.com/item?id=51088569) - [End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 
 ## [Archives](archives/index.md)

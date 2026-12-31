@@ -100,6 +100,7 @@
 * [2026-12-29, 05:16:12](https://news.ycombinator.com/item?id=51099258) - [EWM – Emacs Wayland Manager](https://codeberg.org/ezemtsov/ewm)
 * [2026-12-29, 05:12:17](https://news.ycombinator.com/item?id=51099219) - [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
 * [2026-12-29, 05:07:33](https://news.ycombinator.com/item?id=51099175) - [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
+* [2026-12-29, 04:54:48](https://news.ycombinator.com/item?id=51099077) - [Cyclone vs. the file cache: Benchmarking a memory-mapped page cache](https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/)
 * [2026-12-29, 04:13:21](https://news.ycombinator.com/item?id=51098769) - [Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/)
 * [2026-12-29, 04:10:38](https://news.ycombinator.com/item?id=51098743) - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
 * [2026-12-29, 03:48:08](https://news.ycombinator.com/item?id=51098599) - [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
