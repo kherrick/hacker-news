@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 15:07:29](https://news.ycombinator.com/item?id=51133761) - [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 * [2026-12-31, 14:58:42](https://news.ycombinator.com/item?id=51133629) - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
 * [2026-12-31, 14:51:14](https://news.ycombinator.com/item?id=51133521) - [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
@@ -26,7 +27,6 @@
 * [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 * [2026-12-30, 14:51:36](https://news.ycombinator.com/item?id=51119503) - [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)
 * [2026-12-30, 09:22:20](https://news.ycombinator.com/item?id=51116563) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
-* [2026-12-29, 21:38:24](https://news.ycombinator.com/item?id=51110485) - [Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]](https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf)
 * [2026-12-29, 20:35:44](https://news.ycombinator.com/item?id=51109579) - [Dark Magic with Matrix](https://www.nijho.lt/post/dark-magic-with-matrix/)
 * [2026-12-29, 15:18:35](https://news.ycombinator.com/item?id=51104900) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
