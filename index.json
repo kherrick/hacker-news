@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-31, 18:00:35",
+      "https://news.ycombinator.com/item?id=51136327"
+    ],
+    [
+      "Anthropic is f***ing done",
+      "https://twitter.com/atmoio/status/2138267028167467154"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 17:52:21",
       "https://news.ycombinator.com/item?id=51136215"
     ],
@@ -57,16 +67,6 @@
     [
       "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
       "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 15:09:24",
-      "https://news.ycombinator.com/item?id=51133791"
-    ],
-    [
-      "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
     ]
   ],
   [
@@ -137,16 +137,6 @@
     [
       "Unrequested \"safety\" changes by Claude",
       "https://claude-safety-audit.hambonethewise.workers.dev"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 13:13:51",
-      "https://news.ycombinator.com/item?id=51132311"
-    ],
-    [
-      "Kimi 3.2 Flash (332B)",
-      "https://twitter.com/casper_hansen_/status/2138353458055131327"
     ]
   ],
   [
@@ -297,6 +287,16 @@
     [
       "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 12:20:07",
+      "https://news.ycombinator.com/item?id=51102564"
+    ],
+    [
+      "Foldnano: Extensible open web platform for DNA nanostructure design",
+      "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2"
     ]
   ]
 ]
