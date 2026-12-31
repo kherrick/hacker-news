@@ -1,6 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-31, 08:00:01](https://news.ycombinator.com/item?id=51129875) - [California Outlaws Free AI Tools That Won't Tag Your Pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
+* [2026-12-31, 08:00:01](https://news.ycombinator.com/item?id=51129875) - [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
 * [2026-12-31, 07:40:04](https://news.ycombinator.com/item?id=51129748) - [The Global Impact of El Niño, as Shown in NASA Imagery](https://e360.yale.edu/digest/nasa-satellite-images-2026)
 * [2026-12-31, 06:05:35](https://news.ycombinator.com/item?id=51129195) - [WhatsApp's Metadata Collection Undermines End-to-End Encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
 * [2026-12-31, 01:19:32](https://news.ycombinator.com/item?id=51127216) - [Computer, Please](https://computerplease.dev/)
