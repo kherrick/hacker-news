@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 23:32:05](https://news.ycombinator.com/item?id=51140232) - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
 * [2026-12-31, 22:33:02](https://news.ycombinator.com/item?id=51139671) - [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
 * [2026-12-31, 22:28:34](https://news.ycombinator.com/item?id=51139625) - [Open Problems in History](https://historyproblems.com/about)
 * [2026-12-31, 22:13:04](https://news.ycombinator.com/item?id=51139488) - [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
@@ -24,7 +25,6 @@
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
-* [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 * [2026-12-29, 15:33:06](https://news.ycombinator.com/item?id=51105134) - [Mating calls of black drum fish might be the source of Tampa’s thumping bass](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
 * [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
 * [2026-12-29, 12:45:45](https://news.ycombinator.com/item?id=51102844) - [Eliminating Dead Code: Strategies and Risks](https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/)
