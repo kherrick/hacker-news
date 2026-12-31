@@ -241,16 +241,6 @@
   ],
   [
     [
-      "2026-12-30, 17:21:28",
-      "https://news.ycombinator.com/item?id=51121362"
-    ],
-    [
-      "Down the USB-C rabbit hole",
-      "https://chuck.is/usb-c/"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 16:34:35",
       "https://news.ycombinator.com/item?id=51120843"
     ],
@@ -267,6 +257,16 @@
     [
       "JD.com to train 100k engineers to run robots remotely",
       "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 14:05:21",
+      "https://news.ycombinator.com/item?id=51119028"
+    ],
+    [
+      "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "https://github.com/pgmesa/raxis"
     ]
   ],
   [
