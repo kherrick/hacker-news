@@ -1,7 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
 * [2026-12-31, 18:04:40](https://news.ycombinator.com/item?id=51136376) - [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
-* [2026-12-31, 18:00:35](https://news.ycombinator.com/item?id=51136327) - [Anthropic is f***ing done](https://twitter.com/atmoio/status/2138267028167467154)
 * [2026-12-31, 17:52:21](https://news.ycombinator.com/item?id=51136215) - [Google Glasses](https://glasses.google/)
 * [2026-12-31, 17:22:05](https://news.ycombinator.com/item?id=51135759) - [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
 * [2026-12-31, 17:18:23](https://news.ycombinator.com/item?id=51135704) - [US National Debt Reaches $40.86T](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
@@ -14,6 +13,7 @@
 * [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 13:55:13](https://news.ycombinator.com/item?id=51132740) - [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
 * [2026-12-31, 13:49:01](https://news.ycombinator.com/item?id=51132673) - [Unrequested \"safety\" changes by Claude](https://claude-safety-audit.hambonethewise.workers.dev)
+* [2026-12-31, 13:13:51](https://news.ycombinator.com/item?id=51132311) - [Kimi 3.2 Flash (332B)](https://twitter.com/casper_hansen_/status/2138353458055131327)
 * [2026-12-31, 13:07:42](https://news.ycombinator.com/item?id=51132243) - [Maybe We're All a Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
 * [2026-12-31, 12:59:39](https://news.ycombinator.com/item?id=51132170) - [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
