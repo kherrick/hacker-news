@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 23:47:53](https://news.ycombinator.com/item?id=51126332) - [What Are Humans Worth in a Post-AI World?](https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai)
+* [2026-12-30, 23:16:43](https://news.ycombinator.com/item?id=51126021) - [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
 * [2026-12-30, 23:00:52](https://news.ycombinator.com/item?id=51125868) - [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:50:20](https://news.ycombinator.com/item?id=51125759) - [A Forge for Fossil Repositories](https://zeitforge.app/r/dmestas/quarry)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)

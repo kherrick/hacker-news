@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-30, 23:47:53](https://news.ycombinator.com/item?id=51126332) - [What Are Humans Worth in a Post-AI World?](https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai)
+* [2026-12-30, 23:16:43](https://news.ycombinator.com/item?id=51126021) - [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
 * [2026-12-30, 23:00:52](https://news.ycombinator.com/item?id=51125868) - [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:50:20](https://news.ycombinator.com/item?id=51125759) - [A Forge for Fossil Repositories](https://zeitforge.app/r/dmestas/quarry)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
@@ -13,8 +15,6 @@
 * [2026-12-30, 19:22:42](https://news.ycombinator.com/item?id=51122943) - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
 * [2026-12-30, 19:16:35](https://news.ycombinator.com/item?id=51122864) - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
 * [2026-12-30, 19:16:23](https://news.ycombinator.com/item?id=51122861) - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
-* [2026-12-30, 19:03:14](https://news.ycombinator.com/item?id=51122670) - [Ask HN: Which Linux distros are your favs?](https://news.ycombinator.com/item?id=51122670)
-* [2026-12-30, 17:30:17](https://news.ycombinator.com/item?id=51121469) - [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
@@ -25,10 +25,10 @@
 * [2026-12-30, 10:37:45](https://news.ycombinator.com/item?id=51117176) - [A list of websites that are closed for the holidays](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 * [2026-12-30, 07:44:12](https://news.ycombinator.com/item?id=51115743) - [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 * [2026-12-29, 12:12:20](https://news.ycombinator.com/item?id=51102497) - [Why Copenhagen is the coolest place to knit](https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027)
+* [2026-12-29, 08:31:06](https://news.ycombinator.com/item?id=51100795) - [Effective ML Revisited (2011)](https://blog.janestreet.com/effective-ml-revisited/)
 * [2026-12-29, 01:24:31](https://news.ycombinator.com/item?id=51097477) - [Why you can't have more than 2,322,868 similarly‐named files in a Windows dir](https://dreamstation.systems/personal/win83names.html)
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-* [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
 ## [Archives](archives/index.md)

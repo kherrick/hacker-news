@@ -76,6 +76,7 @@
 * [2026-12-29, 10:28:33](https://news.ycombinator.com/item?id=51101638) - [Weight-loss drugs could slow ageing process, say scientists](https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists)
 * [2026-12-29, 09:16:40](https://news.ycombinator.com/item?id=51101111) - [I have been working on P vs. NP for 35 years](https://twitter.com/LH/status/2137695738570449094)
 * [2026-12-29, 08:51:37](https://news.ycombinator.com/item?id=51100926) - [The UK Hoover free flights promotion of 1992](https://en.wikipedia.org/wiki/Hoover_free_flights_promotion)
+* [2026-12-29, 08:31:06](https://news.ycombinator.com/item?id=51100795) - [Effective ML Revisited (2011)](https://blog.janestreet.com/effective-ml-revisited/)
 * [2026-12-29, 08:28:10](https://news.ycombinator.com/item?id=51100778) - [LinkedIn is increasingly being used as a dating site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 * [2026-12-29, 07:39:35](https://news.ycombinator.com/item?id=51100388) - [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
 * [2026-12-29, 07:17:37](https://news.ycombinator.com/item?id=51100230) - [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230)
