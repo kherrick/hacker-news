@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 04:22:03](https://news.ycombinator.com/item?id=51128612) - [Request Your Claude Data](https://declauding.org/)
+* [2026-12-31, 04:10:11](https://news.ycombinator.com/item?id=51128534) - [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
 * [2026-12-31, 01:19:32](https://news.ycombinator.com/item?id=51127216) - [Computer, Please](https://computerplease.dev/)
 * [2026-12-31, 01:14:32](https://news.ycombinator.com/item?id=51127182) - [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
 * [2026-12-30, 23:00:52](https://news.ycombinator.com/item?id=51125868) - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
@@ -9,7 +11,6 @@
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
 * [2026-12-30, 18:58:40](https://news.ycombinator.com/item?id=51122603) - [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
-* [2026-12-30, 18:09:34](https://news.ycombinator.com/item?id=51121955) - [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 * [2026-12-30, 17:52:33](https://news.ycombinator.com/item?id=51121758) - [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
@@ -17,7 +18,6 @@
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
 * [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 * [2026-12-30, 15:06:49](https://news.ycombinator.com/item?id=51119713) - [Who gets the moon's radio spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
-* [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 * [2026-12-30, 13:37:33](https://news.ycombinator.com/item?id=51118740) - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
 * [2026-12-30, 09:22:20](https://news.ycombinator.com/item?id=51116563) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 00:04:58](https://news.ycombinator.com/item?id=51112272) - [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
