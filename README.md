@@ -1,5 +1,7 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 11:20:51](https://news.ycombinator.com/item?id=51131345) - [Decline of Beavers Might Be Responsible for the Link Between Uralic Languages](https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554)
+* [2026-12-31, 11:11:00](https://news.ycombinator.com/item?id=51131263) - [I just stole $960 from the lemmy.1095. me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 * [2026-12-31, 09:16:33](https://news.ycombinator.com/item?id=51130327) - [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 * [2026-12-31, 08:50:46](https://news.ycombinator.com/item?id=51130170) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
@@ -7,7 +9,6 @@
 * [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
 * [2026-12-31, 07:40:24](https://news.ycombinator.com/item?id=51129750) - [Local privilege escalation in touchpad driver old Asus laptops](https://www.cve.org/CVERecord?id=CVE-2026-137719)
-* [2026-12-31, 07:40:04](https://news.ycombinator.com/item?id=51129748) - [The Global Impact of El Niño, as Shown in NASA Imagery](https://e360.yale.edu/digest/nasa-satellite-images-2026)
 * [2026-12-31, 06:05:35](https://news.ycombinator.com/item?id=51129195) - [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
 * [2026-12-31, 01:19:32](https://news.ycombinator.com/item?id=51127216) - [Computer, Please](https://computerplease.dev/)
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
@@ -22,7 +23,6 @@
 * [2026-12-30, 09:22:20](https://news.ycombinator.com/item?id=51116563) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 00:04:58](https://news.ycombinator.com/item?id=51112272) - [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
 * [2026-12-29, 20:35:44](https://news.ycombinator.com/item?id=51109579) - [Dark Magic with Matrix](https://www.nijho.lt/post/dark-magic-with-matrix/)
-* [2026-12-29, 16:44:30](https://news.ycombinator.com/item?id=51106231) - [Before orbit: turning Kubernetes telemetry into certification evidence](https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/)
 * [2026-12-29, 13:00:09](https://news.ycombinator.com/item?id=51103003) - [Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering)
 * [2026-12-29, 10:29:59](https://news.ycombinator.com/item?id=51101657) - [Cosmic Triangles Open a Window to the Origin of Time (2019)](https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/)
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
