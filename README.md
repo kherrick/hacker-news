@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 17:22:05](https://news.ycombinator.com/item?id=51135759) - [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
 * [2026-12-31, 16:39:45](https://news.ycombinator.com/item?id=51135159) - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 * [2026-12-31, 16:34:00](https://news.ycombinator.com/item?id=51135083) - [Microsoft's AI Chief: 15 predictions for 2027](https://x.com/mustafasuleyman/status/2137942334503370810)
 * [2026-12-31, 15:09:24](https://news.ycombinator.com/item?id=51133791) - [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
@@ -15,7 +16,6 @@
 * [2026-12-31, 12:59:39](https://news.ycombinator.com/item?id=51132170) - [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
 * [2026-12-31, 12:31:39](https://news.ycombinator.com/item?id=51131916) - [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
-* [2026-12-31, 11:11:00](https://news.ycombinator.com/item?id=51131263) - [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 * [2026-12-31, 09:42:04](https://news.ycombinator.com/item?id=51130541) - [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
 * [2026-12-31, 09:16:33](https://news.ycombinator.com/item?id=51130327) - [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
