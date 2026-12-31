@@ -23,12 +23,12 @@
 * [2026-12-30, 10:29:17](https://news.ycombinator.com/item?id=51117098) - [A free hosting limit took down two sites at once](https://watchnext.leyu.studio/blog/free-plan-took-down-two-sites)
 * [2026-12-30, 09:22:20](https://news.ycombinator.com/item?id=51116563) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 00:04:58](https://news.ycombinator.com/item?id=51112272) - [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+* [2026-12-29, 16:44:30](https://news.ycombinator.com/item?id=51106231) - [Before orbit: turning Kubernetes telemetry into certification evidence](https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/)
 * [2026-12-29, 13:00:09](https://news.ycombinator.com/item?id=51103003) - [Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering)
 * [2026-12-29, 10:29:59](https://news.ycombinator.com/item?id=51101657) - [Cosmic Triangles Open a Window to the Origin of Time (2019)](https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/)
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
 * [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - [The stubborn genius of Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-* [2026-12-28, 04:06:03](https://news.ycombinator.com/item?id=51081645) - [What's Under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
 ## [Archives](archives/index.md)
