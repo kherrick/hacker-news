@@ -55,6 +55,7 @@
 * [2026-12-29, 15:23:27](https://news.ycombinator.com/item?id=51104987) - [In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
 * [2026-12-29, 15:20:13](https://news.ycombinator.com/item?id=51104927) - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
 * [2026-12-29, 15:18:47](https://news.ycombinator.com/item?id=51104907) - [What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)
+* [2026-12-29, 15:18:35](https://news.ycombinator.com/item?id=51104900) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 15:16:26](https://news.ycombinator.com/item?id=51104864) - [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 * [2026-12-29, 14:48:19](https://news.ycombinator.com/item?id=51104448) - [SectorC: A C Compiler that fits in the 512 byte boot sector](https://github.com/xorvoid/sectorc)
 * [2026-12-29, 14:34:56](https://news.ycombinator.com/item?id=51104266) - [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
