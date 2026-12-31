@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-31, 05:56:02",
-      "https://news.ycombinator.com/item?id=51129158"
-    ],
-    [
-      "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "https://www.hallattorneys.com/dockets/anthropic"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 04:22:03",
       "https://news.ycombinator.com/item?id=51128612"
     ],
@@ -65,7 +55,7 @@
       "https://news.ycombinator.com/item?id=51125724"
     ],
     [
-      "NIST – Cryptographic Algorithm Transitions",
+      "Cryptographic Algorithm Transitions",
       "https://csrc.nist.gov/projects/crypto-transitions"
     ]
   ],
@@ -101,12 +91,32 @@
   ],
   [
     [
+      "2026-12-30, 19:51:05",
+      "https://news.ycombinator.com/item?id=51123381"
+    ],
+    [
+      "Terminal Graphics Kit",
+      "https://www.tgk.dev/"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 18:58:40",
       "https://news.ycombinator.com/item?id=51122603"
     ],
     [
       "Card skimmer hiding inside an icon as an invisible 1px image",
       "https://twitter.com/Scott_Helme/status/2138230239595503641"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 17:52:33",
+      "https://news.ycombinator.com/item?id=51121758"
+    ],
+    [
+      "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
     ]
   ],
   [
@@ -287,16 +297,6 @@
     [
       "ARMing Java: digging into an obscure hardware JVM",
       "https://fractalfir.github.io/generated_html/jazelle.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 15:50:30",
-      "https://news.ycombinator.com/item?id=51075048"
-    ],
-    [
-      "Thirteen Waters: Tasting Notes from a Sommelier",
-      "https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/"
     ]
   ]
 ]
