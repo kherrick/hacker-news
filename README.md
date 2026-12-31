@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 22:05:10](https://news.ycombinator.com/item?id=51139415) - [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
 * [2026-12-31, 21:12:35](https://news.ycombinator.com/item?id=51138850) - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 20:11:10](https://news.ycombinator.com/item?id=51138194) - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
@@ -13,7 +14,6 @@
 * [2026-12-31, 16:22:24](https://news.ycombinator.com/item?id=51134890) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 * [2026-12-31, 14:58:42](https://news.ycombinator.com/item?id=51133629) - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
-* [2026-12-31, 14:51:14](https://news.ycombinator.com/item?id=51133521) - [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
 * [2026-12-31, 14:48:13](https://news.ycombinator.com/item?id=51133483) - [US enacts first law banning prediction market contracts tied to war, terrorism](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html)
 * [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 13:55:13](https://news.ycombinator.com/item?id=51132740) - [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
@@ -25,9 +25,9 @@
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
 * [2026-12-30, 14:05:21](https://news.ycombinator.com/item?id=51119028) - [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)
 * [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
+* [2026-12-29, 15:33:06](https://news.ycombinator.com/item?id=51105134) - [Could Fish Sex Be Keeping Florida Residents Up at Night?](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
 * [2026-12-29, 15:18:35](https://news.ycombinator.com/item?id=51104900) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
-* [2026-12-29, 12:20:07](https://news.ycombinator.com/item?id=51102564) - [Foldnano: Extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2)
 * [2026-12-29, 04:54:48](https://news.ycombinator.com/item?id=51099077) - [Cyclone vs. the file cache: Benchmarking a memory-mapped page cache](https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/)
 * [2026-12-28, 14:56:43](https://news.ycombinator.com/item?id=51088569) - [End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 
