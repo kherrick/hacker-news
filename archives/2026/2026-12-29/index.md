@@ -16,6 +16,7 @@
 * [2026-12-29, 20:41:26](https://news.ycombinator.com/item?id=51109651) - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
 * [2026-12-29, 20:40:52](https://news.ycombinator.com/item?id=51109643) - [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)
 * [2026-12-29, 20:40:10](https://news.ycombinator.com/item?id=51109633) - [Six Polls Say Americans Have Lost Confidence in Food Safety](https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/)
+* [2026-12-29, 20:35:44](https://news.ycombinator.com/item?id=51109579) - [Dark Magic with Matrix](https://www.nijho.lt/post/dark-magic-with-matrix/)
 * [2026-12-29, 20:34:54](https://news.ycombinator.com/item?id=51109563) - [Opus 5.6 refuses to write Umber Finch](https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829)
 * [2026-12-29, 20:25:42](https://news.ycombinator.com/item?id=51109415) - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
 * [2026-12-29, 20:17:47](https://news.ycombinator.com/item?id=51109304) - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
