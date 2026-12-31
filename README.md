@@ -15,7 +15,6 @@
 * [2026-12-30, 22:47:32](https://news.ycombinator.com/item?id=51125724) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-* [2026-12-30, 18:58:40](https://news.ycombinator.com/item?id=51122603) - [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 * [2026-12-30, 16:38:42](https://news.ycombinator.com/item?id=51120890) - [Vegetables are now half as nutritious than 60 years ago?](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
@@ -28,6 +27,7 @@
 * [2026-12-29, 11:21:28](https://news.ycombinator.com/item?id=51102057) - [Show HN: Night Photography Planner](https://starposure.com/)
 * [2026-12-29, 10:29:59](https://news.ycombinator.com/item?id=51101657) - [Cosmic Triangles Open a Window to the Origin of Time (2019)](https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/)
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
+* [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - [The stubborn genius of Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
