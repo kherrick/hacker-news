@@ -56,6 +56,7 @@
 * [2026-12-29, 14:34:50](https://news.ycombinator.com/item?id=51104263) - [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)
 * [2026-12-29, 14:28:09](https://news.ycombinator.com/item?id=51104172) - [Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?](https://news.ycombinator.com/item?id=51104172)
 * [2026-12-29, 14:26:54](https://news.ycombinator.com/item?id=51104148) - [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)
+* [2026-12-29, 14:17:05](https://news.ycombinator.com/item?id=51104018) - [NimRum – synchronized audio over WiFi on Raspberry Pi](https://github.com/abtaudio/nimRumPkg)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
 * [2026-12-29, 13:22:29](https://news.ycombinator.com/item?id=51103319) - [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
