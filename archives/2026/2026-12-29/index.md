@@ -66,6 +66,7 @@
 * [2026-12-29, 14:17:05](https://news.ycombinator.com/item?id=51104018) - [NimRum – synchronized audio over WiFi on Raspberry Pi](https://github.com/abtaudio/nimRumPkg)
 * [2026-12-29, 14:16:35](https://news.ycombinator.com/item?id=51104011) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 14:11:20](https://news.ycombinator.com/item?id=51103957) - [Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)
+* [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
 * [2026-12-29, 13:22:29](https://news.ycombinator.com/item?id=51103319) - [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
 * [2026-12-29, 13:18:23](https://news.ycombinator.com/item?id=51103251) - [Ract is a lightweight, Go in Ruby](https://github.com/thadeu/ract)
 * [2026-12-29, 13:15:33](https://news.ycombinator.com/item?id=51103200) - [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
