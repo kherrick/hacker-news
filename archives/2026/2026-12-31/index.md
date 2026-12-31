@@ -6,6 +6,7 @@
 
 * [2026-12-31, 22:28:34](https://news.ycombinator.com/item?id=51139625) - [Open Problems in History](https://historyproblems.com/about)
 * [2026-12-31, 22:05:10](https://news.ycombinator.com/item?id=51139415) - [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+* [2026-12-31, 22:05:00](https://news.ycombinator.com/item?id=51139410) - [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf)
 * [2026-12-31, 21:12:35](https://news.ycombinator.com/item?id=51138850) - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 20:11:10](https://news.ycombinator.com/item?id=51138194) - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
@@ -24,6 +25,7 @@
 * [2026-12-31, 16:34:00](https://news.ycombinator.com/item?id=51135083) - [Microsoft's AI Chief: 15 predictions for 2027](https://news.ycombinator.com/item?id=51135083)
 * [2026-12-31, 16:22:24](https://news.ycombinator.com/item?id=51134890) - [Claude sent plaintext chat titles to third-party tracker via cloaked subdomain](https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers)
 * [2026-12-31, 16:22:24](https://news.ycombinator.com/item?id=51134890) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+* [2026-12-31, 16:03:25](https://news.ycombinator.com/item?id=51134572) - [Open Source is Not Nough: Doug Moen on Curv and STEPS](https://alexalejandre.com/interviews/doug-moen/)
 * [2026-12-31, 15:09:24](https://news.ycombinator.com/item?id=51133791) - [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
 * [2026-12-31, 15:07:29](https://news.ycombinator.com/item?id=51133761) - [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
