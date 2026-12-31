@@ -10,7 +10,6 @@
 * [2026-12-30, 22:37:27](https://news.ycombinator.com/item?id=51125610) - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
 * [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-* [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
 * [2026-12-30, 18:58:40](https://news.ycombinator.com/item?id=51122603) - [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
 * [2026-12-30, 16:50:14](https://news.ycombinator.com/item?id=51120999) - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
@@ -28,6 +27,7 @@
 * [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - [The stubborn genius of Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-28, 04:06:03](https://news.ycombinator.com/item?id=51081645) - [What's Under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
+* [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 * [2026-12-27, 15:50:30](https://news.ycombinator.com/item?id=51075048) - [Thirteen Waters: Tasting Notes from a Sommelier](https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/)
 
