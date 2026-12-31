@@ -1,7 +1,9 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2026-12-31, 11:11:00](https://news.ycombinator.com/item?id=51131263) - [I just stole $960 from the lemmy.1095. me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+* [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+* [2026-12-31, 11:11:00](https://news.ycombinator.com/item?id=51131263) - [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
+* [2026-12-31, 09:58:59](https://news.ycombinator.com/item?id=51130664) - [2027 inflation comes early: Gemini Flash API prices double Jan 1](https://news.ycombinator.com/item?id=51130664)
 * [2026-12-31, 09:42:04](https://news.ycombinator.com/item?id=51130541) - [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
 * [2026-12-31, 09:16:33](https://news.ycombinator.com/item?id=51130327) - [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 * [2026-12-31, 08:50:46](https://news.ycombinator.com/item?id=51130170) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
@@ -26,9 +28,7 @@
 * [2026-12-29, 11:21:28](https://news.ycombinator.com/item?id=51102057) - [Show HN: Night Photography Planner](https://starposure.com/)
 * [2026-12-29, 10:29:59](https://news.ycombinator.com/item?id=51101657) - [Cosmic Triangles Open a Window to the Origin of Time (2019)](https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/)
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
-* [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - [The stubborn genius of Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-* [2026-12-28, 04:06:03](https://news.ycombinator.com/item?id=51081645) - [What's Under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
 ## [Archives](archives/index.md)
