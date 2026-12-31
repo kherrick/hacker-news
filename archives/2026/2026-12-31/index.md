@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
 * [2026-12-31, 19:27:22](https://news.ycombinator.com/item?id=51137617) - [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
+* [2026-12-31, 19:26:24](https://news.ycombinator.com/item?id=51137603) - [Humans will walk on the Moon again before HS2 is finished](https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished)
 * [2026-12-31, 19:20:25](https://news.ycombinator.com/item?id=51137522) - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
 * [2026-12-31, 19:00:34](https://news.ycombinator.com/item?id=51137223) - [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic)
 * [2026-12-31, 18:35:42](https://news.ycombinator.com/item?id=51136885) - [River-1-Base (2.66T-parameter open-weight model)](https://river.ai/river-1-base)
