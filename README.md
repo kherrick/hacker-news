@@ -1,5 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
+* [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 13:55:13](https://news.ycombinator.com/item?id=51132740) - [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
 * [2026-12-31, 13:13:51](https://news.ycombinator.com/item?id=51132311) - [Kimi 3.2 Flash (332B)](https://twitter.com/casper_hansen_/status/2138353458055131327)
 * [2026-12-31, 13:07:42](https://news.ycombinator.com/item?id=51132243) - [Maybe We're All a Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
@@ -13,7 +14,6 @@
 * [2026-12-31, 09:42:04](https://news.ycombinator.com/item?id=51130541) - [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
 * [2026-12-31, 09:16:33](https://news.ycombinator.com/item?id=51130327) - [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 * [2026-12-31, 08:50:46](https://news.ycombinator.com/item?id=51130170) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-* [2026-12-31, 08:00:01](https://news.ycombinator.com/item?id=51129875) - [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
 * [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
 * [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
 * [2026-12-31, 06:05:35](https://news.ycombinator.com/item?id=51129195) - [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)

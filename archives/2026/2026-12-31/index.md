@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 13:55:13](https://news.ycombinator.com/item?id=51132740) - [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
 * [2026-12-31, 13:13:51](https://news.ycombinator.com/item?id=51132311) - [Kimi 3.2 Flash (332B)](https://twitter.com/casper_hansen_/status/2138353458055131327)
 * [2026-12-31, 13:07:42](https://news.ycombinator.com/item?id=51132243) - [Maybe We're All a Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
