@@ -9,7 +9,7 @@
 * [2026-12-30, 22:10:02](https://news.ycombinator.com/item?id=51125217) - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 * [2026-12-30, 22:09:49](https://news.ycombinator.com/item?id=51125212) - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
 * [2026-12-30, 21:55:29](https://news.ycombinator.com/item?id=51125003) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
-* [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+* [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
 * [2026-12-30, 18:58:40](https://news.ycombinator.com/item?id=51122603) - [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [Safety recall: Oru woodstove temperature monitors](https://www.getoru.com/recall#refund)
