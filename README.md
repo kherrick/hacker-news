@@ -11,7 +11,6 @@
 * [2026-12-30, 21:55:29](https://news.ycombinator.com/item?id=51125003) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
-* [2026-12-30, 19:38:51](https://news.ycombinator.com/item?id=51123175) - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
 * [2026-12-30, 18:58:40](https://news.ycombinator.com/item?id=51122603) - [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
 * [2026-12-30, 18:06:46](https://news.ycombinator.com/item?id=51121923) - [Safety recall: Oru woodstove temperature monitors](https://www.getoru.com/recall#refund)
 * [2026-12-30, 17:21:28](https://news.ycombinator.com/item?id=51121362) - [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
@@ -30,6 +29,7 @@
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
 * [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - [The stubborn genius of Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 04:06:03](https://news.ycombinator.com/item?id=51081645) - [What's Under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
+* [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
 ## [Archives](archives/index.md)
 
