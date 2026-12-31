@@ -22,12 +22,12 @@
 * [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 * [2026-12-30, 09:22:20](https://news.ycombinator.com/item?id=51116563) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 00:04:58](https://news.ycombinator.com/item?id=51112272) - [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+* [2026-12-29, 21:38:24](https://news.ycombinator.com/item?id=51110485) - [Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]](https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf)
 * [2026-12-29, 20:35:44](https://news.ycombinator.com/item?id=51109579) - [Dark Magic with Matrix](https://www.nijho.lt/post/dark-magic-with-matrix/)
 * [2026-12-29, 13:00:09](https://news.ycombinator.com/item?id=51103003) - [Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering)
 * [2026-12-29, 11:21:28](https://news.ycombinator.com/item?id=51102057) - [Show HN: Night Photography Planner](https://starposure.com/)
 * [2026-12-29, 10:29:59](https://news.ycombinator.com/item?id=51101657) - [Cosmic Triangles Open a Window to the Origin of Time (2019)](https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/)
 * [2026-12-28, 22:04:32](https://news.ycombinator.com/item?id=51095175) - [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
-* [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - [The stubborn genius of Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
 * [2026-12-28, 16:44:20](https://news.ycombinator.com/item?id=51090202) - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 * [2026-12-27, 17:39:29](https://news.ycombinator.com/item?id=51076195) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 
