@@ -1,22 +1,22 @@
 [
   [
     [
-      "2026-12-31, 02:01:13",
-      "https://news.ycombinator.com/item?id=51127563"
-    ],
-    [
-      "Tactical Lessons of the Gaza War: 2023-2026 [pdf]",
-      "https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 01:19:32",
       "https://news.ycombinator.com/item?id=51127216"
     ],
     [
       "Computer, Please",
       "https://computerplease.dev/"
+    ]
+  ],
+  [
+    [
+      "2026-12-31, 01:14:32",
+      "https://news.ycombinator.com/item?id=51127182"
+    ],
+    [
+      "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
     ]
   ],
   [
@@ -111,16 +111,6 @@
   ],
   [
     [
-      "2026-12-30, 19:38:51",
-      "https://news.ycombinator.com/item?id=51123175"
-    ],
-    [
-      "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "https://massr.net/maths/two-synthetic-rh/"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 18:58:40",
       "https://news.ycombinator.com/item?id=51122603"
     ],
@@ -211,6 +201,16 @@
   ],
   [
     [
+      "2026-12-30, 10:37:45",
+      "https://news.ycombinator.com/item?id=51117176"
+    ],
+    [
+      "A list of websites that are closed for the holidays",
+      "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 09:22:20",
       "https://news.ycombinator.com/item?id=51116563"
     ],
@@ -291,12 +291,12 @@
   ],
   [
     [
-      "2026-12-28, 04:06:03",
-      "https://news.ycombinator.com/item?id=51081645"
+      "2026-12-27, 17:39:29",
+      "https://news.ycombinator.com/item?id=51076195"
     ],
     [
-      "What's Under VLC's Santa Hat?",
-      "https://priyavr.at/blog/vlc-santa-hat/"
+      "ARMing Java: digging into an obscure hardware JVM",
+      "https://fractalfir.github.io/generated_html/jazelle.html"
     ]
   ]
 ]
