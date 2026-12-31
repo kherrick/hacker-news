@@ -8,6 +8,8 @@
 * [2026-12-31, 08:18:06](https://news.ycombinator.com/item?id=51129979) - [Where to find me (fasterthanlime leaves the Rust community)](https://fasterthanli.me/articles/where-to-find-me-2027)
 * [2026-12-31, 08:00:01](https://news.ycombinator.com/item?id=51129875) - [California Outlaws Free AI Tools That Won't Tag Your Pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
 * [2026-12-31, 07:55:34](https://news.ycombinator.com/item?id=51129845) - [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
+* [2026-12-31, 07:49:12](https://news.ycombinator.com/item?id=51129807) - [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
+* [2026-12-31, 07:40:24](https://news.ycombinator.com/item?id=51129750) - [Local privilege escalation in touchpad driver old Asus laptops](https://www.cve.org/CVERecord?id=CVE-2026-137719)
 * [2026-12-31, 07:40:04](https://news.ycombinator.com/item?id=51129748) - [The Global Impact of El Niño, as Shown in NASA Imagery](https://e360.yale.edu/digest/nasa-satellite-images-2026)
 * [2026-12-31, 06:05:35](https://news.ycombinator.com/item?id=51129195) - [WhatsApp's Metadata Collection Undermines End-to-End Encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
 * [2026-12-31, 05:56:02](https://news.ycombinator.com/item?id=51129158) - [Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic)
