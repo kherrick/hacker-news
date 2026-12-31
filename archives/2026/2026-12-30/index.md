@@ -51,6 +51,7 @@
 * [2026-12-30, 14:51:36](https://news.ycombinator.com/item?id=51119503) - [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)
 * [2026-12-30, 14:28:52](https://news.ycombinator.com/item?id=51119282) - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 * [2026-12-30, 14:15:09](https://news.ycombinator.com/item?id=51119124) - ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/)
+* [2026-12-30, 14:05:21](https://news.ycombinator.com/item?id=51119028) - [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)
 * [2026-12-30, 13:37:33](https://news.ycombinator.com/item?id=51118740) - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
 * [2026-12-30, 12:57:39](https://news.ycombinator.com/item?id=51118354) - [The end of coding, and the beginning of doing](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
 * [2026-12-30, 12:53:45](https://news.ycombinator.com/item?id=51118309) - [1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives](https://www.youtube.com/watch?v=JqJ159pngY8)
