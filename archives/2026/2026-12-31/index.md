@@ -8,6 +8,7 @@
 * [2026-12-31, 23:45:18](https://news.ycombinator.com/item?id=51140369) - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
 * [2026-12-31, 23:40:31](https://news.ycombinator.com/item?id=51140320) - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
 * [2026-12-31, 23:32:05](https://news.ycombinator.com/item?id=51140232) - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
+* [2026-12-31, 23:20:07](https://news.ycombinator.com/item?id=51140099) - [Firecracker for macOS](https://github.com/exoharness/firecracker-macos)
 * [2026-12-31, 22:33:02](https://news.ycombinator.com/item?id=51139671) - [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
 * [2026-12-31, 22:28:34](https://news.ycombinator.com/item?id=51139625) - [Open Problems in History](https://historyproblems.com/about)
 * [2026-12-31, 22:13:04](https://news.ycombinator.com/item?id=51139488) - [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
