@@ -3,8 +3,8 @@
 * [2027-01-01, 01:27:11](https://news.ycombinator.com/item?id=51141396) - [Interesting Research from 1926](https://bcmullins.github.io/research-from-1926/)
 * [2027-01-01, 01:24:45](https://news.ycombinator.com/item?id=51141363) - [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
 * [2027-01-01, 01:22:38](https://news.ycombinator.com/item?id=51141341) - [Open Game Master – Self Hosted D&D Server with AI DM](https://opengamemaster.com/)
+* [2027-01-01, 01:20:18](https://news.ycombinator.com/item?id=51141318) - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
 * [2027-01-01, 00:47:08](https://news.ycombinator.com/item?id=51140979) - [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
-* [2027-01-01, 00:35:26](https://news.ycombinator.com/item?id=51140847) - [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
 * [2027-01-01, 00:33:49](https://news.ycombinator.com/item?id=51140829) - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
 * [2026-12-31, 23:58:38](https://news.ycombinator.com/item?id=51140488) - [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488)
 * [2026-12-31, 23:45:18](https://news.ycombinator.com/item?id=51140369) - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
@@ -24,12 +24,12 @@
 * [2026-12-31, 16:39:45](https://news.ycombinator.com/item?id=51135159) - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 * [2026-12-31, 16:22:24](https://news.ycombinator.com/item?id=51134890) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+* [2026-12-31, 14:58:42](https://news.ycombinator.com/item?id=51133629) - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
 * [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 * [2026-12-29, 21:27:10](https://news.ycombinator.com/item?id=51110311) - [Cavity-fighting kisses inspire a toothpaste made with dead bacteria](https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html)
 * [2026-12-29, 15:33:06](https://news.ycombinator.com/item?id=51105134) - [Mating calls of black drum fish might be the source of Tampa’s thumping bass](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
 * [2026-12-29, 12:45:45](https://news.ycombinator.com/item?id=51102844) - [Eliminating Dead Code: Strategies and Risks](https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/)
-* [2026-12-27, 20:39:32](https://news.ycombinator.com/item?id=51077970) - [How much do megapixels matter when making pictures?](https://ian-kydd-miller.com/2026/12/27/how-much-do-megapixels-really-matter-when-making-pictures/)
 
 ## [Archives](archives/index.md)
 
