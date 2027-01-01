@@ -1,8 +1,6 @@
 # [Hacker News](https://kherrick.github.io/hacker-news/)
 
-* [2027-01-01, 00:35:26](https://news.ycombinator.com/item?id=51140847) - [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
 * [2027-01-01, 00:33:49](https://news.ycombinator.com/item?id=51140829) - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-* [2026-12-31, 23:58:38](https://news.ycombinator.com/item?id=51140488) - [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488)
 * [2026-12-31, 23:45:18](https://news.ycombinator.com/item?id=51140369) - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
 * [2026-12-31, 23:40:31](https://news.ycombinator.com/item?id=51140320) - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
 * [2026-12-31, 23:32:05](https://news.ycombinator.com/item?id=51140232) - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
@@ -29,7 +27,9 @@
 * [2026-12-31, 10:11:24](https://news.ycombinator.com/item?id=51130763) - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 * [2026-12-29, 21:27:10](https://news.ycombinator.com/item?id=51110311) - [Cavity-fighting kisses inspire a toothpaste made with dead bacteria](https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html)
 * [2026-12-29, 15:33:06](https://news.ycombinator.com/item?id=51105134) - [Mating calls of black drum fish might be the source of Tampa’s thumping bass](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
+* [2026-12-29, 13:33:18](https://news.ycombinator.com/item?id=51103500) - [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
 * [2026-12-29, 12:45:45](https://news.ycombinator.com/item?id=51102844) - [Eliminating Dead Code: Strategies and Risks](https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/)
+* [2026-12-28, 14:56:43](https://news.ycombinator.com/item?id=51088569) - [End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 
 ## [Archives](archives/index.md)
 
