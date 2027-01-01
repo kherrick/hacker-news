@@ -4,6 +4,11 @@
 
 ### [Archives](../../index.md) for [2027-01-01](index.md)
 
+* [2027-01-01, 10:46:35](https://news.ycombinator.com/item?id=51145206) - [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
+* [2027-01-01, 08:13:18](https://news.ycombinator.com/item?id=51144190) - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+* [2027-01-01, 07:21:10](https://news.ycombinator.com/item?id=51143884) - [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+* [2027-01-01, 05:54:22](https://news.ycombinator.com/item?id=51143406) - [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+* [2027-01-01, 04:28:53](https://news.ycombinator.com/item?id=51142878) - [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
 * [2027-01-01, 03:05:17](https://news.ycombinator.com/item?id=51142316) - [Bingo 2027](https://fi-le.net/bingo/)
 * [2027-01-01, 02:45:08](https://news.ycombinator.com/item?id=51142125) - [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125)
 * [2027-01-01, 02:27:19](https://news.ycombinator.com/item?id=51141956) - [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses)
@@ -12,6 +17,7 @@
 * [2027-01-01, 01:24:45](https://news.ycombinator.com/item?id=51141363) - [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
 * [2027-01-01, 01:22:38](https://news.ycombinator.com/item?id=51141341) - [Open Game Master – Self Hosted D&D Server with AI DM](https://opengamemaster.com/)
 * [2027-01-01, 01:20:18](https://news.ycombinator.com/item?id=51141318) - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
+* [2027-01-01, 01:13:03](https://news.ycombinator.com/item?id=51141224) - [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
 * [2027-01-01, 00:47:08](https://news.ycombinator.com/item?id=51140979) - [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
 * [2027-01-01, 00:35:26](https://news.ycombinator.com/item?id=51140847) - [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
 * [2027-01-01, 00:33:49](https://news.ycombinator.com/item?id=51140829) - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)

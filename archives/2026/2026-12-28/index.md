@@ -97,6 +97,7 @@
 * [2026-12-28, 03:57:44](https://news.ycombinator.com/item?id=51081568) - [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/)
 * [2026-12-28, 03:56:36](https://news.ycombinator.com/item?id=51081563) - [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://xxcancel.com/mgrczyk/status/2136614860826067238)
 * [2026-12-28, 03:45:35](https://news.ycombinator.com/item?id=51081476) - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+* [2026-12-28, 03:33:53](https://news.ycombinator.com/item?id=51081370) - [1950s television – 6 channels, live streaming](https://1950stelevision.com/)
 * [2026-12-28, 03:23:34](https://news.ycombinator.com/item?id=51081274) - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
 * [2026-12-28, 03:17:33](https://news.ycombinator.com/item?id=51081228) - [Ask HN: Why don't tech workers have a strong union?](https://news.ycombinator.com/item?id=51081228)
 * [2026-12-28, 03:00:08](https://news.ycombinator.com/item?id=51081082) - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
