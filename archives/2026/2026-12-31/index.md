@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 23:58:38](https://news.ycombinator.com/item?id=51140488) - [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488)
+* [2026-12-31, 23:45:18](https://news.ycombinator.com/item?id=51140369) - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
+* [2026-12-31, 23:40:31](https://news.ycombinator.com/item?id=51140320) - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
 * [2026-12-31, 23:32:05](https://news.ycombinator.com/item?id=51140232) - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
 * [2026-12-31, 22:33:02](https://news.ycombinator.com/item?id=51139671) - [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
 * [2026-12-31, 22:28:34](https://news.ycombinator.com/item?id=51139625) - [Open Problems in History](https://historyproblems.com/about)

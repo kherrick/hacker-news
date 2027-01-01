@@ -9,6 +9,7 @@
 * [2026-12-29, 21:46:50](https://news.ycombinator.com/item?id=51110617) - [Reverse engineering the Loona pet robot's local protocol](https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md)
 * [2026-12-29, 21:38:24](https://news.ycombinator.com/item?id=51110485) - [Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]](https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf)
 * [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
+* [2026-12-29, 21:27:10](https://news.ycombinator.com/item?id=51110311) - [Cavity-fighting kisses inspire a toothpaste made with dead bacteria](https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html)
 * [2026-12-29, 21:01:40](https://news.ycombinator.com/item?id=51109911) - [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 * [2026-12-29, 21:01:31](https://news.ycombinator.com/item?id=51109908) - [I'm Done with Software](https://burkeholland.github.io/posts/im-done-with-software/)
 * [2026-12-29, 20:50:58](https://news.ycombinator.com/item?id=51109767) - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
