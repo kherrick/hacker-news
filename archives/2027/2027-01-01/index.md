@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2027-01-01](index.md)
 
+* [2027-01-01, 02:27:19](https://news.ycombinator.com/item?id=51141956) - [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses)
+* [2027-01-01, 02:25:31](https://news.ycombinator.com/item?id=51141937) - [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
 * [2027-01-01, 01:27:11](https://news.ycombinator.com/item?id=51141396) - [Interesting Research from 1926](https://bcmullins.github.io/research-from-1926/)
 * [2027-01-01, 01:24:45](https://news.ycombinator.com/item?id=51141363) - [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
 * [2027-01-01, 01:22:38](https://news.ycombinator.com/item?id=51141341) - [Open Game Master – Self Hosted D&D Server with AI DM](https://opengamemaster.com/)
