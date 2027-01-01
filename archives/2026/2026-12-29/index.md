@@ -5,7 +5,9 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 23:33:38](https://news.ycombinator.com/item?id=51111927) - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+* [2026-12-29, 23:25:45](https://news.ycombinator.com/item?id=51111830) - [The Bell: A Muon Detecting Christmas Ornament](https://github.com/idlehandsdev/the-bell)
 * [2026-12-29, 22:09:08](https://news.ycombinator.com/item?id=51110905) - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+* [2026-12-29, 21:53:56](https://news.ycombinator.com/item?id=51110706) - [Analysing 2048 on a 3×3 board](https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/)
 * [2026-12-29, 21:46:50](https://news.ycombinator.com/item?id=51110617) - [Reverse engineering the Loona pet robot's local protocol](https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md)
 * [2026-12-29, 21:38:24](https://news.ycombinator.com/item?id=51110485) - [Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]](https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf)
 * [2026-12-29, 21:29:12](https://news.ycombinator.com/item?id=51110347) - [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
