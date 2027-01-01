@@ -10,6 +10,7 @@
 * [2027-01-01, 01:20:18](https://news.ycombinator.com/item?id=51141318) - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
 * [2027-01-01, 00:47:08](https://news.ycombinator.com/item?id=51140979) - [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
 * [2027-01-01, 00:33:49](https://news.ycombinator.com/item?id=51140829) - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+* [2026-12-31, 23:58:38](https://news.ycombinator.com/item?id=51140488) - [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488)
 * [2026-12-31, 23:45:18](https://news.ycombinator.com/item?id=51140369) - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
 * [2026-12-31, 23:40:31](https://news.ycombinator.com/item?id=51140320) - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
 * [2026-12-31, 23:32:05](https://news.ycombinator.com/item?id=51140232) - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
@@ -22,14 +23,13 @@
 * [2026-12-31, 21:41:33](https://news.ycombinator.com/item?id=51139180) - [Fil-C Forks](https://fil-c.org/forks)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 18:35:42](https://news.ycombinator.com/item?id=51136885) - [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
-* [2026-12-31, 16:39:45](https://news.ycombinator.com/item?id=51135159) - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 * [2026-12-31, 16:22:24](https://news.ycombinator.com/item?id=51134890) - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 * [2026-12-31, 15:01:25](https://news.ycombinator.com/item?id=51133672) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 * [2026-12-31, 14:04:36](https://news.ycombinator.com/item?id=51132881) - [\"Good Enough\" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 * [2026-12-31, 12:15:39](https://news.ycombinator.com/item?id=51131787) - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 * [2026-12-29, 21:27:10](https://news.ycombinator.com/item?id=51110311) - [Cavity-fighting kisses inspire a toothpaste made with dead bacteria](https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html)
-* [2026-12-29, 15:33:06](https://news.ycombinator.com/item?id=51105134) - [Mating calls of black drum fish might be the source of Tampa’s thumping bass](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
 * [2026-12-29, 15:22:19](https://news.ycombinator.com/item?id=51104960) - [\"Decompiling\" a defunct browser game through cracks in Math.random[video]](https://media.ccc.de/v/40c3-3133-deriving-the-stars-decompiling-a-defunct-browser-game-through-cracks-in-math-random)
+* [2026-12-29, 04:15:32](https://news.ycombinator.com/item?id=51098782) - [BeanDeck: A Z80 Cyberdeck](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 
 ## [Archives](archives/index.md)
 
