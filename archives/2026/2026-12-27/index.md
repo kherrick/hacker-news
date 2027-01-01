@@ -12,6 +12,7 @@
 * [2026-12-27, 21:31:43](https://news.ycombinator.com/item?id=51078422) - [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
 * [2026-12-27, 21:24:28](https://news.ycombinator.com/item?id=51078365) - [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
 * [2026-12-27, 21:19:58](https://news.ycombinator.com/item?id=51078317) - [DOS64SMP – x86-64 DOS Extender](https://github.com/TheWhiteAmbit/dos64smp)
+* [2026-12-27, 20:39:32](https://news.ycombinator.com/item?id=51077970) - [How much do megapixels matter when making pictures?](https://ian-kydd-miller.com/2026/12/27/how-much-do-megapixels-really-matter-when-making-pictures/)
 * [2026-12-27, 20:32:02](https://news.ycombinator.com/item?id=51077889) - [The smallest MNIST classifier (95% in 154 bytes, weights included)](https://twitter.com/MilesCranmer/status/2137236204248764563)
 * [2026-12-27, 20:21:44](https://news.ycombinator.com/item?id=51077779) - [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 * [2026-12-27, 19:57:12](https://news.ycombinator.com/item?id=51077529) - [You Had No Taste Before AI](https://matthewsanabria.com/posts/you-had-no-taste-before-ai/)

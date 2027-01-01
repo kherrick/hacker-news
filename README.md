@@ -15,7 +15,6 @@
 * [2026-12-31, 22:05:00](https://news.ycombinator.com/item?id=51139409) - [Ask HN: Good Alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
 * [2026-12-31, 21:41:33](https://news.ycombinator.com/item?id=51139180) - [Fil-C Forks](https://fil-c.org/forks)
 * [2026-12-31, 21:12:35](https://news.ycombinator.com/item?id=51138850) - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
-* [2026-12-31, 21:00:27](https://news.ycombinator.com/item?id=51138678) - [No One Knows What's Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 20:11:10](https://news.ycombinator.com/item?id=51138194) - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
 * [2026-12-31, 19:20:25](https://news.ycombinator.com/item?id=51137522) - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
@@ -30,6 +29,7 @@
 * [2026-12-29, 21:27:10](https://news.ycombinator.com/item?id=51110311) - [Cavity-fighting kisses inspire a toothpaste made with dead bacteria](https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html)
 * [2026-12-29, 15:33:06](https://news.ycombinator.com/item?id=51105134) - [Mating calls of black drum fish might be the source of Tampa’s thumping bass](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
 * [2026-12-29, 12:45:45](https://news.ycombinator.com/item?id=51102844) - [Eliminating Dead Code: Strategies and Risks](https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/)
+* [2026-12-27, 20:39:32](https://news.ycombinator.com/item?id=51077970) - [How much do megapixels matter when making pictures?](https://ian-kydd-miller.com/2026/12/27/how-much-do-megapixels-really-matter-when-making-pictures/)
 
 ## [Archives](archives/index.md)
 
