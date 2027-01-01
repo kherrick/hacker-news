@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2027-01-01](index.md)
 
+* [2027-01-01, 03:05:17](https://news.ycombinator.com/item?id=51142316) - [Bingo 2027](https://fi-le.net/bingo/)
+* [2027-01-01, 02:45:08](https://news.ycombinator.com/item?id=51142125) - [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125)
 * [2027-01-01, 02:27:19](https://news.ycombinator.com/item?id=51141956) - [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses)
 * [2027-01-01, 02:25:31](https://news.ycombinator.com/item?id=51141937) - [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
 * [2027-01-01, 01:27:11](https://news.ycombinator.com/item?id=51141396) - [Interesting Research from 1926](https://bcmullins.github.io/research-from-1926/)
