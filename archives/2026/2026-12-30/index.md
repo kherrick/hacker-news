@@ -30,6 +30,7 @@
 * [2026-12-30, 19:13:52](https://news.ycombinator.com/item?id=51122825) - [Claude 5.6 now bans genealogical research](https://imgur.com/a/3YQon9a)
 * [2026-12-30, 19:03:14](https://news.ycombinator.com/item?id=51122670) - [Ask HN: Which Linux distros are your favs?](https://news.ycombinator.com/item?id=51122670)
 * [2026-12-30, 18:58:40](https://news.ycombinator.com/item?id=51122603) - [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
+* [2026-12-30, 18:55:50](https://news.ycombinator.com/item?id=51122560) - [3D printing: How we print our own server parts](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/)
 * [2026-12-30, 18:28:03](https://news.ycombinator.com/item?id=51122164) - [Ooops they did it again [video]](https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again)
 * [2026-12-30, 18:16:55](https://news.ycombinator.com/item?id=51122040) - [We studied the passwords everyone picks. Here's what we'd pick instead](https://totemkeys.com/password-patterns/)
 * [2026-12-30, 18:10:57](https://news.ycombinator.com/item?id=51121966) - [Hollowing out the entirety of society and economy](https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/)
