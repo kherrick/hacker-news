@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 23:56:19](https://news.ycombinator.com/item?id=51126426) - [My 250-kilowatt home radar system](https://beala.substack.com/p/my-250-kilowatt-home-radar-system)
 * [2026-12-30, 23:47:53](https://news.ycombinator.com/item?id=51126332) - [What Are Humans Worth in a Post-AI World?](https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai)
 * [2026-12-30, 23:16:43](https://news.ycombinator.com/item?id=51126021) - [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
 * [2026-12-30, 23:00:52](https://news.ycombinator.com/item?id=51125868) - [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
@@ -18,6 +19,7 @@
 * [2026-12-30, 21:55:23](https://news.ycombinator.com/item?id=51125001) - [AI is taking away my vacation](https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation)
 * [2026-12-30, 21:11:31](https://news.ycombinator.com/item?id=51124433) - [Grace: a systems language that proves its own code](https://grace.egoist.dev/)
 * [2026-12-30, 20:44:14](https://news.ycombinator.com/item?id=51124141) - [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/)
+* [2026-12-30, 20:33:37](https://news.ycombinator.com/item?id=51124004) - [Toronto Subway (Typeface)](https://en.wikipedia.org/wiki/Toronto_Subway_(typeface))
 * [2026-12-30, 20:14:05](https://news.ycombinator.com/item?id=51123733) - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 * [2026-12-30, 20:12:23](https://news.ycombinator.com/item?id=51123718) - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 * [2026-12-30, 19:51:05](https://news.ycombinator.com/item?id=51123381) - [Terminal Graphics Kit](https://www.tgk.dev/)
@@ -47,7 +49,9 @@
 * [2026-12-30, 16:38:42](https://news.ycombinator.com/item?id=51120890) - [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
 * [2026-12-30, 16:38:29](https://news.ycombinator.com/item?id=51120884) - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
 * [2026-12-30, 16:34:35](https://news.ycombinator.com/item?id=51120843) - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
+* [2026-12-30, 16:18:18](https://news.ycombinator.com/item?id=51120632) - [Fonts Can Do What?](https://techiavellian.com/fonts-can-do-what)
 * [2026-12-30, 15:42:51](https://news.ycombinator.com/item?id=51120164) - [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/)
+* [2026-12-30, 15:30:57](https://news.ycombinator.com/item?id=51120015) - [Show HN: Japanese Bug Fights but it's just a signed distance field](https://hellojomp.com/sdf/)
 * [2026-12-30, 15:14:09](https://news.ycombinator.com/item?id=51119817) - [Concord: End-to-end encrypted communities on Nostr](https://concordprotocol.org/)
 * [2026-12-30, 15:06:49](https://news.ycombinator.com/item?id=51119713) - [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
 * [2026-12-30, 15:05:26](https://news.ycombinator.com/item?id=51119693) - [Anthropic is building a program to get right wing medias on board](https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/)

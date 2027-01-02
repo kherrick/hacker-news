@@ -7,6 +7,7 @@
 * [2027-01-01, 23:40:58](https://news.ycombinator.com/item?id=51153896) - [Outperforming Rust's HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
 * [2027-01-01, 22:25:11](https://news.ycombinator.com/item?id=51153027) - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
 * [2027-01-01, 22:17:40](https://news.ycombinator.com/item?id=51152947) - [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
+* [2027-01-01, 21:44:14](https://news.ycombinator.com/item?id=51152617) - [Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work](https://spacexsi.com/legal/terms-of-service)
 * [2027-01-01, 21:00:50](https://news.ycombinator.com/item?id=51152127) - [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
 * [2027-01-01, 20:54:03](https://news.ycombinator.com/item?id=51152038) - [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
 * [2027-01-01, 20:14:16](https://news.ycombinator.com/item?id=51151577) - [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)

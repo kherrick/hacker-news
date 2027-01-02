@@ -4,6 +4,13 @@
 
 ### [Archives](../../index.md) for [2027-01-02](index.md)
 
+* [2027-01-02, 13:29:44](https://news.ycombinator.com/item?id=51159838) - [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/)
+* [2027-01-02, 13:19:07](https://news.ycombinator.com/item?id=51159760) - [Greece becomes first EU country to ban social media for children under 15](https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15)
+* [2027-01-02, 13:12:43](https://news.ycombinator.com/item?id=51159712) - [Semaglutide linked to 5 kg weight loss but no increase in daily steps](https://doi.org/10.1001/jamanetworkopen.2026.50838)
+* [2027-01-02, 12:08:03](https://news.ycombinator.com/item?id=51159201) - [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/)
+* [2027-01-02, 11:58:16](https://news.ycombinator.com/item?id=51159124) - [Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie](https://data.pewdiepie.com/)
+* [2027-01-02, 11:48:35](https://news.ycombinator.com/item?id=51159069) - [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/)
+* [2027-01-02, 08:15:53](https://news.ycombinator.com/item?id=51157653) - [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
 * [2027-01-02, 05:49:21](https://news.ycombinator.com/item?id=51156787) - [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
 * [2027-01-02, 04:43:15](https://news.ycombinator.com/item?id=51156396) - [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
 * [2027-01-02, 04:13:42](https://news.ycombinator.com/item?id=51156201) - [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
