@@ -40,6 +40,7 @@
 * [2026-12-28, 19:28:44](https://news.ycombinator.com/item?id=51092820) - [I am still not convinced](https://news.ycombinator.com/item?id=51092820)
 * [2026-12-28, 19:22:05](https://news.ycombinator.com/item?id=51092736) - [Improving Andrew Kensler's Permute()](https://github.com/camel-cdr/cauldron/blob/main/tools/random/permute/README.md)
 * [2026-12-28, 19:19:43](https://news.ycombinator.com/item?id=51092698) - [The current president of MIT faked her cancer research](https://twitter.com/friknjoebravo77/status/2137209652924629044)
+* [2026-12-28, 19:09:21](https://news.ycombinator.com/item?id=51092557) - [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)
 * [2026-12-28, 18:39:27](https://news.ycombinator.com/item?id=51092087) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-28, 18:28:15](https://news.ycombinator.com/item?id=51091911) - [Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks](https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z)
 * [2026-12-28, 18:11:00](https://news.ycombinator.com/item?id=51091612) - ['I'd rather go to prison than let anyone buy my art' Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master)
