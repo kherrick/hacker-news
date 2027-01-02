@@ -19,6 +19,7 @@
 * [2026-12-31, 21:37:17](https://news.ycombinator.com/item?id=51139122) - [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
 * [2026-12-31, 21:12:35](https://news.ycombinator.com/item?id=51138850) - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
 * [2026-12-31, 21:00:27](https://news.ycombinator.com/item?id=51138678) - [No One Knows What's Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/)
+* [2026-12-31, 20:52:28](https://news.ycombinator.com/item?id=51138590) - [Show HN: I hacked my Nothing Ear earbuds to measure my heart rate](https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat)
 * [2026-12-31, 20:43:39](https://news.ycombinator.com/item?id=51138528) - [Grok 5](https://spacexsi.com/news/grok-5)
 * [2026-12-31, 20:11:10](https://news.ycombinator.com/item?id=51138194) - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
 * [2026-12-31, 20:10:46](https://news.ycombinator.com/item?id=51138188) - [Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025](https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd)

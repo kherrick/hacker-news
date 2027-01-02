@@ -41,6 +41,7 @@
 * [2027-01-01, 10:46:35](https://news.ycombinator.com/item?id=51145206) - [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
 * [2027-01-01, 10:08:26](https://news.ycombinator.com/item?id=51144935) - [Ask HN: What hidden gems did you ship in 2026?](https://news.ycombinator.com/item?id=51144935)
 * [2027-01-01, 09:35:36](https://news.ycombinator.com/item?id=51144680) - [Welp, my thesis problem is probably solved now](https://juliptic.github.io/posts/2026/12/welp/)
+* [2027-01-01, 08:57:30](https://news.ycombinator.com/item?id=51144440) - [Watchgoose: A Watchman-like file watcher](https://watchgoose.dev/)
 * [2027-01-01, 08:13:18](https://news.ycombinator.com/item?id=51144190) - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
 * [2027-01-01, 07:21:10](https://news.ycombinator.com/item?id=51143884) - [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
 * [2027-01-01, 05:54:22](https://news.ycombinator.com/item?id=51143406) - [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
